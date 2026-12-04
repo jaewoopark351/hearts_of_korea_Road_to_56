@@ -1,0 +1,6 @@
+		id = JAP_enact_religious_organizations_law
+		icon = GFX_focus_jap_spiritual_mobilization
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -1
+		y = 1
+		relative_position_id = JAP_issue_the_ten_commandments_for_marriage

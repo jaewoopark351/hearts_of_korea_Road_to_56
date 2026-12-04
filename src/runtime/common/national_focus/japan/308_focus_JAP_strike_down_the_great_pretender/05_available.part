@@ -1,0 +1,13 @@
+
+
+		available = {
+			SOV = {
+				exists = yes
+				is_subject = no 
+				has_government = communism
+				NOT = {
+					has_war_with = ROOT
+					is_ally_with = ROOT
+				}
+			}
+		}

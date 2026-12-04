@@ -1,0 +1,6 @@
+		id = JAP_joshi_teishin_tai
+		icon = GFX_focus_JAP_joshi_teishin_tai
+		#mutually_exclusive = { focus = JAP_yamamotos_premiership focus = JAP_the_crysanthemum_throne }
+		x = 1
+		y = 1
+		relative_position_id = JAP_tojos_premiership

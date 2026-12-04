@@ -1,0 +1,29 @@
+
+
+# FROM submits to our rule - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.133
+	title = SEA_japan_foreign_policy.133.t
+	desc = SEA_japan_foreign_policy.133.desc
+	picture = GFX_report_event_chinese_japanese_handshake
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	# Perfect!
+	option = {
+		name = SEA_japan_foreign_policy.133.a
+
+		puppet = {
+			target = FROM
+			end_wars = yes
+			end_civil_wars = no
+		}		 
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		JAP_setup_faction_wide_aoe_effects_root = yes
+
+	}
+}

@@ -1,0 +1,52 @@
+
+
+#trick war
+country_event = {
+	id = sfl.23
+	title = sfl.23.t
+	desc = sfl.23.d
+	picture = GFX_report_event_chinese_soldiers
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sfl.23.a
+		ai_chance = { 
+			base = 100
+			modifier = {
+				JAP = {
+					has_government = democratic
+				}
+				factor = 0
+			}
+		}
+		every_country = {
+			limit = {
+				original_tag = JAP
+			}
+			CHI = {
+				declare_war_on = {
+					target = PREV
+					type = annex_everything
+				}
+			}
+		}
+		hidden_effect = {
+			news_event = { id = kns.5 days = 1 }
+			add_named_threat = { threat = 2 name = KMT_trick_war }
+		}
+	}
+	
+	option = {
+		name = sfl.23.b
+		ai_chance = { 
+			base = 0
+			modifier = {
+				JAP = {
+					has_government = democratic
+				}
+				factor = 100
+			}
+		}
+	}
+}

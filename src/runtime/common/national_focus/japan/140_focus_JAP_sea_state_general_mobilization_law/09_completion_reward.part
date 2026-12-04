@@ -1,0 +1,20 @@
+
+
+		completion_reward = {
+			
+			JAP_add_or_modify_showa_statism = yes
+
+			add_to_variable = { JAP_showa_statism_industrial_capacity_dockyard = 0.05 tooltip = industrial_capacity_dockyard_tt }
+			add_to_variable = { JAP_showa_statism_industrial_capacity_factory = 0.05 tooltip = industrial_capacity_factory_tt }
+
+			IF = {
+				limit = {
+					NOT = {
+						has_government = fascism
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				custom_effect_tooltip = JAP_sea_state_general_mobilization_law_tt
+			}
+			
+		}

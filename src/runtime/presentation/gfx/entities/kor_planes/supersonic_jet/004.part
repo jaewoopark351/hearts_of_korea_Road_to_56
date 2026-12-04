@@ -1,0 +1,10 @@
+
+	
+	pdxmesh = {
+		name = "KOR_supersonic_jet_plane_mesh"
+		file = "gfx/models/units/supersonic_jets/KOR_supersonic_jet_plane.mesh"
+
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+		animation = { id = "aileron_roll" type = "aileron_roll_animation" }
+		animation = { id = "jet_acceleration" type = "jet_acceleration_animation" }
+	}

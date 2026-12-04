@@ -6,6 +6,7 @@
 
 ## 현재 상태
 
+- 2026-12-03–04 **원본 HOK 정렬 리팩터링 반영·확인 범위 기록**. 공통 조립 도구 경로와 중점 역할·계층, 개별 정의 이관을 원본 기준으로 적용했다.227조립 출력·12,609조각, 개별 정의8원본→51파일과 전체1,534파일·2,133개 기능 정의 위치를 연결했다. 소스·도구·R0/C0/C1 실행과 RT56 단독 설정 화면 대조, C1 임시 저장 재로드를 확인하고 기존 정적88오류·저장 최종화/냉간 재로드 제한을 남겼다. 편집·재생성 전 [편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md), [전체 소스 대응 인덱스](data/HOK_RT56_REFACTOR_SOURCE_INDEX.json), [구현·실제 검증 범위](implementation/2026-12-03-donor-aligned-refactoring.md)를 읽는다. [원복 후 최초 계획](plans/2026-12-03-project-refactoring-plan.md)의 문서화 전용·미구현 상태와 이전 원복 전 시험은 별도 이력이다.
 - 2026-11-20 후속 문서 작업에서 overview를 포함한 기존32개 도표를 상세화하고 전체 실행·개발 생성·민주 지원·정보국·CNDP·표시 조회 시퀀스6개를 추가했다. 현재 Mermaid 정본은38개이며 실제 파생물 생성·갤러리 확인·원본 보존 결과는 [전체 다이어그램 상세화 기록](implementation/2026-11-20-architecture-detail-expansion.md)을 따른다. 문서·도표만 바꾸며 게임 코드·자산·설정·기존 게임 검증 상태는 유지한다.
 - 2026-11-20 원본 민주인사 지원·정보국·산둥 정부를 **runtime28출력(기존6·신규22)에 반영**했다. RT56 본토는 Gyarong1075를 포함한64주, 만주/섬/조차지20주 제외로 적응했으며 기존 지도는 유지한다. 영어26키·DDS6개·AI와 생성/역투영/원장을 연결했다. 실제 한영 UI·조건별 효과·새 저장 재로드·지원 만료/수동 재구매와 일본 비맹주 초대 수선을 확인했으며, 자동 진단 실패·기존 정적86오류·남은 검증은 별도로 기록한다. [콘텐츠 구현·실제 검사·게임 검증 상태](implementation/2026-11-20-korean-democratic-support-intelligence-port.md)와 [지리 대응](implementation/2026-11-20-chinese-government-state-mapping.md)을 수정·재생성·검증 전에 읽는다. AGENTS·로컬 스킬과32개 구조도·다크 PNG/SVG·오프라인 갤러리도 도입했으며 [구조도 도입·표시 확인 기록](implementation/2026-11-20-architecture-diagram-adoption.md)을 따른다. 과거 계획의 미이식 상태와 이번 소스 반영, 문서 렌더와 실제 게임 UI·효과·저장 상태를 구분한다.
 
@@ -63,6 +64,8 @@
 
 | 분류 | 문서 | 상태 |
 |---|---|---|
+| 편집 원본·구현 | [현재 편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md) / [소스·기능 대응](data/HOK_RT56_REFACTOR_SOURCE_INDEX.json) / [구현·검증](implementation/2026-12-03-donor-aligned-refactoring.md) | 편집·재생성·생성 담당 변경 전 읽음. 원본 정렬·native 이관·RT56 예외·실제 소스/정적/게임 확인과 저장 제한 구분 |
+| 리팩터링 최초 계획 | [원본 HOK와 편집 구조 정렬](plans/2026-12-03-project-refactoring-plan.md) | 구조 개편의 기준을 검토할 때 읽음. 원복 후 문서화 전용 단계의 이력과 후속 구현 링크. 공통 경로/책임 정렬·RT56 예외·대응 기준 |
 | 구현·선택 입력 | [민주 지원·정보국·산둥 정부](implementation/2026-11-20-korean-democratic-support-intelligence-port.md) / [선택 원본·영어·자산 출처](upstream/hok-democratic-support-20261120/README.md) | 해당 계층 수정·재생성·검증 전 읽음.28출력·64주·소유권·실제 소스/정적/게임 확인과 미검증 구분 |
 | 지리 입력 | [중국 정부 RT56 지역 대응](implementation/2026-11-20-chinese-government-state-mapping.md) / [대응 JSON](data/HOK_KOREAN_CHINESE_GOVERNMENT_RT56_MAPPING.json) | 본토·영토/코어·거점·인접·반복 상한 변경 전 읽음.64주·제외20주·16태그·원본province 대응과 실행 한계 |
 | 좌표 명세 | [민주 지원·정보국의475개 포트 배치](implementation/2026-11-20-democratic-support-layout.md) / [기계 명세](data/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PORT_LAYOUT.json) | 해당 좌표/기준/선행/SHOW/HIDE·LaR 변경 전 읽음.18개 소스 모델·2011확인과 선택한 실제 UI 관측 범위를 구분 |

@@ -1,0 +1,91 @@
+
+
+# Proclamation of the State of Burma - event for BRM
+country_event = { 
+	id = SEA_japan_foreign_policy.59
+	title = SEA_japan_foreign_policy.59.t
+	desc = SEA_japan_foreign_policy.59.desc 
+	picture = GFX_report_event_JAP_burma_independence_army
+
+	is_triggered_only = yes
+
+	# Prosperity is within sight!
+	option = { 
+		name = SEA_japan_foreign_policy.59.a	
+
+		add_political_power = 50
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		JAP_setup_faction_wide_aoe_effects_JAP = yes	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		hidden_effect = {
+
+			delete_unit_template_and_units = {
+				division_template = "Burma Independence Army"
+				disband = yes #if yes, will refund equipment/manpower.
+			}
+
+			division_template = {
+				name = "Burma Independence Army"
+				division_names_group = JAP_INF_01
+				template_counter = 117
+				is_locked = no
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+
+		}
+
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			create_unit = {
+			    division = "name = \"First Burma Independence Army Division\" division_template = \"Burma Independence Army\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"Second Burma Independence Army Division\" division_template = \"Burma Independence Army\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"Third Burma Independence Army Division\" division_template = \"Burma Independence Army\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"Fourth Burma Independence Army Division\" division_template = \"Burma Independence Army\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_state = {
+			limit = {
+				is_core_of = ROOT
+				is_controlled_by = JAP
+			}
+			set_state_controller_to = ROOT
+		}
+
+		IF = {
+			limit = {
+				has_cosmetic_tag = BRM_british
+			}
+			drop_cosmetic_tag = yes
+		}
+
+	}
+}

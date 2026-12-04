@@ -1,0 +1,18 @@
+
+
+KOR_PZ_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_PZ
+
+	for_countries = { KOR }
+	type = ship
+	ship_types = { heavy_cruiser light_cruiser }
+	prefix = "ROKS "
+	fallback_name = "Haebangham %d"
+	
+	ordered = {
+		#province name of Korea in HoK universe
+		1 = {"Gyeonggi"} 2 = {"Gangwon"} 3 = {"Pyeongnam"} 4 = {"Pyeongbuk"} 5 = {"Chungnam"} 
+		6 = {"Hwanghae"} 7 = {"Chungbuk"} 8 = {"Gyeongbuk"} 9 = {"Gyeongnam"} 10 = {"Jeonbuk"}
+		11 = {"Jeon-nam"} 12 = {"Hamnam"} 13 = {"Hambuk"}
+	}		 
+}

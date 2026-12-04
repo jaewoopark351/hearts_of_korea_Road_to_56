@@ -1,0 +1,17 @@
+
+
+		SAU = {
+			minor = yes
+			history = "SAU_GATHERING_STORM_DESC"
+			ideology = neutrality
+			label = { country_asia }
+			ideas = {
+				bba_AFA_skilled_desert_warriors
+				SAU_legacy_of_1934
+			}
+			focuses = {
+            	SAU_incorporate_nomad_tactics
+          		SAU_diplomacy_in_the_sand
+				SAU_destabilize_the_east
+			}
+		}

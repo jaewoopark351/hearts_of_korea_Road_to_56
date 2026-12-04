@@ -1,0 +1,37 @@
+
+
+# [From.GetName] Calls Pact Members to War
+country_event = {
+	id = SEA_japan_foreign_policy.86
+	title = SEA_japan_foreign_policy.86.t
+	desc = SEA_japan_foreign_policy.86.desc
+	picture = GFX_report_event_soviet_tanks
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_japan_foreign_policy.86.a
+		ai_chance = {
+			base = 10
+		}
+		add_to_war = {
+			targeted_alliance = FROM
+			enemy = SOV
+			hostility_reason = ally
+		}
+	}
+
+	option = {
+		name = SEA_japan_foreign_policy.86.b
+		ai_chance = {
+			base = 0
+		}
+		remove_ideas = JAP_POL_anti_soviet_pact
+		FROM = { add_opinion_modifier = { target = ROOT modifier = anti_soviet_pact_call_refused } }
+		add_timed_idea = {
+			idea = JAP_POL_anti_soviet_pact_refused_call
+			days = 365
+		}
+		custom_effect_tooltip = SEA_japan_foreign_policy.86.b_tt
+	}
+}

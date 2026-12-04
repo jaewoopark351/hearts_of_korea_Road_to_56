@@ -1,0 +1,16 @@
+
+
+# Liberate Manchuria alliance notification event for Japan
+country_event = {
+	id = wtt_japan.102
+	title = wtt_japan.101.t
+	desc = wtt_japan.102.desc
+	picture = GFX_report_event_japanese_soldiers_03
+
+	is_triggered_only = yes
+	
+	option = {
+		name = excellent
+		effect_tooltip = { add_to_faction = FROM }
+	}
+}

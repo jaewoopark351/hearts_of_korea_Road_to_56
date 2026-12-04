@@ -1,0 +1,22 @@
+
+
+
+KOR_BC_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_BC
+
+	for_countries = { KOR }
+	type = ship
+	ship_types = { ship_hull_heavy battle_cruiser }
+	prefix = "ROKS "
+	fallback_name = "Jeonsun %d"
+	link_numbering_with = { KOR_BB_HISTORICAL }
+	
+	ordered = {
+		#1st class historical hero of Korea
+		1 = {"Chungmugong Yi Sunshin"} 2 = {"Jang Bogo"} 3 = {"Sejong the Great"} 4 = {"Gwanggaeto the Great"} 5 = {"King Geunchogo"} 
+		6 = {"Muyeol the Great"} 7 = {"Songjae Seo Jaepil"} 8 = {"Yi In-yeong"} 9 = {"Dangun Wanggeom"} 10 = {"Dongmyeong the Saint"}
+		11 = {"Haemosu"} 12 = {"Yulgok Yi I"} 13 = {"Seoae Ryu Sungryong"} 14 = {"Ikseonggong Hwang Hui"} 15 = {"Jeong Mongju"} 
+		16 = {"Ikwongong Kim Sa-hyeong"} 17 = {"Myeongrimdapbu"} 18 = {"Baekam Park Eunsik"} 19 = {"Sin Dolseok"} 20 = {"Jeongjo the Great"}
+		21 = {"Queen Seondeok"} 22 = {"King Hyeonjong"} 23 = {"King Jinheung"} 24 = {"Taejo Yi Seong-gye"} 25 = {"Daehanminguk"} 
+	}
+}

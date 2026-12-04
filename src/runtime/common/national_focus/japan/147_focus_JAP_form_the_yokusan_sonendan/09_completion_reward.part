@@ -1,0 +1,11 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_showa_statism = yes
+
+			add_to_variable = { JAP_showa_statism_conscription_factor = 0.1 tooltip = conscription_factor_tt }
+			add_to_variable = { JAP_showa_statism_industrial_capacity_factory = -0.03 tooltip = industrial_capacity_factory_tt }
+				
+			
+		}

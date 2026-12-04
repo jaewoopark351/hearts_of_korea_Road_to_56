@@ -1,0 +1,22 @@
+
+	offset = {
+		x = -6
+		y = 0
+		trigger = {
+			tag = PRC
+		}
+	}
+	offset = {
+		x = -8
+		y = 0
+		trigger = {
+			tag = MAN 
+		}
+	}
+	offset = {
+		x = 12
+		y = 0
+		trigger = {
+			has_focus_tree = china_nationalist_warlord_focus
+		}
+	}

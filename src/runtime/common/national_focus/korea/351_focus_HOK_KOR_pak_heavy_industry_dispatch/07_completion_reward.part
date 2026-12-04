@@ -1,0 +1,7 @@
+
+		completion_reward = {
+			if = { limit = { has_completed_focus = HOK_KOR_pak_capital_goods_board } if = { limit = { has_idea = HOK_KOR_pak_plant_expansion_1 } swap_ideas = { remove_idea = HOK_KOR_pak_plant_expansion_1 add_idea = HOK_KOR_pak_plant_expansion_2 } } else = { add_ideas = HOK_KOR_pak_plant_expansion_2 } } else_if = { limit = { has_completed_focus = HOK_KOR_pak_steel_delivery_schedules } if = { limit = { has_idea = HOK_KOR_pak_current_output_1 } swap_ideas = { remove_idea = HOK_KOR_pak_current_output_1 add_idea = HOK_KOR_pak_current_output_2 } } else = { add_ideas = HOK_KOR_pak_current_output_2 } }
+			unlock_decision_category_tooltip = HOK_KOR_communist_policy_projects
+			if = { limit = { has_completed_focus = HOK_KOR_pak_capital_goods_board } unlock_decision_tooltip = HOK_KOR_pak_plant_expansion_project }
+			if = { limit = { has_completed_focus = HOK_KOR_pak_steel_delivery_schedules } unlock_decision_tooltip = HOK_KOR_pak_current_output_project }
+		}

@@ -1,0 +1,6 @@
+
+		#20260922_kpopmodder: Preserve the purchasing-path industry bonus and give both paths the requested electronics bonus under a distinct name.
+		completion_reward = {
+			if = { limit = { has_completed_focus = HOK_KOR_yeo_joint_purchasing } add_tech_bonus = { name = HOK_KOR_yeo_cooperative_workshops bonus = 0.75 uses = 1 category = industry } }
+			add_tech_bonus = { name = HOK_KOR_yeo_cooperative_workshops_electronics_bonus bonus = 1.0 uses = 1 category = electronics }
+		}

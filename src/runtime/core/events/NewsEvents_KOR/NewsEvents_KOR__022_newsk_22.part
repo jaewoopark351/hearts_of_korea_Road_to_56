@@ -1,0 +1,55 @@
+
+
+#Fall of Beijing (KOR)
+news_event = {
+	id = newsk.22
+	title = newsk.22.title
+	desc = newsk.22.desc
+	picture = GFX_newsk_event_018
+
+	major = yes
+	
+	#20261112_kpopmodder: Check Beijing province and match its owner to Korea's war opponent.
+	trigger = {
+		KOR = { controls_province = 9843 }
+		OR = {
+			AND = {
+				608 = { is_owned_by = CHI }
+				KOR = { has_war_with = CHI }
+			}
+			AND = {
+				608 = { is_owned_by = HBC }
+				KOR = { has_war_with = HBC }
+			}
+		}
+		NOT = { has_global_flag = fall_of_beijing_kor }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_beijing_kor
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.22.a
+		trigger = {
+			NOT = { tag = CHI }
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.22.b
+		trigger = {
+			tag = CHI
+		}
+	}
+	option = {
+		name = newsk.22.c
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

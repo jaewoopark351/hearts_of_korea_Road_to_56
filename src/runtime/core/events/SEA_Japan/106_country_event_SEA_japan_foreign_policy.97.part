@@ -1,0 +1,52 @@
+
+
+# Japan wants us to get the trade spirit - event for Japanese ally
+country_event = { 
+	id = SEA_japan_foreign_policy.97
+	title = SEA_japan_foreign_policy.97.t
+	desc = SEA_japan_foreign_policy.97.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Yes pliz
+		name = SEA_japan_foreign_policy.97.a	
+		ai_chance = {
+			base = 100
+		}
+
+		add_ideas = JAP_customs_union_trade_idea
+		add_opinion_modifier = {
+			target = FROM
+			modifier = JAP_trading_partners
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.98
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+
+	option = { # No thx
+		name = SEA_japan_foreign_policy.97.b	
+		ai_chance = {
+			base = 0
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.99
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+
+}

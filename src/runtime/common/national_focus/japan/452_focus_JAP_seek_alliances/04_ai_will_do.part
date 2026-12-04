@@ -1,0 +1,13 @@
+
+
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				GER = {
+					NOT = {
+						has_government = fascism
+					}
+				}
+				factor = 4
+			}
+		}

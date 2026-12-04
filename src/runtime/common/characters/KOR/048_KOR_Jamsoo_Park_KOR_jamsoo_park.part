@@ -1,0 +1,23 @@
+
+
+	KOR_Jamsoo_Park={
+		name=KOR_jamsoo_park
+		portraits = {
+			army={
+				large="GFX_Portrait_Korea_Generic_navy_1"
+				small="GFX_Portrait_Korea_Generic_navy_1_small"
+			}
+		}
+		navy_leader={
+			traits={ navy_career_officer seawolf }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			maneuvering_skill=1
+			coordination_skill=1
+			
+			visible = { 
+				has_completed_focus = KOR_submarine_Squadron 
+			}
+		}
+	}

@@ -1,0 +1,46 @@
+
+
+#Fall of Seoul (PRC)
+news_event = {
+	id = newsk.21
+	title = newsk.21.title
+	desc = newsk.21.desc
+	picture = GFX_newsk_event_021
+
+	major = yes
+	
+	trigger = {
+		525 = { is_controlled_by = PRC }
+		525 = { is_owned_by = KOR }
+		PRC = { has_war_with = KOR }
+		NOT = { has_global_flag = fall_of_seoul_prc }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_seoul_prc
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.21.a
+		trigger = {
+			NOT = { tag = KOR }
+			NOT = { tag = PRC }
+		}
+	}
+	option = {
+		name = newsk.21.b
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsk.21.c
+		trigger = {
+			tag = PRC
+		}
+	}	
+}

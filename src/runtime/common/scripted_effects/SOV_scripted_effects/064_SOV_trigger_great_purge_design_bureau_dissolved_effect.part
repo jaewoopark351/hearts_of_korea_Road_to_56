@@ -1,0 +1,13 @@
+
+
+SOV_trigger_great_purge_design_bureau_dissolved_effect = {
+	hidden_effect = {
+		set_variable = { SOV_random_bureau_to_dissolve = random } # THIS IS NOW PASSED TO THE EVENT, BUT NEEDS TO BE DONE HERE AND STORED IN VAR
+		#log = "Random bureau to dissolve: [?SOV_random_bureau_to_dissolve]"
+	}
+
+	country_event = NSB_soviet_paranoia_system_events.48 # TRIGGER EVENT
+
+	set_variable = { SOV_last_great_purge_area = 4 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

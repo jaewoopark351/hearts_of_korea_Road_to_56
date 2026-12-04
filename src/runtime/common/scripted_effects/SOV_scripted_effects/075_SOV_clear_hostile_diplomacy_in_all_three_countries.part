@@ -1,0 +1,165 @@
+
+
+SOV_clear_hostile_diplomacy_in_all_three_countries = { #It assumes you want to clear claims and wargoals against each other in ROOT, FROM and POL
+	#First clear ROOT
+	if = {
+		limit = {
+			any_owned_state = {
+				is_claimed_by = FROM
+			}
+		}
+		every_owned_state = {
+			limit = {
+				is_claimed_by = FROM
+			}
+			remove_claim_by = FROM
+		}
+	}
+	if = {
+		limit = {
+			any_owned_state = {
+				is_claimed_by = POL
+			}
+		}
+		every_owned_state = {
+			limit = {
+				is_claimed_by = POL
+			}
+			remove_claim_by = POL
+		}
+	}
+	if = {
+		limit = {
+			FROM = { has_wargoal_against = ROOT }
+		}
+		FROM = {
+			remove_wargoal = {
+				type = all
+				target = ROOT
+			}
+		}
+	}
+	if = {
+		limit = {
+			POL = { has_wargoal_against = ROOT }
+		}
+		POL = {
+			remove_wargoal = {
+				type = all
+				target = ROOT
+			}
+		}
+	}
+
+	#Now clear FROM
+	if = {
+		limit = {
+			FROM = {
+				any_owned_state = {
+					is_claimed_by = ROOT
+				}
+			}
+		}
+		FROM = {
+			every_owned_state = {
+				limit = {
+					is_claimed_by = ROOT
+				}
+				remove_claim_by = ROOT
+			}
+		}
+	}
+	if = {
+		limit = {
+			FROM = {
+				any_owned_state = {
+					is_claimed_by = POL
+				}
+			}
+		}
+		FROM = {
+			every_owned_state = {
+				limit = {
+					is_claimed_by = POL
+				}
+				remove_claim_by = POL
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_wargoal_against = FROM
+		}
+		remove_wargoal = {
+			type = all
+			target = FROM
+		}
+	}
+	if = {
+		limit = {
+			POL = { has_wargoal_against = FROM }
+		}
+		POL = {
+			remove_wargoal = {
+				type = all
+				target = FROM
+			}
+		}
+	}
+
+	#Finally, clear POL
+	if = {
+		limit = {
+			POL = {
+				any_owned_state = {
+					is_claimed_by = ROOT
+				}
+			}
+		}
+		POL = {
+			every_owned_state = {
+				limit = {
+					is_claimed_by = ROOT
+				}
+				remove_claim_by = ROOT
+			}
+		}
+	}
+	if = {
+		limit = {
+			POL = {
+				any_owned_state = {
+					is_claimed_by = FROM
+				}
+			}
+		}
+		POL = {
+			every_owned_state = {
+				limit = {
+					is_claimed_by = FROM
+				}
+				remove_claim_by = FROM
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_wargoal_against = POL
+		}
+		remove_wargoal = {
+			type = all
+			target = POL
+		}
+	}
+	if = {
+		limit = {
+			FROM = { has_wargoal_against = POL }
+		}
+		FROM = {
+			remove_wargoal = {
+				type = all
+				target = POL
+			}
+		}
+	}
+}

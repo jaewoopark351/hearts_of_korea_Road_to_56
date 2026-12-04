@@ -1,0 +1,9 @@
+
+		
+		completion_reward = {
+			custom_effect_tooltip = KOR_minshu_ikki_tt
+			#20261118_kpopmodder: Scale the democratic revolt with Japanese support while retaining intervention.
+			hidden_effect = {
+				JAP = { HOK_KOR_japanese_democratic_uprising = yes }
+			}
+		}

@@ -1,0 +1,13 @@
+
+
+#20261119_kpopmodder: Select one state, charge its original owner, and keep the planned land frontier separate from ownership changes.
+HOK_KOR_chinese_government_select_state = {
+	set_state_flag = HOK_KOR_chinese_government_selected
+	owner = {
+		set_country_flag = HOK_KOR_chinese_government_participant
+		subtract_from_variable = { HOK_KOR_chinese_government_land_budget = 1 }
+	}
+	event_target:HOK_KOR_chinese_government_sponsor = {
+		set_variable = { HOK_KOR_chinese_government_progress = 1 }
+	}
+}

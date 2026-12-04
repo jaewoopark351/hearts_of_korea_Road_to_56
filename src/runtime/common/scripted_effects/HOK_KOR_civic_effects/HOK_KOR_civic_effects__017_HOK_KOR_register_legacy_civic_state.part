@@ -1,0 +1,18 @@
+
+
+#20261011_kpopmodder: Read completed legacy focuses after initialization so older saves inherit each adjustment once.
+HOK_KOR_register_legacy_civic_state = {
+	HOK_KOR_initialize_civic_system = yes
+	#20261012_kpopmodder: Register either historical cooperation or the new policy through the existing saved once-only guard.
+	if = {
+		limit = {
+			OR = {
+				has_completed_focus = KOR_cooperation_with_the_jaebeol
+				has_completed_focus = HOK_KOR_civic_chaebol_cooperation
+			}
+		}
+		HOK_KOR_legacy_cooperation_adjustment = yes
+	}
+	if = { limit = { has_completed_focus = KOR_taming_the_jaebeol } HOK_KOR_legacy_taming_adjustment = yes }
+	if = { limit = { has_completed_focus = KOR_confiscation_of_chaebol_assets } HOK_KOR_legacy_nationalization_adjustment = yes }
+}

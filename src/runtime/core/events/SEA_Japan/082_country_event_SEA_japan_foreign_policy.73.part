@@ -1,0 +1,83 @@
+
+
+# [SOV.GetNameDefCap] Withdraws from Siberia - event for Former Soviet Allies in Asia
+country_event = { 
+	id = SEA_japan_foreign_policy.73
+	title = SEA_japan_foreign_policy.73.t
+	desc = SEA_japan_foreign_policy.73.desc
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	immediate = {
+		hidden_effect = {
+			SOV = {
+				remove_from_faction = ROOT
+			}
+			every_other_country = {
+				limit = {
+					has_war_with = ROOT
+				}
+				white_peace = {
+					tag = ROOT
+				}
+			}
+		}
+	}
+
+	option = { # They have abandoned us...
+		name = SEA_japan_foreign_policy.73.a
+		ai_chance = {
+			base = 0
+		}
+		
+		add_popularity = {
+			ideology = SOV
+			popularity = -0.2
+		}	
+
+	}
+
+	option = { # Then we must gain Japan's protection in their stead!
+		name = SEA_japan_foreign_policy.73.b
+		ai_chance = {
+			base = 100
+		}
+		
+		add_popularity = {
+			ideology = SOV
+			popularity = -0.2
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			#add_to_faction = ROOT 	
+			puppet = {
+			    target = ROOT
+			    end_wars = yes
+			}
+			country_event = {
+				id = SEA_japan_foreign_policy.74
+				hours = 1
+			}	
+		}
+		JAP_setup_faction_wide_aoe_effects_from = yes
+
+		FROM = {
+			add_ai_strategy = {
+				type = protect
+				id = ROOT
+				value = 100
+			}
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = FROM
+			value = 400
+		}
+
+	}
+}

@@ -1,0 +1,68 @@
+
+
+# Merging with [RNG.GetNameDef] - event for Chinese non-rng puppet of Japan
+country_event = {
+	id = SEA_japan_foreign_policy.63
+	title = SEA_japan_foreign_policy.63.t
+	desc = SEA_japan_foreign_policy.63.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# [ROOT.GetLeader] will gain a good position, so we accept
+	option = { 
+		name = SEA_japan_foreign_policy.63.a
+		ai_chance = {
+			base = 100
+		}
+		
+		RNG = {
+			country_event = {
+				id = SEA_japan_foreign_policy.64
+				hours = 2
+				random_hours = 4
+			}	
+		}
+		custom_effect_tooltip = GAME_OVER_TT
+		effect_tooltip = {
+			RNG = {
+				annex_country = {
+					target = ROOT
+					transfer_troops = yes
+				}	
+			}	
+			every_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_core_of = RNG
+			}
+		}
+
+	}
+
+	# That would be the end to our autonomy, no!
+	option = { 
+		name = SEA_japan_foreign_policy.63.b
+		ai_chance = {
+			base = 0
+		}
+		
+		add_political_power = -100
+		add_stability = -0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.65
+				hours = 2
+				random_hours = 4
+			}	
+		}
+
+	}
+
+}

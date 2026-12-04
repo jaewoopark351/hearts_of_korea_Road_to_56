@@ -1,0 +1,25 @@
+
+
+#Ultimatum from JAP
+country_event = {
+	id = kor_events.16
+	title = kor_events.16.t
+	desc = kor_events.16.d
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.16.a	#go fxxk your self japs
+		ai_chance = {
+			factor = 100
+		}
+		JAP = {
+			create_wargoal = {
+				type = take_state_focus
+				target = KOR
+				generator = { 525 }	#Gyeonggi
+			}
+		}
+	}
+}

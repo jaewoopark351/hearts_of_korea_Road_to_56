@@ -1,0 +1,33 @@
+#20261011_kpopmodder: Resolve Korean leader titles, independent faction tiers and action readiness from the civic-influence state.
+defined_text = {
+	name = HOK_KOR_GetInfluenceLeaderTitle
+	text = {
+		trigger = { has_country_leader = { character = KOR_provisional_peoples_committee ruling_only = yes } }
+		localization_key = HOK_KOR_civic_ui_title_peoples_committee
+	}
+	text = {
+		trigger = { has_country_leader = { name = "Deoksugung Pyeonguihoe" ruling_only = yes } }
+		localization_key = HOK_KOR_civic_ui_title_council
+	}
+	text = {
+		trigger = { has_country_leader = { character = KOR_Yeonsu_Gye ruling_only = yes } }
+		localization_key = HOK_KOR_civic_ui_title_regent
+	}
+	text = {
+		trigger = { has_country_leader = { character = KOR_Eun_Lee ruling_only = yes } }
+		localization_key = HOK_KOR_civic_ui_title_emperor
+	}
+	text = {
+		trigger = { has_government = communism }
+		localization_key = HOK_KOR_civic_ui_title_chairman
+	}
+	text = {
+		trigger = { has_government = fascism }
+		localization_key = HOK_KOR_civic_ui_title_supreme_leader
+	}
+	text = {
+		trigger = { has_government = democratic }
+		localization_key = HOK_KOR_civic_ui_title_president
+	}
+	text = { localization_key = HOK_KOR_civic_ui_title_head_of_state }
+}

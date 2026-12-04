@@ -1,0 +1,123 @@
+
+
+	# Launch an Offensive in [FROM.GetNameDef]
+	JAP_launch_an_offensive_in_chinese_state_decision  = {
+
+		priority = 5
+
+		icon = GFX_decision_border_war
+
+		highlight_states = {
+			highlight_states_trigger = {
+				state = FROM
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		state_target = yes
+
+		target_array = ROOT.JAP_strategic_offensives_targets_array
+
+	    target_trigger = {
+	        FROM = {
+	        	controller = {
+	        		is_literally_china = yes
+	        		has_war_with = ROOT
+	        	}
+	        	any_neighbor_state = {
+	        		is_controlled_by_ROOT_or_ally = yes
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+		ai_will_do = {
+			base = 10
+		}
+
+		visible = { 
+			has_completed_focus = JAP_strategic_offensives
+			any_enemy_country = {
+				is_literally_china = yes
+			}
+		}
+	
+		available = {
+			NOT = {
+				has_country_flag = JAP_preparing_an_offensive_in_progress
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = BRA_decision_cost_cangaceiro
+		
+		fire_only_once = yes
+
+		days_remove = 7
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25
+				set_country_flag = { flag = JAP_preparing_an_offensive_in_progress value = 1 days = 8 }
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					is_controlled_by = ROOT
+					controller = {
+						NOT = {
+							is_literally_china = yes
+							has_war_with = ROOT
+						}
+					}
+					NOT = {
+						any_neighbor_state = {
+							is_controlled_by_ROOT_or_ally = yes
+						}
+					}
+				}
+			}
+		}
+
+        cancel_effect = {
+        	add_command_power = 5
+        	hidden_effect = {
+        		clr_country_flag = JAP_preparing_an_offensive_in_progress
+        	}
+        }
+
+		modifier = {
+		}
+
+		remove_effect = {
+
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = JAP_chinese_offensive_military_offensive
+					days = 70
+					scope = JAP
+				}
+			}
+
+			hidden_effect = {
+				clr_country_flag = JAP_preparing_an_offensive_in_progress
+			}
+
+		}
+
+	}
+
+
+}
+
+
+
+# Spiritual Mobilization
+JAP_spiritual_mobilization_decisions = { 

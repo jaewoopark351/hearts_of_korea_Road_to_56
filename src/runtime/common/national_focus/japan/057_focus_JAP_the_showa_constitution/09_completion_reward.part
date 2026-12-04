@@ -1,0 +1,17 @@
+
+		completion_reward = {
+			JAP_big_government_faction_gain = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ideas = JAP_hirohito
+			#set_party_name = {
+			#	ideology = democratic
+			#	long_name = JAP_minseito_party_long
+			#	name = JAP_minseito_party
+			#}	
+ 			country_event = {	#56 - Election event
+				id = r56_japan.10
+				hours = 6
+ 			}
+		}

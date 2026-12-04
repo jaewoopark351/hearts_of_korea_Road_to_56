@@ -1,0 +1,6 @@
+		id = JAP_sea_establish_the_northern_resource_area
+		icon = GFX_focus_generic_mining_industry
+		#mutually_exclusive = { focus = JAP_a_green_persimmon }
+		x = 1
+		y = 1
+		relative_position_id = JAP_a_green_persimmon

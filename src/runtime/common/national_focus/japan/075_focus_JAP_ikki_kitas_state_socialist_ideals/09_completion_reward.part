@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			add_tech_bonus = {
+				name = JAP_ikki_kitas_state_socialist_ideals
+				bonus = 0.5
+				uses = 2
+				category = industry
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt	
+				
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_production_speed_industrial_complex_factor = 0.1 tooltip = production_speed_industrial_complex_factor_tt }
+			add_to_variable = { JAP_industry_production_speed_arms_factory_factor = 0.1 tooltip = production_speed_arms_factory_factor_tt }
+			
+		}

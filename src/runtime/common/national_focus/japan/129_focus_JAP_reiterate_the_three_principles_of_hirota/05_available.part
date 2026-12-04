@@ -1,0 +1,26 @@
+
+
+		available = {
+			is_subject = no
+			has_war = no
+			CHI = {
+				exists = yes
+				NOT = {
+					is_ally_with = ROOT
+				}
+			}
+			PRC = {
+				exists = yes
+				has_government = communism
+				NOT = {
+					is_ally_with = ROOT
+				}
+			}
+			SOV = {
+				exists = yes
+				has_government = communism
+				NOT = {
+					is_ally_with = ROOT
+				}
+			}
+		}

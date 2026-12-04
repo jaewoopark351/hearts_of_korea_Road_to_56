@@ -1,0 +1,19 @@
+
+
+	KOR_Saik_Hong={
+		name=KOR_saik_hong
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Saik_Hong"
+				small="GFX_Portrait_KOR_Saik_Hong_small"
+			}
+		}
+		corps_commander={
+			traits={ infantry_leader trickster }
+			skill=4
+			attack_skill=2
+			defense_skill=4
+			planning_skill=3
+			logistics_skill=4
+		}
+	}

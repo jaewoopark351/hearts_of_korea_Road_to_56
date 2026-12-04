@@ -1,0 +1,326 @@
+
+
+
+#ESCORT FLEET MANUFACTURER - Based on Yarrow Shipbuilders (ENG)
+generic_escort_ship_organization = {
+	icon = GFX_idea_generic_naval_manufacturer_1
+
+	allowed = {
+		NOT = {
+			tag = SPR
+			tag = SPA
+			tag = SPB
+			tag = SPC
+			tag = SPD
+			tag = LUX
+			tag = GER
+			tag = USA
+			tag = CAN
+			tag = BEL
+			tag = JAP
+			tag = CZE
+			tag = ITA
+			tag = ROM
+			tag = YUG
+			tag = TUR
+			tag = BRA
+			tag = ARG
+			tag = CHL
+			tag = SAF
+			tag = BRI
+			tag = AUS
+			tag = INS
+			tag = MAL
+			tag = IRE
+			tag = LIT
+			tag = SIA
+			tag = BLR
+			tag = KOR
+			tag = HBC
+			tag = ENG
+			tag = HUN
+			tag = FRA
+			original_tag = POR
+			tag = AFG
+			tag = UKR
+		}
+		NOT = {
+			AND = {
+				tag = POL
+				OR = {
+					has_dlc = "Poland: United and Ready"
+					has_dlc = "No Step Back"
+				}
+			}
+		}
+		NOT = {
+			tag = AST tag = NZL tag = RAJ
+		}
+		NOT = {
+			tag = CHI tag = PRC tag = MAN tag = SHX tag = XSM tag = GXC tag = YUN tag = SIK tag = SIC tag = XIC tag = GDC tag = HBC tag = SND
+		}
+		NOT = {
+			tag = MEX tag = HOL
+		}
+		NOT = {
+			AND = {
+				tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+		}
+		NOT = {
+			AND = {
+				OR = { tag = EST  tag = LAT }
+				has_dlc = "No Step Back"
+			}
+		}
+		NOT = {
+			AND = {
+				OR = { tag = ETH tag = SWI }
+				has_dlc = "By Blood Alone"
+			}
+		}
+		NOT = {
+			AND = {
+				OR = { tag = FIN tag = NOR tag = DEN tag = SWE tag = ICE }
+				has_dlc = "Arms Against Tyranny"
+			}
+		}
+		NOT = {
+			AND = {
+				original_tag = COG
+				
+				has_dlc = "Gotterdammerung"
+				
+			}
+		}
+		NOT = {
+			AND = {
+				OR = {
+					original_tag = IRQ
+					original_tag = PER 
+				}
+				
+				has_dlc = "Graveyard of Empires"
+			}
+		}
+	}
+
+	equipment_type = {
+		screen_ship
+	}
+	research_categories = {
+		mio_cat_tech_all_screen_ship_and_modules
+	}
+	
+	tree_header_text = {
+		text = mio_header_systems
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_weapons
+		x = 5
+	}
+
+	initial_trait = {
+		name = generic_mio_initial_trait_escort_fleet
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_submarine_hunters
+		name = generic_mio_trait_submarine_hunters
+		icon = GFX_generic_mio_trait_icon_sub_attack
+
+		position = { x=1 y=0 }
+
+		equipment_bonus = {
+			sub_detection = 0.05
+			sub_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_high_speed_mine_hunting_equipment
+		name = generic_mio_trait_high_speed_mine_hunting_equipment
+		icon = GFX_generic_mio_trait_icon_sub_visibility
+
+		position = { x=1 y=2 }
+		relative_position_id = generic_mio_trait_submarine_hunters
+
+		any_parent = { generic_mio_trait_submarine_hunters }
+
+		mutually_exclusive = { generic_mio_trait_multi_task_mining_equipment }
+
+		equipment_bonus = {
+			sub_detection = 0.05
+			mines_sweeping = 0.05
+		}
+	}
+	trait = {
+		token = generic_mio_trait_multi_task_mining_equipment
+		name = generic_mio_trait_multi_task_mining_equipment
+		icon = GFX_generic_mio_trait_icon_mines
+
+		position = { x=-1 y=2 }
+		relative_position_id = generic_mio_trait_submarine_hunters
+		any_parent = { generic_mio_trait_submarine_hunters }
+
+		mutually_exclusive = { generic_mio_trait_high_speed_mine_hunting_equipment }
+
+
+		equipment_bonus = {
+			mines_planting  = 0.05
+			mines_sweeping = 0.05
+		}
+	}
+
+
+	trait = {
+		token = generic_mio_trait_advanced_hydrodynamic_design
+		name = generic_mio_trait_advanced_hydrodynamic_design
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+
+		position = { x=-1 y=2 }
+		relative_position_id = generic_mio_trait_high_speed_mine_hunting_equipment
+
+		any_parent = { generic_mio_trait_high_speed_mine_hunting_equipment generic_mio_trait_multi_task_mining_equipment }
+
+		equipment_bonus = {
+			naval_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_fleet_escorts
+		name = generic_mio_trait_fleet_escorts
+		icon = GFX_generic_mio_department_icon_ship_general_offense
+
+		position = { x=5 y=0 }
+		relative_position_id = generic_mio_trait_submarine_hunters
+
+		equipment_bonus = {
+			anti_air_attack = 0.05
+			lg_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_anti_air_ships
+		name = generic_mio_trait_anti_air_ships
+		icon = GFX_generic_mio_trait_icon_anti_air_attack
+
+		position = { x=-3 y=2 }
+		relative_position_id = generic_mio_trait_fleet_escorts
+
+		any_parent = { generic_mio_trait_fleet_escorts }
+
+		mutually_exclusive = { generic_mio_trait_escort_in_force }
+
+		equipment_bonus = {
+			anti_air_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_escort_in_force
+		name = generic_mio_trait_escort_in_force
+		icon = GFX_generic_mio_trait_icon_lg_attack
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_anti_air_ships
+
+		any_parent = { generic_mio_trait_fleet_escorts }
+
+		mutually_exclusive = { generic_mio_trait_anti_air_ships }
+
+		equipment_bonus = {
+			lg_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_anti_air_layout
+		name = generic_mio_trait_anti_air_layout
+		icon = GFX_generic_mio_trait_icon_anti_air_attack
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_escort_in_force
+
+		any_parent = { generic_mio_trait_fleet_escorts }
+
+		equipment_bonus = {
+			anti_air_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_gyro_stabilized_mounts
+		name = generic_mio_trait_gyro_stabilized_mounts
+		icon = GFX_generic_mio_department_icon_ship_screen_ship_weapons
+
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_anti_air_layout
+
+		any_parent = { generic_mio_trait_anti_air_layout }
+
+		equipment_bonus = {
+			anti_air_attack = 0.05
+			lg_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_improved_anti_air_gun_mounting
+		name = generic_mio_trait_improved_anti_air_gun_mounting
+		icon = GFX_generic_mio_trait_icon_anti_air_attack
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_anti_air_ships
+
+		any_parent = { generic_mio_trait_anti_air_ships generic_mio_trait_escort_in_force }
+
+		equipment_bonus = {
+			anti_air_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_mass_production
+		name = generic_mio_trait_mass_production
+		icon = GFX_generic_mio_department_icon_ship_screen_ship_production
+
+		position = { x=1 y=0 }
+		relative_position_id = generic_mio_trait_improved_anti_air_gun_mounting
+
+		any_parent = { generic_mio_trait_anti_air_ships generic_mio_trait_escort_in_force }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_improved_light_gun_mounting
+		name = generic_mio_trait_improved_light_gun_mounting
+		icon = GFX_generic_mio_department_icon_ship_screen_ship_offense
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_mass_production
+
+		any_parent = { generic_mio_trait_anti_air_ships generic_mio_trait_escort_in_force }
+		any_parent = {  generic_mio_trait_gyro_stabilized_mounts }
+
+		equipment_bonus = {
+			anti_air_attack = 0.05
+			lg_attack = 0.05
+		}
+	}
+}

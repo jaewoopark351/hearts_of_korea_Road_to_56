@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = JAP_seek_strength_in_numbers_tt
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			JAP_add_or_modify_early_industrialization = yes
+			add_to_variable = { JAP_industry_industrial_capacity_dockyard = 0.05 tooltip = industrial_capacity_dockyard_tt }
+			add_to_variable = { JAP_industry_production_speed_dockyard_factor = 0.1 tooltip = production_speed_dockyard_factor_tt }
+
+		}

@@ -1,0 +1,6 @@
+		id = JAP_integrate_the_government_general
+		icon = GFX_focus_JAP_integrate_the_government_general
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 1
+		y = 1
+		relative_position_id = JAP_subdue_the_kwantung_army

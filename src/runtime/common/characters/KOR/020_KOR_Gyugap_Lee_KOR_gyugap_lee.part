@@ -1,0 +1,31 @@
+
+
+	KOR_Gyugap_Lee={
+		name=KOR_gyugap_lee
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Gyugap_Lee"
+				small="GFX_Portrait_KOR_Gyugap_Lee_small"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = gyugap_lee
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			cost = 100
+		}
+			
+		navy_leader={
+			traits={ old_guard_navy naval_lineage battleship_adherent }
+			skill=2
+			attack_skill=1
+			defense_skill=3
+			maneuvering_skill=1
+			coordination_skill=2
+		}
+	}

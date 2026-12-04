@@ -1,0 +1,53 @@
+
+
+SOV_set_up_left_opposition_militia = {
+	division_template = {
+	    name = "Trotskyist Workers' Militia"
+	    is_locked = yes
+	    division_names_group = SOV_INF_01
+	    priority = 0
+	    template_counter = 0
+	    regiments = {
+	        infantry = { x = 0 y = 0 }
+	        infantry = { x = 0 y = 1 }
+	        infantry = { x = 0 y = 2 }
+	    }
+	}
+	division_template = {
+	    name = "Trotskyist Peasant Militia"
+	    is_locked = yes
+	    division_names_group = SOV_INF_01
+	    priority = 0
+	    template_counter = 14
+	    regiments = {
+	        infantry = { x = 0 y = 0 }
+	        infantry = { x = 0 y = 1 }
+	        infantry = { x = 1 y = 0 }
+	        infantry = { x = 1 y = 1 }
+	    }
+	}
+	every_owned_state = {
+		IF = {
+			limit = {
+				OR = {
+					has_state_category = city
+					has_state_category = large_city
+					has_state_category = megalopolis
+					has_state_category = metropolis
+				}
+			}
+			create_unit = {
+				division = "name = \"Workers' Miltia Brigade\" division_template = \"Trotskyist Workers' Militia\" start_experience_factor = 0.09 start_equipment_factor = 0.85" owner = ROOT
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				NOT = { has_state_category = enclave }
+				NOT = { has_state_category = wasteland }
+			}
+			create_unit = {
+				division = "name = \"Peasant Militia brigade\" division_template = \"Trotskyist Peasant Militia\" start_experience_factor = 0.01 start_equipment_factor = 0.55" owner = ROOT
+			}
+		}
+	}
+}

@@ -1,0 +1,44 @@
+
+
+# Japan sends IJA-loyal samurai to MAN - event for MAN
+country_event = {
+	id = SEA_japan_foreign_policy.122
+	title = SEA_japan_foreign_policy.122.t
+	desc = SEA_japan_foreign_policy.122.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+	
+	#Accept generals
+	option = {
+		name = SEA_japan_foreign_policy.122.a
+		ai_chance = {
+			base = 10
+		}
+		IF = {
+			limit = { has_idea = MAN_communist_cells }
+			remove_ideas = MAN_communist_cells
+		}
+		clr_country_flag = MAN_economic_demands_tt
+		FROM = {		
+			every_army_leader = {
+				random_select_amount = 6
+				limit = {
+					OWNER = { tag = FROM }
+					OR = {
+						has_trait = JAP_samurai_lineage
+						has_trait = JAP_royal_lineage
+					}
+					has_trait = JAP_IJA_loyalist
+				}
+				set_nationality = ROOT
+			}
+		}		
+		FROM = { 
+			country_event = { 
+				id = SEA_japan_foreign_policy.123 
+				hours = 6
+			} 
+		}
+	}
+}

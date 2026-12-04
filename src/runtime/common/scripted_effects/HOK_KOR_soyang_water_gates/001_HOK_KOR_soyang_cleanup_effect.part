@@ -1,0 +1,19 @@
+#20261031_kpopmodder: Make fixed-province water-gate cleanup idempotent and independent of Korea's continued existence.
+HOK_KOR_soyang_cleanup_effect = {
+	525 = {
+		remove_province_modifier = {
+			static_modifiers = { HOK_KOR_soyang_flooded }
+			province = { id = 7125 }
+		}
+	}
+	1144 = {
+		remove_province_modifier = {
+			static_modifiers = { HOK_KOR_soyang_flooded }
+			province = { id = 13539 }
+		}
+	}
+	clr_global_flag = HOK_KOR_soyang_managed_water
+	clr_global_flag = HOK_KOR_soyang_opening
+	clr_global_flag = HOK_KOR_soyang_flooding_active
+	clr_global_flag = HOK_KOR_soyang_draining
+}

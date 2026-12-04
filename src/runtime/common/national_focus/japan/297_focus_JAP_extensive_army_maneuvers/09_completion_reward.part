@@ -1,0 +1,14 @@
+
+
+		completion_reward = {
+				
+			army_experience = 50
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_timed_idea = {
+				idea = JAP_anti_kwantung_army_maneuvers_idea 
+				days = 365
+			}			
+			
+		}

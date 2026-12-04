@@ -1,0 +1,18 @@
+
+
+country_event = { #FROM accepts tighter federation
+	id = SEA_japan_foreign_policy.80
+	title = SEA_japan_foreign_policy.80.t
+	desc = SEA_japan_foreign_policy.80.desc
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+
+	option = { #great!
+		name = SEA_japan_foreign_policy.80.a
+
+		add_political_power = 50
+
+		set_country_flag = JAP_MAN_accepted_our_proposal_for_integration
+
+	}
+}

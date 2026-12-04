@@ -1,0 +1,22 @@
+
+	
+	KOR_admission_nikolaevsk_to_the_federation = {
+		icon = generic_form_nation
+		allowed = { original_tag = KOR }
+		available = { controls_state = 560 }	#SOV - Nikolaevsk
+		visible = { has_completed_focus = KOR_proclaim_federation_of_balhae }
+		fire_only_once = yes
+		cost = 100
+		highlight_states = { highlight_state_targets = { state = 560 } }
+		complete_effect = {
+			560 = { 
+				add_core_of = ROOT
+				set_state_name = STATE_KR_560
+			}
+			
+			hidden_effect = {
+				transfer_state = 560
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}

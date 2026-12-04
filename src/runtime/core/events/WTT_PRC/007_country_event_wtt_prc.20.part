@@ -1,0 +1,206 @@
+
+
+#Provoke Japan - event for Japan to attack
+country_event = {
+	id = wtt_prc.20
+	title = wtt_prc.20.t
+	desc = wtt_prc.20.desc
+	picture = GFX_report_event_japan_army_mountainside
+	
+	is_triggered_only = yes
+	trigger = {
+		AND = {
+			NOT = { has_war_with = event_target:WTT_communist_china }
+			OR = {
+				MAN = { is_puppet_of = JAP }
+				MEN = { is_puppet_of = JAP }
+				is_neighbor_of = CHI
+				is_neighbor_of = PRC
+			}
+		}
+	}
+	option = {
+		name = wtt_prc.20.a #don't do anything
+		ai_chance = {
+			base = 20
+			modifier = {
+				has_government = democratic
+				factor = 2
+			}
+		}
+		add_stability = -0.05
+		add_war_support = -0.05
+		
+	}
+
+	option = {
+		name = wtt_prc.20.b #go to war
+		ai_chance = {
+			base = 80
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = event_target:WTT_communist_china
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = event_target:WTT_current_china_leader
+		}
+	}
+
+	option = {
+		name = wtt_prc.20.c #retreat from the continent
+		ai_chance = {
+			base = 0
+			modifier = {
+				has_government = democratic
+				add = 50
+			}
+		}
+		if = {
+			limit = {
+				controls_state = 527
+			}
+			KOR = { transfer_state = 527 }
+		}
+		if = {
+			limit = {
+				controls_state = 1151
+			}
+			KOR = { transfer_state = 1151 }
+		}
+		if = {
+			limit = {
+				controls_state = 525
+			}
+			KOR = { transfer_state = 525 }
+		}
+		if = {
+			limit = {
+				controls_state = 917
+			}
+			KOR = { transfer_state = 917 }
+		}
+		if = {
+			limit = {
+				controls_state = 1153
+			}
+			KOR = { transfer_state = 1153 }
+		}
+		if = {
+			limit = {
+				controls_state = 918
+			}
+			KOR = { transfer_state = 918 }
+		}
+		if = {
+			limit = {
+				controls_state = 1152
+			}
+			KOR = { transfer_state = 1152 }
+		}
+		if = {
+			limit = {
+				controls_state = 919
+			}
+			KOR = { transfer_state = 919 }
+		}
+		if = {
+			limit = {
+				controls_state = 1150
+			}
+			KOR = { transfer_state = 1150 }
+		}
+		if = {
+			limit = {
+				controls_state = 920
+			}
+			KOR = { transfer_state = 920 }
+		}
+		if = {
+			limit = {
+				controls_state = 1148
+			}
+			KOR = { transfer_state = 1148 }
+		}
+		if = {
+			limit = {
+				controls_state = 1144
+			}
+			KOR = { transfer_state = 1144 }
+		}
+		if = {
+			limit = {
+				controls_state = 1145
+			}
+			KOR = { transfer_state = 1145 }
+		}
+		if = {
+			limit = {
+				controls_state = 1149
+			}
+			KOR = { transfer_state = 1149 }
+		}
+		if = {
+			limit = {
+				controls_state = 1146
+			}
+			KOR = { transfer_state = 1146 }
+		}
+		if = {
+			limit = {
+				MAN = {
+					is_subject_of = JAP
+				}
+			}
+			if = {
+				limit = {
+					controls_state = 609
+				}
+				MAN = {
+					transfer_state = 609
+				}
+			}
+			if = {
+				limit = {
+					controls_state = 745
+				}
+				MAN = {
+					transfer_state = 745
+				}
+			}
+			set_autonomy = { target = MAN autonomy_state = autonomy_free }
+		}
+		else_if = {
+			limit = {
+				not = {
+					has_war_with = event_target:WTT_current_china_leader
+				}
+			}			
+			if = {
+				limit = {
+					controls_state = 609
+				}
+				event_target:WTT_current_china_leader = {
+					transfer_state = 609
+				}
+			}
+			if = {
+				limit = {
+					controls_state = 745
+				}
+				event_target:WTT_current_china_leader = {
+					transfer_state = 745
+				}
+			}
+		}
+		if = {
+			limit = {
+				MEN = {
+					is_subject_of = JAP
+				}
+			}
+			set_autonomy = { target = MEN autonomy_state = autonomy_free }
+		}
+	}
+}

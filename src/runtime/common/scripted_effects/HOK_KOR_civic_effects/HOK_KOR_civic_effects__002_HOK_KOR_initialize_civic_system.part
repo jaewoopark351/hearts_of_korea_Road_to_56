@@ -1,0 +1,14 @@
+
+
+#20261011_kpopmodder: Seed existing and new saves once without selecting a policy or recursively applying legacy adjustments.
+HOK_KOR_initialize_civic_system = {
+	if = {
+		limit = { tag = KOR NOT = { has_country_flag = HOK_KOR_civic_system_initialized } }
+		set_variable = { HOK_KOR_chaebol_influence = 60 }
+		set_variable = { HOK_KOR_civic_influence = 35 }
+		set_variable = { HOK_KOR_procurement_corruption = 20 }
+		set_variable = { HOK_KOR_institutional_capture = 40 }
+		set_country_flag = HOK_KOR_civic_system_initialized
+		HOK_KOR_sync_civic_state = yes
+	}
+}

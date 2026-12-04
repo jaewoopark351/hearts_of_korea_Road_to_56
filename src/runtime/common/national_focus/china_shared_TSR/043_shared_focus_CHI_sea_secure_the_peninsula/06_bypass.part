@@ -1,0 +1,20 @@
+
+
+	bypass = {
+		OR = {
+			KOR = {
+				is_subject_of = ROOT
+			}
+			AND = {
+				AND = { controls_state = 527 controls_state = 1151 }
+				AND = { controls_state = 917 controls_state = 1153 }
+				controls_state = 525
+				AND = { controls_state = 918 controls_state = 1152 }
+				controls_state = 1144
+				AND = { controls_state = 920 controls_state = 1148 }
+				AND = { controls_state = 1145 controls_state = 1149 }
+				AND = { controls_state = 919 controls_state = 1150 }
+				controls_state = 1146
+			}
+		}
+	}

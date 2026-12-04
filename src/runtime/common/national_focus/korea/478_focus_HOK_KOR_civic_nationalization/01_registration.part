@@ -1,0 +1,7 @@
+		id = HOK_KOR_civic_nationalization
+		icon = GFX_HOK_KOR_focus_civic_nationalization
+		#20261012_kpopmodder: Place public ownership between the cooperation and civic reform lanes.
+		relative_position_id = HOK_KOR_civic_industrial_compact
+		x = 2
+		y = 1
+		cost = 5

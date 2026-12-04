@@ -1,0 +1,21 @@
+
+
+country_event = { #Build more Military Factories
+	id = SEA_imperial_influence_events.110
+	title = SEA_imperial_influence_events.110.t
+	desc = SEA_imperial_influence_events.110.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_army_faction_demands_military_factories
+
+		#Basically, we want 5 more factories
+		set_variable = { JAP_desired_military_factories = num_of_military_factories }
+		add_to_variable = { JAP_desired_military_factories = 4 }
+
+	}
+}

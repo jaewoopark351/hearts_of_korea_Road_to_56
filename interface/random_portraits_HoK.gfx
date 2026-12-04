@@ -1,4 +1,6 @@
 spriteTypes = {
+#20261203_kpopmodder: Match the original HOK presentation responsibilities while preserving sprite IDs, assets and declaration order.
+
 
 	spriteType = {
 		name = "GFX_Portrait_Korea_Generic_land_1"
@@ -79,43 +81,5 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_Portrait_Korea_Generic_land_9_small"
 		texturefile = "gfx/interface/ideas/idea_KOR_generic_land_9.dds"
-	}
-
-	
-	
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_1"
-		texturefile = "gfx/leaders/KOR/Portrait_KOR_Generic_navy_1.dds"
-	}
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_1_small"
-		texturefile = "gfx/interface/ideas/idea_KOR_generic_navy_1.dds"
-	}
-	
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_2"
-		texturefile = "gfx/leaders/KOR/Portrait_KOR_Generic_navy_2.dds"
-	}
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_2_small"
-		texturefile = "gfx/interface/ideas/idea_KOR_generic_navy_2.dds"
-	}
-	
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_3"
-		texturefile = "gfx/leaders/KOR/Portrait_KOR_Generic_navy_3.dds"
-	}
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_3_small"
-		texturefile = "gfx/interface/ideas/idea_KOR_generic_navy_3.dds"
-	}
-	
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_4"
-		texturefile = "gfx/leaders/KOR/Portrait_KOR_Generic_navy_4.dds"
-	}
-	spriteType = {
-		name = "GFX_Portrait_Korea_Generic_navy_4_small"
-		texturefile = "gfx/interface/ideas/idea_KOR_generic_navy_4.dds"
 	}
 }

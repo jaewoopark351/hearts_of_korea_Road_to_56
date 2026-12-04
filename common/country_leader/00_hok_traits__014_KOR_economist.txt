@@ -1,0 +1,18 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_economist = {
+		random = no
+		sprite = 10
+		
+		production_factory_max_efficiency_factor = 0.05
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	
+	
+	
+}

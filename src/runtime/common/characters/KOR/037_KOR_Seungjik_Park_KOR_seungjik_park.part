@@ -1,0 +1,20 @@
+
+
+	KOR_Seungjik_Park={
+		name=KOR_seungjik_park
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Seungjik_Park_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = seungjik_park
+			allowed  = {
+				original_tag = KOR
+			}
+			traits  = {
+				war_industrialist
+			}
+		}
+	}

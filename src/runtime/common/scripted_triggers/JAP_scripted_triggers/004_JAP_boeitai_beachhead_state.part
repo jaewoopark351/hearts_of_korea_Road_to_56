@@ -1,0 +1,9 @@
+
+
+# Where the Boeitai should form. ROOT is the country raising the levy.
+# The enemy holds part of this state but we still hold the rest of it, so create_unit has friendly provinces to use.
+JAP_boeitai_beachhead_state = {
+	JAP_is_main_home_islands_state = yes
+	is_controlled_by = ROOT
+	NOT = { is_fully_controlled_by = ROOT }
+}

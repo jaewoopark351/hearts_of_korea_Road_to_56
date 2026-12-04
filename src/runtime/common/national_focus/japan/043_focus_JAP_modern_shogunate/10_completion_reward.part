@@ -1,0 +1,10 @@
+
+		completion_reward = {
+
+			JAP_small_army_faction_gain = yes
+
+			swap_ideas = {
+				remove_idea = JAP_militarism
+				add_idea = JAP_militarism_shogunate
+			}
+		}

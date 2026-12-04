@@ -1,0 +1,11 @@
+
+		#20260921_kpopmodder: Strengthen the requested rewards while preserving other focus effects.
+		completion_reward = {
+			add_tech_bonus = {
+				name = HOK_KOR_foreign_aircraft_designs
+				bonus = 0.75
+				uses = 2
+				category = air_equipment
+			}
+			air_experience = 15
+		}

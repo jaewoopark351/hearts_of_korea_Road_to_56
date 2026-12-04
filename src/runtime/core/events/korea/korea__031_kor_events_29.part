@@ -1,0 +1,26 @@
+
+
+#russia accept our demand
+country_event = {
+	id = kor_events.29
+	title = kor_events.29.t
+	desc = kor_events.29.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#good.
+		name = kor_events.29.a
+		ai_chance = {
+			factor = 10
+		}
+		KOR = {
+			transfer_state = 408
+			transfer_state = 409
+			transfer_state = 657
+			transfer_state = 560
+			transfer_state = 561
+			transfer_state = 655
+		}
+	}
+}

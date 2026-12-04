@@ -1,0 +1,10 @@
+
+		#20260922_kpopmodder: Compact this political sector only after its route focus completes under HIDE.
+		offset = {
+			x = -5
+			y = 0
+			trigger = {
+				has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE }
+				has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat
+			}
+		}

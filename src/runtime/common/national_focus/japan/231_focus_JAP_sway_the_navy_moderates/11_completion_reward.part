@@ -1,0 +1,47 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_sway_the_navy_moderates_2_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
+			hidden_effect = {
+				every_navy_leader = {
+					limit = {
+						has_trait = JAP_IJA_loyalist
+					}
+					random_select_amount = 4
+					remove_trait = {
+						trait = JAP_IJA_loyalist
+					}	
+					add_trait = {
+						trait = JAP_government_supporter
+					}	
+				}
+			}
+
+			custom_effect_tooltip = JAP_sway_the_navy_moderates_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_civilian_cabinet = yes
+
+			add_to_variable = { JAP_civilian_cabinet_army_chief_cost_factor = 0.1 tooltip = army_chief_cost_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_naval_gain_and_small_army_loss = yes
+				
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_mitsumasa_yonai
+
+			hidden_effect = {
+				JAP_mitsumasa_yonai = {
+					add_trait = {
+						trait = JAP_government_supporter
+					}	
+				}
+			}
+			
+		}

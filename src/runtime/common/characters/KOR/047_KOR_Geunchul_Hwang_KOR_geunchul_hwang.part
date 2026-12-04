@@ -1,0 +1,38 @@
+
+
+	KOR_Geunchul_Hwang={
+		name=KOR_geunchul_hwang
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Geunchul_Hwang"
+				small="GFX_Portrait_KOR_Geunchul_Hwang_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = geunchul_hwang
+			ledger = air
+			allowed = {
+				has_completed_focus = KOR_organization_rokmc
+			}
+			traits = {
+				navy_amphibious_assault_1
+			}
+			cost = 50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		corps_commander={
+			traits = { naval_invader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			
+			visible = { 
+				has_completed_focus = KOR_organization_rokmc 
+			}
+		}
+	}

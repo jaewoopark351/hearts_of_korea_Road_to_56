@@ -1,0 +1,6 @@
+		id = JAP_sea_state_general_mobilization_law
+		icon = GFX_goal_JAP_sakura_infantry
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -1
+		y = 1
+		relative_position_id = JAP_sea_national_spiritual_mobliization_movement

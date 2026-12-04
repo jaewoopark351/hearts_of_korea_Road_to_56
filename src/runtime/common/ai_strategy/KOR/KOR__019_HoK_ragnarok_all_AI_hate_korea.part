@@ -1,0 +1,24 @@
+
+
+HoK_ragnarok_all_AI_hate_korea = {
+	allowed = {
+		NOT = { original_tag = KOR }
+	}
+	enable = {
+		has_global_flag = kor_HoK_ragnarok_option_enabled
+	}
+	
+	abort = { NOT = { has_global_flag = kor_HoK_ragnarok_option_enabled } }
+
+	ai_strategy = {
+		type = antagonize
+		id = KOR
+		value = 9999
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = KOR
+		value = 9999
+	}
+}

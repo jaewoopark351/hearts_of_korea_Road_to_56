@@ -1,0 +1,44 @@
+
+
+SOV_pick_great_purge_navy_type_effect = {
+	set_temp_variable = { SOV_random_purge_test = 0 } #Testing purposes (to see if/when all those conditions fail)
+	random_list = {
+		50 = { # JUNIOR NAVY OFFICERS PURGED
+			modifier = {
+				factor = 0
+				has_idea = SOV_purged_junior_navy_officers_3
+			}
+			SOV_trigger_great_purge_junior_naval_officers_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		50 = { # TRIAL OF THE ADMIRALS
+			modifier = { #No pastia no comiercio
+				factor = 0
+				NOT = {
+					any_navy_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					OR = {
+						is_navy_leader = yes
+						has_navy_ledger = yes
+					}
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			SOV_trigger_great_purge_trial_of_the_admirals_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+	}
+	#if = { #TEST
+	#	limit = {
+	#		check_variable = { SOV_random_purge_test = 0 }
+	#	}
+	#	#log = "RANDOM PURGE FAILED. NO VALID PURGE AVAILABLE"
+	#}
+}

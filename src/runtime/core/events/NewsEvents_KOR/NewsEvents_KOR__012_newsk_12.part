@@ -1,0 +1,30 @@
+
+
+#Vision 1950 Complete
+news_event = {
+	id = newsk.12
+	title = newsk.12.title
+	desc = newsk.12.desc
+	picture = GFX_newsk_event_008
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = newsk.12.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.12.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

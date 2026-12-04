@@ -1,0 +1,22 @@
+
+
+	completion_reward = {
+
+		every_other_country = {
+			limit = {
+				is_literally_china_tooltip = no
+				OR = {
+					controls_state = 326
+					controls_state = 729
+					controls_state = 728
+					controls_state = 743
+				}
+				NOT = {
+					has_war_with = ROOT
+				}
+			}
+			display_individual_scopes = yes
+			country_event = { id = SEA_PRC_misc_events.18 days = 3 }
+		}
+
+	}

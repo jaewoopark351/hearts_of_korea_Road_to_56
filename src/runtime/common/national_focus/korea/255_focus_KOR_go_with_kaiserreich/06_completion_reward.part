@@ -1,0 +1,20 @@
+
+		
+		completion_reward = {
+			if = {
+				limit = {
+					GER = {
+						is_faction_leader = yes
+					}
+				}
+				GER = { country_event = generic.2 }
+			}
+			else = {
+				GER = {
+					set_rule = { can_create_factions = yes }
+					#20261031_kpopmodder: Keep Germany as founder and retain the existing alliance invitation when creating a new royal bloc.
+					create_faction_from_template = HOK_KOR_faction_template_central_powers
+					country_event = { id = generic.2 }
+				}
+			}
+		}

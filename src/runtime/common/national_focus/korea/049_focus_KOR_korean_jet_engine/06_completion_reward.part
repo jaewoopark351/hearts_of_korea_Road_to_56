@@ -1,0 +1,19 @@
+
+		completion_reward = {
+			
+			add_breakthrough_progress = {
+				specialization = specialization_air
+				value = 0.5
+			}
+
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 2
+				uses = 1 # was 2
+				category = rocketry
+				category = jet_technology
+			}
+			#20261031_kpopmodder: Retain the research reward and establish the aviation project network when supported.
+			HOK_KOR_establish_air_research_network = yes
+			
+		}

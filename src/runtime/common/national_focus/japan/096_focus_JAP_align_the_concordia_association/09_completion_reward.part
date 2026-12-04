@@ -1,0 +1,22 @@
+
+
+		completion_reward = {
+
+			MAN = {
+				add_popularity = {
+					ideology = fascism
+					popularity = 0.05 
+				}	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			MAN = {
+				country_event = {
+					id = SEA_japan_foreign_policy.79
+					hours = 12
+					random_hours = 24
+				}	
+			}
+			
+		}

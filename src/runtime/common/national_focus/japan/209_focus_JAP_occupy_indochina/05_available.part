@@ -1,0 +1,138 @@
+
+
+		available = {
+
+			is_subject = no
+
+			OR = {
+				286 = { 
+					CONTROLLER = { 
+						NOT = {
+							has_war_with = ROOT
+							is_ally_with = ROOT
+						}
+					} 
+				}
+				670 = { 
+					CONTROLLER = { 
+						NOT = {
+							has_war_with = ROOT
+							is_ally_with = ROOT
+						}
+					} 
+				}
+				928 = { 
+					CONTROLLER = { 
+						NOT = {
+							has_war_with = ROOT
+							is_ally_with = ROOT
+						}
+					} 
+				}
+				741 = { 
+					CONTROLLER = { 
+						NOT = {
+							has_war_with = ROOT
+							is_ally_with = ROOT
+						}
+					} 
+				}
+			}
+
+			OR = {
+				AND = {
+					16 = { NOT = { is_controlled_by = FRA } } #Paris has fallen
+					custom_trigger_tooltip = {
+						tooltip = demand_indochina_focus_tt
+						OR = {
+							286 = { 
+								CONTROLLER = { 
+									OR = { 
+										tag = FRA 
+										tag = VIC
+										is_subject_of = FRA
+										is_subject_of = VIC 
+									}  
+								}
+							}
+							670 = { 
+								CONTROLLER = { 
+									OR = { 
+										tag = FRA 
+										tag = VIC 
+										is_subject_of = FRA
+										is_subject_of = VIC
+									} 
+								}
+							}
+							741 = { 
+								CONTROLLER = { 
+									OR = { 
+										tag = FRA 
+										tag = VIC 
+										is_subject_of = FRA
+										is_subject_of = VIC
+									} 
+								}
+							}
+							928 = { 
+								CONTROLLER = { 
+									OR = { 
+										tag = FRA 
+										tag = VIC 
+										is_subject_of = FRA
+										is_subject_of = VIC
+									} 
+								}
+							}
+						}
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = JAP_occupy_indochina_tt
+					OR = {
+						286 = { 
+							CONTROLLER = { 
+								NOT = { 
+									tag = FRA 
+									tag = VIC
+									is_subject_of = FRA
+									is_subject_of = VIC 
+								} 
+							}
+						}
+						670 = { 
+							CONTROLLER = { 
+								NOT = { 
+									tag = FRA 
+									tag = VIC 
+									is_subject_of = FRA
+									is_subject_of = VIC
+								} 
+							}
+						}
+						741 = { 
+							CONTROLLER = { 
+								NOT = { 
+									tag = FRA 
+									tag = VIC 
+									is_subject_of = FRA
+									is_subject_of = VIC
+								} 
+							}
+						}
+						928 = { 
+							CONTROLLER = { 
+								NOT = { 
+									tag = FRA 
+									tag = VIC 
+									is_subject_of = FRA
+									is_subject_of = VIC
+								} 
+							}
+						}
+					}
+				}
+			}
+			
+		}

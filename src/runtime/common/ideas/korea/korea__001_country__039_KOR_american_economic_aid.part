@@ -1,0 +1,14 @@
+
+		
+		KOR_american_economic_aid = {
+			picture = generic_foreign_capital
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.07
+			}
+		}

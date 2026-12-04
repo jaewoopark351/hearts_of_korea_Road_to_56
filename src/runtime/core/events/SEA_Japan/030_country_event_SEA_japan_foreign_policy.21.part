@@ -1,0 +1,61 @@
+
+
+# Japan further reorganizes our government - event for MEN
+country_event = {
+	id = SEA_japan_foreign_policy.21
+	title = SEA_japan_foreign_policy.21.t
+	desc = SEA_japan_foreign_policy.21.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# Very well
+	option = { 
+		name = SEA_japan_foreign_policy.21.a
+		ai_chance = {
+			base = 100
+		}
+		
+		IF = {
+			limit = {
+				FROM = {
+					OR = {
+						has_completed_focus = JAP_sea_purge_the_kodoha_faction
+						has_government = fascism
+					}
+				}
+				NOT = {
+					has_government = fascism
+				}
+			}
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}	
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.25
+			}	
+			custom_effect_tooltip = generic_skip_one_line_tt
+		}
+
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = MEN_mengjiang_autonomy
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		616 = {
+			add_core_of = ROOT
+		}
+		1040 = {
+			add_core_of = ROOT
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_ideas = MEN_true_mongol_state
+
+	}
+}

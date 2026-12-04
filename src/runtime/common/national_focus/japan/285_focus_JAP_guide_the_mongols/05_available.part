@@ -1,0 +1,50 @@
+
+
+		available = {
+			has_government = communism 
+			is_subject = no
+			OR = {
+				MAN = {
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				MEN = {
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				MON = {
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				TAN = {
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				KUM = {
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				BYA = {
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+			}
+		}

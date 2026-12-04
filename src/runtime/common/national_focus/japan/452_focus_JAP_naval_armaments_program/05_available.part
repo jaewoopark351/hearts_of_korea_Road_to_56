@@ -1,0 +1,20 @@
+
+
+		available = {
+			JAP_naval_faction_is_at_least_influential = yes
+			OR = {
+				AND = {
+					has_tech = improved_ship_hull_carrier
+					has_completed_focus = JAP_focus_on_aircraft_carriers
+				}
+				AND = {
+					has_tech = improved_ship_hull_carrier
+					is_special_project_completed = sp:sp_naval_super_heavy_battleship
+					has_completed_focus = JAP_balanced_naval_approach
+				}
+				AND = {
+					is_special_project_completed = sp:sp_naval_super_heavy_battleship
+					has_completed_focus = JAP_sea_battleship_initiative	
+				}
+			}
+		}

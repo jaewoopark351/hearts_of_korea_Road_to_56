@@ -1,0 +1,51 @@
+
+
+	# The Suiyuan Campaign
+	JAP_the_suiyuan_offensive_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_operation
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 56 # Historically went from October 1936 to 19 December 1936
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			original_tag = JAP
+			has_civil_war = no
+			is_subject = no 
+			NOT = { has_war_with = CHI }
+			has_war_with = SHX
+			has_subject = MEN
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			custom_effect_tooltip = JAP_the_suiyuan_offensive_mission_tt
+
+			country_event = {
+				id = SEA_japan_foreign_policy.29
+				hours = 6
+			}	
+
+			hidden_effect = {
+				clr_country_flag = JAP_suiyuan_campaign_has_started_flag
+				set_country_flag = JAP_suiyuan_campaign_has_ended_flag
+			}
+
+		}
+
+	}

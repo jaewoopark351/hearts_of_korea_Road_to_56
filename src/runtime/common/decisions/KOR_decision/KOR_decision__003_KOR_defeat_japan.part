@@ -1,0 +1,91 @@
+
+	KOR_defeat_japan = {
+
+		allowed = { tag = KOR }
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			# korea
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { has_full_control_of_state = 919 has_full_control_of_state = 1150 }
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { has_full_control_of_state = 918 has_full_control_of_state = 1152 }
+			has_full_control_of_state = 525
+			has_full_control_of_state = 1144
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { has_full_control_of_state = 1145 has_full_control_of_state = 1149 }
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { has_full_control_of_state = 920 has_full_control_of_state = 1148 }
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { has_full_control_of_state = 527 has_full_control_of_state = 1151 }
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { has_full_control_of_state = 917 has_full_control_of_state = 1153 }
+			
+			# manchuria
+			has_full_control_of_state = 716 #liaotung
+			has_full_control_of_state = 745 #dalian
+			has_full_control_of_state = 328 #kirin
+			has_full_control_of_state = 717 #sungkiang
+			has_full_control_of_state = 714 #heilungkiang
+			has_full_control_of_state = 761 #hulunbuir
+			has_full_control_of_state = 715 #liaoning
+			has_full_control_of_state = 610
+			has_full_control_of_state = 941
+			has_full_control_of_state = 942
+			has_full_control_of_state = 943
+			has_full_control_of_state = 944
+			has_full_control_of_state = 945
+			has_full_control_of_state = 946
+			has_full_control_of_state = 947
+			has_war_with = JAP
+			KOR = { is_in_faction = no }
+			# Keep the peace decision available if RT56 ends MAN's Japanese subject relationship first.
+		}
+		is_good = yes
+		fire_only_once = yes
+
+		visible = {
+			has_war_with = JAP
+			# Keep the peace decision available if RT56 ends MAN's Japanese subject relationship first.
+			NOT =  { has_global_flag = kor_defeat_japanese_army }
+		}
+		
+		cancel_effect = {
+		
+		}
+		
+		complete_effect = {
+			JAP = { country_event = kor_events.1 }
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				transfer_state = 716
+				transfer_state = 745
+				transfer_state = 328
+				transfer_state = 717
+				transfer_state = 714
+				transfer_state = 761
+				transfer_state = 715
+				transfer_state = 610
+				transfer_state = 941
+				transfer_state = 942
+				transfer_state = 943
+				transfer_state = 944
+				transfer_state = 945
+				transfer_state = 946
+				transfer_state = 947
+				white_peace = JAP
+			}
+		}
+
+		timeout_effect = {
+			
+		}
+
+		ai_will_do = {
+			factor = 20000
+		}
+	}
+}
+
+KOR_liberation_of_asia_category = {

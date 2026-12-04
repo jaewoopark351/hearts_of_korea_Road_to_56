@@ -1,0 +1,6 @@
+
+		completion_reward = {
+			328 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } if = { limit = { has_dynamic_modifier = { modifier = HOK_KOR_mc_community_services_1 } } remove_dynamic_modifier = { modifier = HOK_KOR_mc_community_services_1 } } add_dynamic_modifier = { modifier = HOK_KOR_mc_community_services_2 } } } 941 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } if = { limit = { has_dynamic_modifier = { modifier = HOK_KOR_mc_community_services_1 } } remove_dynamic_modifier = { modifier = HOK_KOR_mc_community_services_1 } } add_dynamic_modifier = { modifier = HOK_KOR_mc_community_services_2 } } }
+			unlock_decision_category_tooltip = HOK_KOR_manchurian_followup_programs
+			unlock_decision_tooltip = HOK_KOR_mc_community_services_project
+		}

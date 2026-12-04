@@ -1,0 +1,75 @@
+
+
+	# Invite Asian Nation to your faction decision 
+	JAP_invite_demo_or_na_asian_nation_to_faction_decison = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		priority = 30
+	
+		allowed = {
+		}
+
+		ai_will_do = {
+			base = 50
+		}
+		
+		visible = {
+			has_completed_focus = JAP_create_greater_east_asian_treaty_organization
+		}
+		available = {
+			
+		}
+
+		target_array = global.asian_and_oceanian_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_subject = no
+	        	is_in_faction = no
+	        	NOT = {
+	        		has_war_with = ROOT
+	        	}
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 50		
+		fire_only_once = yes
+
+		#days_remove = 30
+
+		complete_effect = {
+
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.118
+					hours = 6
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				ROOT = {
+					add_to_faction = FROM
+				}
+			}
+			
+		}
+
+		remove_effect = {
+
+		}
+
+		cancel_trigger = {
+			
+		}
+
+		cancel_effect = {
+			
+		}
+	}
+
+}
+
+JAP_the_red_sun_over_asia_decisions = {

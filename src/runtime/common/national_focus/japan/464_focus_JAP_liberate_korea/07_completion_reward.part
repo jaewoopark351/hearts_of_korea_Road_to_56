@@ -1,0 +1,13 @@
+
+		completion_reward = {
+			create_wargoal = {
+				target = KOR
+				expire = 0
+				type = puppet_wargoal_focus
+			}
+			create_wargoal = {
+				target = NKR
+				expire = 0
+				type = puppet_wargoal_focus
+			}
+		}

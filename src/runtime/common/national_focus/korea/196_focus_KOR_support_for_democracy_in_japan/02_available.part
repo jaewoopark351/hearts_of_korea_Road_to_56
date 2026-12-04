@@ -1,0 +1,11 @@
+
+		available = {
+			KOR = { has_government = democratic 
+					is_subject = no
+			}
+			JAP = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+		}

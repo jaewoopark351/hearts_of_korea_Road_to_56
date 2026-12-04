@@ -1,0 +1,22 @@
+
+
+		completion_reward = {
+
+			add_doctrine_cost_reduction = {
+				name = JAP_the_art_of_warfare
+				cost_reduction = 0.75
+				uses = 1
+				category = land_doctrine
+			}	
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 240
+				track = operations
+				name = JAP_the_art_of_warfare
+			}
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = cost_reduced_staff_office_planning 
+			
+		}

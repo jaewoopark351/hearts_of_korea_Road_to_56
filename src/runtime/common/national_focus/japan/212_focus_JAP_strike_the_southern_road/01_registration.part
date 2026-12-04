@@ -1,0 +1,6 @@
+		id = JAP_strike_the_southern_road
+		icon = GFX_focus_jap_strike_south
+		#mutually_exclusive = { focus = JAP_sea_pressure_siam }
+		x = -1
+		y = 1
+		relative_position_id = JAP_occupy_siam

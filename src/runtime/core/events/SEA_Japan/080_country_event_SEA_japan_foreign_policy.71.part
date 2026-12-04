@@ -1,0 +1,19 @@
+
+
+# [FROM.GetNameDefCap] Refuses Surrender - event for JAP
+country_event = { 
+	id = SEA_japan_foreign_policy.71
+	title = SEA_japan_foreign_policy.71.t
+	desc = SEA_japan_foreign_policy.71.desc
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = { # They will fall to our blade!
+		name = SEA_japan_foreign_policy.71.a
+
+		add_war_support = 0.05
+		add_command_power = 25
+
+	}
+}

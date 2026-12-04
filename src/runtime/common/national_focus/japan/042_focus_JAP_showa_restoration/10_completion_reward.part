@@ -1,0 +1,10 @@
+
+		completion_reward = {
+			
+			set_cosmetic_tag = JAP_showa_restoration
+			swap_ideas = {
+				remove_idea = JAP_militarism
+				add_idea = JAP_militarism_showa
+			}
+			JAP_big_army_faction_gain = yes
+		}

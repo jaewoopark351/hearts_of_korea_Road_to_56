@@ -1,0 +1,20 @@
+
+
+	KOR_Seongmo_Shin={
+		name=KOR_seongmo_shin
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Seongmo_Shin"
+				small="GFX_Portrait_KOR_Seongmo_Shin_small"
+			}
+		}
+			
+		navy_leader={
+			traits={ craven blockade_runner }
+			skill=2
+			attack_skill=1
+			defense_skill=2
+			maneuvering_skill=3
+			coordination_skill=1
+		}
+	}

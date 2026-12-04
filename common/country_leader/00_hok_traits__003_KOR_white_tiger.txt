@@ -1,0 +1,18 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_white_tiger = {
+		random = no
+		
+		war_support_factor = 0.1
+		mobilization_laws_cost_factor = -0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+}

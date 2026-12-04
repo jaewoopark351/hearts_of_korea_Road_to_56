@@ -1,0 +1,14 @@
+
+	on_release_as_puppet = {
+		effect = {
+			if = {
+				limit = { 
+					AND = { 
+						TAG = KOR
+						is_subject_of = CHI
+					}
+				}
+				set_cosmetic_tag = KOR_CHI
+			}
+		}
+	}

@@ -1,0 +1,151 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_subject = KOR
+				}
+				KOR = {				
+					add_war_support = 0.15
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			IF = {
+				limit = {
+					AND = {
+						527 = {
+						state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+					}
+						1151 = {
+						state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+					}
+					}
+				}
+				527 = {
+					
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = {
+							id = 4052
+						}
+						instant_build = yes
+					}
+				}
+				#20261108_kpopmodder: Keep Haeju's original three fort levels under its migrated state and actual control guard.
+				IF = {
+					limit = { 917 = { state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes } }
+					917 = {
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = { id = 1003 }
+							instant_build = yes
+						}
+					}
+				}
+				1151 = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							id = 11835
+							id = 9918
+							id = 9795
+							id = 11828
+							id = 6963
+						}
+						instant_build = yes
+					}
+				}
+				IF = {
+					limit = {
+						527 = {
+							free_building_slots = {
+								building = arms_factory
+								size > 0
+								include_locked = yes
+							}	
+						}
+					}
+					527 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}	
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			IF = {
+				limit = {
+					AND = {
+						918 = {
+						state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+					}
+						1152 = {
+						state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+					}
+					}
+				}
+				918 = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							id = 906
+							id = 9899
+							
+							
+							
+							
+						}
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 6928
+						instant_build = yes
+					}
+				}
+				1152 = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							
+							
+							id = 3803
+							id = 3860
+							id = 898
+							id = 6944
+						}
+						instant_build = yes
+					}
+				}
+				IF = {
+					limit = {
+						918 = {
+							free_building_slots = {
+								building = arms_factory
+								size > 0
+								include_locked = yes
+							}	
+						}
+					}
+					918 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}	
+					}
+				}
+			}
+		}

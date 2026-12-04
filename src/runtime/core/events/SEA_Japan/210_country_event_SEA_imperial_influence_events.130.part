@@ -1,0 +1,56 @@
+
+
+country_event = { #Change Conscription Laws
+	id = SEA_imperial_influence_events.130
+	title = SEA_imperial_influence_events.130.t
+	desc = SEA_imperial_influence_events.130.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_army_faction_demands_conscription_law_change
+
+		hidden_effect = {
+			IF = {
+				limit = {
+					has_idea = disarmed_nation
+				}
+				set_country_flag = JAP_in_on_disarmed_nation_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = volunteer_only
+				}
+				set_country_flag = JAP_in_on_volunteer_only_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = limited_conscription
+				}
+				set_country_flag = JAP_in_on_limited_conscription_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = extensive_conscription
+				}
+				set_country_flag = JAP_in_on_extensive_conscription_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = service_by_requirement
+				}
+				set_country_flag = JAP_in_on_service_by_requirement_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = all_adults_serve
+				}
+				set_country_flag = JAP_in_on_all_adults_serve_flag
+			}
+		}
+		
+	}
+}

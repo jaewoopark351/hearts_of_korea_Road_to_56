@@ -1,0 +1,26 @@
+
+
+#Rise of Taebaekgyo
+news_event = {
+	id = newsk.26
+	title = newsk.26.title
+	desc = newsk.26.desc
+	picture = GFX_newsk_event_017
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.26.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.26.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

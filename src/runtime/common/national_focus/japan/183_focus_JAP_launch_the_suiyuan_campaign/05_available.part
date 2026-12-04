@@ -1,0 +1,19 @@
+
+
+		available = {
+			has_subject = MEN
+			SHX = {
+				exists = yes
+				is_in_faction = no
+				is_subject = no
+				has_war = no
+				AND = {
+					owns_state = 621
+					owns_state = 746
+				}
+			}
+			NOT = {
+				has_country_flag = JAP_suiyuan_campaign_has_started_flag
+				has_country_flag = JAP_suiyuan_campaign_has_ended_flag
+			}
+		}

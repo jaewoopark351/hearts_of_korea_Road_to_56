@@ -1,0 +1,40 @@
+
+
+    # The 38th parallell - don't take South Korea if the US are on the same side
+    SOV_not_puppet_s_korea = {
+        peace_action_type = { puppet take_states liberate force_government}
+        enable = {
+            OR = {
+                is_historical_focus_on = yes
+                ROOT = {
+                    has_country_leader = {
+                        ruling_only = yes
+                        character = SOV_iosif_stalin
+                    }   
+                }
+            }
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 525
+                    OR = { state = 1144 }
+                    OR = { OR = { state = 1145 state = 1149 } OR = { state = 919 state = 1150 } state = 1146 }
+                    OR = { OR = { state = 920 state = 1148 } }
+                }
+            }
+            FROM = {
+                original_tag = KOR
+            }
+            ROOT = {
+                original_tag = SOV
+                has_government = communism
+            }
+            USA = {
+                OR = {
+                    has_war_with = JAP
+                    has_war_with = KOR
+                }
+                NOT = { has_war_with = ROOT }
+            }
+        }
+        ai_desire = -100
+    }

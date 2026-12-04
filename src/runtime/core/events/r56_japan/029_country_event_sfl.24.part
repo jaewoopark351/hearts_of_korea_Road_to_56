@@ -1,0 +1,23 @@
+
+
+#china declare war
+country_event = {
+	id = sfl.24
+	title = sfl.24.t
+	desc = sfl.24.d
+	picture = GFX_report_event_chinese_soldiers_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sfl.24.a
+		effect_tooltip = {
+			CHI = {
+				declare_war_on = {
+					target = JAP
+					type = annex_everything
+				}
+			}
+		}
+	}
+}

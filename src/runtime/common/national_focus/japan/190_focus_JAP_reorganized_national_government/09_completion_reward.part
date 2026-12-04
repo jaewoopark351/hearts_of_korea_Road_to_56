@@ -1,0 +1,131 @@
+
+
+		completion_reward = {
+
+			# Establishes the Reorganized National Government
+			1114 = {
+				add_core_of = RNG
+				transfer_state_to = RNG
+			}
+			hidden_effect = {
+				CHI = {
+					every_core_state = {
+						set_state_flag = is_state_rng_wants_flag 
+					}
+				}
+			}
+
+			custom_effect_tooltip =  generic_skip_one_line_tt
+
+			set_autonomy = {
+				target = RNG
+				autonomous_state = autonomy_wtt_imperial_protectorate
+				end_wars = no
+				end_civil_wars = no
+			}
+			RNG = {
+				country_event = {
+					id = SEA_japan_foreign_policy.49
+					hours = 2
+				}
+				hidden_effect = {
+					inherit_technology = CHI 
+				}
+			}
+			IF = {
+				limit = {
+					OR = {
+						NOT = {
+							has_dlc = "No Compromise, No Surrender"
+						}
+						CHI = {
+							NOT = {
+								has_completed_focus = CHI_prepare_for_a_change_in_leadership
+							}
+						}
+					}
+					CHI = {
+						exists = yes
+						has_war_with = ROOT
+					}
+				}
+				CHI = {
+					country_event = {
+						id = SEA_japan_foreign_policy.61
+						hours = 1
+						random_hours = 2
+					}	
+				}
+			}
+
+			add_ai_strategy = {
+			    type = befriend
+			    id = RNG
+			    value = 100
+			}
+			add_ai_strategy = {
+			    type = protect
+			    id = RNG
+			    value = 50
+			}
+
+			custom_effect_tooltip =  generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_reorganized_national_government_tt
+
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				custom_effect_tooltip =  generic_skip_one_line_tt
+				JAP_create_yoshio_kodama_operative = yes
+			}
+
+			IF = {
+				limit = {
+					USA = {
+						has_war = no
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				USA = { add_war_support = 0.05 }
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			CHI = {
+				every_core_state = {
+					limit = {
+						is_owned_and_controlled_by = ROOT
+						NOT = {
+							state = 745 # Kwantung Leased Territory
+							state = 609 # Easty Hebei
+							state = 611 # South Chahar
+							state = 612 # Chahar
+							region = 155 # West Manchuria
+							region = 242 # North Manchuria
+							region = 243 # East Manchuria
+							state = 728 # Gouangzhouwan
+							state = 729 # Macau
+							state = 326 # Hong Kong
+							state = 743 # Qingdao
+							state = 524 # Taiwan
+							state = 1039 # Hebei-Chahar
+							state = 591 # Hainan
+						}
+					}
+					add_core_of = RNG
+					transfer_state_to = RNG
+				}
+			}
+
+			hidden_effect = {
+				RNG = {
+					add_equipment_to_stockpile = { 
+						type = convoy_1
+						amount = 50
+						producer = JAP
+					}	
+				}
+			}
+
+		}

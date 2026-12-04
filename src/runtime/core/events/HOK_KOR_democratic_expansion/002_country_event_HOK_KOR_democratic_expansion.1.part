@@ -1,0 +1,38 @@
+
+
+country_event = {
+	id = HOK_KOR_democratic_expansion.1
+	title = HOK_KOR_democratic_expansion.1.t
+	desc = HOK_KOR_democratic_expansion.1.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = HOK_KOR_democratic_expansion.1.a
+		trigger = {
+			NOT = { tag = KOR }
+			FROM = { tag = KOR exists = yes is_faction_leader = yes has_government = democratic }
+			is_in_faction_with = FROM
+			NOT = { has_war_with = FROM }
+		}
+		ai_chance = { base = 80 }
+		if = {
+			limit = {
+				NOT = { tag = KOR }
+				FROM = { tag = KOR exists = yes is_faction_leader = yes has_government = democratic }
+				is_in_faction_with = FROM
+				NOT = { has_war_with = FROM }
+				NOT = { has_idea = HOK_KOR_customs_participant_idea }
+			}
+			add_timed_idea = { idea = HOK_KOR_customs_participant_idea days = 730 }
+			FROM = { country_event = { id = HOK_KOR_democratic_expansion.2 hours = 6 } }
+		}
+	}
+	option = {
+		name = HOK_KOR_democratic_expansion.1.b
+		ai_chance = { base = 20 }
+		if = {
+			limit = { FROM = { exists = yes } }
+			FROM = { country_event = { id = HOK_KOR_democratic_expansion.3 hours = 6 } }
+		}
+	}
+}

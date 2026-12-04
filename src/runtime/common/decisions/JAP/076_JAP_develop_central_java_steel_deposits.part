@@ -1,0 +1,54 @@
+
+
+	JAP_develop_central_java_steel_deposits = { #Yogyakarta
+
+		icon = steel
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 976
+			}
+		}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			976 = { is_controlled_by_ROOT_or_subject = yes }
+			has_tech = excavation_a
+			num_of_civilian_factories_available_for_projects > 5
+		}
+
+		visible = {
+			has_completed_focus = JAP_sea_exploit_southern_resource_area
+			976 = {
+				NOT = {
+					has_state_flag = javan_steel_developed
+				}
+			}
+		}
+
+		cost = 50
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 6
+		}
+
+		ai_will_do = {
+			factor = 10	
+		}
+
+		remove_effect = {
+			976 = {
+				set_state_flag = javan_steel_developed
+			}
+			976 = {
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+			}
+		}
+	}

@@ -1,0 +1,12 @@
+		id = HOK_KOR_industrial_power_allocation
+		#20260922_kpopmodder: Distinguish power with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_industrial_power_allocation
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = HOK_KOR_link_power_grids
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		cost = 5
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		continue_if_invalid = no

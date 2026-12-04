@@ -1,0 +1,22 @@
+
+
+#britain agree to sell destroyers!(KOR)
+country_event = {
+	id = kor_events.49
+	title = kor_events.49.t
+	desc = kor_events.49.d
+	picture = GFX_report_event_usa_destroyers
+	
+	is_triggered_only = yes
+	
+	option = {	#good.
+		name = kor_events.49.a
+		ai_chance = {
+			base = 10
+		}
+		
+		KOR = {
+			country_event = { id = kor_events.51 days = 30 }
+		}
+	}
+}

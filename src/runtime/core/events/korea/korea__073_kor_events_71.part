@@ -1,0 +1,76 @@
+
+
+##9th Presidential Election 1946(democratic KOR)
+country_event = {
+	id = kor_events.71
+	title = kor_events.71.t
+	desc = kor_events.71.d
+	picture = GFX_report_event_K004
+
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = KOR
+		has_completed_focus = KOR_democracy_advance_forward
+		date > 1945.12.1
+		date < 1946.2.1
+	}
+	
+	option = { # Yoon Boseon
+		name = kor_events.71.a
+		ai_chance = {
+			factor = 10
+		}
+		
+		add_country_leader_role = {
+			character = KOR_Boseon_Yoon
+			country_leader={
+				ideology=liberalism
+				traits={ KOR_korean_gladston }
+				expire="1965.1.1.1"
+			}
+			promote_leader = yes
+		}
+		
+		set_party_name = { ideology = democratic long_name = KOR_liberal_party_long name = KOR_liberal_party }
+		set_party_name = { ideology = neutrality long_name = KOR_independence_party_long name = KOR_independence_party }
+	}
+	option = { # Lee Gang
+		name = kor_events.71.b
+		ai_chance = {
+			factor = 10
+		}
+		
+		add_country_leader_role = {
+			character = KOR_Gang_Lee
+			country_leader={
+				ideology=conservatism
+				traits={ KOR_republican_royal_family KOR_extravagant }
+				expire="1965.1.1.1"
+			}
+			promote_leader = yes
+		}
+		
+		set_party_name = { ideology = democratic long_name = KOR_independence_party_long name = KOR_independence_party }
+		set_party_name = { ideology = neutrality long_name = KOR_liberal_party_long name = KOR_liberal_party }
+	}
+	option = { # Yeo Wonhyeong
+		name = kor_events.71.c
+		ai_chance = {
+			factor = 10
+		}
+		
+		add_country_leader_role = {
+			character = KOR_Woonhyung_Yeo
+			country_leader={
+				ideology=socialism 
+				traits={ KOR_awakened_social_democrat }
+				expire="1965.1.1.1"
+			}
+			promote_leader = yes
+		}
+		
+		set_party_name = { ideology = democratic long_name = KOR_new_social_democratic_party_long name = KOR_new_social_democratic_party }
+		set_party_name = { ideology = neutrality long_name = KOR_far_rights_union_long name = KOR_far_rights_union }
+	}
+}

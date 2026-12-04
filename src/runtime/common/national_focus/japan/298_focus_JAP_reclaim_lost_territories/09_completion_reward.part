@@ -1,0 +1,60 @@
+
+
+		completion_reward = {
+				
+			PLU = {
+				every_core_state = {
+					add_claim_by = ROOT
+				}
+			}
+#			FOR = {
+#				every_core_state = {
+#					add_claim_by = ROOT
+#				}
+#			}
+			KOR = {
+				every_core_state = {
+					add_claim_by = ROOT
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					PLU = {
+						exists = yes
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PLU
+					expire = 0
+				}	
+			}
+#			IF = {
+#				limit = {
+#					FOR = {
+#						exists = yes
+#					}
+#				}
+#				create_wargoal = {
+#					type = annex_everything
+#					target = FOR
+#					expire = 0
+#				}	
+#			}
+			IF = {
+				limit = {
+					KOR = {
+						exists = yes
+					}
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = KOR
+					expire = 0
+				}	
+			}
+			
+		}

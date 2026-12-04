@@ -1,0 +1,26 @@
+
+
+
+	#ROOT is winner #FROM gets annexed - This will also fire on_annex
+	on_civil_war_end = {
+
+		effect = {
+			# Give Japan a celebratory event when the democratic side wins the civil war 
+			IF = {
+				limit = {
+					original_tag = JAP
+					has_government = democratic
+					has_completed_focus = JAP_revoke_the_peace_preservation_law
+					FROM = {
+						original_tag = JAP
+						has_government = fascism 
+					}
+				}
+				country_event = {
+					id = SEA_japan_popup_events.24
+					hours = 1
+				}	
+			}
+		}
+
+	}

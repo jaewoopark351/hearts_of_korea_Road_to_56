@@ -1,0 +1,59 @@
+
+KOR_DD_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+
+	for_countries = { KOR }
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	prefix = "ROKS "
+	fallback_name = "Guchukham %d"
+
+	ordered = {
+		#city & county name of Korea in HoK universe
+		1 = {"Donghae"} 2 = {"Suwon"} 3 = {"Gangneung"} 4 = {"Anyang"} 5 = {"Nampo"} 
+		6 = {"Incheon"} 7 = {"Daegu"} 8 = {"Seoul"} 9 = {"Gaeseong"} 10 = {"Daejeon"}
+		11 = {"Wonsan"} 12 = {"Gunsan"} 13 = {"Busan"} 14 = {"Dongrae"} 15 = {"Pyeongyang"} 
+		16 = {"Cheongjin"} 17 = {"Chuncheon"} 18 = {"Haeju"} 19 = {"Cheongju"} 20 = {"Gwangju"}
+		21 = {"Mokpo"} 22 = {"Ulsan"} 23 = {"Uiju"} 24 = {"Hamheung"} 25 = {"Najin"} 
+		26 = {"Heungnam"} 27 = {"Yeosu"} 28 = {"Jeonju"} 29 = {"Sariwon"} 30 = {"Chungju"}
+		31 = {"Jochiwon"} 32 = {"Dalseong"} 33 = {"Ganghwa"} 34 = {"Cheonan"} 35 = {"Asan"} 
+		36 = {"Danyang"} 37 = {"Jecheon"} 38 = {"Yangsan"} 39 = {"Daedong"} 40 = {"Yiri"}
+		41 = {"Gimpo"} 42 = {"Bucheon"} 43 = {"Yongcheon"} 44 = {"Cheolsan"} 45 = {"Cheongdo"} 
+		46 = {"Junghwa"} 47 = {"Seongjin"} 48 = {"Musan"} 49 = {"Dangjin"} 50 = {"Muncheon"}
+		51 = {"Anbyeon"} 52 = {"Pyeongtaek"} 53 = {"Pocheon"} 54 = {"Gapyeong"} 55 = {"Gochang"} 
+		56 = {"Samcheok"} 57 = {"Uljin"} 58 = {"Andong"} 59 = {"Boseong"} 60 = {"Bonghwa"}
+		61 = {"Jinyang"} 62 = {"Yeongdong"} 63 = {"Yangdeok"} 64 = {"Mungyeong"} 65 = {"Changnyeong"} 
+		66 = {"Tongyeong"} 67 = {"Seongcheon"} 68 = {"Yeongam"} 69 = {"Milyang"} 70 = {"Gunwi"}
+		71 = {"Masan"} 72 = {"Gimhae"} 73 = {"Jinju"} 74 = {"Dancheon"} 75 = {"Heungwon"} 
+		76 = {"Chosan"} 77 = {"Yeongbyeon"} 78 = {"Gapsan"} 79 = {"Hapcheon"} 80 = {"Muan"}
+		81 = {"Nonsan"} 82 = {"Daedeok"} 83 = {"Ongjin"} 84 = {"Jaeryeong"} 85 = {"Suan"} 
+		86 = {"Boeun"} 87 = {"Yeonggwang"} 88 = {"Hampyeong"} 89 = {"Yangyang"} 90 = {"Jeongseon"}
+		91 = {"Yeongwol"} 92 = {"Yongin"} 93 = {"Icheon"} 94 = {"Anseong"} 95 = {"Yecheon"}
+		96 = {"Gurye"} 97 = {"Jinan"} 98 = {"Gokseong"} 99 = {"Songhwa"} 100 = {"Yanggu"}
+		101 = {"Yeongju"} 102 = {"Samsu"} 103 = {"Yeongwon"} 104 = {"Haman"} 105 = {"Changseong"}
+		106 = {"Bukcheong"} 107 = {"Anju"} 108 = {"Hwansun"} 109 = {"Gangjin"} 110 = {"Jindo"}
+		111 = {"Wonju"} 112 = {"Pyoengchang"} 113 = {"Yeongyang"} 114 = {"Goryoeng"} 115 = {"Yeongcheon"}
+		116 = {"Uiryeong"} 117 = {"Heecheon"} 118 = {"Hwacheon"} 119 = {"Inje"} 120 = {"Jangdan"}
+		121 = {"Iksan"} 122 = {"Gyeongju"} 123 = {"Wando"} 124 = {"Cheongyang"} 125 = {"Hadong"}
+		126 = {"Seosan"} 127 = {"Goyang"} 128 = {"Yeongheung"} 129 = {"Myeongcheon"} 130 = {"Ganggye"}
+		131 = {"Pyeongwon"} 132 = {"Imsil"} 133 = {"Jeongeup"} 134 = {"Pyeongsan"} 135 = {"Onseong"}
+		136 = {"Hoeryeong"} 137 = {"Jongseong"} 138 = {"Seonsan"} 139 = {"Hamyang"} 140 = {"Goheung"}
+		141 = {"Singye"} 142 = {"Hoengseong"} 143 = {"Sakju"} 144 = {"Taecheon"} 145 = {"Byeokdong"}
+		146 = {"Yeonbaek"} 147 = {"Sincheon"} 148 = {"Goseong"} 149 = {"Hongcheon"} 150 = {"Seongju"}
+		151 = {"Namwon"} 152 = {"Jangsu"} 153 = {"Muju"} 154 = {"Suncheon"} 155 = {"Huchang"}
+		156 = {"Sinheung"} 157 = {"Jangseong"} 158 = {"Guseong"} 159 = {"Yeoncheon"} 160 = {"Chilgok"}
+		161 = {"Uiseong"} 162 = {"Geumcheon"} 163 = {"Yeongi"} 164 = {"Goksan"} 165 = {"Gimhwa"}
+		166 = {"Gongju"} 167 = {"Gimje"} 168 = {"Gimcheon"} 169 = {"Gaecheon"} 170 = {"Jaseong"}
+		171 = {"Hamju"} 172 = {"Gyeongwon"} 173 = {"Buan"} 174 = {"Maengsan"} 175 = {"Wiwon"}
+		176 = {"Sangju"} 177 = {"Okcheon"} 178 = {"Yiwon"} 179 = {"Seocheon"} 180 = {"Byeokseong"}
+		181 = {"Yeoju"} 182 = {"Cheolwon"} 183 = {"Sunchang"} 184 = {"Geochang"} 185 = {"Gyeongheung"}
+		186 = {"Geumsan"} 187 = {"Jangyeon"} 188 = {"Hoeyang"} 189 = {"Boryeong"} 190 = {"Yangpyeong"}
+		191 = {"Cheongwon"} 192 = {"Damyang"} 193 = {"Sancheong"} 194 = {"Yeongdeok"} 195 = {"Hakseong"}
+		196 = {"Jangjin"} 197 = {"Bakcheon"} 198 = {"Yonggang"} 199 = {"Gangseo"} 200 = {"Gangdong"}
+		201 = {"Gilju"} 202 = {"Jeongpyeong"} 203 = {"Tongcheon"} 204 = {"Jincheon"} 205 = {"Hongseong"}
+		206 = {"Anui"} 207 = {"Yangju"} 208 = {"Gwangyang"} 209 = {"Namhae"} 210 = {"Jeongju"}
+		211 = {"Yeongil"} 212 = {"Wanju"} 213 = {"Paju"} 214 = {"Eumseong"} 215 = {"Okgu"}
+		216 = {"Deokwon"} 217 = {"Eunyul"} 218 = {"Yesan"} 219 = {"Gwangsan"} 220 = {"Sacheon"}
+		221 = {"Gowon"} 222 = {"Seoncheon"} 223 = {"Gyeongsan"}
+	}
+}

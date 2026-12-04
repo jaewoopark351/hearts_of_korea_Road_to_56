@@ -1,0 +1,20 @@
+
+	
+	pdxmesh = {
+		name = "KOR_helicopter_0_mesh"
+		file = "gfx/models/units/helicopters/generic_helicopter.mesh"
+
+		animation = { id = "idle"			type = "generic_helicopter_idle_animation" }
+		animation = { id = "move"			type = "generic_helicopter_moving_animation" }
+		animation = { id = "training"		type = "generic_helicopter_training_animation" }
+		
+		meshsettings = {
+			name = "generic_helicopterShape"
+			index = 0
+			texture_diffuse = "KOR_helicopter_0_diffuse.dds"
+			texture_normal = "KOR_helicopter_0_normal.dds"
+			texture_specular = "KOR_helicopter_0_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+
+	}

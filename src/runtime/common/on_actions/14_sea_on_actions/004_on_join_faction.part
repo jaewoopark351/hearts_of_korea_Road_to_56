@@ -1,0 +1,68 @@
+
+
+	#FROM is faction leader on join faction requests. THIS DOES NOT FIRE ON ADD_TO_FACTION EFFECT! USE ON_OFFER_JOIN_FACTION!
+	on_join_faction = { 
+
+		effect = {
+			IF = {
+				limit = {
+					FROM = {
+						original_tag = JAP
+						has_completed_focus = JAP_educate_the_peasants
+					}
+				}
+				FROM = {
+					JAP_one_more_member_increase_peasants_education_strength = yes
+				}
+				
+			}
+		}
+
+		effect = { # Adding the correct stuff for puppets for Japanese GEACPS stuff
+			IF = {
+				limit = {
+					FROM = {
+						original_tag = JAP
+						OR = {
+							has_completed_focus = JAP_the_flying_geese
+							has_completed_focus = JAP_develop_the_yen_bloc
+							has_completed_focus = JAP_ministry_of_greater_east_asia
+						}
+					}
+				}
+
+				JAP_setup_faction_wide_aoe_effects_from = yes
+
+			}
+		}
+
+		effect = {
+			#Remove JAP_POL_anti_soviet_pact if joining commie Soviet in faction
+			IF = {
+				limit = {
+					has_idea = JAP_POL_anti_soviet_pact
+					FROM = {
+						original_tag = SOV
+						has_government = communism
+					}
+				}
+				remove_ideas = JAP_POL_anti_soviet_pact
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						original_tag = PRC
+						has_completed_focus = PRC_asian_democratic_union
+					}
+				}
+				FROM = {
+					PRC_increase_asian_democratic_union_modfier_strength = yes
+				}
+				ROOT = {
+					add_ideas = PRC_asian_democratic_union_idea
+				}
+			}
+		}
+	}

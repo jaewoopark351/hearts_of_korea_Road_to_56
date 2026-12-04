@@ -1,0 +1,29 @@
+
+
+SOV_pick_regular_purge_airforce_type_effect = {
+	set_temp_variable = { SOV_random_purge_test = 0 } #Testing purposes (to see if/when all those conditions fail)
+	random_list = {
+		25 = { # CONSPIRACY IN THE ACADEMY - AIRFORCE
+			modifier = {
+				factor = 0
+				has_idea = SOV_anti_soviet_military_thinking_banned_airforce
+			}
+			SOV_trigger_regular_purge_airforce_conspiracy_in_the_academy_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		25 = { # ANTI-SABOTEUR CAMPAIGN - AIRFORCE
+			modifier = {
+				factor = 0
+				has_idea = SOV_ground_based_training
+			}
+			SOV_trigger_regular_purge_airforce_anti_saboteur_campaign_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+	}
+	#if = { #TEST
+	#	limit = {
+	#		check_variable = { SOV_random_purge_test = 0 }
+	#	}
+	#	#log = "RANDOM PURGE FAILED. NO VALID PURGE AVAILABLE"
+	#}
+}

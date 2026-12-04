@@ -1,0 +1,6 @@
+		id = JAP_establish_the_gunbatsu
+		icon = GFX_focus_generic_military_dictatorship
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 0
+		y = 1
+		relative_position_id = JAP_revere_the_emperor_destroy_the_traitors

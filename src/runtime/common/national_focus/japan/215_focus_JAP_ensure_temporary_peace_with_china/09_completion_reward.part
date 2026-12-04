@@ -1,0 +1,194 @@
+
+
+		completion_reward = {
+
+			CHI = { 
+				country_event = {
+					id = wtt_japan.11 
+					days = 1
+					random_days = 2
+				}
+			} 
+
+			IF = {
+				limit = {
+					has_active_mission = JAP_kwantung_army_impatience
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				add_days_mission_timeout = {
+				    mission = JAP_kwantung_army_impatience
+				    days = 840 
+				}
+				hidden_effect = {
+					add_days_mission_timeout = {
+					    mission = CHI_kwantung_army_impatience_dummy
+					    days = 840 
+					}
+				}
+
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					609 = {
+						is_fully_controlled_by = ROOT
+						any_province_building_level = {
+							province = {
+								id = 6969
+								id = 11822
+								id = 12043
+								id = 3900
+								id = 1052
+							}
+							building = bunker
+							level < 5
+						}	
+					}
+				}
+				609 = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = {
+							id = 6969
+							id = 11822
+							id = 12043
+							id = 3900
+							id = 1052
+						}
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = coastal_bunker
+						level = 3
+						province = 3900
+						instant_build = yes
+					}
+				}
+			}
+
+			IF = {
+				limit = {
+					MAN = {
+						is_subject_of = ROOT
+					}
+				}
+				MAN = {
+					610 = {
+						IF = {
+							limit = { 
+								is_controlled_by = PREV 
+								any_province_building_level = {
+									province = {
+										id = 3955
+									}
+									building = bunker
+									level < 5
+								}
+							}
+							add_building_construction = {
+								type = bunker
+								level = 3
+								province = 3955
+								instant_build = yes
+							}
+						}
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					610 = {
+						is_fully_controlled_by = ROOT
+						any_province_building_level = {
+							province = {
+								id = 3955
+							}
+							building = bunker
+							level < 5
+						}
+					}
+				}
+				610 = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 3955
+						instant_build = yes
+					}
+				}
+			}
+
+			IF = {
+				limit = {
+					MEN = {
+						is_subject_of = ROOT
+					}
+				}
+				MEN = {
+					611 = {
+						IF = {
+							limit = { 
+								is_controlled_by = PREV 
+								any_province_building_level = {
+									province = {
+										id = 1137
+										id = 6904
+										id = 9776
+									}
+									building = bunker
+									level < 5
+								}
+							}
+							add_building_construction = {
+								type = bunker
+								level = 3
+								province = {
+									id = 1137
+									id = 6904
+									id = 9776
+								}
+								instant_build = yes
+							}
+						}
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					611 = {
+						is_fully_controlled_by = ROOT
+						any_province_building_level = {
+							province = {
+								id = 1137
+								id = 6904
+								id = 9776
+							}
+							building = bunker
+							level < 5
+						}
+					}
+				}
+				611 = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = {
+							id = 1137
+							id = 6904
+							id = 9776
+						}
+						instant_build = yes
+					}
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_chinese_japanese_neutrality_pact_flag # Used to temporarily block the Persimmon focuses
+			}
+			
+		}

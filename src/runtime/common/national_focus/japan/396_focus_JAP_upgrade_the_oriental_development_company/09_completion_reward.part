@@ -1,0 +1,23 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					has_idea = oriental_development_company
+				}
+				swap_ideas = {
+					remove_idea = oriental_development_company
+					add_idea = oriental_development_company_upgraded
+				}
+			}
+			ELSE = {
+				effect_tooltip = {
+					swap_ideas = {
+						remove_idea = oriental_development_company
+						add_idea = oriental_development_company_upgraded
+					}
+				}
+			}
+
+		}

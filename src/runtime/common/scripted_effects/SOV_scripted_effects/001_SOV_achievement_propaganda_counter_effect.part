@@ -1,0 +1,16 @@
+#####
+##### PROPAGANDA SYSTEM #####
+#####
+SOV_achievement_propaganda_counter_effect = {
+	if = {
+		limit = {
+			check_variable = { var = propaganda_counter value = 1 compare = less_than }
+		}
+		set_variable = { var = propaganda_counter value = 1 } #setup variable
+	}
+	else = {
+		add_to_variable = {
+			propaganda_counter = 1
+		}
+	}
+}

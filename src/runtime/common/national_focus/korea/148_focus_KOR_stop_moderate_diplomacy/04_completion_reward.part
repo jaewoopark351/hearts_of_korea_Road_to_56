@@ -1,0 +1,10 @@
+
+		
+		completion_reward = {
+			set_rule = { can_declare_war_on_same_ideology = yes }
+			set_rule = { can_puppet = yes }
+			set_rule = { can_only_justify_war_on_threat_country = no }
+			#20260921_kpopmodder: Allow volunteer dispatch on completing this focus.
+			set_rule = { can_send_volunteers = yes }
+			add_ideas = KOR_stop_moderate_diplomacy_idea
+		}

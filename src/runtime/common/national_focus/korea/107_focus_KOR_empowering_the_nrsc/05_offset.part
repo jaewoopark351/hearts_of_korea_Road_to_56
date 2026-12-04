@@ -1,0 +1,16 @@
+
+		#20260921_kpopmodder: Keep compact sectors stationary when obsolete branches are hidden.
+		#20260922_kpopmodder: Compact this political sector only after its route focus completes under HIDE.
+		offset = {
+			x = -84
+			y = 0
+			trigger = {
+				AND = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+					has_completed_focus = KOR_empowering_the_nrsc
+				}
+			}
+		}

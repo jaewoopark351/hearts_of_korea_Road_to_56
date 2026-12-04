@@ -1,0 +1,23 @@
+
+
+SOV_promote_to_country_leader_provisional = {
+	SOV_provisional_government = {
+		remove_trait = {
+			ideology = despotism
+			trait = emigre_connections
+		}
+		remove_trait = {
+			ideology = despotism
+			trait = desperate_gambit
+		}
+		remove_trait = {
+			ideology = despotism
+			trait = dysfunctional_assembly
+		}
+		add_trait = {
+			ideology = despotism
+			trait = internal_rivalry
+		}
+		promote_character = yes
+	}
+}

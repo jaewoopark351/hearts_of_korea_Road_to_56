@@ -1,0 +1,31 @@
+
+
+	KOR_Wonil_Son={	#Navy Commander
+		name=KOR_wonil_son
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Wonil_Son"
+				small="GFX_Portrait_KOR_Wonil_Son_small"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = wonil_son
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				navy_chief_reform_2
+			}
+			cost = 100
+		}
+
+		navy_leader={
+			traits={ gentlemanly bold navy_media_personality }
+			skill=3
+			attack_skill=2
+			defense_skill=2
+			maneuvering_skill=3
+			coordination_skill=3
+		}
+	}

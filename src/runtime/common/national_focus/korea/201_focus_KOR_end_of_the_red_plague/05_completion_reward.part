@@ -1,0 +1,9 @@
+
+		
+		completion_reward = {
+			create_wargoal = {
+				type = topple_government
+				target = SOV
+				expire = 0
+			}
+		}

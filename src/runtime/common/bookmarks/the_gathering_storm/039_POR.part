@@ -1,0 +1,20 @@
+
+
+		POR = {
+			minor = yes
+			history = "POR_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			label = { country_europe new_r56_content }
+			ideas = {
+				POR_lackluster_armed_forces
+				POR_disgruntled_republicans
+				POR_austerity_measures
+				POR_harrowing_illiteracy
+			}
+			focuses = {
+				POR_unite_against_salazar
+				POR_solidify_popular_support
+				POR_restore_the_empire
+			}
+		}

@@ -1,0 +1,22 @@
+
+		
+		completion_reward = {
+			set_rule = { can_send_volunteers = yes }
+			set_party_name = { ideology = neutrality long_name = KOR_deoksugung_council_party_long name = KOR_deoksugung_council_party }
+			hidden_effect = {
+				kill_country_leader = yes
+			}
+			set_politics = { ruling_party = neutrality elections_allowed = no }
+			add_popularity = { ideology = neutrality popularity = 0.15 }
+			create_country_leader = {
+				name = "Deoksugung Pyeonguihoe"
+				picture = "gfx/leaders/KOR/Portrait_KOR_Urihwangsilsaranghoe.dds"
+				expire = "1965.1.1"
+				ideology = despotism
+				traits = {
+				}
+			}
+			hidden_effect = {
+				news_event = { id = newsk.25 hours = 6 }
+			}
+		}

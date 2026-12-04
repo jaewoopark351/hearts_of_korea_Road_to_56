@@ -1,0 +1,6 @@
+		id = JAP_invest_in_foreign_industries
+		icon = GFX_focus_GER_factories_for_resources
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -1
+		y = 1
+		relative_position_id = JAP_pursue_international_trade

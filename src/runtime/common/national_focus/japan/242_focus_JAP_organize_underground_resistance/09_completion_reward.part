@@ -1,0 +1,13 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_organize_underground_resistance_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			country_event = {
+				id = SEA_japan_popup_events.28
+			}	
+			
+		}

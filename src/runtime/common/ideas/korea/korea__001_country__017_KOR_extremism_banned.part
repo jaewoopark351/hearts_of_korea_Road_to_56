@@ -1,0 +1,17 @@
+
+		
+		KOR_extremism_banned = {
+			picture = anti_soviet_pact
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				has_government = democratic
+			}
+
+			modifier = {
+				communism_drift = -0.1
+				fascism_drift = -0.1
+			}
+		}

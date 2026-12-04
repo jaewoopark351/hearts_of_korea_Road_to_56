@@ -1,0 +1,11 @@
+
+
+    SOV_leave_austria_alone = {
+        peace_action_type = { take_states puppet liberate force_government }
+        enable = {
+            is_historical_focus_on = yes
+            ROOT = { tag = SOV }
+            ROOT.FROM.FROM.FROM = { is_core_of = AUS }
+        }
+        ai_desire = -50
+    }

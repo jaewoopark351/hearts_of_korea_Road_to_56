@@ -1,0 +1,9 @@
+#scripted triggers for Division Medals feature
+
+should_have_german_medals_trigger = {
+	OR = {
+		original_tag = GER
+		original_tag = PRE
+	}
+	
+}

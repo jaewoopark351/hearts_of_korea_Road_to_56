@@ -1,0 +1,41 @@
+
+		
+		completion_reward = {
+			KOR = {
+				create_wargoal = {
+					type = annex_everything
+					target = CHI
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PRC
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = SHX
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = GXC
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = YUN
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = XSM
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = SIK
+					expire = 0
+				}
+			}
+		}

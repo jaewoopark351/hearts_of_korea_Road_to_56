@@ -1,0 +1,6 @@
+		id = JAP_integrate_the_kenkokutai
+		icon = GFX_focus_generic_fascist_troops
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 0
+		y = 2
+		relative_position_id = JAP_ally_the_league_of_blood

@@ -1,0 +1,19 @@
+
+
+# event for korea - non-british sovereign nation wants to join OFN
+country_event = {
+	id = kor_events.60
+	title = kor_events.60.t
+	desc = kor_events.60.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.60.a
+		ai_chance = {
+			factor = 100
+		}
+		USA = { add_to_faction = FROM }
+	}
+}

@@ -1,0 +1,124 @@
+
+
+# The Sorge Incident - event for JAP
+country_event = {
+	id = SEA_japan_tokko_arrest_events.4
+	title = SEA_japan_tokko_arrest_events.4.t
+	desc = SEA_japan_tokko_arrest_events.4.desc
+	picture = GFX_report_event_JAP_communists_arrested
+
+	trigger = {
+
+		original_tag = JAP
+
+		date > 1941.09.01
+
+		date < 1943.01.01
+		
+		has_completed_focus = JAP_crackdown_on_foreign_agents
+
+		NOT = {
+			has_country_flag = JAP_tokko_arrests_cooldown_flag
+		}
+
+		has_civil_war = no
+
+		is_subject = no
+
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
+
+		NOT = {
+			has_idea = JAP_increased_national_security_lar
+			has_idea = JAP_increased_national_security_no_lar
+		}
+
+		SOV = {
+			exists = yes
+			has_government = communism
+			NOT = {
+				is_ally_with = ROOT
+			}
+		}
+
+	}
+
+	mean_time_to_happen = { days = 30 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	# Foreign Agents get what they deserve!
+	option = {
+		name = SEA_japan_tokko_arrest_events.4.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_popularity = {
+			ideology = SOV
+			popularity = -0.05
+		}	
+
+		add_political_power = 25
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		custom_effect_tooltip = JAP_sorge_incident_tt
+		SOV = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = SOV_sorge_incident_opm
+			}	
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			add_timed_idea = {
+				idea = JAP_increased_national_security_no_lar
+				days = 180
+			}	
+		}
+		ELSE = {
+			add_timed_idea = {
+				idea = JAP_increased_national_security_lar
+				days = 180
+			}	
+		}
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+
+	# Try not to anger the [SOV.GetAdjective]s
+	option = {
+		name = SEA_japan_tokko_arrest_events.4.b
+		ai_chance = {
+			base = 0
+		}
+
+		add_stability = -0.02
+
+		add_popularity = {
+			ideology = SOV
+			popularity = 0.05
+		}	
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+
+}

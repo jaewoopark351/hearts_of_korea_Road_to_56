@@ -1,0 +1,30 @@
+
+
+	KOR_Dongyeol_Yoo={
+		name=KOR_dongyeol_yoo
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Dongyeol_Yoo"
+				small="GFX_Portrait_KOR_Dongyeol_Yoo_small"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = dongyeol_yoo
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			cost = 100
+		}
+		field_marshal={
+			traits={ old_guard defensive_doctrine }
+			skill=3
+			attack_skill=1
+			defense_skill=4
+			planning_skill=2
+			logistics_skill=3
+		}
+	}

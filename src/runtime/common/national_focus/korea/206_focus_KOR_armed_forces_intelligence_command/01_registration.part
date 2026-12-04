@@ -1,0 +1,9 @@
+		id = KOR_armed_forces_intelligence_command
+		icon = GFX_focus_generic_military_mission
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_establishment_of_the_national_salvation_army
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -2
+		y = 1
+		cost = 5
+		available_if_capitulated = yes

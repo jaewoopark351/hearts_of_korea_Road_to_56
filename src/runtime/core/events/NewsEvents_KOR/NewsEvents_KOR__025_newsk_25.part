@@ -1,0 +1,26 @@
+
+
+#Fall of ROK
+news_event = {
+	id = newsk.25
+	title = newsk.25.title
+	desc = newsk.25.desc
+	picture = GFX_newsk_event_019
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.25.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.25.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

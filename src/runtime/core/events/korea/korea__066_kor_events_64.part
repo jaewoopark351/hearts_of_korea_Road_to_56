@@ -1,0 +1,36 @@
+
+
+##freedom to philippines(KOR)
+country_event = {
+	id = kor_events.64
+	title = kor_events.64.t
+	desc = kor_events.64.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.64.a
+		ai_chance = {
+			factor = 60
+		}
+		
+		PHI = {
+			add_timed_idea = {
+				idea = KOR_democrat_sponsored_by_korea
+				days = 720
+			}
+		}
+		
+		KOR = { country_event = { id = kor_events.66 days = 1 } puppet = PHI }
+	}
+	
+	option = { #refuse
+		name = kor_events.64.b
+		ai_chance = {
+			factor = 40
+		}
+		
+		KOR = { country_event = { id = kor_events.67 days = 1 } }
+	}
+}

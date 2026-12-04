@@ -1,0 +1,19 @@
+
+
+#Answer from wtt_japan.1 - FROM refuses
+country_event = {
+	id = wtt_japan.3
+	title = wtt_japan.3.t
+	desc = wtt_japan.3.desc
+	picture = GFX_report_event_japanese_transport_soldiers
+
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = wtt_japan.3.a
+		ai_chance = {
+			base = 0
+		}
+	}
+}

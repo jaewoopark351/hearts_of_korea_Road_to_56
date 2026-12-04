@@ -1,0 +1,73 @@
+
+
+# Question of the Military Clique's Leadership - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.8
+	title = SEA_japan_popup_events.8.t
+	desc = SEA_japan_popup_events.8.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Mazaki is more popular among the men
+	option = {
+		name = SEA_japan_popup_events.8.a
+		ai_chance = {
+			base = 50
+		}
+
+		JAP_jinzaburo_masaki = {
+			add_country_leader_trait = JAP_soto_trait
+		}
+
+		hidden_effect = { # For if you choose to go fascist in a later event 
+			JAP_jinzaburo_masaki = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = emperor_fascism
+						expire = "1966.1.1.1"
+						traits = { JAP_military_prime_minister JAP_soto_trait } 
+					}
+				}	
+			}
+		}
+
+	}
+
+	# Araki should be the nation's Sōtō
+	option = {
+		name = SEA_japan_popup_events.8.b
+		ai_chance = {
+			base = 50
+		}
+
+		JAP_sadao_araki = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = japan_militarism_ideology
+					expire = "1966.1.1.1"
+					traits = { JAP_staunch_traditionalist_trait JAP_soto_trait } 
+				}
+			}	
+		}
+
+		hidden_effect = { # For if you choose to go fascist in a later event 
+			JAP_sadao_araki = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = emperor_fascism
+						expire = "1966.1.1.1"
+						traits = { JAP_staunch_traditionalist_trait JAP_soto_trait } 
+					}
+				}	
+			}
+		}
+
+	}
+
+}

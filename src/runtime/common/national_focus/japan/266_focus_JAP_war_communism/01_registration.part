@@ -1,0 +1,6 @@
+		id = JAP_war_communism
+		icon = GFX_goal_support_communism
+		#mutually_exclusive = { focus =  }
+		x = -1
+		y = 1
+		relative_position_id = JAP_cooperate_with_anarchists

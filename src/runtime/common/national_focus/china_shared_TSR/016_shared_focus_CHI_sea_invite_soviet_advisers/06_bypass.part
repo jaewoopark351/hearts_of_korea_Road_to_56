@@ -1,0 +1,12 @@
+
+
+	bypass = {
+		custom_trigger_tooltip = {
+			tooltip = soviet_advisers_tt
+			any_other_country = {
+				any_army_leader = {
+					has_id = 600
+				}
+			}
+		}
+	}

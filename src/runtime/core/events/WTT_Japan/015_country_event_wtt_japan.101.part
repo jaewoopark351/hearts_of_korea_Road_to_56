@@ -1,0 +1,34 @@
+
+
+# Liberate Manchuria notification event
+country_event = {
+	id = wtt_japan.101
+	title = wtt_japan.101.t
+	desc = wtt_japan.101.desc
+	picture = GFX_report_event_japanese_soldiers_03
+
+	is_triggered_only = yes
+	
+	# Yes we will ally
+	option = {
+		name = wtt_japan.101.a
+		ai_chance = {
+			base = 1
+		}
+		JAP = {
+			add_to_faction = ROOT
+			country_event = { id = wtt_japan.102 days = 1 }
+		}
+	}
+
+	# No ty
+	option = {
+		name = wtt_japan.101.b
+		ai_chance = {
+			base = 0
+		}
+		JAP = {
+			country_event = { id = wtt_japan.103 days = 1 }
+		}
+	}
+}

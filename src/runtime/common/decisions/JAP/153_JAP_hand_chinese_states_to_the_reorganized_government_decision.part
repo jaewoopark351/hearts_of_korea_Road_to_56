@@ -1,0 +1,159 @@
+
+
+	# Hand Chinese States over to the [RNG.GetAdjective] Administration
+	JAP_hand_chinese_states_to_the_reorganized_government_decision  = {
+
+		priority = 8
+
+		icon = GFX_decision_SWI_support_humanitarian_efforts
+
+		target_root_trigger = { original_tag = JAP }
+
+		targets = { RNG }
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				is_subject_of = ROOT
+			}
+		}
+
+		ai_will_do = {
+			base = 150
+			modifier = {
+				factor = 0
+				has_political_power < 100
+			}
+			modifier = {
+				factor = 0.5
+				has_political_power < 125
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_reorganized_national_government
+			any_controlled_state = {
+				is_core_of = CHI
+				is_fully_controlled_by = ROOT
+				NOT = {
+					is_owned_by = RNG
+				}
+				NOT = {
+					state = 745 # Kwantung Leased Territory
+					state = 609 # Easty Hebei
+					state = 611 # South Chahar
+					state = 612 # Chahar
+					region = 155 # West Manchuria
+					region = 242 # North Manchuria
+					region = 243 # East Manchuria
+					state = 728 # Gouangzhouwan
+					state = 729 # Macau
+					state = 326 # Hong Kong
+					state = 743 # Qingdao
+					state = 524 # Taiwan
+					state = 1118 #56 - Hebei-Chahar
+					state = 591 # Hainan
+				}
+			}
+		}
+	
+		available = {
+			has_subject = RNG
+		}
+
+		days_re_enable = 70
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.58
+					hours = 2
+				}	
+			}	
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				every_controlled_state = {
+					limit = {
+						is_core_of = CHI
+						is_fully_controlled_by = ROOT
+						NOT = {
+							is_owned_by = RNG
+							is_owned_by = ROOT
+						}
+						NOT = {
+							state = 745 # Kwantung Leased Territory
+							state = 609 # Easty Hebei
+							state = 611 # South Chahar
+							state = 612 # Chahar
+							region = 155 # West Manchuria
+							region = 242 # North Manchuria
+							region = 243 # East Manchuria
+							state = 728 # Gouangzhouwan
+							state = 729 # Macau
+							state = 326 # Hong Kong
+							state = 743 # Qingdao
+							state = 524 # Taiwan
+						}
+					}
+					#FROM = {
+						set_state_controller_to = RNG
+						add_contested_owner = RNG
+						add_claim_by = RNG
+					#}
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						is_core_of = CHI
+						NOT = {
+							is_owned_by = RNG
+						}
+						NOT = {
+							state = 745 # Kwantung Leased Territory
+							state = 609 # Easty Hebei
+							state = 611 # South Chahar
+							state = 612 # Chahar
+							region = 155 # West Manchuria
+							region = 242 # North Manchuria
+							region = 243 # East Manchuria
+							state = 728 # Gouangzhouwan
+							state = 729 # Macau
+							state = 326 # Hong Kong
+							state = 743 # Qingdao
+							state = 524 # Taiwan
+						}
+					}
+					FROM = {
+						transfer_state = PREV
+					}
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}

@@ -1,0 +1,16 @@
+
+
+		completion_reward = {
+			
+			add_timed_idea = {
+				idea = JAP_in_the_footsteps_of_jimmu
+				days = 180
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_way = yes
+
+			add_to_variable = { JAP_the_imperial_way_offensive_war_stability_factor = 0.1 tooltip = offensive_war_stability_factor_tt }
+			
+		}

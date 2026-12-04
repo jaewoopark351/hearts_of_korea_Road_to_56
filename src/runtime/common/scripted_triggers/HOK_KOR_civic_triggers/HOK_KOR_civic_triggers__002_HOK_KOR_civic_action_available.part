@@ -1,0 +1,7 @@
+
+
+#20261011_kpopmodder: Share country-scope policy, action and crisis gates between effects and decisions.
+HOK_KOR_civic_action_available = {
+	HOK_KOR_civic_action_state_available = yes
+	NOT = { has_political_power < 50 }
+}

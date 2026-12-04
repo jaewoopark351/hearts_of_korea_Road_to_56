@@ -1,0 +1,30 @@
+
+
+#facist korea damend primorye
+country_event = {
+	id = kor_events.28
+	title = kor_events.28.t
+	desc = kor_events.28.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#accept their demand
+		name = kor_events.28.a
+		ai_chance = {
+			factor = 9
+		}
+		KOR = {
+			country_event = { id = kor_events.29 days = 1 }
+		}
+	}
+	option = {	#ignore their demand
+		name = kor_events.28.b
+		ai_chance = {
+			factor = 1
+		}
+		KOR = {
+			country_event = { id = kor_events.30 days = 1 }
+		}
+	}
+}

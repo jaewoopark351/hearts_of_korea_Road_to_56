@@ -1,0 +1,32 @@
+add_namespace = hokRagnarok
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+
+#white peace without war against korea
+
+#unite all anti-korean faction(Allies)
+country_event = {
+	id = hokRagnarok.7
+	title = hokRagnarok.7.t
+	desc = hokRagnarok.7.d
+	picture = GFX_report_event_kor_intro
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {	#bring it on!
+		name = hokRagnarok.7.a
+		ai_chance = {
+			base = 10
+		}
+		every_country = {
+			limit = {
+				NOT = { original_tag = KOR }
+				NOT = { is_in_faction_with = ENG }
+			}
+			
+			ENG = { add_to_faction = PREV }
+		}
+	}
+}

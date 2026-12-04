@@ -1,0 +1,42 @@
+
+
+# [FROM.GetNameDefCap] Influencing our People - event for TIB
+country_event = {
+	id = SEA_japan_foreign_policy.23
+	title = SEA_japan_foreign_policy.23.t
+	desc = SEA_japan_foreign_policy.23.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no # Deliberate
+	
+	# The Co-Prosperity Sphere entices them...
+	option = { 
+		name = SEA_japan_foreign_policy.23.a
+		ai_chance = {
+			base = 100
+		}
+		
+		IF = {
+			limit = {
+				original_tag = TIB
+			}
+			add_timed_idea = {
+				idea = JAP_japanese_influence_growing_tibet_2
+				days = 176
+			}	
+		}
+		ELSE_IF = {
+			limit = {
+				original_tag = MON
+			}
+			add_timed_idea = {
+				idea = JAP_japanese_influence_growing_mongolia
+				days = 176
+			}	
+		}
+
+	}
+
+}

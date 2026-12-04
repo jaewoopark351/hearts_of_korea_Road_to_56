@@ -1,0 +1,100 @@
+
+
+# Convincing the Emperor - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.4
+	title = SEA_japan_popup_events.4.t
+	desc = SEA_japan_popup_events.4.desc
+	picture = GFX_report_event_JAP_kodoha_coup_attempt_occupation
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# We must gain his support, by any means necessary!
+	option = {
+		name = SEA_japan_popup_events.4.a
+		ai_chance = {
+			base = 50
+		}
+		
+		add_political_power = -150
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		country_event = {
+			id = SEA_japan_popup_events.5
+			days = 7
+			random_days = 4
+		}	
+
+	}
+
+	# We have other candidates in mind
+	option = {
+		name = SEA_japan_popup_events.4.b
+		ai_chance = {
+			base = 45
+		}
+
+		IF = {
+			limit = {
+				NOT = {
+					divisions_in_state = {
+						state = 282
+						size > 4
+						unit = cavalry 
+					}
+				}
+			}
+			random_list = {
+			    50 = {
+			    	ROOT = {
+			    		country_event = {
+			    			id = SEA_japan_popup_events.5
+			    			days = 7
+			    			random_days = 4
+			    		}
+			    	}
+			    }
+			    50 = {
+			    	ROOT = {
+			    		country_event = {
+			    			id = SEA_japan_popup_events.6
+			    			days = 7
+			    			random_days = 4
+			    		}	
+			    	}
+			    }
+			}
+		}
+		ELSE = {
+			country_event = {
+				id = SEA_japan_popup_events.6
+				days = 7
+				random_days = 4
+			}
+		}
+
+	}
+
+	# If he doesn't support us, he must go
+	option = {
+		name = SEA_japan_popup_events.4.c
+		ai_chance = {
+			base = 5
+		}
+		
+		add_stability = -0.15
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		country_event = {
+			id = SEA_japan_popup_events.7
+			days = 7
+			random_days = 4
+		}
+
+	}
+
+}

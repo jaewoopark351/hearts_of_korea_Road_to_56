@@ -1,0 +1,19 @@
+
+
+	KOR_Hoseong_Song={
+		name=KOR_hoseong_song
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Hoseong_Song"
+				small="GFX_Portrait_KOR_Hoseong_Song_small"
+			}
+		}
+		corps_commander={
+			traits={ trait_cautious }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
+		}
+	}

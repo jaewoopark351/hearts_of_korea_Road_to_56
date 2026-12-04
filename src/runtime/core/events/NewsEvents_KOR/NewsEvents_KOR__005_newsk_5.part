@@ -1,0 +1,39 @@
+
+
+#The Fall of Tokyo (KOR)
+news_event = {
+	id = newsk.5
+	title = newsk.5.title
+	desc = newsk.5.desc
+	picture = GFX_newsk_event_010
+
+	major = yes
+	
+	trigger = {
+		282 = { is_controlled_by = KOR }
+		282 = { is_owned_by = JAP }
+		KOR = { has_war_with = JAP }
+		NOT = { has_global_flag = fall_of_tokyo_kor }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_tokyo_kor
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.5.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.5.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

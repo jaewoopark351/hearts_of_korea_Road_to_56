@@ -1,0 +1,15 @@
+
+		
+		hanjin_air = {
+			picture = kor_hanjin
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { light_aircraft_manufacturer }
+		}

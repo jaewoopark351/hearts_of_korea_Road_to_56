@@ -1,0 +1,6 @@
+
+		completion_reward = {
+			328 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } } 941 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } }
+			714 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } } 944 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } } 945 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } }
+			717 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } } 942 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } } 943 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_material_recovery_1 } } }
+		}

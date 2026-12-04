@@ -1,0 +1,16 @@
+
+	JAP_Danne_big_army_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_military
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_army_faction_loss = yes
+		}
+	}

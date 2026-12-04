@@ -1,0 +1,43 @@
+
+
+#20261011_kpopmodder: Apply field-specific lasting accident damage and distinguish costly disclosure from cartel-backed concealment.
+country_event = {
+	id = HOK_KOR_CIVIC.2
+	title = HOK_KOR_CIVIC.2.t
+	desc = HOK_KOR_CIVIC.2.d
+	picture = GFX_HOK_KOR_civic_event_fighters
+	is_triggered_only = yes
+	trigger = { tag = KOR has_country_flag = HOK_KOR_air_contract_active }
+	immediate = {
+		clr_country_flag = HOK_KOR_air_contract_active
+		remove_ideas = HOK_KOR_fast_air_procurement
+		add_ideas = HOK_KOR_air_procurement_accident
+		add_to_variable = { HOK_KOR_procurement_corruption = 10 }
+		add_stability = -0.05
+		#20261108_kpopmodder: Hide derived spirit synchronisation text while preserving the existing call and effect order.
+		hidden_effect = { HOK_KOR_sync_civic_state = yes }
+	}
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	option = {
+		name = HOK_KOR_CIVIC.2.a
+		trigger = { NOT = { has_political_power < 75 } }
+		add_political_power = -75
+		add_to_variable = { HOK_KOR_procurement_corruption = -5 tooltip = HOK_KOR_procurement_corruption_change_tt }
+		add_to_variable = { HOK_KOR_civic_influence = 5 tooltip = HOK_KOR_civic_influence_change_tt }
+		#20261108_kpopmodder: Hide derived spirit synchronisation text while preserving the existing call and effect order.
+		hidden_effect = { HOK_KOR_sync_civic_state = yes }
+		unlock_decision_tooltip = HOK_KOR_recover_air_procurement
+		ai_chance = { factor = 80 }
+	}
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	option = {
+		name = HOK_KOR_CIVIC.2.b
+		add_political_power = 50
+		add_to_variable = { HOK_KOR_procurement_corruption = 10 tooltip = HOK_KOR_procurement_corruption_change_tt }
+		add_to_variable = { HOK_KOR_institutional_capture = 5 tooltip = HOK_KOR_institutional_capture_change_tt }
+		#20261108_kpopmodder: Hide derived spirit synchronisation text while preserving the existing call and effect order.
+		hidden_effect = { HOK_KOR_sync_civic_state = yes }
+		unlock_decision_tooltip = HOK_KOR_recover_air_procurement
+		ai_chance = { factor = 20 }
+	}
+}

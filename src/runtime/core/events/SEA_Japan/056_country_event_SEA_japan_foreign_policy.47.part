@@ -1,0 +1,15 @@
+
+
+country_event = { # [FROM.GetNameDefCap] Rejects our offer - event for JAP
+	id = SEA_japan_foreign_policy.47
+	title = SEA_japan_foreign_policy.47.t
+	desc = SEA_japan_foreign_policy.47.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Terrible news...
+		name = SEA_japan_foreign_policy.47.a	
+
+	}
+}

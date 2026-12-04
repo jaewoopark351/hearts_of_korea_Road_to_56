@@ -1,0 +1,173 @@
+
+
+	# ROOT is the nation being puppeted, FROM is the overlord. 	OBS: Trigger the following commands whenever a country is puppeted in a peace conference only.
+	on_puppet = {
+
+		effect = {
+			IF = {
+				limit = {
+					FROM = {
+						original_tag = JAP
+						has_completed_focus = JAP_educate_the_peasants
+					}
+					ROOT = {
+						NOT = { is_in_faction_with = FROM }
+					}
+				}
+				FROM = {
+					JAP_one_more_member_increase_peasants_education_strength = yes
+				}
+			}
+				
+
+			if = {
+				limit = {
+					FROM = { 
+						original_tag = CHI
+						has_completed_focus = CHI_appoint_sympathetic_judges 
+					}
+
+					ROOT = {
+						is_chinese_warlord = yes
+						NOT = { has_idea = idea_CHI_sympathetic_judges }
+					}
+				}
+
+				ROOT = {
+					add_ideas = idea_CHI_sympathetic_judges
+				}
+			}
+
+			if = {
+				limit = {
+					FROM = { 
+						original_tag = CHI
+						has_completed_focus = CHI_take_control_of_the_executive_yuan 
+					}
+
+					ROOT = {
+						is_chinese_warlord = yes
+					}
+				}
+
+				every_subject_country = {
+					limit = {
+						is_chinese_warlord = yes
+						NOT = { tag = ROOT }
+					}
+
+					add_autonomy_ratio = { 
+						value = var:CHI.executive_yuan_autonomy_ratio
+						localization = CHI_take_control_of_the_executive_yuan
+					}
+				}
+
+			}
+		}
+
+		effect = { #Adding 
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					ROOT = {
+						is_chinese_warlord = yes
+						
+					}
+
+					FROM = {
+						original_tag = CHI
+					}
+
+					NOT = {
+						is_in_array = {
+							array = FROM.warlord_subjects
+							value = ROOT
+						}
+					}
+				}
+
+				add_to_array = { FROM.warlord_subjects = ROOT }
+
+				if = {
+					limit = {
+						FROM = {
+							OR = {
+								has_government = neutrality
+								has_government = fascism
+							}
+						}
+						ROOT = {
+							NOT = { has_autonomy_state = autonomy_sea_integrated_warlord_subject }
+							NOT = { has_autonomy_state = autonomy_sea_warlord_subject }
+						}
+					}
+					FROM = {
+						set_autonomy = {
+							target=ROOT
+							autonomy_state = autonomy_sea_warlord_subject
+							freedom_level = 0.6 # 0-1 
+							end_wars  = no # default yes. will not cancel non civil wars if set to no
+							end_civil_wars = no # default yes. will not cancel civil wars if set to no
+						}
+					}
+				}
+			}
+		}
+
+		effect = { # Adding the correct stuff for puppets for Japanese GEACPS stuff
+			IF = {
+				limit = {
+					FROM = {
+						original_tag = JAP
+						is_faction_leader = yes
+						OR = {
+							has_completed_focus = JAP_the_flying_geese
+							has_completed_focus = JAP_develop_the_yen_bloc
+							has_completed_focus = JAP_ministry_of_greater_east_asia
+						}
+					}
+				}
+
+				JAP_setup_faction_wide_aoe_effects_from = yes
+
+			}
+		}
+
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						original_tag = PRC
+						has_completed_focus = PRC_asian_democratic_union
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+					}
+				}
+				FROM = {
+					PRC_increase_asian_democratic_union_modfier_strength = yes
+				}
+				ROOT = {
+					add_ideas = PRC_asian_democratic_union_idea
+				}
+			}
+		}
+
+		effect = {
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = JAP
+					}
+					FROM = {
+						original_tag = USA
+						has_government = democratic
+					}
+				}
+				ROOT = {
+					set_cosmetic_tag = JAP_us_occupation
+				}
+			}
+		}
+
+	}

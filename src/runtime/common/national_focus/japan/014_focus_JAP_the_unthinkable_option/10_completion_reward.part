@@ -1,0 +1,32 @@
+
+
+		completion_reward = {
+			JAP_small_government_faction_gain = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = JAP_the_unthinkable_option
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_political_power = 200
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+		    custom_effect_tooltip = available_political_advisor
+		    show_ideas_tooltip = sanzo_nosaka
+			
+			hidden_effect = {
+
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+
+			}
+
+		}

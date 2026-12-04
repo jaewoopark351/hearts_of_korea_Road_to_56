@@ -1,0 +1,8 @@
+
+
+		bypass = {
+			OR = {
+				NOT = { country_exists = MAN }
+				MAN = { has_government = democratic }
+			}
+		}

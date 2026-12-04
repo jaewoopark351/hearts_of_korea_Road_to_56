@@ -1,0 +1,18 @@
+
+
+		QUE = {
+			minor = yes
+			history = QUE_GATHERING_STORM_r56_DESC
+			ideology = democratic
+			version = base_game
+			label = { country_america country_releasable }
+			ideas = {
+				QUE_opposition_to_military
+				QUE_independance_economical_shock
+			}
+			focuses = {
+				QUE_greater_quebec_concept
+				QUE_our_own_way
+				QUE_give_canada_another_chance
+			}
+		}

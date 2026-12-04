@@ -1,0 +1,37 @@
+
+
+		completion_reward = {
+
+			navy_experience = 10
+			air_experience = 5
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_doctrine_cost_reduction = {
+				name = JAP_strike_south_doctrine
+				cost_reduction = 0.25
+				uses = 1
+				category = naval_doctrine	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				JAP_create_patrick_heenan_operative = yes
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			custom_effect_tooltip = JAP_unlocks_pearl_harbor_raid
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_naval_faction_gain = yes
+
+			hidden_effect = {
+				set_country_flag = JAP_nanshin_ron_started_flag # Used to temporarily block the Hokushin-ron focuses
+			}	
+			
+		}

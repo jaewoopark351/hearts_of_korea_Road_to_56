@@ -1,0 +1,19 @@
+
+
+# Start aligning state for Civil War
+SOV_start_infiltrating_state = {
+	custom_effect_tooltip = SOV_start_infiltrating_state_tt
+	set_country_flag = { flag = SOV_align_state_in_process days = 14 value = 1 }
+	IF = {
+		limit = { SOV_is_left_opposition = yes }
+		FROM = { set_state_flag = SOV_is_aligning_left }
+	}
+	ELSE_IF = {
+		limit = { SOV_is_right_opposition = yes }
+		FROM = { set_state_flag = SOV_is_aligning_right }
+	}
+	ELSE_IF = {
+		limit = { SOV_is_exiles = yes }
+		FROM = { set_state_flag = SOV_is_aligning_exiles }
+	}
+}

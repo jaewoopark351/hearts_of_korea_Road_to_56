@@ -1,0 +1,14 @@
+
+
+		completion_reward = {
+
+			add_breakthrough_progress = {
+				specialization = specialization_nuclear
+				value = 1
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ideas = JAP_amaterasus_weapons_idea
+			
+		}

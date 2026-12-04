@@ -1,0 +1,8 @@
+		id = KOR_long_live_the_dictatorship_of_the_proletariat
+		icon = GFX_goal_support_communism
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 84
+		y = 2
+		cost = 4
+		available_if_capitulated = no

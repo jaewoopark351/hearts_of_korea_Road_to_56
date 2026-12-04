@@ -1,0 +1,21 @@
+
+	
+	eulji_mugong_hunjang = {
+		
+		available = { original_tag = KOR }
+		frame = 3
+		icon = "GFX_medal_icon_kor"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			army_attack_factor = 0.05
+		}
+		
+		#20261031_kpopmodder: Match the vanilla USA naval counterpart and share the existing 100 officer XP across services.
+		ship_modifiers = {
+			naval_damage_factor = 0.05
+		}
+		officer_xp = 100
+		
+	}

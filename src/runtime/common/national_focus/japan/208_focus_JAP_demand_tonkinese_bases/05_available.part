@@ -1,0 +1,58 @@
+
+
+		available = {
+			is_subject = no
+			671 = { 
+				CONTROLLER = { 
+					NOT = {
+						has_war_with = ROOT
+						is_ally_with = ROOT
+					}
+				} 
+			}
+			OR = {
+				AND = {
+					custom_trigger_tooltip = {
+						tooltip = JAP_demand_tonkinese_bases_tt
+						671 = { 
+							CONTROLLER = { 
+								OR = { 
+									tag = FRA 
+									tag = VIC 
+									is_subject_of = FRA
+									is_subject_of = VIC
+								} 
+							}
+						}
+					}
+					OR = {
+						AND = {
+							has_army_manpower = { size > 799999 }
+							has_war_support > 0.9
+						}
+						16 = { NOT = { is_controlled_by = FRA } } #Paris has fallen
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = JAP_demand_tonkinese_bases_2_tt
+					671 = { 
+						CONTROLLER = { 
+							NOT = {
+								tag = FRA 
+								tag = VIC 
+								is_subject_of = FRA
+								is_subject_of = VIC
+							}
+						}
+					}
+				}
+			}
+			1112 = { 
+				CONTROLLER = { 
+					OR = {
+						has_war_with = ROOT
+						is_ally_with = ROOT
+					}
+				} 
+			}
+		}

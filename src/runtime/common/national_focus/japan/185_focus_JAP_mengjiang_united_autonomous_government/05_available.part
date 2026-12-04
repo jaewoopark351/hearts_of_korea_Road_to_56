@@ -1,0 +1,17 @@
+
+
+		available = {
+			has_subject = MEN
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				OR = {
+					has_completed_focus = JAP_the_imperial_colors
+					has_completed_focus = JAP_imperial_rule_assistance_association
+				}
+			}
+			ELSE = {
+				has_completed_focus = JAP_imperial_rule_assistance_association
+			}
+		}

@@ -1,0 +1,18 @@
+
+		completion_reward = {			
+			add_ideas = GER_abwehr_contacts
+			create_operative_leader = {
+				name = "Hotsumi Ozaki"
+				GFX = gfx/leaders/Asia/portrait_asia_generic_operative_male_6.dds 
+				traits = { operative_well_groomed operative_infiltrator operative_double_agent }
+				bypass_recruitment = no
+				available_to_spy_master = yes
+				nationalities = { SOV JAP }
+			}
+			add_tech_bonus = {
+				name = mp_tech_bonus_name
+				bonus = 1
+				uses = 1
+				category = military_police_tech
+			}							
+		}

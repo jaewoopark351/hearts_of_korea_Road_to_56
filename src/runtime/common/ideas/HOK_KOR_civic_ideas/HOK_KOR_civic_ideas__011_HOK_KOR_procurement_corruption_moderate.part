@@ -1,0 +1,14 @@
+
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_procurement_corruption_moderate = {
+			picture = HOK_KOR_icon_procurement_spirit_1
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.08
+				research_speed_factor = -0.03
+				political_power_factor = -0.05
+			}
+		}

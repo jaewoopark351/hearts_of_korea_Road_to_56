@@ -1,0 +1,18 @@
+
+
+		offset = {
+			x = -5
+			y = 0
+			trigger = {
+				AND = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+					OR = {
+						has_completed_focus = JAP_a_red_sun_rises_for_a_new_era
+						has_completed_focus = JAP_organize_a_general_election
+					}
+				}
+			}
+		}

@@ -1,0 +1,794 @@
+
+
+	#ROOT = attacking side
+	#FROM = defending side
+	#fired when two countries end up at war with each other (on_war is fired when a country goes to war against anyone and is not fired again when it enters war against another country unless it went to peace first)
+	on_war_relation_added = {
+
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						AND = {
+							ROOT = { 
+								original_tag = CHI
+							}
+							is_in_array = {
+									array = CHI.nine_power_treaty_signatories
+									value = FROM
+							}
+						}
+
+						AND = {
+							is_in_array = {
+									array = CHI.nine_power_treaty_signatories
+									value = ROOT
+							}
+							FROM = {
+								original_tag = CHI
+							}
+						}
+					}
+				}
+
+				CHI = {
+					every_enemy_country = {
+						limit = {
+							is_in_array = {
+								array = CHI.nine_power_treaty_signatories
+								value = THIS
+							}
+						}
+
+
+						remove_from_array = {
+							array = CHI.nine_power_treaty_signatories
+							value = THIS
+						}
+
+						CHI = {
+							CHI_reduce_nine_power_malus = yes
+						}
+					}
+					IF = {
+						limit = {
+							has_country_leader = {
+								ruling_only = yes
+								character = CHI_chiang_kaishek
+							}
+						}
+						every_other_country = {
+							limit = {
+								is_in_array = {
+									array = CHI.nine_power_treaty_signatories
+									value = THIS
+								}
+								NOT = {
+									has_war_with = CHI
+								}
+							}
+							country_event = {
+								id = SEA_china.19
+								days = 2
+								random_hours = 36
+							}
+						}
+					}
+				}
+			}
+		}
+
+		#Add First Strike Principle, Kantai Kessen and Strike South for JAPAN
+		effect = { 
+			if = {
+				limit = {
+					ROOT = { 
+						original_tag = JAP
+						has_completed_focus = JAP_the_imperial_defense_plan
+						NOT = {
+							has_completed_focus = JAP_implement_army_reforms 
+						}
+						OR = { #If japan has one of these Ideas, there's no need to check for any other criteria
+							NOT = {
+								has_idea = JAP_first_strike_principle_1
+							}
+							NOT = {
+								has_idea = JAP_first_strike_principle_2
+							}
+							NOT = {
+								has_idea = JAP_first_strike_principle_3
+							}
+						}
+						OR = {
+							any_controlled_state = {
+								any_neighbor_state = {
+									controller = {
+										original_tag = FROM
+									}
+								}
+							}
+							any_subject_country = {
+								any_controlled_state = {
+									any_neighbor_state = {
+										controller = {
+											original_tag = FROM
+										}
+									}
+								}
+							}
+						}
+					}
+					FROM = { #Can't execute a precise strike if the Kwantung Army fumbles its way into a war.... again
+						NOT = { has_country_flag = JAP_first_strike_principle_blocked }
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_dynamic_modifier = { modifier = JAP_first_strike_principle_dm }}
+					}
+					add_dynamic_modifier = { modifier = JAP_first_strike_principle_dm }
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_idea = JAP_first_strike_principle_1
+						}
+					}
+					set_variable = { JAP.JAP_first_strike_principle_target_1 = FROM }
+					#The variable is cleared when the idea is removed within the idea
+					set_country_flag = { 
+						flag = JAP_first_strike_principle_remaining_days_1
+						value = 1
+						days = 89
+					}
+					ROOT = {
+						add_timed_idea = {
+						 	idea = JAP_first_strike_principle_1
+						 	days = 90
+						 }
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_idea = JAP_first_strike_principle_2
+						}
+					}
+					set_variable = { JAP.JAP_first_strike_principle_target_2 = FROM }
+					#The variable is cleared when the idea is removed within the idea
+					set_country_flag = { 
+						flag = JAP_first_strike_principle_remaining_days_2
+						value = 1
+						days = 89
+					}
+					ROOT = {
+						add_timed_idea = {
+						 	idea = JAP_first_strike_principle_2
+						 	days = 90
+						 }
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_idea = JAP_first_strike_principle_3
+						}
+					}
+					set_variable = { JAP.JAP_first_strike_principle_target_3 = FROM }
+					#The variable is cleared when the idea is removed within the idea
+					set_country_flag = { 
+						flag = JAP_first_strike_principle_remaining_days_3
+						value = 1
+						days = 89
+					}
+					ROOT = {
+						add_timed_idea = {
+						 	idea = JAP_first_strike_principle_3
+						 	days = 90
+						 }
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { 
+						original_tag = JAP
+						has_completed_focus = JAP_the_imperial_defense_plan
+						NOT = {
+							has_completed_focus = JAP_implement_army_reforms 
+						}
+						OR = { #If japan has one of these Ideas, there's no need to check for any other criteria
+							NOT = {
+								has_idea = JAP_kantai_kessen_1
+							}
+							NOT = {
+								has_idea = JAP_kantai_kessen_2
+							}
+							NOT = {
+								has_idea = JAP_kantai_kessen_3
+							}
+						}
+					}
+					FROM = { #The enemy gotta have ships for Japan to even start thinking about taking them seriously, but any capital ships need to be sunk!
+						has_navy_size = {
+						    size > 0
+						    type = capital_ship
+						    archetype = ship_hull_heavy
+						}
+						NOT = { has_country_flag = JAP_kantai_kessen_blocked }
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_dynamic_modifier = { modifier = JAP_kantai_kessen_dm }}
+					}
+					add_dynamic_modifier = { modifier = JAP_kantai_kessen_dm }
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_idea = JAP_kantai_kessen_1
+						}
+					}
+					set_variable = { JAP.JAP_kantai_kessen_target_1 = FROM }
+					#The variable is cleared when the idea is removed within the idea
+					set_country_flag = { 
+						flag = JAP_kantai_kessen_remaining_days_1
+						value = 1
+						days = 179
+					}
+					ROOT = {
+						add_timed_idea = {
+						 	idea = JAP_kantai_kessen_1
+						 	days = 180
+						 }
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_idea = JAP_kantai_kessen_2
+						}
+					}
+					set_variable = { JAP.JAP_kantai_kessen_target_2 = FROM }
+					#The variable is cleared when the idea is removed within the idea
+					set_country_flag = { 
+						flag = JAP_kantai_kessen_remaining_days_2
+						value = 1
+						days = 179
+					}
+					ROOT = {
+						add_timed_idea = {
+						 	idea = JAP_kantai_kessen_2
+						 	days = 180
+						 }
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_idea = JAP_kantai_kessen_3
+						}
+					}
+					set_variable = { JAP.JAP_kantai_kessen_target_3 = FROM }
+					#The variable is cleared when the idea is removed within the idea
+					set_country_flag = { 
+						flag = JAP_kantai_kessen_remaining_days_3
+						value = 1
+						days = 179
+					}
+					ROOT = {
+						add_timed_idea = {
+						 	idea = JAP_kantai_kessen_3
+						 	days = 180
+						 }
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { 
+						original_tag = JAP
+						has_completed_focus = JAP_prepare_the_southern_front
+						NOT = {
+							has_country_flag = JAP_strike_south_idea_triggered_flag
+						}
+					}
+					FROM = {
+						any_controlled_state = {
+							OR = { #Narrow down the search margin the game has to go through
+								is_on_continent = australia
+								is_on_continent = asia
+							}
+							OR = {
+								is_core_of = PHI
+								is_core_of = VIN
+								is_core_of = CAM
+								is_core_of = SIA
+								is_core_of = MAL
+								is_core_of = INS
+								is_core_of = PNG
+								is_core_of = TML
+								is_core_of = BRN
+								is_core_of = SAR
+								is_core_of = SAB
+								is_core_of = PLU
+								is_core_of = FOR
+							}
+						}
+					}
+				}
+				ROOT = {
+					set_country_flag = JAP_strike_south_idea_triggered_flag
+					add_timed_idea = {
+					 	idea = JAP_strike_south_idea
+					 	days = 180
+					 }
+				}
+			}
+		}
+
+		effect = {
+			if = { #Give Communist China some penalties for not fighting against the invaders! 
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					PRC = {
+						is_subject = no
+						NOT = {
+							has_country_flag = PRC_passive_revolutionaries_flag
+							has_idea = PRC_passive_revolutionaries_idea
+							has_active_mission = PRC_the_peoples_doubt
+						}
+					}
+					
+					FROM = { #China, but not PRC, is attacked by an occupier
+						is_literally_china_not_prc = yes
+					}
+					ROOT = {
+						is_literally_china = no
+					}
+					PRC = {
+						NOT = { has_war_with = ROOT }
+					}
+				}
+				ROOT = {
+					set_country_flag = PRC_invading_china_flag
+				}
+				PRC = {
+					set_country_flag = PRC_passive_revolutionaries_flag
+					country_event = { id = SEA_PRC_misc_events.101 days = 30 random_days = 10 }
+				}
+			}
+
+			#Flip the Communist Infiltrated States to PRC
+			if = {
+				limit = {
+					OR = {
+						AND = {
+							ROOT = {
+								original_tag = PRC
+							}
+							FROM = {
+								any_controlled_state = {
+									is_core_of = PRC
+									has_dynamic_modifier = {
+										modifier = PRC_infiltrated_state_3
+										scope = PRC 
+									}		
+								}
+							}
+						}
+						AND = {
+							FROM = {
+								original_tag = PRC
+							}
+							ROOT = {
+								any_controlled_state = {
+									is_core_of = PRC
+									has_dynamic_modifier = {
+										modifier = PRC_infiltrated_state_3
+										scope = PRC 
+									}	
+								}
+							}
+						}
+					}
+				}
+				#log = "China at war!"
+				ROOT = {
+					division_template = {
+						name = "Mínbīng" # Represents militia units
+						division_names_group = PRC_MIL_02
+						template_counter = 118
+
+						regiments = {
+							militia = { x = 0 y = 0 }
+							militia = { x = 0 y = 1 }
+							militia = { x = 1 y = 0 }
+							militia = { x = 1 y = 1 }
+							militia = { x = 2 y = 0 }
+							militia = { x = 2 y = 1 }
+						}
+						priority = 1
+					}
+				}
+				
+				if = {
+					limit = {
+						FROM = {
+							NOT = {
+								original_tag = PRC
+							}
+							any_controlled_state = {
+								is_core_of = PRC
+								has_dynamic_modifier = {
+									modifier = PRC_infiltrated_state_3
+									scope = PRC 
+								}	
+							}
+						}
+					}
+					FROM = { ## Checks if all states are taken, fixes edge case with taking an entire nation resulting in not calling any allies
+						if = {
+							limit = {
+								all_controlled_state = {
+									is_core_of = PRC
+									has_dynamic_modifier = {
+										modifier = PRC_infiltrated_state_3
+										scope = PRC 
+									}	
+								}
+							}
+							every_allied_country = {
+								limit = {
+									NOT = {
+										has_war_with = PRC
+									}
+								}
+								add_to_war = {
+									targeted_alliance = PREV
+									enemy = PRC
+								}
+							}
+						}
+					}
+					#log = "PRC attacked!"
+					FROM = {
+						every_controlled_state = {
+							limit = {
+								is_core_of = PRC
+								has_dynamic_modifier = {
+									modifier = PRC_infiltrated_state_3
+									scope = PRC 
+								}	
+							}
+							transfer_state_to = ROOT
+							create_unit = {
+								division = "division_template = \"Mínbīng\" start_experience_factor = 0.5 start_equipment_factor = 0.5"
+								owner = ROOT
+								count = 2
+							}
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						ROOT = {
+							NOT = {	
+								original_tag = PRC
+							}
+							any_controlled_state = {
+								is_core_of = PRC
+								has_dynamic_modifier = {
+									modifier = PRC_infiltrated_state_3
+									scope = PRC 
+								}	
+							}
+						}
+					}
+					FROM = { 
+						division_template = {
+							name = "Mínbīng" # Represents militia units
+							division_names_group = PRC_MIL_02
+							template_counter = 118
+
+							regiments = {
+								militia = { x = 0 y = 0 }
+								militia = { x = 0 y = 1 }
+								militia = { x = 1 y = 0 }
+								militia = { x = 1 y = 1 }
+								militia = { x = 2 y = 0 }
+								militia = { x = 2 y = 1 }
+							}
+							priority = 1
+						}
+					}
+					ROOT = { ## Checks if all states are taken, fixes edge case with taking an entire nation resulting in not calling any allies
+						if = {
+							limit = {
+								all_controlled_state = {
+									is_core_of = PRC
+									has_dynamic_modifier = {
+										modifier = PRC_infiltrated_state_3
+										scope = PRC 
+									}	
+								}
+							}
+							every_allied_country = {
+								limit = {
+									NOT = {
+										has_war_with = PRC
+									}
+								}
+								add_to_war = {
+									targeted_alliance = PREV
+									enemy = PRC
+								}
+							}
+						}
+					}
+					#log = "PRC defends!" 
+					ROOT = {
+						every_controlled_state = {
+							limit = {
+								is_core_of = PRC
+								has_dynamic_modifier = {
+									modifier = PRC_infiltrated_state_3
+									scope = PRC 
+								}	
+							}
+							transfer_state_to = FROM
+							create_unit = {
+								division = "division_template = \"Mínbīng\" start_experience_factor = 0.5 start_equipment_factor = 0.5"
+								owner = ROOT
+								count = 2
+							}
+						}
+					}
+				}
+			}
+			IF = { ## When war against CHI and PRC breaks out - some generals flip to PRC
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					OR = { 
+						AND = {
+							ROOT = {
+								original_tag = PRC
+							}
+							FROM = {
+								original_tag = CHI
+							}
+						}
+						AND = {
+							FROM = {
+								original_tag = PRC
+							}
+							ROOT = {
+								original_tag = CHI
+							}
+						}
+					}
+				}
+
+				## array here of all not PRC, then check if has characters 
+				every_country = {
+					limit = {
+					 	is_literally_china = yes
+					 	NOT = { tag = PRC }
+					 	NOT = {
+					 		is_subject_of = PRC
+					 		is_in_faction_with = PRC
+					 	}
+					 	any_character = {
+							has_character_flag = can_flip_to_prc
+						}
+					}
+					 country_event = {
+						id = SEA_PRC_political_events.19 
+						hours = 2
+						random_hours = 3
+					}
+				}
+
+				PRC = {
+					country_event = {
+						id = SEA_PRC_political_events.20
+						days = 2
+					}
+				}
+			}
+			if = {				#Return McArthur for US civil war, which he can lead the CSA in
+				limit = {
+					OR = {
+						ROOT = {
+							original_tag = USA
+							has_civil_war = yes
+						}
+						FROM = {
+							original_tag = USA
+							has_civil_war = yes
+						}
+					}
+					PHI = {
+						has_character = USA_douglas_macarthur
+					}
+				}
+				USA = {
+					PHI_recall_macarthur_for_leadership = yes
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						FROM = {
+							original_tag = PHI
+						}
+						ROOT = {
+							original_tag = PHI
+						}
+					}
+					PHI = {
+						has_war_with = USA
+					}
+				}
+				PHI = {
+					if = {
+						limit = {
+							has_character = USA_douglas_macarthur
+							NOT = {		#for leadership he can be recalled automatically, but don't lose him as leader for military command
+								has_country_leader = {
+									character = USA_douglas_macarthur
+									ruling_only = yes
+								}
+							}
+						}
+						set_nationality = {
+							target_country = USA
+							character = USA_douglas_macarthur
+						}
+					}
+					if = {
+						limit = {
+							has_character = USA_dwight_d_eisenhower
+						}
+						USA = {
+							country_event = SEA_PHI_political_events.52
+						}
+					}
+				}
+			}
+		}
+
+		effect = {
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					is_ironman = yes #This only applies if you can get achievements
+					date < 1940.1.1
+					NOT = { has_global_flag = achievement_PRC_battle_royale }
+					OR = {
+						AND = {
+							ROOT = {
+								OR = {
+									tag = PRC
+									tag = JAP
+								}
+							}
+							FROM = {
+								OR = {
+									tag = PRC
+									tag = JAP
+								}
+							}
+						}
+						AND = {
+							ROOT = {
+								OR = {
+									tag = PRC
+									tag = CHI
+								}
+							}
+							FROM = {
+								OR = {
+									tag = PRC
+									tag = CHI
+								}
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = PRC_timed_window_for_war }
+						PRC = {
+							NOT = { has_country_flag = PRC_locK_timed_window_for_war }
+							OR = {
+								AND = {
+									has_war_with = CHI
+									NOT = { has_war_with = JAP }
+								}
+								AND = {
+									has_war_with = JAP
+									NOT = { has_war_with = CHI }
+								}
+							}
+						}
+					}
+					set_global_flag = {
+						flag = PRC_timed_window_for_war
+						days = 90
+						value = 1
+					}
+					PRC = { set_country_flag = PRC_locK_timed_window_for_war } #Lock the possibility to do all of this again
+				}
+				else_if = {
+					limit = {
+						has_global_flag = {
+							flag = PRC_timed_window_for_war
+							days < 91
+						}
+						PRC = {
+							has_war_with = CHI	
+							has_war_with = JAP
+						}
+					}
+					set_global_flag = achievement_PRC_battle_royale
+				}
+			}
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					is_ironman = yes #This only applies if you can get achievements
+					date < 1940.1.1
+					has_global_flag = PRC_timed_window_for_war
+					OR = {
+						AND = {
+							ROOT = {
+								OR = {
+									tag = PRC
+									tag = JAP
+								}
+							}
+							FROM = {
+								OR = {
+									tag = PRC
+									tag = JAP
+								}
+							}
+						}
+						AND = {
+							ROOT = {
+								OR = {
+									tag = PRC
+									tag = CHI
+								}
+							}
+							FROM = {
+								OR = {
+									tag = PRC
+									tag = CHI
+								}
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						PRC = {
+							OR = {
+								AND = {
+									has_war_with = CHI
+									NOT = { has_war_with = JAP }
+								}
+								AND = {
+									has_war_with = JAP
+									NOT = { has_war_with = CHI }
+								}
+							}
+						}
+					}
+					set_global_flag = achievement_PRC_battle_royale
+				}
+			}
+		}
+	}

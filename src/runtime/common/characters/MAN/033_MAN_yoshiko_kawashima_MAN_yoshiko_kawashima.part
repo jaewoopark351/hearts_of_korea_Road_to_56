@@ -1,0 +1,91 @@
+
+	
+	MAN_yoshiko_kawashima={
+		name= MAN_yoshiko_kawashima
+		portraits={
+			army={
+				large = "gfx/leaders/MAN/r56_portrait_MAN_Yoshiko_Kawashima.dds"
+				small= "gfx/interface/ideas/man/advisors/r56_idea_MAN_yoshiko_kawashima.dds"
+			}
+		}
+		gender = female
+		advisor={
+			slot = high_command
+			idea_token = yoshiko_kawashima_high_command
+			ledger = army
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				joan_of_arc_of_manchukuo
+			}
+			available = {
+				OR = {
+					has_country_leader = {
+						character = MAN_aisin_gioro_puyi
+						ruling_only = yes
+					}
+					AND = {
+						IF = {
+							limit = {
+								JAP = {
+									OR = {
+										has_government = democratic
+										has_government = communism
+									}
+								}
+
+							}
+							OR = {
+								has_government = fascism
+								has_government = neutrality
+							}
+						}
+						else = {
+							is_subject_of = JAP
+						}
+						NOT = { has_completed_focus = MAN_depose_the_weak_monarch_2}
+					}
+				}
+				
+			}
+		}
+		corps_commander={
+			traits={ cavalry_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+			visible = {
+				OR = {
+					has_country_leader = {
+						character = MAN_aisin_gioro_puyi
+						ruling_only = yes
+					}
+					AND = {
+						IF = {
+							limit = {
+								JAP = {
+									OR = {
+										has_government = democratic
+										has_government = communism
+									}
+								}
+
+							}
+							OR = {
+								has_government = fascism
+								has_government = neutrality
+							}
+						}
+						else = {
+							is_subject_of = JAP
+						}
+						NOT = { has_completed_focus = MAN_depose_the_weak_monarch_2}
+					}
+				}
+			}
+		}
+	}

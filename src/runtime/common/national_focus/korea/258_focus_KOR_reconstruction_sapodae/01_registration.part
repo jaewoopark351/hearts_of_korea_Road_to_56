@@ -1,0 +1,10 @@
+		id = KOR_reconstruction_sapodae
+		icon = GFX_focus_prc_infiltration
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_revive_bibyeonsa
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 2
+		
+		cost = 5
+		available_if_capitulated = yes

@@ -1,0 +1,6 @@
+		id = JAP_strenghten_manchukuo_imperial_airforce
+		icon = GFX_goal_MAN_coa_air_force
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 0
+		y = 1
+		relative_position_id = JAP_strenghten_manchukuo_imperial_army

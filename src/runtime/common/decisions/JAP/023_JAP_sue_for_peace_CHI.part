@@ -1,0 +1,147 @@
+
+	# Offer Surrender Terms to China
+	JAP_sue_for_peace_CHI = {
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		priority = 10
+
+		available = {
+			FROM = { 
+				surrender_progress < 0.2 # if they are losing, lets not allow it
+			}
+			custom_trigger_tooltip = {
+				tooltip = JAP_sue_for_peace_TT
+				# South Korea
+				525 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				1144 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				AND = {
+					1145 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1149 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				AND = {
+					919 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1150 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				1146 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				AND = {
+					920 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1148 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				# North Korea
+				AND = {
+					527 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1151 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				AND = {
+					918 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1152 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				AND = {
+					917 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1153 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				NOT = {
+					any_of = {
+						array = CHI.core_states
+						var:v = {
+							NOT = {
+								state = 524
+							}
+							controller = {
+								OR = {
+									tag = JAP
+									AND = {
+										is_subject_of = JAP
+										OR = {
+											tag = MEN
+											tag = MAN
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+				MAN = {
+					OR = {
+						exists = no
+						NOT = {
+							is_subject_of = JAP
+						}
+						has_capitulated = yes
+					}
+				}
+			}
+		}
+
+		target_array = enemies
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				tag = event_target:WTT_current_china_leader
+				has_war_with = ROOT
+			}
+		}
+
+		visible = {
+			FROM = { 
+				exists = yes 
+				is_subject = no
+			}
+			is_subject = no
+			any_enemy_country = {
+				is_literally_china = yes
+			}
+		}
+
+		cost = 0
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 500
+		}
+
+		complete_effect = {
+			event_target:WTT_current_china_leader = {
+				country_event = { 
+					id = wtt_japan.126 
+					days = 1 
+				}
+			}
+		}
+	}

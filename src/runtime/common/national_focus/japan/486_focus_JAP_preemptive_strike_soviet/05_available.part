@@ -1,0 +1,9 @@
+
+		available = {
+			SOV = {
+				NOT = {
+					has_government = democratic
+					is_in_faction_with = JAP
+				}
+			}
+		}

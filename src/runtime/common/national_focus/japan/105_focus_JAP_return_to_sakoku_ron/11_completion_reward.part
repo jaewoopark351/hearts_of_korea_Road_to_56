@@ -1,0 +1,55 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_rule = { can_create_factions = yes }
+				create_faction_from_template = faction_template_sakoku_ron_faction
+				add_faction_goal_slot = {
+					category  = long_term 
+					value = 1 
+				}
+			}
+
+			IF = {
+				limit = {
+					has_completed_focus = JAP_authorize_aid_to_ethiopia
+					ETH = {
+						exists = yes
+						is_subject = no
+						is_faction_leader = no
+						OR = {
+							has_government = neutrality
+							has_government = fascism
+						}
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				custom_effect_tooltip = JAP_eth_is_invited_to_faction_tt
+				hidden_effect = {
+					ETH = {
+						add_ai_strategy = {
+							type = befriend
+							id = ROOT
+							value = 150
+						}
+						ROOT = {
+							add_ai_strategy = {
+								type = befriend
+								id = PREV
+								value = 150
+							}
+						}
+						country_event = { id = generic.5 hours = 6 random_hours = 24 }
+					}
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ideas = closed_economy
+			
+		}

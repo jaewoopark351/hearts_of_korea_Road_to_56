@@ -1,0 +1,40 @@
+
+
+		completion_reward = {
+				
+			add_stability = 0.15
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}	
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_country_leader_role = {
+				character = JAP_koki_hirota
+				promote_leader = yes
+				country_leader = {
+					ideology = japan_militarism_ideology
+					expire = "1952.1.1.1"
+					traits = { JAP_anti_communist_pm } 
+				}
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_government_faction_loss = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_promulgate_the_military_ministers_system_tt
+
+			activate_mission = JAP_conflict_between_faction_reaching_boiling_point_mission
+			
+		}

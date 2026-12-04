@@ -1,0 +1,94 @@
+
+
+	completion_reward = {
+		custom_effect_tooltip = CHI_purchase_tanks_tt
+		if = {
+			limit = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_completed_focus = CHI_sea_closer_ties_with_germany
+						has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+					}
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = light_tank_chassis
+					seller_trigger = CHI_tank_seller_for_subsidy
+				}
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = CHI_sea_closer_ties_with_germany
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = light_tank_chassis
+					seller_tags = { GER } 
+				}
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = light_tank_chassis
+					seller_tags = { SOV } 
+				}
+			}
+		}
+		hidden_effect = { 
+			if = {
+				limit = {
+					NOT = {
+						has_dlc = "No Step Back"
+					}
+				}
+				if = {
+					limit = {
+						not = {
+							has_tech = gwtank
+						}
+					}
+					set_technology = { gwtank = 1 }
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_closer_ties_with_germany
+					}
+					add_equipment_to_stockpile = { type = light_tank_equipment_1 amount = 100 producer = GER }
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+					}
+					add_equipment_to_stockpile = { type = light_tank_equipment_1 amount = 100 producer = SOV }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						not = {
+							has_tech = gwtank_chassis
+						}
+					}
+					set_technology = { gwtank_chassis = 1 }
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_closer_ties_with_germany
+					}
+					add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 100 producer = GER  variant_name = "Panzer I Ausf. A"} 
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+					}
+					add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 100 producer = SOV variant_name = "T-26TU mod. 1933" }
+				}
+			}
+		}
+	}

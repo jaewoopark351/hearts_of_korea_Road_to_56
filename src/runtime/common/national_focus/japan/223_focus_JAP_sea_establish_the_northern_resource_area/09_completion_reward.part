@@ -1,0 +1,76 @@
+
+
+		completion_reward = {
+				
+			657 = {
+				IF = {
+					limit = { 
+						state_is_fully_controlled_by_ROOT_or_subject  = yes 
+						infrastructure < 5
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			408 = {
+				IF = {
+					limit = { 
+						state_is_fully_controlled_by_ROOT_or_subject  = yes
+						infrastructure < 5
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			560 = {
+				IF = {
+					limit = { 
+						state_is_fully_controlled_by_ROOT_or_subject  = yes
+						infrastructure < 5
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			409 = {
+				IF = {
+					limit = { 
+						state_is_fully_controlled_by_ROOT_or_subject  = yes
+						infrastructure < 5
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			564 = {
+				add_resource = {
+					type = aluminium
+					amount = 8
+				}
+				IF = {
+					limit = {
+						infrastructure < 5
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+
+			unlock_decision_category_tooltip = prospect_for_resources
+
+		}

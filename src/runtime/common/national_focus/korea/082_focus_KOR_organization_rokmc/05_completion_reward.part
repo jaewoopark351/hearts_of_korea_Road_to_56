@@ -1,0 +1,62 @@
+
+		completion_reward = {
+			add_ideas = special_forces
+			set_technology = { marines = 1 }
+			show_unit_leaders_tooltip = KOR_Geunchul_Hwang
+			custom_effect_tooltip = KOR_organization_rokmc_tt
+			#20261031_kpopmodder: Explain the native Korean marine raid unlocked by this focus.
+			if = {
+				limit = { has_dlc = "Thunder at Our Gates" }
+				custom_effect_tooltip = HOK_KOR_unlock_nagasaki_port_raid_tt
+			}
+			hidden_effect = {
+				division_template = {
+					name = "Haebyeong-Sadan"
+					priority = 2
+					division_names_group = KOR_MAR_01
+					regiments = {
+						marine = { x = 0 y = 0 }
+						marine = { x = 0 y = 1 }
+						marine = { x = 0 y = 2 }
+			
+	    	   		 	marine = { x = 1 y = 0 }
+						marine = { x = 1 y = 1 }
+						marine = { x = 1 y = 2 }
+			
+	    	   		 	marine = { x = 2 y = 0 }
+						marine = { x = 2 y = 1 }
+						marine = { x = 2 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }      		
+						artillery = { x = 0 y = 1 }
+						engineer = { x = 0 y = 2 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 525 }#Gyeonggi
+					create_unit = {
+						division = "division_template = \"Haebyeong-Sadan\" start_experience_factor = 0.3" 
+						owner = KOR
+					}
+					create_unit = {
+						division = "division_template = \"Haebyeong-Sadan\" start_experience_factor = 0.3" 
+						owner = KOR
+					}
+					create_unit = {
+						division = "division_template = \"Haebyeong-Sadan\" start_experience_factor = 0.3" 
+						owner = KOR
+					}
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						has_dlc = "Arms Against Tyranny"
+						KOR = { has_global_flag = kor_hok_gookppong_enabled_flag }
+					}
+				}
+				add_potential_special_forces_tree = yes
+			}
+		}

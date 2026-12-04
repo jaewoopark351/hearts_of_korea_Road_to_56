@@ -1,0 +1,7 @@
+
+		completion_reward = {
+			if = { limit = { has_completed_focus = HOK_KOR_yeo_joint_purchasing } if = { limit = { has_idea = HOK_KOR_yeo_joint_purchasing_1 } swap_ideas = { remove_idea = HOK_KOR_yeo_joint_purchasing_1 add_idea = HOK_KOR_yeo_joint_purchasing_2 } } else = { add_ideas = HOK_KOR_yeo_joint_purchasing_2 } } else_if = { limit = { has_completed_focus = HOK_KOR_yeo_rural_credit } if = { limit = { has_idea = HOK_KOR_yeo_local_credit_1 } swap_ideas = { remove_idea = HOK_KOR_yeo_local_credit_1 add_idea = HOK_KOR_yeo_local_credit_2 } } else = { add_ideas = HOK_KOR_yeo_local_credit_2 } }
+			unlock_decision_category_tooltip = HOK_KOR_communist_policy_projects
+			if = { limit = { has_completed_focus = HOK_KOR_yeo_joint_purchasing } unlock_decision_tooltip = HOK_KOR_yeo_joint_purchasing_project }
+			if = { limit = { has_completed_focus = HOK_KOR_yeo_rural_credit } unlock_decision_tooltip = HOK_KOR_yeo_rural_credit_project }
+		}

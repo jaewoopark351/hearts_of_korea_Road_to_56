@@ -1,0 +1,17 @@
+
+
+		available = {
+			any_controlled_state = {
+				OR = {
+					has_dynamic_modifier = {
+						modifier = PRC_guerilla_cells_active_1
+					}
+					has_dynamic_modifier = {
+						modifier = PRC_guerilla_cells_active_2
+					}
+					has_dynamic_modifier = {
+						modifier = PRC_anti_japanese_base
+					}
+				}
+			}	
+		}

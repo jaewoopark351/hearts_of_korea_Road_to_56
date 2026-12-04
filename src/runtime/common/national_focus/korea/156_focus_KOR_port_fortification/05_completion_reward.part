@@ -1,0 +1,29 @@
+
+		
+		completion_reward = {
+			custom_effect_tooltip = KOR_port_fortification_tt
+			hidden_effect = {
+				527 = {
+					add_building_construction = { type = coastal_bunker province = 13536 level = 3 instant_build = yes }
+				}
+				918 = {
+					add_building_construction = { type = coastal_bunker province = 848 level = 3 instant_build = yes }
+				}
+				525 = {
+					add_building_construction = { type = coastal_bunker province = 7221 level = 3 instant_build = yes }
+				}
+				1150 = {
+					add_building_construction = { type = coastal_bunker province = 10110 level = 3 instant_build = yes }
+				}
+				#20261108_kpopmodder: Keep Haeju's three coastal-fort levels at its actual coastal province.
+				917 = {
+					add_building_construction = { type = coastal_bunker province = 13559 level = 3 instant_build = yes }
+				}
+				1148 = {
+					add_building_construction = { type = coastal_bunker province = 4056 level = 3 instant_build = yes }
+				}
+				919 = {
+					add_building_construction = { type = coastal_bunker province = 13550 level = 3 instant_build = yes }
+				}
+			}
+		}

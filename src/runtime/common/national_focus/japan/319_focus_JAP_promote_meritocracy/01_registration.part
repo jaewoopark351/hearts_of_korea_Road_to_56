@@ -1,0 +1,6 @@
+		id = JAP_promote_meritocracy
+		icon = GFX_focus_generic_industrial_experts
+		#mutually_exclusive = { focus = JAP_rikken_seiyukai_victory }
+		x = -1
+		y = 1
+		relative_position_id = JAP_rikken_minseito_victory

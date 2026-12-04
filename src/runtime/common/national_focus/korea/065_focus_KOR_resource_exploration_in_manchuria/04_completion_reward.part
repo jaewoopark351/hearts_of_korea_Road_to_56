@@ -1,0 +1,27 @@
+
+		completion_reward = {
+			716 = {
+				add_resource = { 
+					type = steel
+					amount = 12
+				}
+			}
+			715 = {
+				add_resource = { 
+					type = steel
+					amount = 8
+				}
+			}
+			328 = {
+				add_resource = { 
+					type = aluminium
+					amount = 10
+				}
+			}
+			717 = {
+				add_resource = { 
+					type = chromium
+					amount = 10
+				}
+			}
+		}

@@ -1,0 +1,8 @@
+
+#Check Tier 3 and above
+JAP_army_faction_is_tier_3_at_least = {
+	OR = {
+		JAP_army_faction_is_tier_3 = yes
+		JAP_army_faction_is_tier_4 = yes
+	}
+}

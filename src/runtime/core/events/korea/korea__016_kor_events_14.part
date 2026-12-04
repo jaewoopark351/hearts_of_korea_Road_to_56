@@ -1,0 +1,44 @@
+
+
+#JAP or MAN accept manschlus
+country_event = {
+	id = kor_events.14
+	title = kor_events.14.t
+	desc = kor_events.14.d
+	picture = GFX_report_event_K002
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.14.a	#great
+		ai_chance = {
+			factor = 100
+		}
+		KOR = {
+			transfer_state = 716
+			transfer_state = 745
+			transfer_state = 328
+			transfer_state = 717
+			transfer_state = 714
+			transfer_state = 761
+			transfer_state = 715
+			transfer_state = 610
+			transfer_state = 941
+			transfer_state = 942
+			transfer_state = 943
+			transfer_state = 944
+			transfer_state = 945
+			transfer_state = 946
+			transfer_state = 947
+		}
+		add_war_support = 0.1
+		add_stability = 0.05
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.5
+		}
+		hidden_effect = {
+			KOR = { set_global_flag = kor_defeat_japanese_army }
+		}
+	}
+}

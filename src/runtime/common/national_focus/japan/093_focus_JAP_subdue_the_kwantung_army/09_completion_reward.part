@@ -1,0 +1,34 @@
+
+
+		completion_reward = {
+
+			add_stability = 0.05
+			add_war_support = -0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_subdue_the_kwantung_army_2_tt
+			IF = {
+				limit = {	 # So that the tooltip doesn't break as much once the focus has been taken
+					NOT = {
+						has_completed_focus = JAP_subdue_the_kwantung_army
+					}
+				}
+				effect_tooltip = {
+					retire_character = JAP_jo_iimura
+					retire_character = JAP_kenji_doihara
+					retire_character = JAP_harukichi_hyakutake
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_subdue_the_kwantung_army_tt
+
+			hidden_effect = {
+				retire_character = JAP_jo_iimura
+				retire_character = JAP_kenji_doihara
+				retire_character = JAP_harukichi_hyakutake
+			}
+
+		}

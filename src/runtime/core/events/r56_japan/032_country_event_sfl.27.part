@@ -1,0 +1,29 @@
+
+
+#didn't get indochina
+country_event = {
+	id = sfl.27
+	title = sfl.27.t
+	desc = sfl.27.d
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sfl.27.a
+		670 = {
+			owner = {
+				save_event_target_as = indochina_owner
+			}
+		}
+		create_wargoal = {
+			target = event_target:indochina_owner
+			type = take_state_focus
+			generator = { 670 671 286 741 924 925 926 927 928 }
+		}
+		add_opinion_modifier = {
+			target = JAP
+			modifier = large_decrease
+		}
+	}
+}

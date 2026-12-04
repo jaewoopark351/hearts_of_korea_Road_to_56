@@ -1,0 +1,74 @@
+
+
+	# Stir Communist Sentiments in Middle Eastern Nations
+	JAP_stir_communist_sentiments_in_the_middle_east_decison = {
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		priority = 31
+	
+		allowed = {
+		}
+
+		ai_will_do = {
+			base = 50
+		}
+		
+		visible = {
+			has_completed_focus = JAP_spread_revolutionary_flames_to_west_asia
+		}
+		available = {
+			
+		}
+
+		target_array = global.middle_eastern_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	NOT = {
+	        		has_war_with = ROOT
+	        	}
+	        	NOT = {
+	        		has_government = communism
+	        	}
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 50		
+		fire_only_once = yes
+
+		#days_remove = 30
+
+		complete_effect = {
+
+			FROM = {
+				country_event = {
+					id = SEA_japan_popup_events.37
+					hours = 6
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = JAP_fifth_international_agitation
+					days = 720
+				}
+				add_stability = -0.05
+			}
+			
+		}
+
+		remove_effect = {
+
+		}
+
+		cancel_trigger = {
+			
+		}
+
+		cancel_effect = {
+			
+		}
+	}

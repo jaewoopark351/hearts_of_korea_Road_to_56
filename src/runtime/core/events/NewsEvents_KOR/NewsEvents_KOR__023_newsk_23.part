@@ -1,0 +1,47 @@
+
+
+#Fall of Nanjing (KOR)
+news_event = {
+	id = newsk.23
+	title = newsk.23.title
+	desc = newsk.23.desc
+	picture = GFX_newsk_event_002
+
+	major = yes
+	
+	#20261112_kpopmodder: Check Nanjing province and its current parent state's Chinese ownership.
+	trigger = {
+		KOR = { controls_province = 11913 }
+		1114 = { is_owned_by = CHI }
+		KOR = { has_war_with = CHI }
+		NOT = { has_global_flag = fall_of_nanjing_kor }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_nanjing_kor
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.23.a
+		trigger = {
+			NOT = { tag = CHI }
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.23.b
+		trigger = {
+			tag = CHI
+		}
+	}
+	option = {
+		name = newsk.23.c
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

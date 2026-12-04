@@ -1,0 +1,21 @@
+
+
+	completion_reward = {
+
+		IF = {
+			limit = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			custom_effect_tooltip = available_mio_tt
+			show_mio_tooltip = CHI_camco_medium_organization
+			mio:CHI_camco_medium_organization = {
+				add_mio_size = 1
+				add_mio_funds = 500
+			}
+		}
+
+		ELSE = {
+			custom_effect_tooltip = available_designer
+			show_ideas_tooltip = CHI_camco_1
+		}
+	}

@@ -1,0 +1,138 @@
+
+
+	# Sueing for peace from being nuked, only available for a non-hist Japan 
+	JAP_sue_for_peace_nuke = {
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		priority = 25
+
+		available = {
+			has_global_flag = JAP_nuke_1
+			has_global_flag = JAP_nuke_2
+			has_navy_size = { size < 40 }
+			NOT = {
+				controls_state = 526
+				controls_state = 645
+			}
+		}
+
+		visible = {
+			has_war = yes
+			has_global_flag = JAP_nuke_1
+			JAP = {
+				OR = {
+					has_completed_focus = JAP_the_crysanthemum_throne
+					NOT = {
+						has_completed_focus = JAP_sea_purge_the_kodoha_faction
+					}
+				}
+			}
+		}
+
+		cost = 0
+
+		days_remove = -1
+
+		ai_will_do = {
+			base = 15
+			modifier = {
+				# South Korea
+				525 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				1144 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				AND = {
+					1145 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1149 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				AND = {
+					919 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1150 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				1146 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				AND = {
+					920 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1148 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				# North Korea
+				AND = {
+					527 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1151 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				AND = {
+					918 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1152 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				AND = {
+					917 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+					1153 = {	#56 - Hamgyong
+					is_controlled_by_ROOT_or_ally = no
+				}
+				}
+				factor = 10
+			}
+			modifier = {
+				# Sakhalin
+				537 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				factor = 3
+			}
+			modifier = {
+				# Okinawa
+				526 = {
+					is_controlled_by_ROOT_or_ally = no
+				}
+				factor = 3
+			}
+		}
+
+		modifier = {
+			forced_surrender_limit = -1.0
+		}
+
+		remove_effect = {
+
+		}
+
+		fire_only_once = yes
+
+		remove_trigger = {
+			has_war = no
+		}
+		complete_effect = {
+			hidden_effect = {
+				clr_global_flag = JAP_nuke_1
+				clr_global_flag = JAP_nuke_2
+			}
+		}
+	}

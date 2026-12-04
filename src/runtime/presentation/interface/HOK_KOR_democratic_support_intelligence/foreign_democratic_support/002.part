@@ -1,0 +1,13 @@
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_decision_category_democratic_support"
+		texturefile = "gfx/interface/decisions/HOK_KOR/democratic_support/category.dds"
+	}
+	SpriteType = {
+		name = "GFX_HOK_KOR_decision_support_democracy_in_japan"
+		texturefile = "gfx/interface/decisions/HOK_KOR/democratic_support/support_democracy_in_japan.dds"
+	}
+	SpriteType = {
+		name = "GFX_HOK_KOR_decision_support_democracy_in_china"
+		texturefile = "gfx/interface/decisions/HOK_KOR/democratic_support/support_democracy_in_china.dds"
+	}

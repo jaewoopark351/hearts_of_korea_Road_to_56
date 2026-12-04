@@ -1,0 +1,16 @@
+
+		
+		completion_reward = {
+			add_country_leader_role = {
+				character = KOR_Gu_Kim
+				country_leader={
+					ideology=liberalism
+					traits={ KOR_white_tiger KOR_dislikes_japan }
+					expire="1965.1.1.1"
+				}
+				promote_leader = yes
+			}
+			hidden_effect = {
+				news_event = { id = newsk.6 hours = 6 }
+			}
+		}

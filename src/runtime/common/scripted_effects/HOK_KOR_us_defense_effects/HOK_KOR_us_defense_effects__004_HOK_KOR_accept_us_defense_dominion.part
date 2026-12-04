@@ -1,0 +1,28 @@
+
+
+#20261111_kpopmodder: Create an American dominion while preserving existing defense costs and granting the approved stationing benefits.
+HOK_KOR_accept_us_defense_dominion = {
+	if = {
+		limit = {
+			has_country_flag = HOK_KOR_us_defense_station_requested
+			NOT = { has_country_flag = HOK_KOR_us_defense_station_resolved }
+		}
+		#20261111_kpopmodder: Recheck independence and deployment eligibility before making Korea an American dominion.
+		if = {
+			limit = { HOK_KOR_can_finalize_us_defense_stationing = yes }
+			set_country_flag = HOK_KOR_us_defense_treaty_accepted
+			set_country_flag = HOK_KOR_us_defense_station_resolved
+			set_country_flag = HOK_KOR_us_defense_station_approved
+			set_country_flag = HOK_KOR_us_defense_dominion
+			USA = {
+				set_autonomy = { target = KOR autonomy_state = autonomy_dominion end_wars = no end_civil_wars = no }
+			}
+			HOK_KOR_grant_usfk_divisions = yes
+			country_event = { id = HOK_KOR_us_defense.3 days = 1 }
+			news_event = { id = HOK_KOR_us_defense.6 days = 1 }
+		}
+		else = {
+			HOK_KOR_refuse_us_defense_stationing = yes
+		}
+	}
+}

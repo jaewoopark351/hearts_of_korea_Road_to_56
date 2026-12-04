@@ -1,0 +1,47 @@
+
+
+
+SOV_trigger_regular_purge_admiral_accused_effect = {
+	hidden_effect = {
+		if = { #PRIORITIZE FORCED TARGETS
+			limit ={
+				any_navy_leader = {
+					has_character_flag = SOV_potential_target_flag
+					SOV_character_can_be_purged = yes
+				}
+			}
+			random_navy_leader = {
+				limit = {
+					has_character_flag = SOV_potential_target_flag
+					SOV_character_can_be_purged = yes
+				}
+				set_character_flag = SOV_targeted_for_purge_flag
+				clr_character_flag = SOV_potential_target_flag
+				SOV = {
+					set_variable = { SOV_accused_unit_leader_level = PREV.skill_level }
+					multiply_variable = { SOV_accused_unit_leader_level = SOV_paranoia_based_on_level_multiplier }
+				}
+				ROOT = { set_variable = { SOV_purged_character_for_loc = PREV } }	
+			}
+		}
+		else = {
+			random_navy_leader = {
+				limit = {
+					SOV_character_can_be_purged = yes
+					NOT = { has_trait = trait_SOV_stalinist }
+				}
+				set_character_flag = SOV_targeted_for_purge_flag
+				SOV = {
+					set_variable = { SOV_accused_unit_leader_level = PREV.skill_level }
+					multiply_variable = { SOV_accused_unit_leader_level = SOV_paranoia_based_on_level_multiplier }
+				}
+				ROOT = { set_variable = { SOV_purged_character_for_loc = PREV } }	
+			}
+		}
+	}
+	
+	var:SOV_purged_character_for_loc = { unit_leader_event = NSB_soviet_paranoia_system_events.31 } # TRIGGER EVENT
+
+	set_variable = { SOV_last_regular_purge_area = 3 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

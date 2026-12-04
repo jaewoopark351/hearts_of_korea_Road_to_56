@@ -1,0 +1,6 @@
+		id = JAP_launch_the_suiyuan_campaign
+		icon = GFX_focus_generic_attack_kuomintang
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 1
+		y = 1
+		relative_position_id = JAP_establish_mongol_military_government

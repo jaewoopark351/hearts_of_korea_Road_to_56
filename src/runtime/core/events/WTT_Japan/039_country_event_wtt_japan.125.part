@@ -1,0 +1,38 @@
+
+
+#   #  ##  #  #  ##  #  # #  # ###  ###  ##  
+## ## #  # ## # #  # #  # #  # #  #  #  #  # 
+# # # #### # ## #    #### #  # ###   #  #### 
+#   # #  # #  # #  # #  # #  # #  #  #  #  # 
+#   # #  # #  #  ##  #  #  ##  #  # ### #  # 
+
+# Notification event that SOV returns Manchuria
+country_event = {
+	id = wtt_japan.125
+	title = wtt_japan.125.t
+	desc = wtt_japan.125.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+	
+	option = {
+		name = excellent
+		effect_tooltip = {
+			transfer_state = 328
+			transfer_state = 609
+			transfer_state = 610
+			transfer_state = 714
+			transfer_state = 715
+			transfer_state = 716
+			transfer_state = 717
+			transfer_state = 761
+			transfer_state = 941
+			transfer_state = 942
+			transfer_state = 943
+			transfer_state = 944
+			transfer_state = 945
+			transfer_state = 946
+			transfer_state = 947
+		}
+	}
+}

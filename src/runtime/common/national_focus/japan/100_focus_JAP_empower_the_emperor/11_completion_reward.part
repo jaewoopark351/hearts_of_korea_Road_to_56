@@ -1,0 +1,92 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_country_flag = JAP_emperor_hirohito_has_abdicated_flag
+				}
+				add_country_leader_role = {
+					character = JAP_emperor_yasuhito
+					promote_leader = yes
+					country_leader = {
+						ideology = despotism
+						expire = "1952.1.1.1"
+						traits = { sessho_trait }
+					}
+				}
+				hidden_effect = {
+					add_country_leader_role = {
+						character = JAP_emperor_yasuhito
+						promote_leader = yes
+						country_leader = {
+							ideology = emperor_fascism
+							expire = "1952.1.1.1"
+							traits = { sessho_trait } 
+						}
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					OR = {
+						has_country_flag = JAP_hirohito_has_been_killed_flag
+						has_country_flag = JAP_emperor_hirohito_under_house_arrest_flag
+					}
+				}
+				add_country_leader_role = {
+					character = JAP_emperor_yasuhito
+					promote_leader = yes
+					country_leader = {
+						ideology = despotism
+						expire = "1952.1.1.1"
+						traits = { emperor_genka }
+					}
+				}
+				hidden_effect = {
+					add_country_leader_role = {
+						character = JAP_emperor_yasuhito
+						promote_leader = yes
+						country_leader = {
+							ideology = emperor_fascism
+							expire = "1952.1.1.1"
+							traits = { emperor_genka } 
+						}
+					}
+				}
+			}
+			ELSE = {
+				add_country_leader_role = {
+					character = JAP_emperor_hirohito
+					promote_leader = yes
+					country_leader = {
+						ideology = despotism
+						expire = "1952.1.1.1"
+						traits = { emperor_showa_2 } 
+					}
+				}
+				hidden_effect = {
+					add_country_leader_role = {
+						character = JAP_emperor_hirohito
+						promote_leader = yes
+						country_leader = {
+							ideology = emperor_fascism
+							expire = "1952.1.1.1"
+							traits = { emperor_showa_2 } 
+						}
+					}
+				}
+			}
+
+			swap_ideas = {
+				remove_idea = JAP_militarism
+				add_idea = JAP_militarism_showa
+			}
+
+			hidden_effect = {
+
+				set_cosmetic_tag = JAP_emperor_dominant
+
+			}	
+			
+		}

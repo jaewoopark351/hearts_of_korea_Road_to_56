@@ -1,0 +1,16 @@
+
+
+country_event = { #Limit the Army's Influence
+	id = SEA_imperial_influence_events.440
+	title = SEA_imperial_influence_events.440.t
+	desc = SEA_imperial_influence_events.440.desc
+	picture = GFX_report_event_JAP_imperial_influence
+	
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_government_faction_demands_limited_army_influence
+	}
+}

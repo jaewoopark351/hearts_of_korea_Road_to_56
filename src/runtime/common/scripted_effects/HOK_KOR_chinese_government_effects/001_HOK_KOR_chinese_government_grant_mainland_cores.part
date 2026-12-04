@@ -1,0 +1,7 @@
+#20261119_kpopmodder: Give the Chinese alternative government the reviewed mainland cores without transferring their ownership.
+HOK_KOR_chinese_government_grant_mainland_cores = {
+	every_state = {
+		limit = { HOK_KOR_chinese_government_is_mainland = yes }
+		add_core_of = PREV
+	}
+}

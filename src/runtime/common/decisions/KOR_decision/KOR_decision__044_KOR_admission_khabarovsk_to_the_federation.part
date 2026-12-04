@@ -1,0 +1,26 @@
+
+	
+	KOR_admission_khabarovsk_to_the_federation = {
+		icon = generic_form_nation
+		allowed = { original_tag = KOR }
+		available = { controls_state = 409 }	#SOV - Khabarovsk
+		visible = { has_completed_focus = KOR_proclaim_federation_of_balhae }
+		fire_only_once = yes
+		cost = 100
+		highlight_states = { highlight_state_targets = { state = 409 } }
+		complete_effect = {
+			409 = { 
+				add_core_of = ROOT
+				set_state_name = STATE_KR_409
+			}
+			set_province_name = { id = 12189 name = VICTORY_POINTS_KR_12189 }
+			
+			hidden_effect = {
+				transfer_state = 409
+				
+				#MORE VP SCORE
+				add_victory_points = { province = 12189 value = 9 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}

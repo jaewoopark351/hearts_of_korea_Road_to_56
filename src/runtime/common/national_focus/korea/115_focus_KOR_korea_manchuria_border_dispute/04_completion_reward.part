@@ -1,0 +1,9 @@
+
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = MAN
+				expire = 0
+			}
+			custom_effect_tooltip = KOR_korea_manchuria_border_dispute_tt
+		}

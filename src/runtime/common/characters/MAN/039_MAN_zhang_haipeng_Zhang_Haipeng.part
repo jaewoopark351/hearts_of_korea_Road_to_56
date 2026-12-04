@@ -1,0 +1,19 @@
+
+	
+	MAN_zhang_haipeng={
+		name= "Zhang Haipeng"
+		portraits={
+			army={
+				large = "gfx/leaders/MAN/portrait_man_zhang_haipeng.dds"
+				small= "gfx/interface/ideas/idea_MAN_zhang_haipeng.dds"
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}

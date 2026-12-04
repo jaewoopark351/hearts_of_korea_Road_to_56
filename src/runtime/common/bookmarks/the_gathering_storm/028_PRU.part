@@ -1,0 +1,19 @@
+
+
+		PRU = {
+			minor = yes
+			history = "PRU_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			label = { country_america }
+			ideas = {
+				r56_idea_PRU_peruvian_economy_fake_idea
+				PRU_apra_revolution
+				PRU_defeated_navy
+			}
+			focuses = {
+				PRU_remember_the_Trujillo_revolution
+				PRU_legacy_of_sachez_cerro
+				PRU_viva_el_rey
+			}
+		}

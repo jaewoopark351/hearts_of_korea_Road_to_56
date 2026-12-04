@@ -1,0 +1,18 @@
+
+
+		USA = {
+			history = "USA_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				home_of_the_free
+				great_depression
+				rt56_rushed_r_n_d
+				undisturbed_isolation
+			}
+			focuses = {
+				USA_continue_the_new_deal
+				USA_cult_of_washington
+				r56_USA_foundation_of_NATO
+			}
+		}

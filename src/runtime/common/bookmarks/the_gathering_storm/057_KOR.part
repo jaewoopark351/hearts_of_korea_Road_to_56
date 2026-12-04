@@ -1,0 +1,20 @@
+
+
+		KOR = { # HoK: keep independent Korea visible in the filtered minor list
+			minor = yes
+			history = "KOR_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_asia new_r56_content }
+			version = hearts_of_korea
+			assume_not_played_if_missing_data = yes
+			ideas = {
+				KOR_home_of_the_free
+				KOR_disjointed_government
+				KOR_great_depression
+			}
+			focuses = {
+				KOR_proclaim_peoples_republic_of_korea
+				KOR_national_unity
+				KOR_empowering_the_nrsc
+			}
+		}

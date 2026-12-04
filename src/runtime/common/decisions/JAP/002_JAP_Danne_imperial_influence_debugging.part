@@ -1,0 +1,15 @@
+
+	JAP_Danne_imperial_influence_debugging = {
+		priority = 999
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_naval_gain_and_small_army_loss = yes
+		}
+	}

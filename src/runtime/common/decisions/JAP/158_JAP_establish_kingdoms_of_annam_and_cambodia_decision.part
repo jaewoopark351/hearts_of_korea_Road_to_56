@@ -1,0 +1,161 @@
+
+
+	JAP_establish_kingdoms_of_annam_and_cambodia_decision = {
+
+		icon = GFX_decision_generic_operation
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 671
+				state = 928	#56 - North Annam
+#				state = 670	#56 - Taking out as a requirement due to SIA being likely to own it. Will still be transferred identically if controlled by ROOT_or_subject.
+				state = 741
+				state = 286
+			}
+		}
+
+		priority = 30
+
+		fire_only_once = yes
+
+		cost = 30
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			VIN = {
+				exists = no
+			}
+			CAM = {
+				exists = no
+			}
+			NOT = {
+				has_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+			}
+		}
+
+		available = {
+			
+			671 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+			}
+			928 = {	#56 - North Annam
+				state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+			}
+#			670 = {	#56 - Taking out as a requirement due to SIA being likely to own it. Will still be transferred identically if controlled by ROOT_or_subject.
+#				is_controlled_by_ROOT_or_subject = yes
+#			}
+			741 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+			}
+			286 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+			}
+			927 = { state_is_fully_controlled_by_ROOT_or_subject = yes }	#56 - South Annam
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = kingdoms_of_annam_and_cambodia_tt
+
+			hidden_effect = {
+
+				# Vietnamese+ States
+				every_state = {
+					limit = {
+						state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+						OR = {
+							state = 671
+							state = 928	#North Annam
+							state = 670
+						}
+					}
+					transfer_state_to = VIN
+					add_core_of = VIN
+				}
+
+				# Cambodian States
+				every_state = {
+					limit = {
+						state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+						OR = {
+							state = 741
+							state = 286
+							state = 927	#56 - South Annam
+							state = 925	#56 - Batambang
+							state = 924	#56 - Champasak
+						}
+					}
+					transfer_state_to = CAM
+					add_core_of = CAM
+				}
+
+				set_autonomy = {
+					target = VIN
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				set_autonomy = {
+					target = CAM
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				VIN = {
+					set_cosmetic_tag = VIN_kingdom_of_annam_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+					VIN_bao_dai={
+						add_country_leader_role = {
+							promote_leader = yes
+							country_leader = {
+								ideology = emperor_fascism
+								traits = { emperor_of_the_purple_forbidden_city }
+								expire = "1960.1.1.1"
+								id = -1
+							}
+						}
+					}
+					set_capital = {
+						state = 928	#56 - North Annam
+						remember_old_capital = yes
+					}
+				}
+
+				CAM = {
+					set_cosmetic_tag = CAM_kingdom_of_cambodia_tag
+					CAM_norodom_sihanouk = {
+						add_country_leader_role = {
+							promote_leader = yes
+							country_leader = {
+								ideology = emperor_fascism
+								expire = "1960.1.1.1"
+								traits = { popular_figurehead3 }
+							}
+						}
+					}
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+				}
+
+				set_country_flag = JAP_went_with_initial_sea_land_disposition_plan_flag
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+			modifier = {
+				add = -500
+				is_historical_focus_on = yes # This was the initial but discarded plan for division
+			}
+			modifier = {
+				factor = 0
+				date < 1942.01.01 # Don't click this immediatly 
+			}
+		}
+	}

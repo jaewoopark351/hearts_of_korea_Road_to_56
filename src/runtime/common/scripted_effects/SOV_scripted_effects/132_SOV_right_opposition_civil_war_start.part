@@ -1,0 +1,58 @@
+
+
+SOV_right_opposition_civil_war_start = {
+	# Rename the USSR
+	set_cosmetic_tag = SOV_right_opposition # tag = SOB
+
+	# Set party Popularity
+	set_popularities = {
+		communism = SOV_communist_support_before_civil_war
+		democratic = SOV_democratic_support_before_civil_war
+		fascism = SOV_fascist_support_before_civil_war
+		neutrality = SOV_neutrality_support_before_civil_war
+	}
+
+	# Modify Stability
+	IF = {
+		limit = {
+			has_completed_focus = SOV_gain_support_from_party_members
+		}
+		add_stability = 0.1
+	}
+
+	# Reverse the collectivisation process
+	IF = {
+		limit = { has_completed_focus = SOV_reverse_the_collectivization_process }
+		add_timed_idea = {
+			idea = SOV_support_from_farmers
+			days = 365
+		}
+	}
+
+	### Set up special units
+	# The Support of the NKVD
+	IF = {
+		limit = {
+			has_country_flag = SOV_nkvd_aligned_flag
+		}
+		SOV_set_up_nkvd = yes
+	}
+
+
+	# Spawn Right Opposition Militia Units
+	SOV_set_up_right_opposition_militia = yes
+
+	# Extras from Concessions Kick in if not already
+	SOV_set_up_extras_from_concessions = yes
+
+	# Initiate Wreckers
+	SOV_launch_wreckers = yes
+
+	# POUM brigades come to help (if has supported POUM and POUM won the SCW)
+	if = {
+		limit = {
+			has_country_flag = SOV_poum_brigades_ready_to_help_flag
+		}
+		SOV_poum_brigades_to_soviet_civil_war_effect = yes
+	}
+}

@@ -1,0 +1,57 @@
+
+		completion_reward = {
+			add_ideas = special_forces
+			set_technology = { paratroopers = 1 }
+			show_unit_leaders_tooltip = KOR_Gongsu_Kim			
+			custom_effect_tooltip = KOR_organization_rokasf_tt
+			hidden_effect = {
+				division_template = {
+					name = "Gongsu-Sadan"
+					priority = 2
+					division_names_group = KOR_PAR_01
+					regiments = {
+						paratrooper = { x = 0 y = 0 }
+						paratrooper = { x = 0 y = 1 }
+						paratrooper = { x = 0 y = 2 }
+			
+	    	   		 	paratrooper = { x = 1 y = 0 }
+						paratrooper = { x = 1 y = 1 }
+						paratrooper = { x = 1 y = 2 }
+			
+	    	   		 	paratrooper = { x = 2 y = 0 }
+						paratrooper = { x = 2 y = 1 }
+						paratrooper = { x = 2 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }      		
+						artillery = { x = 0 y = 1 }
+						engineer = { x = 0 y = 2 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 525 }#Gyeonggi
+					create_unit = {
+						division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
+						owner = KOR
+					}
+					create_unit = {
+						division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
+						owner = KOR
+					}
+					create_unit = {
+						division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
+						owner = KOR
+					}
+				}			
+			}
+			if = {
+				limit = {
+					AND = {
+						has_dlc = "Arms Against Tyranny"
+						KOR = { has_global_flag = kor_hok_gookppong_enabled_flag }
+					}
+				}
+				add_potential_special_forces_tree = yes
+			}			
+		}

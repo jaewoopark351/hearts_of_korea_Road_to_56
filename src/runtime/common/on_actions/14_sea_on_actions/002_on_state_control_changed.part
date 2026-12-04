@@ -1,0 +1,441 @@
+
+
+	#	ROOT is new controller, FROM is old controller, FROM.FROM is state ID.
+	on_state_control_changed = {
+
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						has_dynamic_modifier = {
+							modifier = CHI_american_support
+						}
+					}
+				}
+				ROOT = {
+					if = {
+						limit = {
+							has_completed_focus = CHI_the_hump_sea
+							NOT = { 
+								has_idea = CHI_the_hump_sea_hidden 
+								any_enemy_country = {
+									controls_state = 601
+									controls_state = 434
+									controls_state = 747
+								}		
+							}
+
+						}
+
+						add_ideas = CHI_the_hump_sea_hidden
+					}
+
+					if = {
+						limit = {
+							has_completed_focus = CHI_the_hanoi_route
+							NOT = { 
+								has_idea = CHI_the_hanoi_route_hidden 
+								any_enemy_country = {
+									controls_state = 325
+									controls_state = 671
+								}
+							}
+						}
+						
+						add_ideas = CHI_the_hanoi_route_hidden	
+					}
+
+					if = {
+						limit = {
+							has_completed_focus = CHI_the_burma_road
+							NOT = { 
+								has_idea = CHI_the_burma_road_hidden 
+								any_enemy_country = {
+									controls_state = 995
+									controls_state = 640
+									controls_state = 998
+									controls_state = 434
+									controls_state = 990
+									controls_state = 432
+									controls_state = 288
+									controls_state = 997
+									controls_state = 996	
+								}
+							}
+						}
+						add_ideas = CHI_the_burma_road_hidden
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					ROOT = {
+						has_dynamic_modifier = {
+							modifier = CHI_soviet_support
+						}
+					}
+				}
+
+				ROOT = {
+					if = {
+						limit = {
+							NOT = { 
+								any_enemy_country = {
+									controls_state = 617
+									controls_state = 759
+									controls_state = 755
+									controls_state = 754
+									controls_state = 283
+								}		
+							}
+
+						}
+
+						if = {
+							limit = {
+								has_completed_focus = CHI_the_northwest_highway
+								NOT = { has_idea = CHI_northwest_highway_hidden }
+							}
+							add_ideas = CHI_northwest_highway_hidden
+						}
+
+						if = {
+							limit = {
+								has_completed_focus = CHI_facilitate_operation_zet
+								NOT = { has_idea = CHI_operation_zet_hidden }
+							}
+							add_ideas = CHI_operation_zet_hidden
+						}
+
+						set_variable = { CHI_soviet_support_army_armor_attack_factor = CHI_soviet_support_army_armor_attack_factor_default }
+						set_variable = { CHI_soviet_support_army_armor_speed_factor = CHI_soviet_support_army_armor_speed_factor_default }
+						
+
+					}
+					else = {
+						set_variable = { CHI_soviet_support_army_armor_attack_factor = 0 }
+						set_variable = { CHI_soviet_support_army_armor_speed_factor = 0 }
+					}
+				}
+			}
+		}
+
+		effect = {
+
+			# For resetting Sonno Joui for Japan
+			IF = {
+				limit = {
+					JAP = { has_idea = JAP_expel_the_barbarians }
+					ROOT = {
+						OR = {
+							original_tag = JAP
+							is_ally_with = JAP
+						}
+					}
+
+					FROM = {
+						has_war_with = JAP
+					}
+
+					FROM.FROM = {
+						has_state_flag = can_renew_sonno_joi_flag	
+					}
+				}
+
+				JAP = {
+					remove_ideas = JAP_expel_the_barbarians
+					add_timed_idea = {
+						idea = JAP_expel_the_barbarians
+						days = 365
+					}
+				}
+
+				# It can only be renewed once per capital state, you will need to keep invading and sowballing to keep it 
+				FROM.FROM = {
+					clr_state_flag = can_renew_sonno_joi_flag	
+				}
+				
+			}
+
+		}
+
+		effect = { # Trigger the han fuju flees event
+			IF = {
+				limit = {
+					FROM.FROM = {
+						state = 1117 #Jinan
+						is_owned_by = SND
+					}
+					ROOT = {
+						has_war_with = SND
+						has_war_with = CHI
+						OR = {
+							original_tag = JAP
+							AND = {
+								original_tag = RNG
+								is_ally_with = JAP
+							}
+							AND = {
+								original_tag = MAN
+								is_ally_with = JAP
+							}
+						}
+					}
+					FROM = {
+						original_tag = SND
+						is_subject = no
+						is_in_faction_with = CHI 
+						NOT = { 
+							has_country_flag = SND_han_fuju_stays 
+						}
+					}
+					NOT = { has_global_flag = jinan_has_fallen }
+				}
+				CHI = {
+					country_event = {
+						id = SEA_warlords.42
+						hours = 6
+					}
+				}
+			}
+		}
+
+		effect = { #BEL-inspired fall of Phillipines
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					FROM.FROM = {
+						state = 327
+					}
+					FROM = {
+						original_tag = PHI
+						has_war = yes
+						has_civil_war = no
+
+						owns_state = 327
+					}
+				}
+				FROM = {
+					country_event = {
+						id = SEA_PHI_political_events.54
+						hours = 6
+					}
+				}
+			}
+		}
+
+		#We need to switch out Guerilla Bases to Sabotage Operations because Guerillas only operate on non-core territory - but the fight doesn't stop just because the state changes hands!
+		effect = {
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					FROM.FROM = {
+						OR = {
+							is_core_of = PRC
+							is_core_of = CHI
+						}
+						is_core_of = ROOT
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = PRC_anti_japanese_base
+							}
+						}
+						OR = {
+							has_dynamic_modifier = {
+								modifier = PRC_guerilla_cells_active_1
+							}
+							has_dynamic_modifier = {
+								modifier = PRC_guerilla_cells_active_2
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						FROM.FROM = {
+							has_dynamic_modifier = {
+								modifier = PRC_guerilla_cells_active_1
+							}
+						}
+					}
+					FROM.FROM = {
+						remove_dynamic_modifier = {
+							modifier = PRC_guerilla_cells_active_1
+						}
+						add_dynamic_modifier = {
+							modifier = PRC_anti_japanese_base
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						FROM.FROM = {
+							has_dynamic_modifier = {
+								modifier = PRC_guerilla_cells_active_2
+							}
+						}
+					}
+					FROM.FROM = {
+						remove_dynamic_modifier = {
+							modifier = PRC_guerilla_cells_active_2
+						}
+						add_dynamic_modifier = {
+							modifier = PRC_anti_japanese_base
+						}
+					}
+				}
+			}
+		}
+
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						tag = CHI
+					}
+					FROM.FROM = {
+						OR = {
+							state = 753 #Qingdao
+							state = 598 #Jiangsu
+							state = 1113 #Suzhou
+							state = 613 #Shanghai
+							state = 596 #Zhejiand
+							state = 595 #Fujian
+						}
+					}
+				}
+				CHI = {
+					set_country_flag = CHI_lost_a_coastal_state
+				}
+			}
+		}
+
+		# Changing out the presidential palace building for  
+		effect = {
+			# New owner is CHI
+			IF = {
+				limit = {
+					ROOT = { tag = CHI }
+					FROM = { tag = PRC }
+					FROM.FROM = { state = 1114 }
+				}
+				1114 = {
+					remove_building = {
+						type = landmark_nanjing_presidential_palace_prc
+						level = 1
+						province = 11913
+					}
+					add_building_construction = {
+						type = landmark_nanjing_presidential_palace
+						level = 1
+						instant_build = yes
+						province = 11913
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = CHI }
+					FROM = { NOT = { tag = PRC } }
+					FROM.FROM = { state = 1114 }
+				}
+				1114 = {
+					remove_building = {
+						type = landmark_nanjing_presidential_palace_gen
+						level = 1
+						province = 11913
+					}
+					add_building_construction = {
+						type = landmark_nanjing_presidential_palace
+						level = 1
+						instant_build = yes
+						province = 11913
+					}
+				}
+			}
+
+			# New owner is PRC
+			IF = {
+				limit = {
+					ROOT = { tag = PRC }
+					FROM = { tag = CHI }
+					FROM.FROM = { state = 1114 }
+				}
+				1114 = {
+					remove_building = {
+						type = landmark_nanjing_presidential_palace
+						level = 1
+						province = 11913
+					}
+					add_building_construction = {
+						type = landmark_nanjing_presidential_palace_prc
+						level = 1
+						instant_build = yes
+						province = 11913
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = PRC }
+					FROM = { NOT = { tag = CHI } }
+					FROM.FROM = { state = 1114 }
+				}
+				1114 = {
+					remove_building = {
+						type = landmark_nanjing_presidential_palace_gen
+						level = 1
+						province = 11913
+					}
+					add_building_construction = {
+						type = landmark_nanjing_presidential_palace_prc
+						level = 1
+						instant_build = yes
+						province = 11913
+					}
+				}
+			}
+
+			# New owner is anyone, but CHI and PRC
+			IF = {
+				limit = {
+					ROOT = { NOT = { tag = CHI } }
+					FROM = { tag = PRC }
+					FROM.FROM = { state = 1114 }
+				}
+				1114 = {
+					remove_building = {
+						type = landmark_nanjing_presidential_palace_prc
+						level = 1
+						province = 11913
+					}
+					add_building_construction = {
+						type = landmark_nanjing_presidential_palace_gen
+						level = 1
+						instant_build = yes
+						province = 11913
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { NOT = { tag = PRC } }
+					FROM = { tag = CHI }
+					FROM.FROM = { state = 1114 }
+				}
+				1114 = {
+					remove_building = {
+						type = landmark_nanjing_presidential_palace
+						level = 1
+						province = 11913
+					}
+					add_building_construction = {
+						type = landmark_nanjing_presidential_palace_gen
+						level = 1
+						instant_build = yes
+						province = 11913
+					}
+				}
+			}
+		}
+	}

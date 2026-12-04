@@ -1,0 +1,17 @@
+
+
+French_dont_care_korea = {
+	allowed = {
+		original_tag = FRA
+	}
+	enable = {
+		date > 1936.1.1
+	}
+	abort = { always = no }
+	ai_strategy = {
+		type = diplo_action_desire
+		id = KOR
+		target = guarantee
+		value = -9999
+	}
+}

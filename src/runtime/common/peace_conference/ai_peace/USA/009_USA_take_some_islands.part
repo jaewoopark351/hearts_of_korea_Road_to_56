@@ -1,0 +1,26 @@
+
+	
+	USA_take_some_islands = {
+        peace_action_type = { take_states }
+        enable = {
+            FROM.FROM.FROM = {
+				is_core_of = JAP
+                OR = {
+					region = 94
+					region = 84
+					region = 97
+					region = 78
+				}
+				NOT = {
+					state = 526 #Okinawa
+				}
+            }
+            FROM = {
+                tag = ROOT
+            }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = 1100 #Finite offset
+    }

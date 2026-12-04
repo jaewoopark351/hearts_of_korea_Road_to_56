@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+
+			add_ideas = JAP_MAN_joint_economic_block_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			MAN = {
+				add_ideas = JAP_MAN_joint_economic_block_idea
+			}
+				
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_zaibatsu_faction_gain = yes
+
+		}

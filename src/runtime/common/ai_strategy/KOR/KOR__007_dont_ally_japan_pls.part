@@ -1,0 +1,17 @@
+
+
+dont_ally_japan_pls = {
+	allowed = {
+		original_tag = KOR
+	}
+	enable = {
+		NOT = { has_government = fascism }
+	}
+	abort = { always = no }
+	
+	ai_strategy = {
+		type = alliance
+		id = "KOR"			
+		value = -10001
+	}
+}

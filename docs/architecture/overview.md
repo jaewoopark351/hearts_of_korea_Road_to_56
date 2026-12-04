@@ -1,10 +1,10 @@
 # HOK×RT56 전체 구성과 콘텐츠 소유권
 
-기준: **2026-11-20, Asia/Seoul**. 호환판 `9a01955785bcdd827c9c85522537a0bfc57ed654` 위 현재 미커밋 작업 트리의 소스 설명이다. 이번 작업은 문서·도표만 상세화한다. 게임 로드·UI·효과·저장은 기존 구현 기록의 당시 소스·조건에 한정하며 새로 실행하지 않았다. [상세화 기록](../implementation/2026-11-20-architecture-detail-expansion.md).
+기준: **2026-12-03, Asia/Seoul**. 호환판 `9eac565f9bc8b9be2a79aec4dafc014c5ca90288` 위 원본 HOK 정렬 리팩터링의 미커밋 소스를 설명한다. D01은 공통 편집 조각·개별 정의와 기존 RT56 생성 도구의 관계를 반영했다. D02의 게임 콘텐츠 관계는 유지한다. 현재 편집 위치는 [편집 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md)와 [이관 인덱스](../data/HOK_RT56_REFACTOR_SOURCE_INDEX.json), 실제 소스·도구·게임 검증 범위는 [구현 기록](../implementation/2026-12-03-donor-aligned-refactoring.md)을 따른다. 11월20일 [상세화 기록](../implementation/2026-11-20-architecture-detail-expansion.md)은 당시 자료로 유지한다.
 
 [전체 목차](README.md) · [유지·갱신 안내](maintenance.md) · [문서 인덱스](../README.md)
 
-현재 소스는 RT56 세계에 검토한 HOK 한국 콘텐츠를 병합한다. donor는 읽기 전용 개발 입력이며 목표 플레이세트의 활성 의존성이 아니다. 실선은 라벨의 입력·이용 관계이며 모든 폴더의 실행 순서가 아니다.
+현재 소스는 RT56 세계에 검토한 HOK 한국 콘텐츠를 병합한다. donor는 읽기 전용 출처이자 편집 구조의 비교 기준이며 목표 플레이세트의 활성 의존성이 아니다. 공통 기능의 폴더 깊이·이름·책임을 맞추면서 RT56 전용 차이를 이관 인덱스에 연결한다. 실선은 라벨의 입력·이용 관계이며 모든 폴더의 실행 순서가 아니다.
 
 <a id="d01-source-ownership"></a>
 
@@ -34,9 +34,14 @@ flowchart TB
         Cache["감사된 HOK 외부 source cache<br/>base·icons·second-wave 고정 입력"]
         Contract["tools/*lock.json<br/>범위·출처·허용 해시"]
         Decision["ADR·대응표·기능별 병합 결정"]
-        Writers["담당 생성기·후속 finalizer<br/>D08 / D20 / D22"]
+        Writers["기존 RT56 생성기·후속 finalizer<br/>tools/hok_rt56 책임별 정본"]
+        Guard["명시된 기존 쓰기 API의 검사<br/>편집 조각·디스크가 기존 기준과 다르면 거부"]
     end
     subgraph Port["호환판 작업 소스 · 3796816200은 별도 item 정체성"]
+        Editable["원본과 맞춘 편집 조각<br/>src/runtime/common · core · presentation"]
+        Manifest["src/runtime_manifest.json<br/>출력 경로·조각·명시 순서"]
+        Assemble["원본과 같은 공통 조립 입구<br/>tools/build_runtime.py + tools/runtime_sources"]
+        Native["기능별 개별 정의 파일<br/>원본과 같은 ID·책임·leaf 이름"]
         Map["RT56 지도 + 한국 delta<br/>State·Province·공유 지도 파일"]
         Korea["HOK 한국 콘텐츠<br/>중점·결정·인물·아이디어·한국 경로 KCH/KJP"]
         Glue["RT56 공유/접경 병합<br/>일반 CHI/JAP는 host 보존"]
@@ -52,14 +57,26 @@ flowchart TB
     R --> Writers
     H --> Cache
     H --> Frozen
+    H -. 구조·이름 비교 .-> Editable
+    H -. 개별 정의 대응 .-> Native
     Frozen --> Writers
     Cache --> Writers
     Contract -. 입력·출력 제한 .-> Writers
     Decision -. 병합 정책 .-> Writers
-    Writers --> Map
-    Writers --> Korea
-    Writers --> Glue
-    Writers --> Display
+    Writers --> Guard
+    Editable --> Assemble
+    Manifest --> Assemble
+    Editable -. 기준 바이트 확인 .-> Guard
+    Guard --> Map
+    Guard --> Korea
+    Guard --> Glue
+    Guard --> Display
+    Assemble --> Korea
+    Assemble -->|등록된 State 이력| Map
+    Assemble --> Glue
+    Assemble --> Display
+    Native --> Korea
+    Native --> Display
     Writers --> Provenance
     R --> Resolve
     V --> Resolve
@@ -74,7 +91,7 @@ flowchart TB
 
 </details>
 
-근거: [소유권 ADR](../decisions/0004-hok-korean-content-priority.md), [기존 포팅 정책](../PORTING_ARCHITECTURE.md), [descriptor](../../descriptor.mod). HOK `2898629778`·`3793992662`는 출처, RT56 `820260968`은 호스트, `3796816200`은 기록된 별도 호환판 ID다. 도표 작성은 게시 승인이 아니다.
+근거: [소유권 ADR](../decisions/0004-hok-korean-content-priority.md), [기존 포팅 정책](../PORTING_ARCHITECTURE.md), [공통 조립 입구](../../tools/build_runtime.py), [기존 쓰기 경계](../../tools/hok_rt56/runtime_guard.py), [descriptor](../../descriptor.mod). 공통 조립은 등록된 출력에만 적용하며 지도·직접 정의·바이너리 전체를 한 생성 경로로 취급하지 않는다. HOK `2898629778`·`3793992662`는 출처, RT56 `820260968`은 호스트, `3796816200`은 기록된 별도 호환판 ID다. 도표 작성은 게시 승인이 아니다.
 
 <a id="d02-content-modules"></a>
 

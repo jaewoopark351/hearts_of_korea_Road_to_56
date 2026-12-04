@@ -1,0 +1,9 @@
+		id = KOR_guro_industrial_complex
+		icon = GFX_focus_AFG_a_modern_economy
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_development_of_heavy_industry
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -2
+		y = 1
+		cost = 5
+		available_if_capitulated = no

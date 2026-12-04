@@ -1,0 +1,9 @@
+
+		completion_reward = {
+			set_cosmetic_tag = KOR_Goguryeo
+			add_ideas = KOR_spirit_of_goguryo
+			
+			hidden_effect = {
+				news_event = { id = newsk.14 hours = 6 }
+			}
+		}

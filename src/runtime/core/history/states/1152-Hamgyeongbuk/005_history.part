@@ -1,0 +1,23 @@
+
+
+	history={
+		owner = KOR
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			6822 3
+		}
+		add_to_array = { state_victory_points = 6822 }
+		victory_points = {
+			6944 1
+		}
+		add_to_array = { state_victory_points = 6944 }
+		add_core_of = KOR
+
+		1939.3.14 = {
+			owner = JAP
+			controller = JAP
+		}
+
+	}

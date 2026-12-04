@@ -1,0 +1,35 @@
+
+
+	KOR_Gyeongsu_Ryu={
+		name=KOR_gyeongsu_ryu
+		portraits={
+			army={
+				large="GFX_Portrait_Korea_Generic_land_4"
+				small="GFX_Portrait_Korea_Generic_land_4_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = gyeongsu_ryu
+			ledger = army
+			allowed = {
+				has_completed_focus = KOR_lessons_form_the_civil_war
+			}
+			traits = {
+				army_armored_3
+			}
+			cost = 150
+		}
+		corps_commander={
+			traits = { armor_officer brilliant_strategist politically_connected }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			
+			visible = { 
+				has_completed_focus = KOR_lessons_form_the_civil_war 
+			}
+		}
+	}

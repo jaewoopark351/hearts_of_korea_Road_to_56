@@ -1,0 +1,11 @@
+
+		#20261111_kpopmodder: Require actual stationing approval for new requests while preserving completed legacy-save access.
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = HOK_KOR_us_defense_station_approved_tt
+				OR = {
+					NOT = { has_country_flag = HOK_KOR_us_defense_station_requested }
+					has_country_flag = HOK_KOR_us_defense_station_approved
+				}
+			}
+		}

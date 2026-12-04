@@ -1,0 +1,35 @@
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				uses = 2
+				category = cl_tech
+				category = ca_tech
+			}
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				uses = 2
+				category = dd_tech
+			}
+			
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = KOR_daewoo_ship_organization
+				show_mio_tooltip = KOR_hyundai_heavy_industries_organization
+				show_mio_tooltip = KOR_gms_organization
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = daewoo_ship
+				show_ideas_tooltip = hyundai_heavy_industries
+				show_ideas_tooltip = gyeongwon
+			}
+			#20261031_kpopmodder: Add the naval facility and scientist connection without changing designer access.
+			HOK_KOR_establish_naval_research_network = yes
+			
+		}

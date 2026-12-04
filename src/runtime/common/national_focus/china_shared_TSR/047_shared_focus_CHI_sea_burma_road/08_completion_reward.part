@@ -1,0 +1,15 @@
+
+
+	completion_reward = {
+		288 = { #Burma
+			set_state_flag = CHI_needed_for_burma_road
+		}
+		325 = { #Yunnan
+			set_state_flag = CHI_needed_for_burma_road
+		}
+		640 = { #Mandalay
+			set_state_flag = CHI_needed_for_burma_road
+		}
+		set_variable = { CHI_burma_road_current_level = 2 }
+		add_offsite_building = { type = arms_factory level = 2 }
+	}

@@ -1,0 +1,9 @@
+		id = KOR_empowering_the_nrsc
+		icon = GFX_focus_generic_strike_at_democracy2
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20260922_kpopmodder: Reserve compact space for the two communist policy branches.
+		x = 167
+		y = 2
+		cost = 4
+		available_if_capitulated = no

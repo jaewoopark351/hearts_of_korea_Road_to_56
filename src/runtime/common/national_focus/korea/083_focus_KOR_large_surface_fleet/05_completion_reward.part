@@ -1,0 +1,15 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_daewoo_ship_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_daewoo_heavy_gun_mounts }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			add_doctrine_cost_reduction = {
+				name = fleet_in_being_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+		}

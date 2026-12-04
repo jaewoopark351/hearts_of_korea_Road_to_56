@@ -1,0 +1,21 @@
+
+
+#20261011_kpopmodder: Recover only the investigated field and retain the shared procurement cooldown.
+country_event = {
+	id = HOK_KOR_CIVIC.13
+	title = HOK_KOR_CIVIC.13.t
+	desc = HOK_KOR_CIVIC.13.d
+	picture = GFX_report_event_K002
+	is_triggered_only = yes
+	trigger = { tag = KOR has_country_flag = HOK_KOR_rocket_recovery_active }
+	immediate = {
+		clr_country_flag = HOK_KOR_rocket_recovery_active
+		remove_ideas = HOK_KOR_rocket_procurement_accident
+		remove_ideas = HOK_KOR_fast_rocket_procurement
+		add_to_variable = { HOK_KOR_procurement_corruption = -10 }
+		add_to_variable = { HOK_KOR_institutional_capture = -5 }
+		#20261109_kpopmodder: Hide recovery synchronisation expansion so the existing acknowledgement remains accessible.
+		hidden_effect = { HOK_KOR_sync_civic_state = yes }
+	}
+	option = { name = HOK_KOR_CIVIC.13.a }
+}

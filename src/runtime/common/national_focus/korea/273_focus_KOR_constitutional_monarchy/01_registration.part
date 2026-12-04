@@ -1,0 +1,10 @@
+		id = KOR_constitutional_monarchy
+		icon = GFX_goal_support_democracy
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_oppose_gyeyeonsu
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 6
+		y = 1
+		
+		cost = 3
+		available_if_capitulated = yes

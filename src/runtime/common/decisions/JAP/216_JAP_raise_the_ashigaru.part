@@ -1,0 +1,54 @@
+
+
+	JAP_raise_the_ashigaru = {
+		icon = GFX_decision_generic_prepare_civil_war
+	
+		allowed = {
+			original_tag = JAP
+		}
+	
+		available = {
+			OR = {
+				has_defensive_war = yes
+				AND = {
+					has_war_support > 0.45
+					has_offensive_war = yes
+				}
+			}
+			NOT = { has_country_flag = JAP_raise_ashigaru_active }
+			has_civil_war = no
+		}
+		
+		visible = {
+		}
+	
+		cost = 25
+
+		ai_will_do = {
+			base = 250
+		}
+		
+		fire_only_once = no
+		days_remove = 14
+		remove_effect = {
+			
+			set_country_flag = JAP_raise_ashigaru_active
+			custom_effect_tooltip = JAP_raise_ashigaru_tt
+			add_stability = -0.05
+			set_variable = { deployed_divs = 0 }
+			while_loop_effect = {
+				limit = {
+					check_variable = { deployed_divs < JAP_levy_cap }
+				}
+				add_to_variable = { deployed_divs = 1 }
+				capital_scope = {
+					create_unit = {
+						division = "division_template =\"Ashigaru Levy\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+						owner = JAP
+						count = 1			
+						prioritize_location = 1097
+					}
+				}
+			}
+		}
+	}

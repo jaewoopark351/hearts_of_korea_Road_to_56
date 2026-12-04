@@ -1,0 +1,74 @@
+
+
+	# Organize Tonarigumi in [FROM.GetNameDef]
+	JAP_create_subject_tonarigumi = {
+		icon = GFX_decision_generic_military
+
+		priority = 1
+	
+		allowed = {
+			original_tag = JAP
+		}
+
+		ai_will_do = {
+			base = 25
+		}
+		
+		visible = {
+			has_completed_focus = JAP_formalize_the_tonarigumi
+			any_subject_country = {
+				NOT = {
+					has_idea = JAP_subject_tonarigumi_idea
+				}
+			}
+		}
+		available = {
+			NOT = { has_country_flag = JAP_organizing_tonarigumi_in_progress }
+		}
+
+		target_root_trigger = { original_tag = JAP }
+
+		#state_target = any_controlled_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_subject_of = ROOT
+	        	NOT = {
+	        		has_idea = JAP_subject_tonarigumi_idea
+	        	}
+	        }
+	    }
+
+	    on_map_mode = map_and_decisions_view 
+
+	    cost = 25		
+		fire_only_once = yes
+
+		days_remove = 30
+
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = { flag = JAP_organizing_tonarigumi_in_progress value = 1 days = 31 }
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_organizing_tonarigumi_in_progress
+			}
+			FROM = {
+				add_ideas = JAP_subject_tonarigumi_idea
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { is_subject_of = ROOT }
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_organizing_tonarigumi_in_progress
+			}
+		}
+	}

@@ -1,0 +1,96 @@
+
+
+	# Promote Pro-Japanese Sentiment in §Y[FROM.GetNameDef]§!
+	JAP_promote_pro_japanese_sentiment_decison = {
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		priority = 2
+	
+		allowed = {
+			original_tag = JAP
+		}
+
+		ai_will_do = {
+			base = 5
+		}
+		
+		visible = {
+			has_completed_focus = JAP_east_asian_cooperative_society
+		}
+		available = {
+		}
+
+		target_root_trigger = { 
+			original_tag = JAP 
+		}
+
+		target_array = global.asian_and_oceanian_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	NOT = {
+	        		has_war_with = ROOT
+	        		is_subject_of = ROOT
+	        	}
+	        	NOT = {
+	        		has_country_flag = JAP_has_already_attempted_to_influence_this_nation_flag
+	        	}
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 25		
+		fire_only_once = yes
+
+		days_remove = 30
+
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = { flag = JAP_currently_spreading_pro_japanese_sentiments_flag value = 1 days = 31 }
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_spreading_pro_japanese_sentiments_flag
+			}
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.36
+					hours = 2
+					random_hours = 4
+				}		
+				set_country_flag = JAP_has_already_attempted_to_influence_this_nation_flag	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				FROM = {
+					add_offsite_building = {
+						type = industrial_complex
+						level = 2
+					}	
+					add_ideas = JAP_supported_pro_japanese_sentiments_idea
+				}
+				add_opinion_modifier = {
+					target = FROM
+					modifier = JAP_growing_pro_japanese_sentiment_opm
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					exists = no
+					is_subject_of = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_spreading_pro_japanese_sentiments_flag
+			}
+		}
+	}

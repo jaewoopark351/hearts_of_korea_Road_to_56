@@ -1,0 +1,6 @@
+		id = JAP_strike_the_soviets
+		icon = GFX_focus_attack_soviet
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -1
+		y = 2
+		relative_position_id = JAP_democratic_war_with_china

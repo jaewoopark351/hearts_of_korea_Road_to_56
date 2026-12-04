@@ -1,0 +1,24 @@
+
+
+#china refuse our demand
+country_event = {
+	id = kor_events.27
+	title = kor_events.27.t
+	desc = kor_events.27.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#you know what that means?
+		name = kor_events.27.a
+		ai_chance = {
+			factor = 10
+		}
+		KOR = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = CHI
+			}
+		}
+	}
+}

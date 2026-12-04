@@ -1,0 +1,12 @@
+
+
+		available = {
+			is_subject = no
+			any_country = {
+				NOT = {
+					is_ally_with = ROOT
+					has_war_with = ROOT
+				}
+				owns_state = 613
+			}
+		}

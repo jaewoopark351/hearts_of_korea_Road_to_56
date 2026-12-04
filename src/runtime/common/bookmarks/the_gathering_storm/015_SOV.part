@@ -1,0 +1,18 @@
+
+
+		SOV = {
+			history = "SOV_GATHERING_STORM_DESC"
+			ideology = communism
+			version = base_game
+			ideas = {
+				home_of_revolution
+				trotskyite_plot_nsb
+				SOV_poor_railnetworks_0
+				SOV_risk_of_disease
+			}
+			focuses = {
+				SOV_left_opposition_coup
+				SOV_found_the_comecon
+				SOV_liberation_of_the_european_proletariat
+			}
+		}

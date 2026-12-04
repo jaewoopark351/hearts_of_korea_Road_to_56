@@ -1,0 +1,38 @@
+
+
+		completion_reward = {  
+
+			add_ideas = JAP_boeitai_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_found_the_boeitai_tt
+
+			hidden_effect = {
+
+				delete_unit_template_and_units = {
+					division_template = "Kokumin Giyū Sentōtai"
+					disband = yes #if yes, will refund equipment/manpower.
+				}
+
+				division_template = {
+					name = "Kokumin Giyū Sentōtai"
+					division_names_group = JAP_MIL_01
+					override_model = JAP_militia_entity
+					role = garrison
+					template_counter = 113
+					is_locked = yes
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+					}
+					support = {
+					}
+				}
+
+			}
+			
+		}

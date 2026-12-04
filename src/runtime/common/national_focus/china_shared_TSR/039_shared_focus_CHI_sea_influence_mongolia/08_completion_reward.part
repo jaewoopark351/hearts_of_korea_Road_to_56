@@ -1,0 +1,14 @@
+
+
+	completion_reward = {
+		if = {
+			limit = {
+				ROOT = { is_faction_leader = yes }
+				MON = { is_subject = no }
+			}
+			MON = { country_event = { id = generic.5 } }
+		}
+		else = {
+			MON = { country_event = wtt_china_shared.1 }
+		}
+	}

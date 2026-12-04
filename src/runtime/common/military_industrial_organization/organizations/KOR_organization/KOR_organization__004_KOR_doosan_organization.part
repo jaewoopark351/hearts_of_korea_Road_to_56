@@ -1,0 +1,28 @@
+
+KOR_doosan_organization = {
+	include = generic_mobile_tank_organization
+	icon = GFX_idea_kor_doosan
+	allowed = {
+		tag = KOR
+	}
+	available = {
+		owner = { has_completed_focus = KOR_armored_focus }
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_doosan_mobile_powertrain
+		name = HOK_KOR_mio_trait_doosan_mobile_powertrain
+		icon = GFX_HOK_KOR_mio_trait_doosan_mobile_powertrain
+		special_trait_background = yes
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_mio_quality_assurance_routines
+		any_parent = { generic_mio_quality_assurance_routines }
+		available = {
+			FROM = { has_completed_focus = KOR_mobile_infantry }
+		}
+		equipment_bonus = {
+			maximum_speed = 0.1
+		}
+	}
+}

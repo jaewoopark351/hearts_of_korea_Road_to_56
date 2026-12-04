@@ -1,0 +1,6 @@
+		id = JAP_develop_the_chinese_resources
+		icon = GFX_goal_generic_construct_civilian
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 0
+		y = 3
+		relative_position_id = JAP_reinforce_the_beijing_garrison

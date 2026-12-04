@@ -1,0 +1,101 @@
+
+
+
+# Japan demands our Submission - event for south east asian nations 
+country_event = {
+	id = SEA_japan_foreign_policy.132
+	title = SEA_japan_foreign_policy.132.t
+	desc = SEA_japan_foreign_policy.132.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# This is an opportunity for us 
+	option = { 
+		name = SEA_japan_foreign_policy.132.a
+		ai_chance = {
+			base = 70
+			modifier = {
+				has_war_support < 0.5
+				factor = 2
+			}
+			modifier = {
+				strength_ratio = { tag = JAP ratio < 0.8 }
+				factor = 2
+			}
+			modifier = {
+				is_in_faction = no
+				JAP = { is_in_faction = yes }
+				factor = 2
+			}
+		}
+
+		FROM = {
+			country_event = {
+				# FROM folds
+				id = SEA_japan_foreign_policy.133
+				days = 1
+				random_days = 2
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				puppet = {
+					target = ROOT
+					end_wars = yes
+					end_civil_wars = no
+				}	
+			}	
+		}
+
+	}
+
+	# We must maintain our independence at all costs!
+	option = { 
+		name = SEA_japan_foreign_policy.132.b
+		ai_chance = {
+			base = 30
+			modifier = {
+				has_war_support > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				strength_ratio = { tag = JAP ratio > 1.5 }
+				factor = 2
+			}
+			modifier = {
+				has_stability < 0.5
+				factor = 0.5
+			}
+			modifier = {
+				is_historical_focus_on = yes 
+				factor = 0
+			}
+		}
+
+		add_war_support = 0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				# FROM refuses to fold
+				id = SEA_japan_foreign_policy.134
+				days = 1
+				random_days = 2
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = ROOT
+					expire = 0
+				}	
+			}
+		}
+
+	}
+}

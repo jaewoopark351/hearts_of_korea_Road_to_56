@@ -1,0 +1,46 @@
+
+
+#aftermath new jap win (usa)
+country_event = {
+	id = sfl.6
+	title = sfl.6.t
+	desc = sfl.6.d
+	picture = GFX_report_event_japanese_reply
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sfl.6.a
+		transfer_state = 647
+		transfer_state = 684
+		transfer_state = 646
+		transfer_state = 633
+		647 = {
+			remove_core_of = JAP
+		}
+		684 = {
+			remove_core_of = JAP
+		}
+		646 = {
+			remove_core_of = JAP
+		}
+		633 = {
+			remove_core_of = JAP
+		}
+		add_opinion_modifier = {
+			modifier = jap_friendship_trade
+			target = JAP
+		}
+		add_opinion_modifier = {
+			modifier = jap_friendship
+			target = JAP
+		}
+		JAP = {
+			add_ai_strategy = {
+				type = befriend
+				id = "USA"
+				value = 200
+			}
+		}
+	}
+}

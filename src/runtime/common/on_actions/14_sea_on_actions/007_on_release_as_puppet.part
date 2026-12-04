@@ -1,0 +1,25 @@
+
+
+	# ROOT is the nation being released, FROM is the overlord. Trigger the following commands whenever puppeting through the occupied territories menu during peace time (or when releasing from non-core but owned territory).
+	on_release_as_puppet = {
+
+		effect = { # Adding the correct stuff for puppets for the Japanese GEACPS faction stuff
+			IF = {
+				limit = {
+					FROM = {
+						original_tag = JAP
+						is_faction_leader = yes
+						OR = {
+							has_completed_focus = JAP_the_flying_geese
+							has_completed_focus = JAP_develop_the_yen_bloc
+							has_completed_focus = JAP_ministry_of_greater_east_asia
+						}
+					}
+				}
+
+				JAP_setup_faction_wide_aoe_effects_from = yes
+
+			}
+		}
+
+	}

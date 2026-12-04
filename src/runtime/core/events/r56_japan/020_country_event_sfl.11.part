@@ -1,0 +1,56 @@
+
+
+#jap refuse to return terri to me
+country_event = {
+	id = sfl.11
+	title = sfl.11.t
+	desc = {
+		text = sfl.11.d_prc
+		trigger = {
+			ROOT = { tag = PRC }
+		}
+	}
+	desc = {
+		text = sfl.11.d_chi
+		trigger = {
+			ROOT = { tag = CHI }
+		}
+	}
+	picture = GFX_report_event_china_politicians_captured
+	
+	is_triggered_only = yes
+	
+	option = {
+		set_global_flag = jap_no_return_terri_to_one_of_the_china
+		name = sfl.11.a
+		add_opinion_modifier = {
+			modifier = jap_no_return_terri
+			target = JAP
+		}
+		if = {
+			limit = {
+				tag = CHI
+			}
+			add_ai_strategy = {
+				type = conquer
+				id = "PRC"
+				value = 200
+			}
+		}
+		if = {
+			limit = {
+				tag = PRC
+			}
+			add_ai_strategy = {
+				type = conquer
+				id = "CHI"
+				value = 200
+			}
+		}
+		add_ai_strategy = {
+			type = antagonize
+			id = "JAP"
+			value = 200
+		}
+	}
+}

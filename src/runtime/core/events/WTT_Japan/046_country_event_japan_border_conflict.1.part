@@ -1,0 +1,15 @@
+
+
+#initial border incident against Soviet Union
+country_event = {
+	id = japan_border_conflict.1
+	title = japan_border_conflict.1.t
+	desc = japan_border_conflict.1.desc
+	picture = GFX_report_event_japan_army_mountainside
+
+	is_triggered_only = yes
+
+	option = {
+		name = japan_border_conflict.1.a
+	}
+}

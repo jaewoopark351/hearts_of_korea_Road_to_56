@@ -1,0 +1,10 @@
+		id = KOR_develop_unsan_gold_mine
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_northern_development
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -1
+		y = 1
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = no

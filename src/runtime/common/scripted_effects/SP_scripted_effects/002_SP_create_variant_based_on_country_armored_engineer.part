@@ -1,0 +1,108 @@
+
+
+# BRIDGE LAYER TANK - ARMORED ENGINEERS 
+SP_create_variant_based_on_country_armored_engineer = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Brückenleger I"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_GER_armored_support_vehicle_crossing_medium"
+			model = GER_armored_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ITA
+		}
+		create_equipment_variant = {
+			name = "L3 Passerella"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 0
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_ITA_armored_support_vehicle_crossing_medium"
+			model = ITA_armored_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = SOV
+		}
+		create_equipment_variant = {
+			name = "IT-28"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_SOV_armored_support_vehicle_crossing_medium"
+			model = SOV_armored_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		create_equipment_variant = {
+			name = "Churchill AVRE Bridgelayer"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_ENG_armored_support_vehicle_crossing_medium"
+			model = ENG_armored_engineer_entity
+		}
+	}
+	else_if = { # Hearts of Korea
+		limit = { original_tag = KOR }
+		create_equipment_variant = {
+			name = "K-1 AVLB Gyogom"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_KOR_armored_support_vehicle_crossing_medium"
+			model = armored_engineer_entity
+		}
+	}
+	else = { #GENERIC
+		create_equipment_variant = {
+			name = "Bridge Layer Vehicle"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_armored_support_vehicle_crossing_medium" 
+			model = armored_engineer_entity
+		}
+	}
+}

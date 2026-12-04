@@ -1,0 +1,359 @@
+
+
+#Jakob ID 1-100
+#Drikus ID 101-200
+#Gabriel ID 201-300
+
+ ##  #   # ### ###  #    ##  ###  ###  
+#  # #   # #   #  # #   #  # #  # #  # 
+#  #  # #  ##  ###  #   #  # ###  #  # 
+#  #  # #  #   #  # #   #  # #  # #  # 
+ ##    #   ### #  # ###  ##  #  # ###  
+
+#Japans asks to take overlordship if country has capitulated
+country_event = {
+	id = wtt_japan.1
+	title = wtt_japan.1.t
+	desc = wtt_japan.1.desc
+	picture = GFX_report_event_japanese_transport_soldiers
+
+	is_triggered_only = yes
+	
+	#Accept transfer puppet
+	#Checking for puppet in decision that fires event.
+	option = {
+		name = wtt_japan.1.a
+		ai_chance = {
+			base = 10
+		}
+		if = {
+			limit = { ROOT = { tag = HOL }
+			}
+			FROM = { puppet = INS }
+		}
+
+		if = {
+			limit = { ROOT = { tag = ENG }
+			}
+			FROM = { puppet = MAL }
+		}
+
+		if = {
+			limit = { 
+				ROOT = { 
+					tag = FRA 
+				}
+				FRI = {
+					NOT = {
+						exists = yes
+					}
+				} 
+			}
+			if = {
+				limit = {
+					670 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						SIA = {
+							OR = {
+								has_country_flag = SIA_is_claiming_small_border_states_and_laos
+								has_country_flag = SIA_is_claiming_all_of_laos_and_cambodia
+							}
+						}
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 670 }	#Laos
+				}
+				else = {
+					FROM = { transfer_state = 670 }	#Laos
+				}
+			}
+			if = {
+				limit = {
+					671 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				FROM = { transfer_state = 671 }
+			}
+			if = {
+				limit = {
+					286 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				FROM = { transfer_state = 286 }
+			}
+			if = {
+				limit = {
+					741 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						SIA = { has_country_flag = SIA_is_claiming_all_of_laos_and_cambodia }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 741 }	#Cambodia
+				}
+				else = {
+					FROM = { transfer_state = 741 }	#Cambodia
+				}
+			}
+			if = {
+				limit = {
+					924 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 924 }	#Champasak
+				}
+				else = {
+					FROM = { transfer_state = 924 }	#Champasak
+				}
+			}
+			if = {
+				limit = {
+					925 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 925 }	#Batambang
+				}
+				else = {
+					FROM = { transfer_state = 925 }	#Batambang
+				}
+			}
+			if = {
+				limit = {
+					926 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 926 }	#Luang Prabang
+				}
+				else = {
+					FROM = { transfer_state = 926 }	#Luang Prabang
+				}
+			}
+			if = {
+				limit = {
+					927 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				FROM = { transfer_state = 927 }
+			}
+			if = {
+				limit = {
+					928 = {
+						is_fully_controlled_by = FRA
+					}
+				}
+				FROM = { transfer_state = 928 }
+			}
+		}
+		if = {
+			limit = { 
+				OR = {
+					ROOT = {
+						tag = FRI	 
+					}
+					AND = {
+						ROOT = {
+							tag = FRA
+							FRI = {
+								is_puppet_of = FRA
+							}
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					670 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						SIA = {
+							OR = {
+								has_country_flag = SIA_is_claiming_small_border_states_and_laos
+								has_country_flag = SIA_is_claiming_all_of_laos_and_cambodia
+							}
+						}
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 670 }	#Laos
+				}
+				else = {
+					FROM = { transfer_state = 670 }	#Laos
+				}
+			}
+			if = {
+				limit = {
+					671 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				FROM = { transfer_state = 671 }
+			}
+			if = {
+				limit = {
+					286 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				FROM = { transfer_state = 286 }
+			}
+			if = {
+				limit = {
+					741 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						SIA = { has_country_flag = SIA_is_claiming_all_of_laos_and_cambodia }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 741 }	#Cambodia
+				}
+				else = {
+					FROM = { transfer_state = 741 }	#Cambodia
+				}
+			}
+			if = {
+				limit = {
+					924 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 924 }	#Champasak
+				}
+				else = {
+					FROM = { transfer_state = 924 }	#Champasak
+				}
+			}
+			if = {
+				limit = {
+					925 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 925 }	#Batambang
+				}
+				else = {
+					FROM = { transfer_state = 925 }	#Batambang
+				}
+			}
+			if = {
+				limit = {
+					926 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				if = {	#56 - Support for the Siam Rework
+					limit = {
+						NOT = { has_war_with = SIA }
+						FROM = {
+							NOT = { has_war_with = SIA }
+							has_country_flag = JAP_is_supporting_siams_territorial_aspirations_r56
+						}
+					}
+					SIA = { transfer_state = 926 }	#Luang Prabang
+				}
+				else = {
+					FROM = { transfer_state = 926 }	#Luang Prabang
+				}
+			}
+			if = {
+				limit = {
+					927 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				FROM = { transfer_state = 927 }
+			}
+			if = {
+				limit = {
+					928 = {
+						is_fully_controlled_by = FRI
+					}
+				}
+				FROM = { transfer_state = 928 }
+			}
+		}		
+		FROM = { country_event = { id = wtt_japan.2 days = 1 } }
+	}
+
+	#Refuse
+	option = {
+		name = wtt_japan.1.b
+		ai_chance = {
+			base = 0
+		}
+		FROM = { country_event = { id = wtt_japan.3 days = 1 } }
+	}
+}

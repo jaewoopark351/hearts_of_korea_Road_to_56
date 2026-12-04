@@ -1,0 +1,51 @@
+
+
+# [FROM.GetNameDefCap] Supports Pan-Mongol Claims - event for MEN
+country_event = {
+	id = SEA_japan_foreign_policy.27
+	title = SEA_japan_foreign_policy.27.t
+	desc = SEA_japan_foreign_policy.27.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# Very well
+	option = { 
+		name = SEA_japan_foreign_policy.27.a
+
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = MEN_mongol_autonomy
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_political_power = 150
+		add_war_support = 0.1
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		MON = {
+			every_core_state = {
+				limit = {
+					NOT = {
+						is_core_of = ROOT
+						is_claimed_by = ROOT
+					}
+				}
+				add_claim_by = ROOT
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			create_wargoal = {
+				type = annex_everything
+				target = MON
+				expire = 0
+			}
+		}
+
+	}
+}

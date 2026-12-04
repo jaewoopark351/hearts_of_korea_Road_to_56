@@ -1,0 +1,114 @@
+
+
+every_possible_country = {
+	limit = {
+		NOT = { 
+			OR = { 
+				#Europe
+				tag = ALB
+				tag = GER
+				tag = ENG
+				tag = SOV
+				original_tag = FRA
+				tag = ITA
+				tag = CZE
+				tag = HOL
+				original_tag = SPR
+				original_tag = POL
+				tag = DEN
+				tag = UKR
+				original_tag = SWI
+				tag = LIE
+				tag = SAN
+				tag = BLR
+				#Asia 
+				tag = JAP
+				tag = RAJ
+				tag = PRC
+				tag = CHI
+				tag = MAN
+				tag = KOR
+				tag = PAL
+				tag = MON
+				tag = BRM
+				#Americas
+				tag = USA
+				tag = CAN
+				tag = MEX
+				tag = VEN
+				tag = QUE
+				tag = COL
+				tag = BOL
+				#Oceania
+				tag = AST
+				#Africa
+				tag = EGY
+				tag = MOR
+				tag = SAF
+				tag = ALG
+				original_tag = ETH
+				#Asia
+				tag = AFG
+				tag = INS
+				PHI_SEA = yes
+			}
+		}
+		is_dynamic_country = no
+		NOT = {
+			has_allowed_idea_with_traits = { idea = democratic_reformer characters = yes }
+		}
+
+	}
+	generate_character = {
+		token_base = generic_democratic_reformer # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { democratic_reformer }
+
+			available = {
+				if = {
+					limit = {
+						original_tag = INS
+					}
+					has_completed_focus = INS_empower_the_volksraad
+				}
+			}
+			
+			visible = {
+				if = {
+					limit = { has_focus_tree = turkish_focus }
+					NOT = { tag = TUR }
+				}
+				if = {
+					limit = { has_focus_tree = greek_focus }
+					NOT = { tag = GRE }
+				}
+			}
+
+			traits = { democratic_reformer }
+
+			ai_will_do = {
+				factor = 0
+				modifier = {
+					has_idea = GEN_Strenghten_Democracy_I
+					NOT = {
+						OR = {
+							AND = {
+								is_puppet = yes
+								NOT = {
+									has_government = democratic
+								}
+							}
+							democratic > 0.7
+							democratic < 0.15
+						}
+					}
+					add = 20
+				}
+			}
+		}
+		portraits = {
+			army = { small = GFX_idea_generic_democratic_reformer }
+		}
+	}
+}

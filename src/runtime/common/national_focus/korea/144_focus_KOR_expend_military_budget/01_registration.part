@@ -1,0 +1,10 @@
+		id = KOR_expend_military_budget
+		icon = GFX_focus_kor_ganghanchingu_daehan_yuggun
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_liberal_party_sole_power
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = -3
+		y = 5
+		cost = 5
+		available_if_capitulated = no

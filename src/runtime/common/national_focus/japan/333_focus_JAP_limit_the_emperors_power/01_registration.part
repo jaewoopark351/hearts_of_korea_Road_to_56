@@ -1,0 +1,6 @@
+		id = JAP_limit_the_emperors_power
+		icon = GFX_focus_NOR_restore_public_trust_in_the_storting
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -1
+		y = 1
+		relative_position_id = JAP_draft_the_showa_constitution

@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_idea_HOK_KOR_icon_mass_production_1"
+		texturefile = "gfx/interface/ideas/HOK_KOR/mass_production_1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_idea_HOK_KOR_icon_mass_production_2"
+		texturefile = "gfx/interface/ideas/HOK_KOR/mass_production_2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_idea_HOK_KOR_icon_flexible_production_1"
+		texturefile = "gfx/interface/ideas/HOK_KOR/flexible_production_1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_idea_HOK_KOR_icon_flexible_production_2"
+		texturefile = "gfx/interface/ideas/HOK_KOR/flexible_production_2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_idea_HOK_KOR_icon_quality_control"
+		texturefile = "gfx/interface/ideas/HOK_KOR/quality_control.dds"
+	}

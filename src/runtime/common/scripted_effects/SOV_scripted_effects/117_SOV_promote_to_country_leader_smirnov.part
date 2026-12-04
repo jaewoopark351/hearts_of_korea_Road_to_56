@@ -1,0 +1,14 @@
+
+
+SOV_promote_to_country_leader_smirnov = {
+	add_country_leader_role = {
+		character = "SOV_ivan_smirnov"
+		country_leader = {
+			ideology = marxism
+			traits = { the_siberian_lenin }
+			expire = "1965.1.1.1"
+		}
+		promote_leader = yes
+	}
+	SOV = { set_country_flag = SOV_smirnov_country_leader_flag }
+}

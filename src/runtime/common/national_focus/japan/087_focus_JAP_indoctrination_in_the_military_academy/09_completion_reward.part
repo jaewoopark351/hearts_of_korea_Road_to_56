@@ -1,0 +1,23 @@
+
+
+		completion_reward = {
+
+			add_command_power = 25
+			army_experience = 15
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_every_kodoha_member_tt
+			every_army_leader = {
+				limit = {
+					has_trait = trait_JAP_kodoha_sympathizer
+				}
+				add_planning = 1
+				add_logistics = 1
+			}
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = cost_reduced_last_stand_2 
+			
+		}

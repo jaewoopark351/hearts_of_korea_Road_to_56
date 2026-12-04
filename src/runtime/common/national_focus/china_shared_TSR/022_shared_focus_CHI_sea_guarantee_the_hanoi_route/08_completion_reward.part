@@ -1,0 +1,12 @@
+
+
+	completion_reward = {
+		671 = { #Tonkin
+			set_state_flag = CHI_needed_for_hanoi_route
+		}
+		325 = { #Yunnan
+			set_state_flag = CHI_needed_for_hanoi_route
+		}	
+		set_variable = { CHI_hanoi_route_current_level = 3 }
+		add_offsite_building = { type = arms_factory level = 3 }
+	}

@@ -1,0 +1,71 @@
+
+
+# A Leader for the Rōnō-ha - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.32
+	title = SEA_japan_popup_events.32.t
+	desc = SEA_japan_popup_events.32.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Hitoshi Yamakawa has the experience
+	option = {
+		name = SEA_japan_popup_events.32.a
+		ai_chance = { 
+			base = 33 
+		}
+		
+		add_country_leader_role = {
+			character = JAP_hitoshi_yamakawa
+			promote_leader = yes
+			country_leader = {
+				ideology = marxism
+				expire = "1993.1.1.1"
+				traits = { JAP_socialist_revolutionary } 
+			}
+		}
+
+	}
+
+	# Kanson Arahata has the people's support
+	option = {
+		name = SEA_japan_popup_events.32.b
+		ai_chance = { 
+			base = 33 
+		}
+		
+		add_country_leader_role = {
+			character = JAP_kanson_arahata
+			promote_leader = yes
+			country_leader = {
+				ideology = marxism
+				expire = "1993.1.1.1"
+				traits = { JAP_marxist_writer } 
+			}
+		}
+
+	}
+
+	# Yamakawa Kikue has the most revolutionary ideas
+	option = {
+		name = SEA_japan_popup_events.32.c
+		ai_chance = { 
+			base = 33 
+		}
+		
+		add_country_leader_role = {
+			character = JAP_yamakawa_kikue
+			promote_leader = yes
+			country_leader = {
+				ideology = marxism
+				expire = "1993.1.1.1"
+				traits = { ARG_feminist_revolutionary } 
+			}
+		}
+
+	}
+
+}

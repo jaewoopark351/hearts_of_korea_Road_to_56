@@ -1,0 +1,54 @@
+
+	
+	MAN_kasahara_yukio={
+		name= MAN_yukio_kasahara
+		portraits={
+			army={
+				small = "gfx/interface/ideas/idea_asia_generic_land_5.dds"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = kasahara_yukio
+			allowed = {
+				original_tag = MAN
+			}
+			cost = 100
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+			}
+			traits = {
+				army_chief_reform_3
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.2
+							localization = MAN_yukio_kasahara
+						}
+					}
+				}
+			}
+		}
+	}

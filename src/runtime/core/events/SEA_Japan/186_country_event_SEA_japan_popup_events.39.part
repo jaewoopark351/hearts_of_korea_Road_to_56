@@ -1,0 +1,68 @@
+
+
+# The Revitalization of Buddhism - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.39
+	title = SEA_japan_popup_events.39.t
+	desc = SEA_japan_popup_events.39.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# This is the way forward!
+	option = {
+		name = SEA_japan_popup_events.39.a
+		ai_chance = { 
+			base = 95 # If they happen to have this specific combo, sure go for it! 
+		}
+		
+		add_country_leader_role = {
+			character = JAP_giro_senoo
+			promote_leader = yes
+			country_leader = {
+				ideology = buddhist_socialism
+				expire = "1961.1.1.1"
+				traits = { JAP_nichiren_marxist_trait } 
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		set_party_name = {
+			ideology = communism
+			long_name = JAP_youth_league_for_buddhism_party_long
+			name = JAP_youth_league_for_buddhism_party
+		}	
+
+		hidden_effect = {
+			set_country_flag = JAP_buddhist_socialist_takeover_flag
+			mark_focus_tree_layout_dirty = yes 
+			remove_advisor_role = {
+				character = JAP_giro_senoo
+				slot = political_advisor 
+			}	
+		}
+
+	}
+
+	# No, [ROOT.GetLeader] will continue to lead
+	option = {
+		name = SEA_japan_popup_events.39.b
+		ai_chance = { 
+			base = 5 
+		}
+		
+		add_political_power = 50
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_popularity = {
+			ideology = communism
+			popularity = -0.05
+		}	
+
+	}
+
+}

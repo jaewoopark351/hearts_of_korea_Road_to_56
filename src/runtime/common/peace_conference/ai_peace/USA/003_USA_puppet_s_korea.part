@@ -1,0 +1,33 @@
+
+
+
+    # If the Soviets have a puppet Korea, we want one two
+    USA_puppet_s_korea = {
+        peace_action_type = { puppet }
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 525
+                    state = 1144
+                    OR = { state = 1145 state = 1149 }
+                    OR = { state = 920 state = 1148 }
+					OR = { state = 919 state = 1150 } # HoK: Jeolla
+					state = 1146 # HoK: Jeju
+                }
+            }
+            FROM = {
+                original_tag = KOR
+            }
+            ROOT = {
+                original_tag = USA
+                has_government = democratic
+            }
+            SOV = {
+                OR = {
+                    has_war_with = JAP
+                    has_war_with = KOR
+                }
+            }
+        }
+        ai_desire = 250
+    }

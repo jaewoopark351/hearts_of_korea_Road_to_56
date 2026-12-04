@@ -1,0 +1,10 @@
+
+
+	completion_reward = {
+		add_tech_bonus = {
+			name = CHI_combined_arms_warfare
+			bonus = 1.0
+			uses = 1
+			category = cat_mechanized_equipment
+		}
+	}

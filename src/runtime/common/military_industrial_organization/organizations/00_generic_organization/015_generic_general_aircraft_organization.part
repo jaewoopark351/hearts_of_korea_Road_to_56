@@ -1,0 +1,335 @@
+
+
+
+
+
+########  ##          ###    ##    ## ########  ######  
+##     ## ##         ## ##   ###   ## ##       ##    ## 
+##     ## ##        ##   ##  ####  ## ##       ##       
+########  ##       ##     ## ## ## ## ######    ######  
+##        ##       ######### ##  #### ##             ## 
+##        ##       ##     ## ##   ### ##       ##    ## 
+##        ######## ##     ## ##    ## ########  ######  
+
+
+
+#GENERAL AIRCRAFT MANUFACTURER - Based on Focker (HOL)
+generic_general_aircraft_organization = {
+	icon = GFX_idea_generic_air_manufacturer_1
+
+	allowed = {
+		NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = CAN tag = YUG tag = ROM tag = CZE tag = HUN tag = CHI tag = MAN tag = HOL tag = INS tag = BUL tag = GRE tag = TUR tag = LAT tag = LIT original_tag = AUS tag = LUX tag = KOR tag = RAJ tag = AST tag = MEX tag = BRA tag = UKR } }
+		NOT = { tag = SPR tag = SPA tag = SPB tag = SPC tag = SPD tag = MAL tag = IRE tag = SIA tag = PHI }
+		NOT = {
+			AND = {
+				tag = POL
+				OR = {
+					has_dlc = "Poland: United and Ready"
+					has_dlc = "No Step Back"
+				}
+			}
+		}
+		NOT = {
+			tag = PRC
+		}
+		NOT = {
+			tag = HOL
+		}
+		NOT = {
+			AND = {
+				tag = POR
+				has_dlc = "La Resistance"
+			}
+		}
+		NOT = {
+			AND = {
+				OR = { tag = ETH tag = SWI }
+				has_dlc = "By Blood Alone"
+			}
+		}
+		NOT = {
+			AND = {
+				OR = { tag = FIN tag = NOR tag = DEN  tag = SWE }
+				has_dlc = "Arms Against Tyranny"
+			}
+		}
+		NOT = {
+			AND = {
+				OR = {
+					#original_tag = BRA 
+					original_tag = CHL
+					original_tag = ARG
+				} 
+				has_dlc = "Trial of Allegiance"
+			}
+		}
+		NOT = {
+			AND = {
+				original_tag = PER
+				has_dlc = "Graveyard of Empires"
+			}
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_small_plane
+		mio_cat_eq_all_medium_plane
+		mio_cat_eq_all_large_plane # mio_cat_eq_only_strategic_bomber in base game
+	}
+
+	research_categories = { air_equipment }
+	
+	tree_header_text = {
+		text = mio_header_fighter_aircraft
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_bomber_aircraft
+		x = 4
+	}
+
+	tree_header_text = {
+		text = mio_header_naval_aircraft
+		x = 7
+	}
+
+	initial_trait = {
+		name = generic_mio_initial_trait_general_aircraft_designer
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		production_bonus = {
+			production_capacity_factor = 0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_conservative_designs
+		name = generic_mio_trait_conservative_designs
+		icon = GFX_generic_mio_trait_icon_reliability
+
+		position = { x=4 y=0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_fighter_aircraft_specialists
+		name = generic_mio_trait_fighter_aircraft_specialists
+		icon = GFX_generic_mio_department_icon_plane_fighter_engine
+
+		position = { x=-3 y=1 }
+		relative_position_id = generic_mio_trait_conservative_designs
+
+		all_parents = { generic_mio_trait_conservative_designs }
+
+		limit_to_equipment_type = { mio_cat_eq_only_light_fighter_no_cv medium_plane_fighter_airframe medium_plane_scout_plane_airframe }
+
+		equipment_bonus = {
+			air_range = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_high_speed_design
+		name = generic_mio_trait_high_speed_design
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_fighter_aircraft_specialists
+
+		all_parents = { generic_mio_trait_fighter_aircraft_specialists }
+
+		mutually_exclusive = { generic_mio_trait_agility_wing_design }
+
+		limit_to_equipment_type = { mio_cat_eq_only_light_fighter_no_cv medium_plane_fighter_airframe medium_plane_scout_plane_airframe }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_agility_wing_design
+		name = generic_mio_trait_agility_wing_design
+		icon = GFX_generic_mio_trait_icon_air_agility
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_fighter_aircraft_specialists
+
+		all_parents = { generic_mio_trait_fighter_aircraft_specialists }
+
+		mutually_exclusive = { generic_mio_trait_high_speed_design }
+
+		limit_to_equipment_type = { mio_cat_eq_only_light_fighter_no_cv medium_plane_fighter_airframe medium_plane_scout_plane_airframe }
+
+		equipment_bonus = {
+			air_agility = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_fighter_aircraft_production
+		name = generic_mio_trait_fighter_aircraft_production
+		icon = GFX_generic_mio_department_icon_plane_fighter_production
+
+		position = { x=1 y=2 }
+		relative_position_id = generic_mio_trait_high_speed_design
+
+		any_parent = { generic_mio_trait_high_speed_design generic_mio_trait_agility_wing_design }
+
+		limit_to_equipment_type = { mio_cat_eq_only_light_fighter_no_cv medium_plane_fighter_airframe medium_plane_scout_plane_airframe }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_bomber_aircraft_specialists
+		name = generic_mio_trait_bomber_aircraft_specialists
+		icon = GFX_generic_mio_department_icon_plane_strategic_bomber_engine
+
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_conservative_designs
+
+		all_parents = { generic_mio_trait_conservative_designs }
+
+		limit_to_equipment_type = { small_plane_cas_airframe mio_cat_eq_only_tactical_bomber mio_cat_eq_only_strategic_bomber }
+	equipment_bonus = {
+			air_range = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_bomb_trucks
+		name = generic_mio_trait_bomb_trucks
+		icon = GFX_generic_mio_trait_icon_defense
+
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_bomber_aircraft_specialists
+
+		all_parents = { generic_mio_trait_bomber_aircraft_specialists }
+
+		mutually_exclusive = { generic_mio_trait_fast_bombers }
+
+		limit_to_equipment_type = { small_plane_cas_airframe mio_cat_eq_only_tactical_bomber mio_cat_eq_only_strategic_bomber }
+
+		equipment_bonus = {
+			air_defence = 0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_fast_bombers
+		name = generic_mio_trait_fast_bombers
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_bomber_aircraft_specialists
+
+		all_parents = { generic_mio_trait_bomber_aircraft_specialists }
+
+		mutually_exclusive = { generic_mio_trait_bomb_trucks }
+
+		limit_to_equipment_type = { small_plane_cas_airframe mio_cat_eq_only_tactical_bomber mio_cat_eq_only_strategic_bomber }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_bomber_aircraft_production
+		name = generic_mio_trait_bomber_aircraft_production
+		icon = GFX_generic_mio_department_icon_plane_strategic_bomber_production
+
+		position = { x=1 y=2 }
+		relative_position_id = generic_mio_trait_bomb_trucks
+
+		any_parent = { generic_mio_trait_bomb_trucks generic_mio_trait_fast_bombers }
+
+		limit_to_equipment_type = { small_plane_cas_airframe mio_cat_eq_only_tactical_bomber mio_cat_eq_only_strategic_bomber }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_naval_aircraft_specialists
+		name = generic_mio_trait_naval_aircraft_specialists
+		icon = GFX_generic_mio_department_icon_plane_cv_naval_bomber_engine
+
+		position = { x=3 y=1 }
+		relative_position_id = generic_mio_trait_conservative_designs
+
+		all_parents = { generic_mio_trait_conservative_designs }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe mio_cat_eq_all_cv_aircraft large_plane_maritime_patrol_plane_airframe }
+
+		equipment_bonus = {
+			air_range = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_naval_strike
+		name = generic_mio_trait_naval_strike
+		icon = GFX_generic_mio_trait_icon_torpedo_attack
+
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_naval_aircraft_specialists
+
+		all_parents = { generic_mio_trait_naval_aircraft_specialists }
+
+		mutually_exclusive = { generic_mio_trait_naval_air_patrol }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe mio_cat_eq_all_cv_aircraft large_plane_maritime_patrol_plane_airframe }
+
+		equipment_bonus = {
+			naval_strike_targetting = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_naval_air_patrol
+		name = generic_mio_trait_naval_air_patrol
+		icon = GFX_generic_mio_trait_icon_surface_detection
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_naval_aircraft_specialists
+
+		all_parents = { generic_mio_trait_naval_aircraft_specialists }
+
+		mutually_exclusive = { generic_mio_trait_naval_strike }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe mio_cat_eq_all_cv_aircraft large_plane_maritime_patrol_plane_airframe }
+
+		equipment_bonus = {
+			surface_detection = 0.05
+			air_agility = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_naval_aircraft_production
+		name = generic_mio_trait_naval_aircraft_production
+		icon = GFX_generic_mio_department_icon_plane_cv_naval_bomber_production
+
+		position = { x=1 y=2 }
+		relative_position_id = generic_mio_trait_naval_strike
+
+		any_parent = { generic_mio_trait_naval_strike generic_mio_trait_naval_air_patrol }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe mio_cat_eq_all_cv_aircraft large_plane_maritime_patrol_plane_airframe }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+}

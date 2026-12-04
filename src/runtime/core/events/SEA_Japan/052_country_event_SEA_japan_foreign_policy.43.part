@@ -1,0 +1,63 @@
+
+
+# [FROM.GetLeader] Signs the Pact
+country_event = {
+	id = SEA_japan_foreign_policy.43
+	title = SEA_japan_foreign_policy.43.t
+	desc = SEA_japan_foreign_policy.43.desc
+	picture = GFX_report_event_molotov_ribbentrop_stalin_pact
+
+	is_triggered_only = yes
+
+	option = {
+		# Splendid
+		name = SEA_japan_foreign_policy.43.a
+		
+		add_timed_idea = {
+			idea = JAP_japanese_chinese_friendship
+			days = 730
+		}
+		
+		set_rule = { can_create_factions = yes }
+		create_faction_from_template = faction_template_JAP_sino_japanese_pact
+		add_to_faction = FROM
+		add_named_threat = { threat = 3 name = SEA_japan_foreign_policy.42.t }
+
+		set_country_flag = JAP_CHI_pact_is_active_flag
+
+		add_opinion_modifier = {
+			target = FROM
+			modifier = signed_the_sino_japanese_pact_opm
+		}	
+
+		CHI = {
+			declare_war_on = {
+				target = PRC
+				type = annex_everything
+			}	
+		}
+
+		IF = {
+			limit = {
+				has_active_mission = JAP_kwantung_army_impatience
+			}
+
+			add_days_mission_timeout = {
+			    mission = JAP_kwantung_army_impatience
+			    days = 730 
+			}
+			hidden_effect = {
+				CHI = {
+					add_days_mission_timeout = {
+					    mission = CHI_kwantung_army_impatience_dummy
+					    days = 730 
+					}
+				}
+			}
+
+		}
+
+		JAP_setup_faction_wide_aoe_effects_root = yes
+
+	}
+}

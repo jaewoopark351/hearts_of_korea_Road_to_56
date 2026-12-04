@@ -1,0 +1,46 @@
+
+
+		completion_reward = {
+				
+			add_relation_modifier = {
+				target = ETH
+				modifier = JAP_support_ethiopia_static_modifier 
+			}
+			add_relation_rule_override = {
+				target = ETH
+				can_send_volunteers = yes
+			}
+			ETH = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = JAP_sent_eth_aid_opm
+				}	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			ETH = {
+				country_event = {
+					id = SEA_japan_foreign_policy.75
+					hours = 2
+				}	
+			}
+
+			hidden_effect = {
+				add_timed_idea = {
+					idea = JAP_aid_ETH
+					days = 730
+				}
+				add_ai_strategy = {
+					type = send_volunteers_desire
+					id = ETH
+					value = 350
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ETH
+					value = 100
+				}
+			}
+			
+		}

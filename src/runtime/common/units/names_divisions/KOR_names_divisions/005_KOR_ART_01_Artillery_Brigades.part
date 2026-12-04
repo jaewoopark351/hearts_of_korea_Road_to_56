@@ -1,0 +1,28 @@
+
+
+KOR_ART_01 = 
+{
+	name = "Artillery Brigades"
+	
+	for_countries = { KOR }
+	
+	can_use = { always = yes }
+	
+	division_types = { "infantry" }
+	
+	fallback_name = "Je %d Pobyeong-Yeodan"
+	
+	ordered = 
+	{
+		4 = { "Sudo-Pobyeong-Yeodan 'Chung-ui-pobyeong'" }		#0~11 Historical and present ROKA Artillery Brigade under the direct control of the I~XI Corps
+		1 = { "Je %d Pobyeong-Yeodan 'Bi-ho-pobyeong'" }
+		2 = { "Je %d Pobyeong-Yeodan 'Ssang-ryong-pobyeong'" }
+		3 = { "Je %d Pobyeong-Yeodan 'San-ak-pobyeong'" }
+		5 = { "Je %d Pobyeong-Yeodan 'Seung-jin-pobyeong'" }
+		6 = { "Je %d Pobyeong-Yeodan 'Jin-gun-pobyeong'" }
+		7 = { "Je %d Pobyeong-Yeodan 'Buk-jin-pobyeong'" }
+		8 = { "Je %d Pobyeong-Yeodan 'Dong-hae-pobyeong'" }
+		9 = { "Je %d Pobyeong-Yeodan 'Chung-mu-pobyeong'" }
+		11 = { "Je %d Pobyeong-Yeodan 'Chung-ryeol-pobyeong'" }
+	}
+}

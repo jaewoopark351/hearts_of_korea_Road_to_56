@@ -1,0 +1,30 @@
+
+
+#facist korea damend mongolia
+country_event = {
+	id = kor_events.22
+	title = kor_events.22.t
+	desc = kor_events.22.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#accept their demand
+		name = kor_events.22.a
+		ai_chance = {
+			factor = 1
+		}
+		KOR = {
+			country_event = { id = kor_events.23 days = 1 }
+		}
+	}
+	option = {	#ignore their demand
+		name = kor_events.22.b
+		ai_chance = {
+			factor = 9
+		}
+		KOR = {
+			country_event = { id = kor_events.24 days = 1 }
+		}
+	}
+}

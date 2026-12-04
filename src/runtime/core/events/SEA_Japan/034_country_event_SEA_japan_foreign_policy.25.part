@@ -1,0 +1,34 @@
+
+
+# [FROM.GetNameDefCap] Militarizes the Tibet Improvement Party - event for TIB
+country_event = {
+	id = SEA_japan_foreign_policy.25
+	title = SEA_japan_foreign_policy.25.t
+	desc = SEA_japan_foreign_policy.25.desc
+	picture = GFX_report_event_TIB_tibetan_army
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# The Co-Prosperity Sphere entices them...
+	option = { 
+		name = SEA_japan_foreign_policy.25.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_manpower = -500
+
+		add_stability = -0.1
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.1
+		}
+
+	}
+
+}

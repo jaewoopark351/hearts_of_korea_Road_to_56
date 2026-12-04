@@ -1,0 +1,41 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_gather_royal_pacifists_support_tt
+				
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.05
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					JAP_tadaichi_wakamatsu = {
+						NOT = {
+							has_trait = JAP_government_supporter
+						}
+					}
+				}
+				JAP_tadaichi_wakamatsu = {
+					remove_trait = {
+						trait = JAP_IJA_loyalist
+					}
+					add_trait = {
+						trait = JAP_government_supporter
+					}	
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			
+			JAP_small_government_faction_gain = yes
+
+			hidden_effect = {
+				mark_focus_tree_layout_dirty = yes
+				set_country_flag = JAP_will_replace_hirohito_with_nobuhito_flag
+			}
+			
+		}

@@ -1,0 +1,27 @@
+
+
+		completion_reward = {
+			
+			JAP_add_or_modify_showa_statism = yes
+
+			add_to_variable = { JAP_showa_statism_stability_factor = 0.05 tooltip = stability_factor_tt }
+			add_to_variable = { JAP_showa_statism_conscription_factor = 0.05 tooltip = conscription_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			unlock_decision_tooltip = {
+			    decision = JAP_luxury_is_the_enemy_decision
+			    show_effect_tooltip = no
+			}
+			#custom_effect_tooltip = generic_skip_one_line_tt
+			unlock_decision_tooltip = {
+			    decision = JAP_form_a_labor_patriot_corps_decision
+			    show_effect_tooltip = no
+			}
+			#custom_effect_tooltip = generic_skip_one_line_tt
+			unlock_decision_tooltip = {
+			    decision = JAP_produce_bullet_stamps_decision
+			    show_effect_tooltip = no
+			}
+			
+		}

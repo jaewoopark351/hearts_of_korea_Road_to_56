@@ -1,0 +1,7 @@
+
+JAP_zaibatsu_faction_is_tier_3_at_least = {
+	OR = {
+		has_idea = JAP_zaibatsu_faction_tier_3
+		has_idea = JAP_zaibatsu_faction_tier_4
+	}
+}

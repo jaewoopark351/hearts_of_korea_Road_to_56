@@ -1,0 +1,44 @@
+
+
+
+	on_subject_autonomy_level_change = {
+		effect = {	#PHI: return oil/advisors if no longer allied with USA/JAP
+			if = {
+				limit = {
+					original_tag = PHI
+				}
+				if = {
+					limit = {
+						has_resources_rights = {
+							state = 371
+						}
+						NOT = {
+							is_ally_with = USA
+						}
+					}
+					remove_resource_rights = 371
+				}
+				if = {
+					limit = {
+						has_character = JAP_kiyoshi_hasegawa
+						NOT = {
+							is_ally_with = JAP
+						}
+					}
+					set_nationality = {
+						target_country = JAP
+						character = JAP_kiyoshi_hasegawa
+					}
+				}
+			}
+		}
+		effect = {	#JAP: lose US puppet cosmetic tag if no longer a US puppet 
+			IF = {
+				limit = {
+					original_tag = JAP
+					has_cosmetic_tag = JAP_us_occupation
+				}
+				drop_cosmetic_tag = yes
+			}
+		}
+	}

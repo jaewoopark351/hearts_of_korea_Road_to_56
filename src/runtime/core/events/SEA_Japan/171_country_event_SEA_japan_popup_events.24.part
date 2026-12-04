@@ -1,0 +1,29 @@
+
+
+# The Imperial Army Surrenders - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.24
+	title = SEA_japan_popup_events.24.t
+	desc = SEA_japan_popup_events.24.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# We have reclaimed our future!
+	option = {
+		name = SEA_japan_popup_events.24.a
+		
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.05
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_war_support = 0.05
+
+	}
+
+}

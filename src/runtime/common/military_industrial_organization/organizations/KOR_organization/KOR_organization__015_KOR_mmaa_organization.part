@@ -1,0 +1,28 @@
+
+KOR_mmaa_organization = {
+	include = generic_support_equipment_organization
+	icon = GFX_idea_kor_mmaa
+	allowed = {
+		tag = KOR
+	}
+	available = {
+		owner = { has_completed_focus = KOR_expansion_of_non_combat_support_units }
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_mmaa_support_standardization
+		name = HOK_KOR_mio_trait_mmaa_support_standardization
+		icon = GFX_HOK_KOR_mio_trait_mmaa_support_standardization
+		special_trait_background = yes
+		position = { x = -2 y = 0 }
+		relative_position_id = generic_mio_trait_private_scientists_program
+		any_parent = { generic_mio_trait_private_scientists_program }
+		available = {
+			FROM = { has_completed_focus = KOR_expansion_of_non_combat_support_units }
+		}
+		production_bonus = {
+			production_cost_factor = -0.1
+		}
+	}
+}

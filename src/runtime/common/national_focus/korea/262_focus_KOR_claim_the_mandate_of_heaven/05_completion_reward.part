@@ -1,0 +1,23 @@
+
+		
+		completion_reward = {
+			custom_effect_tooltip = SOV_an_empire_in_the_pacific_tt
+			hidden_effect = {
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = SIK
+							is_core_of = XSM
+							is_core_of = SHX
+							is_core_of = PRC
+							is_core_of = CHI
+							is_core_of = YUN
+							is_core_of = GXC
+							is_core_of = MEN
+							is_core_of = MAN
+						}
+					}
+					add_claim_by = ROOT
+				}
+			}
+		}

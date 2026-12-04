@@ -1,0 +1,42 @@
+
+
+	#20261108_kpopmodder: Develop state 1151 independently and grant its conserved regional reward once.
+	HOK_KOR_cndp_develop_pyeonganbuk = {
+		icon = GFX_HOK_KOR_decision_cndp_pyeonganbuk
+		allowed = { tag = KOR }
+		visible = {
+			has_country_flag = HOK_KOR_cndp_state_projects_v1
+			has_completed_focus = KOR_comprehensive_national_development_plan
+			1151 = { NOT = { has_state_flag = HOK_KOR_cndp_developed_v1 } }
+		}
+		available = {
+			has_tech = construction3
+			num_of_civilian_factories_available_for_projects > 5
+			HOK_KOR_cndp_pyeonganbuk_territory_trigger = yes
+			custom_trigger_tooltip = { tooltip = HOK_KOR_cndp_meaningful_space 1151 = { HOK_KOR_cndp_pyeonganbuk_benefit_trigger = yes } }
+		}
+		highlight_states = { highlight_state_targets = { state = 1151 } }
+		fire_only_once = no
+		cost = 75
+		days_remove = 90
+		modifier = { civilian_factory_use = 5 }
+		cancel_trigger = {
+			OR = {
+				NOT = { HOK_KOR_cndp_pyeonganbuk_territory_trigger = yes }
+				1151 = { NOT = { HOK_KOR_cndp_pyeonganbuk_benefit_trigger = yes } }
+			}
+		}
+		cancel_effect = { }
+		remove_effect = {
+			if = {
+				limit = {
+					HOK_KOR_cndp_pyeonganbuk_territory_trigger = yes
+					1151 = { HOK_KOR_cndp_pyeonganbuk_benefit_trigger = yes }
+				}
+				1151 = {
+					add_extra_state_shared_building_slots = 1
+					set_state_flag = HOK_KOR_cndp_developed_v1
+				}
+			}
+		}
+	}

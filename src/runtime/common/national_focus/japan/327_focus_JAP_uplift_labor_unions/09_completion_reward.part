@@ -1,0 +1,28 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					NOT = {
+						has_idea = JAP_strong_unions_idea
+					}
+				}
+				add_ideas = JAP_strong_unions_idea 
+			}
+			ELSE = {
+				add_stability = 0.1
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}	
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_hisachi_aso
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_suzuki_bunji
+			
+		}

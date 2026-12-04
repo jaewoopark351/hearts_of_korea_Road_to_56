@@ -1,0 +1,9 @@
+
+
+		completion_reward = {
+			
+			JAP_add_or_modify_showa_statism = yes
+
+			add_to_variable = { JAP_showa_statism_monthly_population = 0.1 tooltip = monthly_population_tt }
+			
+		}

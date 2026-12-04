@@ -1,0 +1,14 @@
+
+
+		completion_reward = {
+
+			set_cosmetic_tag = JAP_pure_buddhist_land_tag 
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			swap_ideas = {
+				remove_idea = JAP_buddhist_socialism_idea
+				add_idea = JAP_buddhist_socialism_idea_2
+			}	
+
+		}

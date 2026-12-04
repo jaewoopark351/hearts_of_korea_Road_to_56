@@ -1,0 +1,12 @@
+
+
+	completion_reward = {		
+		434 = { #Arunachal Pradesh
+			set_state_flag = CHI_needed_for_the_hump
+		}
+		747 = { #Dali
+			set_state_flag = CHI_needed_for_the_hump
+		}	
+		set_variable = { CHI_the_hump_current_level = 1 }
+		add_offsite_building = { type = arms_factory level = 1 }
+	}

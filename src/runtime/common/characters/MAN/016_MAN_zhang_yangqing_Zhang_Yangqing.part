@@ -1,0 +1,20 @@
+
+	
+	MAN_zhang_yangqing = {
+		name = "Zhang Yangqing"
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_asia_generic_fascism.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = zhang_yangqing
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				smooth_talking_charmer
+			}
+		}
+	}

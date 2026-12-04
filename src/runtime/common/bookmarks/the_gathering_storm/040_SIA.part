@@ -1,0 +1,20 @@
+
+
+		SIA = {
+			minor = yes
+			history = SIA_GATHERING_STORM_r56_DESC
+			ideology = neutrality
+			version = base_game
+			label = { country_asia new_r56_content }
+			ideas = {
+				SIA_rama_viii_r56
+				SIA_state_of_the_civilian_wing_r56
+				SIA_siamese_ultranationalist_movement_r56
+				SIA_agrarian_society_r56
+			}
+			focuses = {
+				SIA_address_rama_viis_abdication_r56
+				SIA_towards_a_great_thai_empire_r56
+				SIA_amend_the_military_service_act_r56
+			}
+		}

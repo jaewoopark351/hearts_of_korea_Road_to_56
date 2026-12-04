@@ -1,0 +1,18 @@
+
+		
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_government = neutrality } }
+				set_cosmetic_tag = KOR_Hwan_neutrality
+			}
+			else = { 
+				set_cosmetic_tag = KOR_Hwan
+			}
+			set_rule = { can_create_factions = no }
+			set_rule = { can_force_government = no }
+			set_rule = { can_join_factions = no }
+			set_rule = { can_puppet = no }
+			set_rule = { can_declare_war_on_same_ideology = yes }
+			set_rule = { can_only_justify_war_on_threat_country = no }
+			leave_faction = yes
+		}

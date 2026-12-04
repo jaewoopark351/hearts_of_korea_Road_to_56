@@ -1,0 +1,15 @@
+
+		completion_reward = {
+			remove_ideas = KOR_home_of_the_free
+			set_cosmetic_tag = KOR_PRK_communism
+			set_party_name = { ideology = communism long_name = KOR_communist_party_korea_long name = KOR_communist_party_korea }
+			
+			hidden_effect = {
+				set_capital = { state = 525 remember_old_capital = no }
+				set_victory_points = {
+					province = 13557
+					value = 15
+				}
+				news_event = { id = newsk.9 hours = 6 }
+			}
+		}

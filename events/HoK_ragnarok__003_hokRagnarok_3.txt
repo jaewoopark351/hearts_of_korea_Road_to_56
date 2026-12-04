@@ -1,0 +1,52 @@
+add_namespace = hokRagnarok
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+
+#the great korean war begins! (step 2)
+country_event = {
+	id = hokRagnarok.3
+	title = hokRagnarok.3.t
+	desc = hokRagnarok.3.d
+	picture = GFX_report_event_kor_intro
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {	#bring it on!
+		name = hokRagnarok.3.a
+		ai_chance = {
+			base = 10
+		}
+		every_country = {
+			limit = {
+				OR = {
+					original_tag = POL
+					original_tag = CZE
+					original_tag = ROM
+					original_tag = HUN
+					original_tag = YUG
+					original_tag = BUL
+					original_tag = GRE
+					original_tag = TUR
+					original_tag = POR
+					original_tag = HOL
+					original_tag = BEL
+					original_tag = DEN
+					original_tag = SWI
+					original_tag = IRE
+					original_tag = AUS
+					original_tag = ALB
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = KOR
+			}
+		}
+		
+		KOR = {
+			country_event = { id = hokRagnarok.4 days = 7 }
+		}
+	}
+}

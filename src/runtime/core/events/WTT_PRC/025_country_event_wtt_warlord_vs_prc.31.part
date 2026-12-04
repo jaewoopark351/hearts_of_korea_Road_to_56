@@ -1,0 +1,36 @@
+
+
+
+#Soviet asks WTT_communist_china to become puppet
+country_event = {
+	id = wtt_warlord_vs_prc.31
+	title = wtt_warlord_vs_prc.31.t
+	desc = wtt_warlord_vs_prc.31.desc
+	picture = GFX_report_event_stalin_01
+
+	is_triggered_only = yes
+	
+	#Accept puppet
+	option = {
+		name = wtt_warlord_vs_prc.31.a
+		ai_chance = {
+			base = 10
+		}
+		FROM = {
+			puppet = ROOT
+			country_event = { id = wtt_warlord_vs_prc.32 }
+		}
+	}
+
+	#Never
+	option = {
+		name = wtt_warlord_vs_prc.31.b
+		ai_chance = { 
+			base = 10
+		}
+		FROM = {
+			country_event = { id = wtt_warlord_vs_prc.3 }
+		}
+		PRC_soviet_tribute_clear_all = yes
+	}
+}

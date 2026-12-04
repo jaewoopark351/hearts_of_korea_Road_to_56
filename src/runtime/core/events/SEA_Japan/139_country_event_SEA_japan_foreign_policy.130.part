@@ -1,0 +1,26 @@
+
+
+# [FROM.GetLeader] Rejects our Demands - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.130
+	title = SEA_japan_foreign_policy.130.t
+	desc = SEA_japan_foreign_policy.130.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	# Then we must take back our territory by force!
+	option = {
+		name = SEA_japan_foreign_policy.130.a
+
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+			expire = 0
+		}	
+
+	}
+
+}

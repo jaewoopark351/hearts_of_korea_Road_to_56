@@ -1,0 +1,6 @@
+		id = JAP_bribe_generals
+		icon = GFX_focus_BRA_reach_out_to_military_dem
+		#mutually_exclusive = { focus = }
+		x = 6
+		y = 2
+		relative_position_id = JAP_sway_the_navy_moderates

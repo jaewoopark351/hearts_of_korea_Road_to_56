@@ -1,0 +1,57 @@
+
+
+
+KOR_hey_dont_give_your_rifle_to_china = {
+	allowed = {
+		original_tag = KOR
+	}
+
+	enable = {
+		OR = {
+			date < 1944.6.1
+		}
+	}
+
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = MAN
+		value = -9999
+	}
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = CHI
+		value = -9999
+	}
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = YUN
+		value = -9999
+	}
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = SHX
+		value = -9999
+	}
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = XSM
+		value = -999
+	}
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = SIK
+		value = -9999
+	}
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = PRC
+		value = -9999
+	}
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = GXC
+		value = -9999
+	}
+}

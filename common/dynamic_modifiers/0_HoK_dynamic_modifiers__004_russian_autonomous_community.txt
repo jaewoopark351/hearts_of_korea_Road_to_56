@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+
+
+russian_autonomous_community = {
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_capital_of_the_tsars
+	
+	state_production_speed_buildings_factor = -0.05
+	supply_factor = 0.15
+}
+
+
+

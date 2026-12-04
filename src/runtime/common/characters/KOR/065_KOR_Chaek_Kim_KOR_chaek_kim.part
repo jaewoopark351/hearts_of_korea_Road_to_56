@@ -1,0 +1,23 @@
+
+
+	KOR_Chaek_Kim={
+		name=KOR_chaek_kim
+		portraits={
+			army={
+				large="GFX_Portrait_Korea_Generic_land_1"
+				small="GFX_Portrait_Korea_Generic_land_1_small"
+			}
+		}
+		corps_commander={
+			traits = { infantry_officer trait_cautious }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			
+			visible = { 
+				has_completed_focus = KOR_lessons_form_the_civil_war 
+			}
+		}
+	}

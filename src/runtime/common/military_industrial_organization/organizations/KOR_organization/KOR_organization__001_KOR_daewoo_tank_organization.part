@@ -1,0 +1,29 @@
+#TANK
+
+KOR_daewoo_tank_organization = {
+	include = generic_tank_organization 
+	icon = GFX_idea_kor_daewoo
+	allowed = {
+		tag = KOR
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_daewoo_standardized_parts
+		name = HOK_KOR_mio_trait_daewoo_standardized_parts
+		icon = GFX_HOK_KOR_mio_trait_daewoo_standardized_parts
+		special_trait_background = yes
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_mio_trait_simplified_suspension
+		any_parent = { generic_mio_trait_simplified_suspension }
+		available = {
+			FROM = { has_completed_focus = KOR_army_augmentation }
+		}
+		equipment_bonus = {
+			reliability = 0.05
+		}
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+}

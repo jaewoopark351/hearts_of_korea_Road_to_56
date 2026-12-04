@@ -1,0 +1,120 @@
+
+	
+	KOR_liberation_of_pamanyungan = {
+	
+		icon = generic_form_nation
+		
+		available = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+			controls_state = 522
+			controls_state = 520
+			controls_state = 519
+			controls_state = 521
+			controls_state = 285
+			controls_state = 517
+			controls_state = 518
+			#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+			controls_state = 674
+			controls_state = 870
+			controls_state = 871
+			controls_state = 872
+			controls_state = 873
+		}
+		
+		cost = 0
+		
+		visible = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+		}
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = AST
+					NOT = { AST = { has_government = democratic } }
+				}
+				hidden_effect = {
+					AST = {
+						set_state_controller = 522
+						set_state_controller = 520
+						set_state_controller = 519
+						set_state_controller = 521
+						set_state_controller = 285
+						set_state_controller = 517
+						set_state_controller = 518
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						set_state_controller = 674
+						set_state_controller = 870
+						set_state_controller = 871
+						set_state_controller = 872
+						set_state_controller = 873
+					}
+				}
+				AST = {
+					start_civil_war = {
+						ideology = democratic
+						size = 1
+						
+						transfer_state = 522
+						transfer_state = 520
+						transfer_state = 519
+						transfer_state = 521
+						transfer_state = 285
+						transfer_state = 517
+						transfer_state = 518
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						transfer_state = 674
+						transfer_state = 870
+						transfer_state = 871
+						transfer_state = 872
+						transfer_state = 873
+						
+						KOR = {
+							puppet = PREV
+							set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+						}
+						set_cosmetic_tag = AST_pamanyungan
+						create_country_leader = {
+							name = "James Niungga"
+							picture = GFX_Portrait_Africa_Generic_3
+							expire = "1965.1.1"
+							ideology = socialism
+						}
+					}
+				}
+			}
+			else = {
+				AST = {
+					transfer_state = 522
+					transfer_state = 520
+					transfer_state = 519
+					transfer_state = 521
+					transfer_state = 285
+					transfer_state = 517
+					transfer_state = 518
+					#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+					transfer_state = 674
+					transfer_state = 870
+					transfer_state = 871
+					transfer_state = 872
+					transfer_state = 873
+					set_cosmetic_tag = AST_pamanyungan
+					create_country_leader = {
+						name = "James Niungga"
+						picture = GFX_Portrait_Africa_Generic_3
+						expire = "1965.1.1"
+						ideology = socialism
+					}
+				}
+				set_autonomy = { target = AST autonomy_state = autonomy_dominion }
+			}
+		}
+	}

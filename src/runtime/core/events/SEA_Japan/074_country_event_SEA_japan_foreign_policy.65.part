@@ -1,0 +1,20 @@
+
+
+# [FROM.GetNameDefCap] Rejects the Merger - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.65
+	title = SEA_japan_foreign_policy.65.t
+	desc = SEA_japan_foreign_policy.65.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# They will accept in due time..
+	option = { 
+		name = SEA_japan_foreign_policy.65.a
+
+	}
+
+}

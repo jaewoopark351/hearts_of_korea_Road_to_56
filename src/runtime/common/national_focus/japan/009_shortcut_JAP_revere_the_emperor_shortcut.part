@@ -1,0 +1,10 @@
+
+
+	shortcut = { 
+		name = JAP_revere_the_emperor_shortcut
+		target = JAP_revere_the_emperor_destroy_the_traitors 
+		scroll_wheel_factor = 0.6
+		trigger = {
+			has_dlc = "No Compromise, No Surrender"
+		}
+	}

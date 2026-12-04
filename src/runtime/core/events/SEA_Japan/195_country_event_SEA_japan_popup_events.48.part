@@ -1,0 +1,64 @@
+
+
+# Tokugawa Iesato Declares a National Emergency - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.48
+	title = SEA_japan_popup_events.48.t
+	desc = SEA_japan_popup_events.48.desc
+	picture = GFX_report_event_jap_imperial_family
+
+	trigger = {
+
+		tag = JAP
+	
+		has_dlc = "No Compromise, No Surrender"
+
+		has_government = democratic
+
+		has_country_leader = {
+			ruling_only = yes
+			character = JAP_tokugawa_iesato
+		}	
+		
+		has_civil_war = no
+		has_war = yes
+
+		has_completed_focus = JAP_crush_the_internal_factions
+
+		any_core_state = {
+			JAP_is_home_islands_state = yes
+			NOT = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+
+		NOT = {
+			has_global_flag = JAP_national_emergency_declared
+		}
+		
+	}
+
+	mean_time_to_happen = { days = 84 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = JAP_national_emergency_declared 
+		}
+	}
+
+	option = {
+		name = SEA_japan_popup_events.48.a
+
+		add_country_leader_trait = JUNO_emergency_powers
+
+		hidden_effect = {
+			set_cosmetic_tag = JAP_tokugawa_restored
+		}
+
+	}
+
+}

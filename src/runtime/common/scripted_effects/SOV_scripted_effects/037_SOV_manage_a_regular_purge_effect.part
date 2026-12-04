@@ -1,0 +1,114 @@
+
+
+
+###############
+### PHASE 2 ###
+###############
+#Set the Area to be purged (admin, army, navy, airforce) [AREA]
+
+# REGULAR PURGE
+SOV_manage_a_regular_purge_effect = { # Phase 2: Set the Area to be purged (admin, army, navy, airforce), then set the actual targets (people), then trigger event (Phase 3)
+	# Randomly choose an area to purge
+	random_list = {
+		25 = { # ADMINISTRATION
+			modifier = { #Don't repeat last purge please
+				factor = 0.1
+				check_variable = { SOV_last_regular_purge_area = 1 }
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					is_character_slot = political_advisor
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			modifier = { #Yagoda is in the NKVD -> He shall be purged
+				factor = 1.5
+				has_idea = SOV_genrikh_yagoda
+			}
+			modifier = { #There are no purges available
+				factor = 0
+				NOT = {
+					any_character = {
+						is_character_slot = political_advisor
+						SOV_character_can_be_purged = yes
+					}
+				}
+				has_idea = SOV_understaffed_bureaucracy
+				has_idea = SOV_lavrenty_beriya
+			}
+			SOV_pick_regular_purge_administration_type_effect = yes
+		}
+		25 = { # ARMY
+			modifier = { #Don't repeat last purge please
+				factor = 0.1
+				check_variable = { SOV_last_regular_purge_area = 2 }
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					has_character_flag = SOV_potential_target_flag
+					OR = {
+						is_army_leader = yes
+						has_army_ledger = yes
+					}
+				}
+			}
+			modifier = { #There are no purges available
+				factor = 0
+				NOT = {
+					any_army_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+				has_idea = SOV_anti_soviet_military_thinking_banned_army
+				has_idea = SOV_training_activities_curtailed
+			}
+			SOV_pick_regular_purge_army_type_effect = yes
+		}
+		25 = { # NAVY
+			modifier = { #Don't repeat last purge please
+				factor = 0.1
+				check_variable = { SOV_last_regular_purge_area = 3 }
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_navy_leader = {
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			modifier = { #There are no purges available
+				factor = 0
+				NOT = {
+					any_navy_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+				has_idea = SOV_anti_soviet_military_thinking_banned_navy
+				has_idea = SOV_shipyard_staff_purged
+			}
+			SOV_pick_regular_purge_navy_type_effect = yes
+		}
+		25 = { # AIRFORCE
+			modifier = { #Don't repeat last purge please
+				factor = 0.1
+				check_variable = { SOV_last_regular_purge_area = 4 }
+			}
+			modifier = { #Someone is a potential targets
+				factor = 2
+				any_character = {
+					has_air_ledger = yes
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			modifier = { #There are no purges available
+				factor = 0
+				has_idea = SOV_anti_soviet_military_thinking_banned_airforce
+				has_idea = SOV_ground_based_training
+			}
+			SOV_pick_regular_purge_airforce_type_effect = yes
+		}
+	}
+}

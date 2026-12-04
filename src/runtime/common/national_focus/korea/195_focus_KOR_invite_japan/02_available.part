@@ -1,0 +1,9 @@
+
+		available = {
+			and = {
+				KOR = { is_subject = no }
+				not = { has_war_with = JAP }
+				JAP = { is_subject = no }
+				JAP = { has_government = democratic }
+			}
+		}

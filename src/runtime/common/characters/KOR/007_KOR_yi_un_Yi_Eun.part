@@ -1,0 +1,101 @@
+
+
+	# Yi Un
+	KOR_yi_un={
+		name="Yi Eun"
+		portraits={
+			civilian={
+				large="gfx/leaders/KOR/r56_portrait_KOR_Yi_Un.dds"
+			}
+			army = {
+				large = "gfx/leaders/KOR/r56_portrait_KOR_Yi_Un.dds"
+				small = "gfx/interface/ideas/kor/r56_idea_KOR_advisor_un.dds"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = yi_un_high_command
+			allowed = {
+				original_tag  = KOR
+			}
+			available = {
+				OR = {
+					is_subject_of = JAP
+					has_government = neutrality
+					has_government = fascism
+				}
+				NOT = {
+					has_idea = yi_un_army
+					has_idea = yi_un_air
+				}
+			}
+			traits = {
+				air_close_air_support_2
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = yi_un_army
+			allowed = {
+				original_tag  = KOR
+			}
+			available = {
+				OR = {
+					is_subject_of = JAP
+					has_government = neutrality
+					has_government = fascism
+				}
+				NOT = {
+					has_idea = yi_un_air
+					has_idea = yi_un_high_command
+				}
+			}
+			traits = {
+				army_chief_drill_2
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = yi_un_air
+			allowed = {
+				original_tag  = KOR
+			}
+			available = {
+				OR = {
+					is_subject_of = JAP
+					has_government = neutrality
+					has_government = fascism
+				}
+				NOT = {
+					has_idea = yi_un_army
+					has_idea = yi_un_high_command
+				}
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor  = 1
+			}
+		}
+		country_leader={
+			ideology= fascism_ideology
+			expire="1989.4.30.1"
+			traits = { eager_collaborator army_connections r56_trait_opposed_to_communism }
+			id=-1
+		}
+		field_marshal = {
+			traits = { air_force_ties }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				has_country_leader = {
+					character = KOR_yi_un
+					ruling_only = yes
+				}
+			}
+		}
+	}

@@ -1,0 +1,24 @@
+
+
+	KOR_Dongjin_Yeom={
+		name=KOR_dongjin_yeom
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Dongjin_Yeom_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = dongjin_yeom
+			available = {
+				has_intelligence_agency = yes 
+			}
+			allowed = {
+				original_tag = KOR
+				has_dlc = "La Resistance"
+			}
+			traits = {
+				head_of_intelligence 
+			}
+		}		
+	}

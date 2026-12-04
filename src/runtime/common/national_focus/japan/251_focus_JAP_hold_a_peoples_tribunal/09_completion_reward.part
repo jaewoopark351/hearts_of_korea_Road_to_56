@@ -1,0 +1,32 @@
+
+
+		completion_reward = {
+
+			add_political_power = 75
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_hold_a_peoples_tribunal_tt
+			IF = {
+				limit = {	 # So that the tooltip doesn't break as much once the focus has been taken
+					NOT = {
+						has_completed_focus = JAP_hold_a_peoples_tribunal
+					}
+				}
+				effect_tooltip = {
+					retire_character = JAP_fushimi_hiroyasu
+					retire_character = JAP_torashiro_kawabe
+					retire_character = JAP_nishizo_tsukahara
+					retire_character = JAP_heisuke_yanagawa
+				}
+			}
+
+			hidden_effect = {
+				retire_character = JAP_fushimi_hiroyasu
+				retire_character = JAP_torashiro_kawabe
+				retire_character = JAP_nishizo_tsukahara
+				retire_character = JAP_heisuke_yanagawa
+			}
+				
+			
+		}

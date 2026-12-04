@@ -1,0 +1,18 @@
+
+
+#Fate of HMS Tiger
+country_event = {
+	id = kor_events.7
+	title = kor_events.7.t
+	desc = kor_events.7.d
+	picture = GFX_report_event_usa_heavy_cruiser
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.7.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

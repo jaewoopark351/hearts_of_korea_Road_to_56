@@ -1,0 +1,12 @@
+
+
+		available = {
+			761 = {
+				state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+			}
+			MON = {
+				NOT = {
+					is_ally_with = ROOT
+				}
+			}
+		}

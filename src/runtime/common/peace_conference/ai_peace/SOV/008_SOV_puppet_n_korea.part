@@ -1,0 +1,22 @@
+
+
+    # Create a Korean puppet in North Korea.
+    SOV_puppet_n_korea = {
+        peace_action_type = { puppet }
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                    OR = { OR = { state = 527 state = 1151 } OR = { state = 917 state = 1153 } }
+                    OR = { OR = { state = 918 state = 1152 } }
+                }
+            }
+            FROM = {
+                original_tag = KOR
+            }
+            ROOT = {
+                original_tag = SOV
+                has_government = communism
+            }
+        }
+        ai_desire = 100 
+    }

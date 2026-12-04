@@ -1,0 +1,49 @@
+	HOK_KOR_send_medical_equipment = {
+		icon = generic_prepare_civil_war
+		target_array = global.countries
+		target_root_trigger = {
+			has_completed_focus = HOK_KOR_overseas_medical_detachments
+			has_government = democratic
+		}
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { tag = KOR }
+				has_war = yes
+				OR = {
+					is_in_faction_with = ROOT
+					has_volunteers_amount_from = { tag = ROOT count > 0 }
+				}
+				NOT = { has_war_with = ROOT }
+			}
+		}
+		visible = { has_completed_focus = HOK_KOR_overseas_medical_detachments }
+		available = {
+			has_government = democratic
+			has_capitulated = no
+			has_equipment = { support_equipment > 49 }
+		}
+		cost = 10
+		days_re_enable = 60
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 0 NOT = { has_equipment = { support_equipment > 299 } } }
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_equipment = { support_equipment > 49 }
+					FROM = {
+						exists = yes
+						has_war = yes
+						NOT = { has_war_with = ROOT }
+						OR = {
+							is_in_faction_with = ROOT
+							has_volunteers_amount_from = { tag = ROOT count > 0 }
+						}
+					}
+				}
+				send_equipment = { type = support_equipment amount = 50 target = FROM }
+			}
+		}
+	}

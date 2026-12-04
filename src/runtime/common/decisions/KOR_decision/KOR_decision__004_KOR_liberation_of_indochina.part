@@ -1,0 +1,93 @@
+
+	KOR_liberation_of_indochina = {
+	
+		icon = generic_form_nation
+		
+		available = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+			controls_state = 671
+			controls_state = 670
+			controls_state = 741
+			controls_state = 286
+			#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+			controls_state = 924
+			controls_state = 925
+			controls_state = 926
+			controls_state = 927
+			controls_state = 928
+		}
+		
+		cost = 0
+		
+		visible = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+		}
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = VIN
+					NOT = { VIN = { has_government = democratic } }
+				}
+				hidden_effect = {
+					VIN = {
+						set_state_controller = 671
+						set_state_controller = 670
+						set_state_controller = 741
+						set_state_controller = 286
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						set_state_controller = 924
+						set_state_controller = 925
+						set_state_controller = 926
+						set_state_controller = 927
+						set_state_controller = 928
+					}
+				}
+				VIN = {
+					start_civil_war = {
+						ideology = democratic
+						size = 1
+						
+						transfer_state = 671
+						transfer_state = 670
+						transfer_state = 741
+						transfer_state = 286
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						transfer_state = 924
+						transfer_state = 925
+						transfer_state = 926
+						transfer_state = 927
+						transfer_state = 928
+						
+						KOR = {
+							puppet = PREV
+							set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+						}
+					}
+				}
+			}
+			else = {
+				VIN = {
+					transfer_state = 671
+					transfer_state = 670
+					transfer_state = 741
+					transfer_state = 286
+					#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+					transfer_state = 924
+					transfer_state = 925
+					transfer_state = 926
+					transfer_state = 927
+					transfer_state = 928
+				}
+				set_autonomy = { target = VIN autonomy_state = autonomy_dominion }
+			}
+		}
+	}

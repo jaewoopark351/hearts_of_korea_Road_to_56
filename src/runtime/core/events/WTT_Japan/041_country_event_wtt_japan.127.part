@@ -1,0 +1,228 @@
+
+
+# Event for Japan that China has accepted
+country_event = {
+	id = wtt_japan.127
+	title = wtt_japan.127.t
+	desc = wtt_japan.127.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# They have accepted.
+	option = {
+		name = wtt_japan.127.a
+		if = {
+			limit = {
+				NOT = {
+					MAN = {
+						controls_state = 525
+						AND = { controls_state = 527 controls_state = 1151 }
+						AND = { controls_state = 917 controls_state = 1153 }
+						AND = { controls_state = 918 controls_state = 1152 }
+						AND = { controls_state = 919 controls_state = 1150 }
+						AND = { controls_state = 920 controls_state = 1148 }
+						controls_state = 1144
+						AND = { controls_state = 1145 controls_state = 1149 }
+						controls_state = 1146
+					}
+				}
+			}
+			release = KOR
+			KOR = {
+				transfer_state = 525
+				transfer_state = 527
+				transfer_state = 1151
+				transfer_state = 917
+				transfer_state = 1153
+				transfer_state = 918
+				transfer_state = 1152
+				transfer_state = 919
+				transfer_state = 1150
+				transfer_state = 920
+				transfer_state = 1148
+				transfer_state = 1144
+				transfer_state = 1145
+				transfer_state = 1149
+				transfer_state = 1146
+			}
+			#KMT victory grants power to Korean government in exile in China
+		}
+		if = {
+			limit = {
+				524 = { #Taiwan
+					controller = {
+						OR = {
+							original_tag = JAP
+							is_ally_with = JAP
+						}
+					}
+				}
+			}
+			event_target:WTT_current_china_leader = {
+				transfer_state = 524
+			}
+		}
+		if = {
+			limit = {
+				event_target:WTT_current_china_leader = { #Chinese United Front
+					is_faction_leader = yes
+				}
+			}
+			every_country = {
+				limit = {
+					OR = {
+						AND = {
+							original_tag = MAN
+							is_in_faction_with = event_target:WTT_current_china_leader
+						}
+						is_literally_china = yes
+					}
+					has_war_with = ROOT
+					is_in_faction_with = event_target:WTT_current_china_leader
+				}
+				every_controlled_state = {
+					limit = {
+						OWNER = {
+							OR = {
+								original_tag = JAP
+								is_subject_of = JAP
+								is_in_faction_with = JAP
+							}
+						}
+					}
+					CONTROLLER = {
+						transfer_state = PREV
+					}
+				}
+			}
+			every_other_country = {
+				limit = {
+					OR = {
+						AND = {
+							original_tag = MAN
+							is_in_faction_with = event_target:WTT_current_china_leader
+						}
+						is_literally_china = yes
+					}
+					has_war_with = ROOT
+					is_in_faction_with = event_target:WTT_current_china_leader
+				}
+				white_peace = ROOT
+			}
+		}
+		if = {
+			limit = {
+				RNG = {
+					exists = yes
+					is_ally_with = JAP
+				}
+			}
+			event_target:WTT_current_china_leader = {
+				annex_country = {
+					target = RNG 
+					transfer_troops = no
+				}	
+			}
+		}
+		else = {
+			every_other_country = {
+				limit = {
+					OR = {
+						AND = {
+							original_tag = MAN
+							is_in_faction_with = event_target:WTT_current_china_leader
+						}
+						is_literally_china = yes
+					}
+					has_war_with = ROOT
+				}
+				every_controlled_state = {
+					limit = {
+						OWNER = {
+							OR = {
+								original_tag = JAP
+								is_subject_of = JAP
+								is_in_faction_with = JAP
+							}
+						}
+					}
+					CONTROLLER = {
+						transfer_state = PREV
+					}
+				}
+			}
+			every_other_country = {
+				limit = {
+					OR = {
+						AND = {
+							original_tag = MAN
+							is_in_faction_with = event_target:WTT_current_china_leader
+						}
+						is_literally_china = yes
+					}
+					has_war_with = ROOT
+				}
+				white_peace = ROOT
+			}
+		}
+		hidden_effect = {
+			set_truce = {
+				target = PRC
+				days = 730
+			}
+			set_truce = {
+				target = CHI
+				days = 730
+			}
+			set_truce = {
+				target = XSM
+				days = 730
+			}
+			set_truce = {
+				target = SHX
+				days = 730
+			}
+			set_truce = {
+				target = GXC
+				days = 730
+			}
+			set_truce = {
+				target = YUN
+				days = 730
+			}
+			set_truce = {
+				target = SIK
+				days = 730
+			}
+			set_truce = {
+				target = XIC
+				days = 730
+			}
+			set_truce = {
+				target = SND
+				days = 730
+			}
+			set_truce = {
+				target = GDC
+				days = 730
+			}
+			set_truce = {
+				target = SIC
+				days = 730
+			}
+			set_truce = {
+				target = KHM
+				days = 730
+			}
+			set_truce = {
+				target = NXM
+				days = 730
+			}
+			set_truce = {
+				target = GSM
+				days = 730
+			}
+		}
+	}
+}

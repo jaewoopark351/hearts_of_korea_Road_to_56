@@ -1,0 +1,145 @@
+
+
+
+##    ##    ###    ##     ##    ###    ##          ########  ########  ######  ####  ######   ##    ## ######## ########
+###   ##   ## ##   ##     ##   ## ##   ##          ##     ## ##       ##    ##  ##  ##    ##  ###   ## ##       ##     ##
+####  ##  ##   ##  ##     ##  ##   ##  ##          ##     ## ##       ##        ##  ##        ####  ## ##       ##     ##
+## ## ## ##     ## ##     ## ##     ## ##          ##     ## ######    ######   ##  ##   #### ## ## ## ######   ########
+##  #### #########  ##   ##  ######### ##          ##     ## ##             ##  ##  ##    ##  ##  #### ##       ##   ##
+##   ### ##     ##   ## ##   ##     ## ##          ##     ## ##       ##    ##  ##  ##    ##  ##   ### ##       ##    ##
+##    ## ##     ##    ###    ##     ## ########    ########  ########  ######  ####  ######   ##    ## ######## ##     ##
+
+ #     #                                        #        ######
+ ##    #    ##    #    #    ##    #            ##        #     #    ##    #       #####  #   ####
+ # #   #   #  #   #    #   #  #   #           # #        #     #   #  #   #         #    #  #    #
+ #  #  #  #    #  #    #  #    #  #             #        ######   #    #  #         #    #  #
+ #   # #  ######  #    #  ######  #             #        #     #  ######  #         #    #  #
+ #    ##  #    #   #  #   #    #  #             #        #     #  #    #  #         #    #  #    #
+ #     #  #    #    ##    #    #  ######      #####      ######   #    #  ######    #    #   ####
+
+
+SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
+	#NEVSKOYE DESIGN BUREAU
+	if = {
+		limit = {
+			has_idea = SOV_nevskoye_design_bureau
+		}
+		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_nevskoye_design_bureau
+			add_idea = SOV_nevskoye_design_bureau_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_nevskoye_design_bureau_2
+		}
+		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_nevskoye_design_bureau_2
+			add_idea = SOV_nevskoye_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_nevskoye_design_bureau_3
+		}
+		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_nevskoye_design_bureau_3
+			add_idea = SOV_nevskoye_design_bureau_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_nevskoye_design_bureau_4
+		}
+		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_nevskoye_design_bureau_4
+			add_idea = SOV_nevskoye_design_bureau_1_4
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_nevskoye_design_bureau_2_4
+		}
+		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_nevskoye_design_bureau_2_4
+			add_idea = SOV_nevskoye_design_bureau_final_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_nevskoye_design_bureau_3_4
+		}
+		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_nevskoye_design_bureau_3_4
+			add_idea = SOV_nevskoye_design_bureau_final_3
+		}
+	}
+
+	#RUBIN DESIGN BUREAU
+	else_if = {
+		limit = {
+			has_idea = SOV_rubin_design_bureau
+		}
+		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_rubin_design_bureau
+			add_idea = SOV_rubin_design_bureau_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_rubin_design_bureau_2
+		}
+		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_rubin_design_bureau_2
+			add_idea = SOV_rubin_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_rubin_design_bureau_3
+		}
+		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_rubin_design_bureau_3
+			add_idea = SOV_rubin_design_bureau_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_rubin_design_bureau_4
+		}
+		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_rubin_design_bureau_4
+			add_idea = SOV_rubin_design_bureau_1_4
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_rubin_design_bureau_2_4
+		}
+		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_rubin_design_bureau_2_4
+			add_idea = SOV_rubin_design_bureau_final_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_rubin_design_bureau_3_4
+		}
+		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
+		swap_ideas = {
+			remove_idea = SOV_rubin_design_bureau_3_4
+			add_idea = SOV_rubin_design_bureau_final_3
+		}
+	}
+}

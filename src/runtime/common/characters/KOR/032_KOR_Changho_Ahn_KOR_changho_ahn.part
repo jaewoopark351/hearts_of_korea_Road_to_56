@@ -1,0 +1,27 @@
+
+
+	KOR_Changho_Ahn={
+		name=KOR_changho_ahn
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Changho_Ahn"
+				small="GFX_Portrait_KOR_Changho_Ahn_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = changho_ahn
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { 
+				OR = {
+					has_completed_focus = KOR_democracy_advance_forward 
+					has_completed_focus = KOR_constitutional_monarchy
+				}
+			}
+			traits  = {
+				democratic_reformer 
+			}
+		}
+	}

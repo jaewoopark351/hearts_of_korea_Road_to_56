@@ -1,0 +1,18 @@
+
+
+		available = {
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				has_idea = JAP_tokko_idea_lar
+			}
+			ELSE_IF = {
+				limit = {
+					NOT = {
+						has_dlc = "La Resistance"
+					}
+				}
+				has_idea = JAP_tokko_idea_no_lar
+			}
+		}

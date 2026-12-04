@@ -1,0 +1,55 @@
+
+
+	# Move the Capital Back to Tokyo
+	JAP_move_the_capital_back_to_tokyo_decision = {
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		cost = 15
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 500
+		}
+
+		#days_remove = 35
+
+		modifier = {
+			
+		}
+
+		visible = {
+			282 = {
+				is_capital = no
+			}
+			has_completed_focus = JAP_revoke_the_peace_preservation_law
+		}
+
+		available = {
+			282 = {
+				is_fully_controlled_by = ROOT
+			}
+			has_civil_war = no
+		}
+
+		cancel_trigger = {
+		}
+
+		complete_effect = {
+			set_capital = {
+				state = 282
+				remember_old_capital = no
+			}
+			add_stability = 0.05
+		}
+
+		remove_effect = {
+			
+		}
+
+	}

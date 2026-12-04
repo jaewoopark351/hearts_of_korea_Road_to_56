@@ -1,0 +1,118 @@
+
+
+# Democratic Parties in Minority
+country_event = {
+	id = election.6
+	title = election.6.t
+	desc = election.6.d
+	picture = GFX_report_event_journalists_speech
+	
+	is_triggered_only = yes
+
+	trigger = {
+		# HOK owns Korea's post-focus election flow.
+		NOT = {
+			AND = {
+				tag = KOR
+				has_completed_focus = KOR_democracy_advance_forward
+			}
+		}
+		NOT = { 
+			AND = { 
+				tag = USA 
+				date < 1949.1.1
+			}
+			AND = {
+				NOR_AAT = yes
+				date < 1949.1.1
+			} 
+			AND = { 
+				tag = GRE 
+				#has_dlc = "Battle for the Bosporus"
+			} 
+			AND = {
+				has_dlc = "Trial of Allegiance"
+				tag = BRA
+			}
+			AND = {
+				tag = GER
+				has_completed_focus = GER_hold_new_elections
+			}
+		}
+		DEN_aat = no #Denmark has custom election events
+		NOR_aat = no
+		OR = { NOT = { original_tag = SPR } NOT = { date < 1937.1.1 } }
+		has_government = democratic
+		democratic < 0.5
+		fascism < 0.5
+		communism < 0.5
+	}
+	
+	option = {
+		name = election.6.a
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 10
+				can_lose_democracy_support = yes
+			}
+		}
+		trigger = {
+			NOT = {
+				AND = {
+					has_dlc = "Arms Against Tyranny"
+					tag = DEN
+					is_subject = yes
+					var:DEN.DEN_overlord_nation = { has_government = communism }
+				}
+			}
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.1
+		}
+		set_country_flag = coalition_with_fascists
+	}
+
+	option = {
+		name = election.6.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 10
+				can_lose_democracy_support = yes
+			}
+		}
+		trigger = {
+			NOT = {
+				AND = {
+					has_dlc = "Arms Against Tyranny"
+					tag = DEN
+					is_subject = yes
+					var:DEN.DEN_overlord_nation = { has_government = fascism }
+				}
+			}
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.1
+		}
+		set_country_flag = coalition_with_communists
+	}
+
+	option = {
+		name = election.6.c
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 1
+				can_lose_democracy_support = no
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.05
+		}
+		add_political_power = -80
+	}
+}

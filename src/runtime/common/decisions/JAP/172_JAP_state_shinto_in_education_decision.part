@@ -1,0 +1,67 @@
+
+
+	# State Shinto in Education
+	JAP_state_shinto_in_education_decision  = {
+
+		priority = 12
+
+		icon = GFX_decision_SOV_academy_of_sciences
+
+		ai_will_do = {
+			base = 10
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				has_completed_focus = JAP_a_new_take_on_state_shintoism
+				has_completed_focus = JAP_the_spirit_of_the_imperial_nation
+				has_completed_focus = JAP_enact_religious_organizations_law
+			}
+			#OR = {
+			#	has_government = neutrality
+			#	has_government = fascism
+			#}
+		}
+	
+		available = {
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 75
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			JAP_add_or_modify_state_shintoism = yes
+
+			add_to_variable = { JAP_state_shinotism_research_speed_factor = 0.05 tooltip = research_speed_factor_tt }
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+}
+
+# Economic Policy 
+economy_decisions = { 

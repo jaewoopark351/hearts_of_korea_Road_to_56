@@ -1,0 +1,15 @@
+
+
+SOV_damage_relocated_civilian_factories_effect = {
+	if = {
+		limit = {
+			FROM = {
+				NOT = { is_fully_controlled_by = ROOT }
+			}
+		}
+		damage_building = { type = industrial_complex damage = 0.9 }
+	}
+	else = {
+		damage_building = { type = industrial_complex damage = 0.5 }
+	}
+}

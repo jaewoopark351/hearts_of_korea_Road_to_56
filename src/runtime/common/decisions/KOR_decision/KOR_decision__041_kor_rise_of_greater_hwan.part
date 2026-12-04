@@ -1,0 +1,36 @@
+
+	kor_rise_of_greater_hwan = {
+		icon = generic_form_nation
+	
+		allowed = { original_tag = KOR }
+	
+		available = {
+			is_subject = no
+			num_of_factories > 200
+		}
+	
+		visible = {
+			has_completed_focus = KOR_hwan_world_order
+		}
+	
+		fire_only_once = yes
+
+		complete_effect = {
+			set_cosmetic_tag = KOR_greater_Hwan_neutrality
+			hidden_effect = {
+				news_event = { id = newsk.19 hours = 6 }
+				KOR = { set_global_flag = kor_superevent_globalflag_03 }
+			}
+		}
+	
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+}
+
+political_actions = {

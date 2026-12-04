@@ -1,0 +1,15 @@
+
+		
+		daewoo_tank = {
+			picture = kor_daewoo
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { tank_manufacturer }
+		}

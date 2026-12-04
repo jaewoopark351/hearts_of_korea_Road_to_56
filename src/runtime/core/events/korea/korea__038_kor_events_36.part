@@ -1,0 +1,18 @@
+
+
+#US refuse our request
+country_event = {
+	id = kor_events.36
+	title = kor_events.36.t
+	desc = kor_events.36.d
+	picture = GFX_report_event_K003
+	
+	is_triggered_only = yes
+	
+	option = {	#no..
+		name = kor_events.36.a
+		ai_chance = {
+			factor = 10
+		}
+	}
+}

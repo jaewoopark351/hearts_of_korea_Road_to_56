@@ -1,0 +1,26 @@
+
+
+# [FROM.GetLeader] Dismisses the Pact - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.84
+	title = SEA_japan_foreign_policy.84.t
+	desc = SEA_japan_foreign_policy.84.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+
+	# Perhaps a second isolation would benefit us...
+	option = {
+		name = SEA_japan_foreign_policy.84.a
+
+		uncomplete_national_focus = {
+			focus = JAP_utilize_our_polish_friendship
+			uncomplete_children = no
+			refund_political_power = no
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		complete_national_focus = JAP_return_to_sakoku_ron
+
+	}
+}

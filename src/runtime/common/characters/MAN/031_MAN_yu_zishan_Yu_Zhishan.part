@@ -1,0 +1,40 @@
+
+	
+	MAN_yu_zishan={
+		name= "Yu Zhishan"
+		portraits={
+			army={
+				large = "gfx/leaders/MAN/r56_portrait_MAN_Yu_Zhisan.dds"
+				small= "gfx/interface/ideas/man/advisors/r56_idea_MAN_advisor_yu_zhishan.dds"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = yu_zhishan
+			ledger = army
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				OR = {#56
+					has_completed_focus = MAN_the_qing_restoration
+					NOT = {
+						is_subject_of = JAP
+					}
+				}
+			}
+			traits = {
+				army_regrouping_2
+			}
+			cost = 100
+		}
+		field_marshal = {
+			traits = { homeland_connoisseur }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}

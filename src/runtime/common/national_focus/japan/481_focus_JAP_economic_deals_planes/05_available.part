@@ -1,0 +1,21 @@
+
+
+		available = {
+			has_idea = JAP_sent_us_their_technicians_planes
+			NOT = {
+				has_idea = JAP_focus_on_our_own_economy
+			}
+			OR = {
+				any_other_country = {
+					NOT = {
+						has_idea = JAP_we_sent_our_technicians_planes
+					}
+					AND = {
+						is_in_faction_with = JAP
+						is_faction_leader = yes
+						has_government = democratic
+					}
+				}
+				is_faction_leader = yes
+			}
+		}

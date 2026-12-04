@@ -1,0 +1,31 @@
+
+
+# The Kwantung Army Occupies East Hebei - event for JAP   
+country_event = {
+	id = SEA_japan_popup_events.46
+	title = SEA_japan_popup_events.46.t
+	desc = SEA_japan_popup_events.46.desc
+	picture = GFX_report_event_JAP_kodoha_coup_attempt_preparation
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# We will deal with them later... 
+	option = {
+		name = SEA_japan_popup_events.46.a
+		
+		effect_tooltip = {
+			609 = {
+				transfer_state_to = FROM
+				add_core_of = FROM
+			}
+			745 = {
+				transfer_state_to = FROM
+				add_core_of = FROM
+			}
+		}
+
+	}
+
+}

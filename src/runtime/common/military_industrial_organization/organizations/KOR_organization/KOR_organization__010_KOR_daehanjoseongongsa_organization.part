@@ -1,0 +1,26 @@
+
+KOR_daehanjoseongongsa_organization = {
+	include = generic_escort_ship_organization
+	icon = GFX_idea_kor_daehanjoseongongsa
+	allowed = {
+		tag = KOR
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_daehan_escort_sonar
+		name = HOK_KOR_mio_trait_daehan_escort_sonar
+		icon = GFX_HOK_KOR_mio_trait_daehan_escort_sonar
+		special_trait_background = yes
+		position = { x = 2 y = 0 }
+		relative_position_id = generic_mio_trait_submarine_hunters
+		any_parent = { generic_mio_trait_submarine_hunters }
+		available = {
+			FROM = { has_completed_focus = KOR_daehanminguk_haegun }
+		}
+		equipment_bonus = {
+			sub_detection = 0.1
+			sub_attack = 0.05
+		}
+	}
+}

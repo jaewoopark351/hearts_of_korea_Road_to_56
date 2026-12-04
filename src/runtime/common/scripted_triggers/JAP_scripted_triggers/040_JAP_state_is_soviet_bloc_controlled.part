@@ -1,0 +1,20 @@
+
+
+
+JAP_state_is_soviet_bloc_controlled = { ### State scope. The Soviet bloc as the northern strategy sees it.
+	OR = {
+		is_controlled_by = SOV
+		AND = {
+			is_controlled_by = MON
+			MON = { is_in_faction_with = SOV }
+		}
+		AND = {
+			is_controlled_by = SIK
+			SIK = { is_in_faction_with = SOV }
+		}
+		AND = {
+			is_controlled_by = TAN
+			TAN = { is_in_faction_with = SOV }
+		}
+	}
+}

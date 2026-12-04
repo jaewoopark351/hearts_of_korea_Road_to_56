@@ -1,0 +1,127 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					FRA = {
+						OR = {
+							controls_state = 670
+							670 = { CONTROLLER = { is_subject_of = FRA } }
+							controls_state = 286
+							286 = { CONTROLLER = { is_subject_of = FRA } }
+							controls_state = 928
+							928 = { CONTROLLER = { is_subject_of = FRA } }
+							controls_state = 741
+							741 = { CONTROLLER = { is_subject_of = FRA } }
+						}
+					}
+				}
+				FRA = { 
+					country_event = { 
+						id = france.1 
+						hours = 12
+						random_hours = 24
+					} 
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE_IF = {
+				limit = {
+					VIC = {
+						OR = {
+							controls_state = 670
+							controls_state = 286
+							controls_state = 928
+							controls_state = 741
+							670 = { CONTROLLER = { is_subject_of = VIC } }
+							286 = { CONTROLLER = { is_subject_of = VIC } }
+							928 = { CONTROLLER = { is_subject_of = VIC } }
+							741 = { CONTROLLER = { is_subject_of = VIC } }
+						}
+					}
+				}
+				VIC = { 
+					country_event = { 
+						id = france.1 
+						hours = 12
+						random_hours = 24
+					} 
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			IF = {
+				limit = {
+					any_state = {
+						OR = {
+							state = 670
+							state = 286
+							state = 928
+							state = 741
+							state = 728
+						}
+						OWNER = {
+							NOT = {
+								original_tag = FRA
+								is_subject_of = FRA
+								is_subject_of = VIC
+								original_tag = SIA	#56 - They have a focus right next to this to eat Siam if they so wish
+								is_subject_of = SIA	#56 - They have a focus right next to this to eat Siam if they so wish
+							}
+							OR = {
+								original_tag = VIN
+								original_tag = CAM
+								original_tag = LAO
+								original_tag = CHM
+								original_tag = FRI	#56
+								original_tag = SIA
+								original_tag = BRM
+								original_tag = GXC
+								original_tag = GDC
+								original_tag = YUN
+							}
+						}
+					}
+				}
+				every_other_country = {
+					limit = {
+						OR = {
+							owns_state = 670
+							owns_state = 286
+							owns_state = 928
+							owns_state = 741
+							owns_state = 728
+						}
+						NOT = {
+							original_tag = FRA
+							is_subject_of = FRA
+							is_subject_of = VIC
+							original_tag = SIA	#56 - They have a focus right next to this to eat Siam if they so wish
+							is_subject_of = SIA	#56 - They have a focus right next to this to eat Siam if they so wish
+						}
+						OR = {
+							original_tag = VIN
+							original_tag = CAM
+							original_tag = LAO
+							original_tag = CHM
+							original_tag = FRI	#56
+							original_tag = SIA
+							original_tag = BRM
+							original_tag = GXC
+							original_tag = GDC
+							original_tag = YUN
+						}
+					}
+					
+					ROOT = {
+						create_wargoal = {
+							type = puppet_wargoal_focus
+							target = PREV
+							expire = 0
+						}	
+					}
+				}
+			} 
+			
+		}

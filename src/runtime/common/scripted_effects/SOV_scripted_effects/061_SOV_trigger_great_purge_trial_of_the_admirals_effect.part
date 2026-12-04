@@ -1,0 +1,136 @@
+
+
+SOV_trigger_great_purge_trial_of_the_admirals_effect = {
+	hidden_effect = {
+		set_temp_variable = { temp_targets_index = 0 } #Targeted chars counter
+
+		#If someone is already TARGETED, prio them first.
+		if = {
+			limit = {
+				any_character = {
+					OR = {
+						is_navy_leader = yes #Admirals
+						has_navy_ledger = yes #Navy Advisors
+					}
+					has_character_flag = SOV_targeted_for_purge_flag
+					SOV_character_can_be_purged = yes
+				}
+			}
+			#These guys will be automatically targeted in the event, so we increase the var and only fill in with random chars if necessary
+			if = {
+				limit = {
+					check_variable = { SOV_specific_random_purge_targets_override = 0 compare = greater_than_or_equals }
+				}
+				#log = "I will purge some random guys" #Debug
+			}
+			else = {
+				#log = "I will use default people to purge" #Debug
+				every_character = {
+					limit = {
+						OR = {
+							is_navy_leader = yes #Admirals
+							has_navy_ledger = yes #Navy Advisors
+						}
+						has_character_flag = SOV_targeted_for_purge_flag
+						SOV_character_can_be_purged = yes
+					}
+					PREV = { add_to_temp_variable = { temp_targets_index = 1 } }
+				}
+			}
+		}
+
+		set_temp_variable = { temp_people_to_purge = 0 } #Number of random people that can be purged
+
+		#log = "VAR OVERRIDE is [?SOV_specific_random_purge_targets_override]" #Debug
+
+		if = { #If a specific amount of random chars to be purged has been set, then use that number
+			limit = {
+				check_variable = { SOV_specific_random_purge_targets_override = 0 compare = greater_than_or_equals }
+			}
+			set_temp_variable = { temp_people_to_purge = SOV_specific_random_purge_targets_override }
+			SOV_reset_specific_random_target_override_effect = yes #Reset this var (value = -1) so that it is not used again until specified otherwise
+			#log = "Using OVERRIDE" #Debug
+		}
+		else = { #If no specific amount of random chars to be purged is set, then use default value
+			set_temp_variable = { temp_people_to_purge = SOV_paranoia_great_purge_navy_number_of_targets }
+			#log = "Using DEFAULT" #Debug
+		}
+
+		# PICK RANDOM PEOPLE IF APPROPRIATE
+		if = {
+			limit = {
+				check_variable = { temp_people_to_purge = 0 compare = greater_than } #Random people to purge is not 0
+				check_variable = { temp_targets_index < temp_people_to_purge } #There is room for random advisors to be purged (for when there are pre-set targets)
+			}
+
+			while_loop_effect = {
+				limit = {
+					check_variable = { temp_targets_index = temp_people_to_purge compare = less_than }
+				}
+				if = { #PRIORITIZE FORCED TARGETS - ADMIRALS/ADVISORS
+					limit ={
+						any_character = {
+							OR = {
+								is_navy_leader = yes #Admirals
+								has_navy_ledger = yes #Navy Advisors
+							}
+							has_character_flag = SOV_potential_target_flag
+							SOV_character_can_be_purged = yes
+							NOT = { has_trait = trait_SOV_stalinist }
+						}
+					}
+					random_character = {
+						limit = {
+							OR = {
+								is_navy_leader = yes #Admirals
+								has_navy_ledger = yes #Navy Advisors
+							}
+							has_character_flag = SOV_potential_target_flag
+							SOV_character_can_be_purged = yes
+							NOT = { has_trait = trait_SOV_stalinist }
+						}
+						set_character_flag = SOV_targeted_for_purge_flag
+						clr_character_flag = SOV_potential_target_flag
+					}
+					#log = "TARGET FIXED" #Debug
+				}
+				else_if = { #FILL TARGET WITH RANDOM ADMIRALS/ADVISORS (Could have an extra step, checking for non-Stalinist ppl, then this one)
+					limit = {
+						any_character = {
+							OR = {
+								is_navy_leader = yes #Admirals
+								has_navy_ledger = yes #Navy Advisors
+							}
+							NOT = { has_character_flag = SOV_targeted_for_purge_flag }
+							SOV_character_can_be_purged = yes
+							NOT = { has_trait = trait_SOV_stalinist }
+						}
+					}
+					random_character = {
+						limit = {
+							OR = {
+								is_navy_leader = yes #Admirals
+								has_navy_ledger = yes #Navy Advisors
+							}
+							NOT = { has_character_flag = SOV_targeted_for_purge_flag }
+							SOV_character_can_be_purged = yes
+							NOT = { has_trait = trait_SOV_stalinist }
+						}
+						set_character_flag = SOV_targeted_for_purge_flag
+					}
+					#log = "RANDOM ADMIRAL/ADVISOR PICK" #Debug
+				}
+				else = {
+					#log = "RAN OUT OF NAVY LEADERS, DAMN!" #Debug
+				}
+				add_to_temp_variable = { temp_targets_index = 1 }
+				#log = "LOOP: temp_targets_index = [?temp_targets_index]" #Debug
+			}
+		}
+	}
+
+	country_event = NSB_soviet_paranoia_system_events.39 # TRIGGER EVENT
+
+	set_variable = { SOV_last_great_purge_area = 3 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

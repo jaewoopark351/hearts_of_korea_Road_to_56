@@ -1,0 +1,12 @@
+
+		completion_reward = {
+			if = {
+				limit = { 
+					JAP = { has_government = communism }
+				}
+				JAP = { country_event = generic.5 }
+			}
+			else = {
+				JAP = { add_timed_idea = { idea = internationalism days = 70} }
+			}
+		}

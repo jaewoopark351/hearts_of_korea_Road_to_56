@@ -1,0 +1,8 @@
+
+
+# Last resort before the capital: anywhere on the main islands that can actually be landed on.
+JAP_boeitai_coastal_state = {
+	JAP_is_main_home_islands_state = yes
+	is_controlled_by = ROOT
+	is_coastal = yes
+}

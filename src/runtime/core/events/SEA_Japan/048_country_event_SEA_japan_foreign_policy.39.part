@@ -1,0 +1,36 @@
+
+
+# [FROM.GetAdjective] Investments into our Natural Resources - event for Independent Asian Countries
+country_event = {
+	id = SEA_japan_foreign_policy.39
+	title = SEA_japan_foreign_policy.39.t
+	desc = SEA_japan_foreign_policy.39.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# Surely there is some hidden intent behind this
+	option = { 
+		name = SEA_japan_foreign_policy.39.a
+
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.05
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+			}
+			add_dynamic_modifier = {
+				modifier = JAP_resource_extraction_investments_dm
+			}
+		}
+
+	}
+
+}

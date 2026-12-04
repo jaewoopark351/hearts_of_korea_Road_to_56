@@ -1,0 +1,109 @@
+# For minor countries where advisors are not defined
+# Generate them from a generic template
+
+# Political advisors
+every_possible_country = {
+	limit = {
+		NOT = { 
+			OR = { 
+				#Europe
+				tag = ALB
+				tag = GER
+				tag = ENG
+				tag = SOV
+				original_tag = FRA
+				tag = ITA
+				tag = CZE
+				tag = ROM
+				tag = HOL
+				original_tag = SPR
+				original_tag = POR
+				original_tag = POL
+				tag = FIN
+				tag = DEN
+				original_tag = SWI
+				tag = SAN
+				tag = LIE
+				tag = IRE
+				tag = BLR
+				#Asia
+				tag = JAP
+				tag = RAJ
+				tag = CHI
+				tag = PAL
+				tag = MAN
+				tag = BRM
+				#Americas
+				tag = USA
+				tag = CAN
+				tag = MEX
+				tag = VEN
+				tag = QUE
+				tag = COL
+				#Oceania
+				tag = AST
+				#Africa
+				tag = SAF
+				tag = MOR
+				tag = EGY
+				original_tag = ETH
+				#Asia
+				tag = AFG
+				tag = INS
+				tag = ATJ
+				original_tag = SIA
+				PHI_SEA = yes
+				tag = GSM
+				tag = NXM
+			}
+		}
+		# avoid generic advisors in temporary countries
+		NOT = { tag = KOR } # HOK provides this adviser
+		is_dynamic_country = no
+		NOT = {
+			has_allowed_idea_with_traits = { idea = communist_revolutionary characters = yes }
+		}
+	}
+	generate_character = {
+		token_base = generic_communist_revolutionary # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { communist_revolutionary }
+			visible = {
+				if = {
+					limit = { has_focus_tree = turkish_focus }
+					NOT = { tag = TUR }
+				}
+				if = {
+					limit = { has_focus_tree = greek_focus }
+					NOT = { tag = GRE }
+				}
+			}
+			
+			traits = { communist_revolutionary }
+			ai_will_do = {
+				factor = 0
+				modifier = {
+					has_idea = internationalism
+					NOT = {
+						OR = {
+							AND = {
+								is_puppet = yes
+								NOT = {
+									has_government = communism
+								}
+							}
+							communism > 0.7
+							communism < 0.15
+						}
+					}
+					add = 20
+				}
+			}
+
+		}
+		portraits = {
+			army = { small = GFX_idea_generic_communist_revolutionary }
+		}
+	}
+}

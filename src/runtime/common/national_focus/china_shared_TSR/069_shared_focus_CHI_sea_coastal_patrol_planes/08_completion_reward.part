@@ -1,0 +1,10 @@
+
+
+	completion_reward = {
+		add_tech_bonus = {
+			name = CHI_coastal_patrol_planes
+			bonus = 1.0
+			uses = 1
+			category = naval_bomber
+		}
+	}

@@ -1,0 +1,15 @@
+
+
+	available = {
+		OR = {
+			has_government = neutrality
+			ENG = { has_government = ROOT }
+			ENG_will_support = yes
+		}
+		not = {
+			has_War_with = ENG
+		}
+		ENG = {
+			has_capitulated = no
+		}
+	}

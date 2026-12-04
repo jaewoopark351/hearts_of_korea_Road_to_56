@@ -1,0 +1,18 @@
+
+
+entity = {
+	clone = "KOR_paratrooper_entity"
+	name = "KOR_marine_entity"
+	pdxmesh = "KOR_marine_rifle_mesh"
+}
+
+entity = {
+	clone = "KOR_paratrooper_2_entity"
+	name = "KOR_marine_2_entity"
+	pdxmesh = "KOR_marine_mg_mesh"
+}
+
+entity = {
+	clone = "KOR_marine_2_entity"
+	name = "KOR_marine_3_entity"
+}

@@ -1,0 +1,6 @@
+
+		#20260921_kpopmodder: Strengthen the requested rewards while preserving other focus effects.
+		completion_reward = {
+			add_political_power = 150
+			add_tech_bonus = { name = HOK_KOR_production_review bonus = 1.0 uses = 1 category = industry }
+		}

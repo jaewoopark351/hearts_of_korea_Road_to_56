@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_greater_east_asian_federation_2_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_greater_east_asian_federation_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_allied_civilian_administration_integration_tt
+				
+			hidden_effect = {
+				set_cosmetic_tag = JAP_pacific_union
+			}
+
+		}

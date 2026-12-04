@@ -1,0 +1,6 @@
+		id = JAP_fund_propaganda_films
+		icon = GFX_focus_JAP_fund_propaganda_films
+		#mutually_exclusive = { focus = JAP_yamamotos_premiership focus = JAP_the_crysanthemum_throne }
+		x = 4
+		y = 2
+		relative_position_id = JAP_tojos_premiership

@@ -1,0 +1,35 @@
+
+
+	KOR_Il_Nam={
+		name=KOR_il_nam
+		portraits={
+			army={
+				large="GFX_Portrait_Korea_Generic_land_7"
+				small="GFX_Portrait_Korea_Generic_land_7_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = il_nam
+			ledger = army
+			allowed = {
+				has_completed_focus = KOR_lessons_form_the_civil_war
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 100
+		}
+		corps_commander={
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			
+			visible = { 
+				has_completed_focus = KOR_lessons_form_the_civil_war 
+			}
+		}
+	}

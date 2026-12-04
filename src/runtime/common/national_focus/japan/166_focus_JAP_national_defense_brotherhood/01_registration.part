@@ -1,0 +1,6 @@
+		id = JAP_national_defense_brotherhood
+		icon = GFX_focus_JAP_national_defense_brotherhood
+		#mutually_exclusive = { focus = JAP_yamamotos_premiership focus = JAP_the_crysanthemum_throne }
+		x = -2
+		y = 2
+		relative_position_id = JAP_tojos_premiership

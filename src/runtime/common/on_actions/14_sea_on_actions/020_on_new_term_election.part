@@ -1,0 +1,16 @@
+
+
+	on_new_term_election = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = PHI
+					has_government = democratic
+					date < 1942.01.01
+				}
+				PHI = {
+					country_event = SEA_PHI_political_events.63
+				}
+			}
+		}
+	}

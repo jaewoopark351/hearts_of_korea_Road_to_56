@@ -1,0 +1,22 @@
+
+
+KOR_CA_MONARCHY = {
+	name = "Imperial ship names"
+
+	for_countries = { KOR }
+
+	can_use = {
+		has_government = neutrality
+	}
+
+	type = ship
+	ship_types = { ship_hull_cruiser heavy_cruiser }
+
+	prefix = "KES "
+	fallback_name = "Heavy Cruiser %d"
+
+	unique = {
+		"Wonju" "Bucheon" "Seongnam" "Jecheon" "Daecheon" "Sokcho" "Yeongju" "Namwon" "Gwangmyeong" "Sinseong"
+		"Gongju"
+	}
+}

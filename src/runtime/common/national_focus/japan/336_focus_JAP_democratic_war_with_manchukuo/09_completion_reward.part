@@ -1,0 +1,44 @@
+
+
+		completion_reward = {
+
+			add_war_support = 0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			IF = {
+				limit = {
+					MAN = {
+						exists = yes
+						NOT = {
+							has_war_with = ROOT
+							is_ally_with = ROOT
+						}
+					}
+				}
+				create_wargoal = {
+					type = topple_government
+					target = MAN
+					expire = 0
+				}
+			}
+			IF = {
+				limit = {
+					SOV = {
+						owns_state = 610
+						owns_state = 716
+						owns_state = 328
+						owns_state = 715
+						owns_state = 714
+						owns_state = 717
+					}
+				}
+				create_wargoal = {
+					target = SOV
+					type = take_state_focus
+					expire = 0
+					generator = { 610 716 328 715 714 717 }
+				}
+			}
+			
+		}

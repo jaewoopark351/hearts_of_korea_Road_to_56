@@ -1,0 +1,17 @@
+
+    SpriteType = {
+        name = "GFX_HOK_KOR_focus_yeo_worker_peasant_congress"
+        texturefile = "gfx/interface/goals/HOK_KOR/communist_governance/yeo_worker_peasant_congress.dds"
+    }
+    SpriteType = {
+        name = "GFX_HOK_KOR_focus_yeo_workplace_arbitration"
+        texturefile = "gfx/interface/goals/HOK_KOR/communist_governance/yeo_workplace_arbitration.dds"
+    }
+    SpriteType = {
+        name = "GFX_HOK_KOR_focus_yeo_local_councils"
+        texturefile = "gfx/interface/goals/HOK_KOR/communist_governance/yeo_local_councils.dds"
+    }
+    SpriteType = {
+        name = "GFX_HOK_KOR_focus_yeo_social_compact"
+        texturefile = "gfx/interface/goals/HOK_KOR/communist_governance/yeo_social_compact.dds"
+    }

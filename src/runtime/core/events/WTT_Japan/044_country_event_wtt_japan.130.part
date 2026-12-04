@@ -1,0 +1,86 @@
+
+
+# Event for Japan that MAN has accepted
+country_event = {
+	id = wtt_japan.130
+	title = wtt_japan.127.t
+	desc = wtt_japan.127.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# They have accepted.
+	option = {
+		name = wtt_japan.127.a
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_literally_china = yes
+						controls_state = 525
+						AND = { controls_state = 527 controls_state = 1151 }
+						AND = { controls_state = 917 controls_state = 1153 }
+						AND = { controls_state = 918 controls_state = 1152 }
+						AND = { controls_state = 919 controls_state = 1150 }
+						AND = { controls_state = 920 controls_state = 1148 }
+						controls_state = 1144
+						AND = { controls_state = 1145 controls_state = 1149 }
+						controls_state = 1146
+					}
+				}
+			}
+			release = KOR
+			KOR = {
+				transfer_state = 525
+				transfer_state = 527
+				transfer_state = 1151
+				transfer_state = 917
+				transfer_state = 1153
+				transfer_state = 918
+				transfer_state = 1152
+				transfer_state = 919
+				transfer_state = 1150
+				transfer_state = 920
+				transfer_state = 1148
+				transfer_state = 1144
+				transfer_state = 1145
+				transfer_state = 1149
+				transfer_state = 1146
+			}			
+			#KMT victory grants power to Korean government in exile in China
+			
+		}
+		if = {
+			limit = {
+				524 = {
+					is_controlled_by = JAP
+				}
+			}
+			MAN = { transfer_state = 524 }
+		}
+		MAN = {
+			every_controlled_state = {
+				limit = {
+					OR = {
+						is_owned_by = JAP
+						AND = {
+							is_owned_by = MEN
+							MEN = { is_subject_of = JAP }
+						}
+					}
+				}
+				MAN = {
+					transfer_state = PREV
+				}
+			}
+			white_peace = ROOT
+		}
+		every_other_country = {
+			limit = {
+				is_in_faction_with = JAP
+			}
+			white_peace = MAN
+		}
+
+	}
+}

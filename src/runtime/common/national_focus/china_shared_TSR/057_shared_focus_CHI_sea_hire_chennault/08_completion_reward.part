@@ -1,0 +1,20 @@
+
+
+	completion_reward = {
+		IF = {
+			limit = {
+				NOT = {
+					has_character = CHI_claire_lee_chennault
+				}
+			}
+			CHI = {
+				CHI_claire_lee_chennault = {
+					set_nationality = ROOT
+				}
+			}
+		}
+		custom_effect_tooltip = available_theorist
+		CHI = { show_ideas_tooltip = CHI_claire_lee_chennault_theorist }
+		custom_effect_tooltip = available_chief_of_airforce
+		CHI = { show_ideas_tooltip = CHI_claire_lee_chennault_ground_support }
+	}

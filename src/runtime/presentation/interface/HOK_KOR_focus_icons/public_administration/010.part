@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_parliamentary_committee"
+		texturefile = "gfx/interface/goals/HOK_KOR/parliamentary_committee.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_civil_service_audit"
+		texturefile = "gfx/interface/goals/HOK_KOR/civil_service_audit.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_technical_civic_schools"
+		texturefile = "gfx/interface/goals/HOK_KOR/technical_civic_schools.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_rural_education_missions"
+		texturefile = "gfx/interface/goals/HOK_KOR/rural_education_missions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_public_accounts_committee"
+		texturefile = "gfx/interface/goals/HOK_KOR/public_accounts_committee.dds"
+	}

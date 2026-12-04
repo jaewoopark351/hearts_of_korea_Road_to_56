@@ -1,0 +1,43 @@
+
+
+#Second korean-japanese war
+news_event = {
+	id = newsk.10
+	title = newsk.10.title
+	desc = newsk.10.desc
+	picture = GFX_newsk_event_012
+	
+	major = yes
+
+	trigger = {
+		KOR = {
+			has_defensive_war_with = JAP
+			NOT = { has_global_flag = second_KOR_JAP_war }
+		}
+	}
+	
+	immediate = {
+		set_global_flag = second_KOR_JAP_war
+	}
+
+	mean_time_to_happen = {
+		days = 2
+	}
+	option = {
+		name = newsk.10.a
+		trigger = {
+			NOT = {
+				TAG = KOR
+				TAG = JAP
+			}
+		}
+	}
+	option = {
+		name = newsk.10.b
+		trigger = { TAG = JAP }
+	}
+	option = {
+		name = newsk.10.c
+		trigger = { TAG = KOR }
+	}
+}

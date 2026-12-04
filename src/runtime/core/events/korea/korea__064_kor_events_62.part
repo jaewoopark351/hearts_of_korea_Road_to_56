@@ -1,0 +1,191 @@
+
+
+##freedom to indochina(KOR)
+country_event = {
+	id = kor_events.62
+	title = kor_events.62.t
+	desc = kor_events.62.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.62.a
+		ai_chance = {
+			factor = 60
+		}
+		
+		#20261108_kpopmodder: Recheck colonial ownership, full control and the French subject relation before transferring the region.
+		trigger = {
+			OR = {
+				FRA = {
+					owns_state = 670
+					has_full_control_of_state = 670
+					owns_state = 671
+					has_full_control_of_state = 671
+					owns_state = 286
+					has_full_control_of_state = 286
+					owns_state = 741
+					has_full_control_of_state = 741
+					owns_state = 924
+					has_full_control_of_state = 924
+					owns_state = 925
+					has_full_control_of_state = 925
+					owns_state = 926
+					has_full_control_of_state = 926
+					owns_state = 927
+					has_full_control_of_state = 927
+					owns_state = 928
+					has_full_control_of_state = 928
+				}
+				VIN = {
+					is_subject_of = FRA
+					owns_state = 670
+					has_full_control_of_state = 670
+					owns_state = 671
+					has_full_control_of_state = 671
+					owns_state = 286
+					has_full_control_of_state = 286
+					owns_state = 741
+					has_full_control_of_state = 741
+					owns_state = 924
+					has_full_control_of_state = 924
+					owns_state = 925
+					has_full_control_of_state = 925
+					owns_state = 926
+					has_full_control_of_state = 926
+					owns_state = 927
+					has_full_control_of_state = 927
+					owns_state = 928
+					has_full_control_of_state = 928
+				}
+				FRI = {
+					is_subject_of = FRA
+					owns_state = 670
+					has_full_control_of_state = 670
+					owns_state = 671
+					has_full_control_of_state = 671
+					owns_state = 286
+					has_full_control_of_state = 286
+					owns_state = 741
+					has_full_control_of_state = 741
+					owns_state = 924
+					has_full_control_of_state = 924
+					owns_state = 925
+					has_full_control_of_state = 925
+					owns_state = 926
+					has_full_control_of_state = 926
+					owns_state = 927
+					has_full_control_of_state = 927
+					owns_state = 928
+					has_full_control_of_state = 928
+				}
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					FRA = {
+						owns_state = 670
+						has_full_control_of_state = 670
+						owns_state = 671
+						has_full_control_of_state = 671
+						owns_state = 286
+						has_full_control_of_state = 286
+						owns_state = 741
+						has_full_control_of_state = 741
+						owns_state = 924
+						has_full_control_of_state = 924
+						owns_state = 925
+						has_full_control_of_state = 925
+						owns_state = 926
+						has_full_control_of_state = 926
+						owns_state = 927
+						has_full_control_of_state = 927
+						owns_state = 928
+						has_full_control_of_state = 928
+					}
+					VIN = {
+						is_subject_of = FRA
+						owns_state = 670
+						has_full_control_of_state = 670
+						owns_state = 671
+						has_full_control_of_state = 671
+						owns_state = 286
+						has_full_control_of_state = 286
+						owns_state = 741
+						has_full_control_of_state = 741
+						owns_state = 924
+						has_full_control_of_state = 924
+						owns_state = 925
+						has_full_control_of_state = 925
+						owns_state = 926
+						has_full_control_of_state = 926
+						owns_state = 927
+						has_full_control_of_state = 927
+						owns_state = 928
+						has_full_control_of_state = 928
+					}
+					FRI = {
+						is_subject_of = FRA
+						owns_state = 670
+						has_full_control_of_state = 670
+						owns_state = 671
+						has_full_control_of_state = 671
+						owns_state = 286
+						has_full_control_of_state = 286
+						owns_state = 741
+						has_full_control_of_state = 741
+						owns_state = 924
+						has_full_control_of_state = 924
+						owns_state = 925
+						has_full_control_of_state = 925
+						owns_state = 926
+						has_full_control_of_state = 926
+						owns_state = 927
+						has_full_control_of_state = 927
+						owns_state = 928
+						has_full_control_of_state = 928
+					}
+				}
+			}
+			VIN = {
+				transfer_state = 671
+				transfer_state = 286
+				transfer_state = 741
+				transfer_state = 670
+				#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+				transfer_state = 924
+				transfer_state = 925
+				transfer_state = 926
+				transfer_state = 927
+				transfer_state = 928
+				
+				670 = { add_core_of = VIN }
+				741 = { add_core_of = VIN }
+				#20261108_kpopmodder: Preserve the existing regional core policy on its RT56 successors.
+				924 = { add_core_of = VIN }
+				925 = { add_core_of = VIN }
+				926 = { add_core_of = VIN }
+				
+				set_cosmetic_tag = VIN_indochina_democratic
+				
+				add_timed_idea = {
+					idea = KOR_democrat_sponsored_by_korea
+					days = 720
+				}
+			}
+			
+			KOR = { country_event = { id = kor_events.66 days = 1 }  puppet = VIN }
+		}
+	}
+	
+	option = { #refuse
+		name = kor_events.62.b
+		ai_chance = {
+			factor = 40
+		}
+		
+		KOR = { country_event = { id = kor_events.67 days = 1 } }
+	}
+}

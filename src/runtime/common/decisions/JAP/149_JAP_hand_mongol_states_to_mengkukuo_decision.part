@@ -1,0 +1,149 @@
+	
+	# Hand Mongol States over to the [MEN.GetAdjective] Administration
+	JAP_hand_mongol_states_to_mengkukuo_decision  = {
+
+		priority = 5
+
+		icon = GFX_decision_SWI_support_humanitarian_efforts
+
+		target_root_trigger = { original_tag = JAP }
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				tag = MEN
+				is_subject_of = ROOT
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_mongol_autonomous_state
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			any_controlled_state = {
+				OR = {
+					state = 818
+					state = 817
+					state = 330
+					state = 820
+					state = 819
+					state = 564
+					state = 329
+					state = 654
+					state = 760
+					state = 756
+					state = 621
+					state = 746
+					state = 612
+					state = 611
+					state = 761
+					state = 563
+					state = 566
+					state = 616
+					state = 1122	#56 - Pailingmiao
+					state = 1119	#56 - Alxa
+				}
+			}
+		}
+	
+		available = {
+			any_controlled_state = {
+				OR = {
+					state = 818
+					state = 817
+					state = 330
+					state = 820
+					state = 819
+					state = 564
+					state = 329
+					state = 654
+					state = 760
+					state = 756
+					state = 621
+					state = 746
+					state = 612
+					state = 611
+					state = 761
+					state = 563
+					state = 566
+					state = 616
+					state = 1122	#56 - Pailingmiao
+					state = 1119	#56 - Alxa
+				}
+			}
+			has_completed_focus = JAP_mongol_autonomous_state # To Show people why they have it
+		}
+
+		#days_remove = 70
+
+		days_re_enable = 70
+
+		cost = 15
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.28
+					hours = 5
+				}	
+			}	
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				every_controlled_state = {
+					limit = {
+						OR = {
+							state = 818
+							state = 817
+							state = 330
+							state = 820
+							state = 819
+							state = 564
+							state = 329
+							state = 654
+							state = 760
+							state = 756
+							state = 621
+							state = 746
+							state = 612
+							state = 611
+							state = 761
+							state = 563
+							state = 566
+							state = 616
+							state = 1122	#56 - Pailingmiao
+							state = 1119	#56 - Alxa
+						}
+					}
+					transfer_state_to = FROM
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}

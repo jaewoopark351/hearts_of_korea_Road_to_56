@@ -1,0 +1,6 @@
+
+		available = {
+			NOT = { has_war_with = USA }
+			NOT = { has_war_with = PHI }
+			PHI = { is_subject_of = USA }
+		}

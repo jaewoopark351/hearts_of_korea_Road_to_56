@@ -1,0 +1,17 @@
+
+
+#Soviet escalates
+country_event = {
+	id = japan_border_conflict.6
+	title = japan_border_conflict.6.t
+	desc = japan_border_conflict.6.desc
+	picture = GFX_report_event_SOV_tank_column
+
+	is_triggered_only = yes
+
+	option = {
+		name = japan_border_conflict.6.a
+		
+	}
+	
+}

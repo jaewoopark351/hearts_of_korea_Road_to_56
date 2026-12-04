@@ -1,0 +1,37 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					NOT = { has_completed_focus = JAP_f_go_nuclear_project}
+				}
+				add_tech_bonus = {
+					name = JAP_ni_go_nuclear_project
+					bonus = 0.25
+					uses = 1
+					category = nuclear
+				}
+				add_breakthrough_progress = {
+					specialization = specialization_nuclear
+					value = 0.15
+				}
+			}
+			ELSE = {
+				add_tech_bonus = {
+					name = JAP_ni_go_nuclear_project
+					bonus = 1
+					uses = 1
+					category = nuclear
+				}
+				add_breakthrough_progress = {
+					specialization = specialization_nuclear
+					value = 0.5
+				}
+			}
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_advanced_weapon_projects = yes
+			add_to_variable = { JAP_advanced_weapons_sp_nuclear_bomb_speed_factor = 0.05 tooltip = sp_nuclear_bomb_speed_factor_tt }
+		}

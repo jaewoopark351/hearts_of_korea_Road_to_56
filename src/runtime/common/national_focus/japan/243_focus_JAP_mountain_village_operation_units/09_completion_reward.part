@@ -1,0 +1,14 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_mountain_village_operation_units_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			JAP_add_or_modify_communist_party_modifier = yes
+
+			add_to_variable = { JAP_communist_party_conscription_factor = 0.05 tooltip = conscription_factor_tt }
+			add_to_variable = { JAP_communist_party_communism_drift = 0.02 tooltip = communism_drift_tt }
+			
+		}

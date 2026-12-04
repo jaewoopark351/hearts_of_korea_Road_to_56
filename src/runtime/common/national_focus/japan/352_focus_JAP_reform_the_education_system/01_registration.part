@@ -1,0 +1,6 @@
+		id = JAP_reform_the_education_system
+		icon = GFX_focus_generic_university_2
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -3
+		y = 1
+		relative_position_id = JAP_launch_the_income_doubling_plan

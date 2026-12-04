@@ -1,0 +1,26 @@
+
+
+# Hirohito Decides to Support the New Government - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.5
+	title = SEA_japan_popup_events.5.t
+	desc = SEA_japan_popup_events.5.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Excellent!
+	option = {
+		name = SEA_japan_popup_events.5.a
+
+		add_stability = 0.05
+		
+		hidden_effect = {
+			set_country_flag = JAP_kodoha_the_emperor_cooperated_flag
+		}
+
+	}
+
+}

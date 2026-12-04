@@ -1,0 +1,94 @@
+
+
+	#Decision to escalate conflict further
+	JAP_border_conflict_escalate_conflict = {
+
+		icon = generic_ignite_civil_war
+
+		allowed = { always = no } #Activated from effect
+
+		visible = {
+			has_border_war_with = FROM
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 1152	#56 - Hamgyong
+				state = 408
+			} 
+		}
+
+		cost = 200
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100 
+				is_historical_focus_on = no 
+			}
+			modifier = {
+				add = 50 
+				AND = {
+					tag = JAP 
+					has_completed_focus = JAP_support_the_kodoha_faction
+				}
+			}
+			modifier = {
+				factor = 0
+				has_war = yes 
+			}
+		}
+
+		fire_only_once = yes #Reactivation handled in effect
+
+		complete_effect = {
+			if = {
+				limit = { original_tag = SOV }
+				set_border_war_data = {
+					attacker = 1152	#56 - Hamgyong
+					defender = 408
+					defender_modifier = 0.15
+					combat_width = 100
+				}
+				JAP = {
+					set_country_flag = {
+						flag = WTT_border_conflict_escalate_to_war_cooldown
+						days = 60
+						value = 1
+					}
+					remove_targeted_decision = { target = SOV decision = JAP_border_conflict_escalate_conflict }
+				}
+				set_country_flag = {
+					flag = WTT_border_conflict_escalate_to_war_cooldown
+					days = 60
+					value = 1
+				}
+				custom_effect_tooltip = in_60_days
+				activate_targeted_decision = { target = JAP decision = JAP_border_conflict_escalate_to_war }
+			}
+			else = {
+				set_border_war_data = {
+					attacker = 1152	#56 - Hamgyong
+					defender = 408
+					attacker_modifier = 0.15
+					combat_width = 100
+				}
+				SOV = {
+					set_country_flag = {
+						flag = WTT_border_conflict_escalate_to_war_cooldown
+						days = 60
+						value = 1
+					}
+					remove_targeted_decision = { target = JAP decision = JAP_border_conflict_escalate_conflict }
+				}
+				set_country_flag = {
+					flag = WTT_border_conflict_escalate_to_war_cooldown
+					days = 60
+					value = 1
+				}
+				custom_effect_tooltip = in_60_days
+				activate_targeted_decision = { target = SOV decision = JAP_border_conflict_escalate_to_war }
+			}
+			
+		}
+	}

@@ -1,0 +1,6 @@
+
+
+		available = {
+			is_in_faction_with = GER
+			NOT = { has_war_with = GER }
+		}

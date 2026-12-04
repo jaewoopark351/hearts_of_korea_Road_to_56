@@ -1,0 +1,21 @@
+
+
+		available = {
+			if = {
+				limit = {
+					has_global_flag = sia_dlc_focus_tree #R56
+				}
+				is_ai = no #I am not AI
+			}
+			is_subject = no
+			is_faction_leader = yes
+			SIA = {
+				exists = yes
+				is_subject = no
+				is_in_faction = no
+				NOT = {
+					has_war_with = ROOT
+				}
+				has_rule = can_join_factions
+			}
+		}

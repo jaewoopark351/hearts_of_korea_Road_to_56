@@ -1,0 +1,61 @@
+
+
+		completion_reward = {
+
+			declare_war_on = {
+				target = SOV
+				type = annex_everything
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_state = {
+				limit = {
+					OR = {
+						state = 408
+						state = 409
+						state = 655
+						state = 657
+						state = 560
+						state = 561
+						state = 563
+						state = 564
+						state = 566
+						state = 565
+						state = 574
+						state = 876
+						state = 877
+						state = 644
+						state = 562
+						state = 874
+						state = 637
+						state = 822
+						state = 875
+					}
+					is_owned_by = SOV
+					NOT = {
+						is_claimed_by = ROOT
+						is_core_of = ROOT
+					}
+				}
+				add_claim_by = ROOT
+			}
+
+			IF = {
+				limit = {
+					has_completed_focus = JAP_utilize_our_polish_friendship
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				POL = {
+					country_event = {
+						id = SEA_japan_foreign_policy.86
+						hours = 6
+					}	
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_peace_out_soviets_dec_tt
+			
+		}

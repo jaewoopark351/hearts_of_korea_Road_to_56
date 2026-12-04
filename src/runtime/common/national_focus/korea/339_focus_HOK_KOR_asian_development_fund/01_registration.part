@@ -1,0 +1,9 @@
+		id = HOK_KOR_asian_development_fund
+		#20260922_kpopmodder: Distinguish allied development with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_asian_development_fund
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = HOK_KOR_asian_customs_convention
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 2
+		cost = 5

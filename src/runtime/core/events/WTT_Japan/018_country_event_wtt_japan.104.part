@@ -1,0 +1,36 @@
+
+
+# Event for USA - Root demanding full sovereignty for the Phillipines
+country_event = {
+	id = wtt_japan.104
+	title = wtt_japan.104.t
+	desc = wtt_japan.104.desc
+	picture = GFX_report_event_japanese_parade
+
+	is_triggered_only = yes
+	
+	# They deserve freedom
+	option = {
+		name = wtt_japan.104.a
+		ai_chance = {
+			base = 1
+		}
+
+		set_autonomy = { 
+			target = PHI 
+			autonomy_state = autonomy_free 
+		}
+
+		JAP = { country_event = { id = wtt_japan.105 days = 1 } }
+		"PHI" = { country_event = { id = wtt_japan.107 days = 1 } }
+	}
+
+	# Never!
+	option = {
+		name = wtt_japan.104.b
+		ai_chance = {
+			base = 0
+		}
+		JAP = { country_event = { id = wtt_japan.106 days = 1 } }
+	}
+}

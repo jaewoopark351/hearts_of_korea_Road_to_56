@@ -1,0 +1,15 @@
+
+		completion_reward = {
+			1152 = {
+				add_resource = { 
+					type = steel
+					amount = 15
+				}
+			}
+			918 = {
+				add_resource = { 
+					type = tungsten
+					amount = 5
+				}
+			}
+		}

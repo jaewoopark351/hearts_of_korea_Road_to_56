@@ -1,0 +1,22 @@
+
+
+
+    # MacArthur
+    USA_puppet_japan = {
+        peace_action_type = { puppet }
+        enable = {
+            FROM.FROM.FROM = {
+                is_core_of = JAP
+                NOT = { state = 526 } # Keep Okinawa
+            }
+            FROM = {
+                original_tag = JAP
+            }
+            ROOT = {
+                original_tag = USA
+                has_government = democratic
+                pc_total_score > 800 # Only attempt if we can puppet most of Japan (with cost modifier now)
+            }
+        }
+        ai_desire = 250
+    }

@@ -1,0 +1,41 @@
+
+
+	#20261108_kpopmodder: Develop state 527 independently and grant its conserved regional reward once.
+	HOK_KOR_cndp_develop_pyeongannam = {
+		icon = GFX_HOK_KOR_decision_cndp_pyeongannam
+		allowed = { tag = KOR }
+		visible = {
+			has_country_flag = HOK_KOR_cndp_state_projects_v1
+			has_completed_focus = KOR_comprehensive_national_development_plan
+			527 = { NOT = { has_state_flag = HOK_KOR_cndp_developed_v1 } }
+		}
+		available = {
+			has_tech = construction3
+			num_of_civilian_factories_available_for_projects > 5
+			HOK_KOR_cndp_pyeongannam_territory_trigger = yes
+		}
+		highlight_states = { highlight_state_targets = { state = 527 } }
+		fire_only_once = no
+		cost = 75
+		days_remove = 90
+		modifier = { civilian_factory_use = 5 }
+		cancel_trigger = {
+			OR = {
+				NOT = { HOK_KOR_cndp_pyeongannam_territory_trigger = yes }
+			}
+		}
+		cancel_effect = { }
+		remove_effect = {
+			if = {
+				limit = {
+					HOK_KOR_cndp_pyeongannam_territory_trigger = yes
+				}
+				527 = {
+					if = { limit = { HOK_KOR_cndp_below_large_city_trigger = yes } set_state_category = large_city }
+					add_resource = { type = coal amount = 1 }
+					add_victory_points = { province = 9790 value = 1 }
+					set_state_flag = HOK_KOR_cndp_developed_v1
+				}
+			}
+		}
+	}

@@ -1,0 +1,19 @@
+
+
+# [FROM.GetLeader] Sings the Pact - event for JAP
+country_event = { 
+	id = SEA_japan_foreign_policy.83
+	title = SEA_japan_foreign_policy.83.t
+	desc = SEA_japan_foreign_policy.83.desc
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+
+	# Excellent!
+	option = { 
+		name = SEA_japan_foreign_policy.83.a
+
+		add_ideas = JAP_POL_anti_soviet_pact
+		custom_effect_tooltip = POL_JAP_pact_tt
+
+	}
+}

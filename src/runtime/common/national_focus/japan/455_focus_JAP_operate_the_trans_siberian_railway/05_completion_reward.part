@@ -1,0 +1,20 @@
+
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = NORDIC_railway_expansion_member_ns
+				days = 365
+			}
+			add_tech_bonus = {
+				name = JAP_support_the_railways_and_shipping_section
+				bonus = 1
+				uses = 1
+				category = railway_construction_tech
+			}		
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = winter_clothing_tech
+			}		
+		}

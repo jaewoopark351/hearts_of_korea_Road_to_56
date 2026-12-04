@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+
+weakened_chinese_separatism = {
+	enable = { always = yes }
+
+	icon = GFX_modifiers_conscription_exemptions_granted
+	
+	recruitable_population_factor = -0.6
+	disable_strategic_redeployment = yes
+}
+
+
+

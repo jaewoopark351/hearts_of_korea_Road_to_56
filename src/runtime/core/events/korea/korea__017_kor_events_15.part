@@ -1,0 +1,23 @@
+
+
+#JAP or MAN reject manschlus
+country_event = {
+	id = kor_events.15
+	title = kor_events.15.t
+	desc = kor_events.15.d
+	picture = GFX_report_event_K002
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.15.a	#that means war
+		ai_chance = {
+			factor = 100
+		}
+		create_wargoal = {
+			type = take_state_focus
+			target = MAN
+			generator = { 328 }
+		}
+	}
+}

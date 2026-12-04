@@ -1,0 +1,13 @@
+
+
+		#20261011_kpopmodder: Separate the 50-to-74 influence tier from the 25-to-49 foundation and 75-plus dominant tiers.
+		HOK_KOR_civic_interfering = {
+			picture = HOK_KOR_icon_workforce_1
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}

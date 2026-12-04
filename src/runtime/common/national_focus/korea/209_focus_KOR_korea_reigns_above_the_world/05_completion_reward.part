@@ -1,0 +1,12 @@
+
+		
+		completion_reward = {
+			set_cosmetic_tag = KOR_democratic
+			remove_ideas = KOR_home_of_the_free
+			add_stability = 0.1
+			add_war_support = 0.2
+			
+			hidden_effect = {
+				news_event = { id = newsk.8 hours = 6 }
+			}
+		}

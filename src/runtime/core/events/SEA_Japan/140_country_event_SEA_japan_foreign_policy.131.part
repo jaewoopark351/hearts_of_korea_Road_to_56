@@ -1,0 +1,210 @@
+
+
+# Japan incites a communist civil war - event for KOR 
+country_event = { 
+	id = SEA_japan_foreign_policy.131
+	title = SEA_japan_foreign_policy.131.t
+	desc = SEA_japan_foreign_policy.131.desc
+	picture = GFX_report_event_generic_communist_militia
+
+	is_triggered_only = yes
+
+	option = { #we are communist now!
+		name = SEA_japan_foreign_policy.131.a
+		ai_chance = {
+			base = 98
+		}
+
+		hidden_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				set_variable = { ROOT.temp_capital = THIS.id }
+			}
+		}
+
+		set_party_name = {
+		    ideology = communism
+		    long_name = KOR_communism_namro_party_long
+		    name = KOR_communism_namro_party
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.4
+		}	
+
+		start_civil_war = {
+			ideology = ROOT
+			ruling_party = communism
+			size = 0.5 
+			states = all
+			states_filter = {
+			    OR = {
+			    	state = 527
+			    	state = 1151
+			    	state = 918
+			    	state = 1152
+			    	state = 917
+			    	state = 1153
+			    	state = 525
+			    }
+			    is_controlled_by = ROOT
+			}
+		}
+
+		add_country_leader_role = {
+			character = KOR_pak_hon_yong
+			promote_leader = yes
+			country_leader = {
+				ideology = stalinism
+				expire = "1952.1.1.1"
+				traits = { JAP_socialist_revolutionary } 
+			}
+		}
+
+		random_country = {
+			limit = {
+				original_tag = KOR
+				has_government = communism
+				is_subject = no
+			}
+			FROM = {
+				puppet = {
+				    target = PREV
+				    end_wars = no
+				    end_civil_wars = no
+				}
+			}
+		}
+
+		hidden_effect = {
+			random_country = {
+				limit = {
+					original_tag = KOR
+					NOT = {
+						has_government = communism
+					}
+				}
+				FROM = {
+					declare_war_on = {
+						target = PREV
+						type = annex_everything
+					}	
+				}
+			}
+		}
+
+	}
+
+	option = { #Fight back the red menace!
+		name = SEA_japan_foreign_policy.131.b
+		ai_chance = {
+			base = 2
+		}
+
+		hidden_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				set_variable = { ROOT.temp_capital = THIS.id }
+			}
+		}
+
+		start_civil_war = {
+			ideology = communism
+			ruling_party = ROOT
+			size = 0.5 
+			states = all
+			states_filter = {
+			    OR = {
+			    	state = 1144
+			    	state = 1145
+			    	state = 1149
+			    	state = 920
+			    	state = 1148
+			    	state = 919
+			    	state = 1150
+			    	state = 1146
+			    }
+			    is_controlled_by = ROOT
+			}
+			PREV = {  # Original country
+				KOR_pak_hon_yong = { # Character
+				    set_nationality = PREV.PREV
+				    # Transfers to breakaway
+				}
+			}
+			IF = {
+				limit = {
+					PREV.PREV = {
+						NOT = {
+							has_country_leader = {
+								ruling_only = yes
+								character = KOR_pak_hon_yong
+							}
+						}
+						has_civil_war = yes
+					}
+				}
+				PREV.PREV = {
+					add_country_leader_role = {
+						character = KOR_pak_hon_yong
+						promote_leader = yes
+						country_leader = {
+							ideology = stalinism
+							expire = "1952.1.1.1"
+							traits = { JAP_socialist_revolutionary } 
+						}
+					}	
+				}
+			}
+			PREV.PREV = {
+				set_party_name = {
+				    ideology = communism
+				    long_name = KOR_communism_namro_party_long
+				    name = KOR_communism_namro_party
+				}
+				add_popularity = {
+					ideology = communism
+					popularity = 0.4
+				}	
+			}
+		}
+
+		random_country = {
+			limit = {
+				original_tag = KOR
+				has_government = communism
+				is_subject = no
+			}
+			FROM = {
+				puppet = {
+				    target = PREV
+				    end_wars = no
+				    end_civil_wars = no
+				}
+			}
+		}
+
+		hidden_effect = {
+			random_country = {
+				limit = {
+					original_tag = KOR
+					NOT = {
+						has_government = communism
+					}
+				}
+				FROM = {
+					declare_war_on = {
+						target = PREV
+						type = annex_everything
+					}	
+				}
+			}
+		}
+
+		
+	}
+}

@@ -1,0 +1,101 @@
+	
+	# Secure Control of STATE 
+	JAP_secure_control_from_army_decision = {
+		icon = GFX_decision_generic_civil_support
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_okadas_military_purge_speech
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+			any_owned_state = {
+				has_dynamic_modifier = {
+					modifier = JAP_state_under_army_control
+				}	
+			}
+		}
+
+		ai_will_do = {
+			base = 75
+			modifier = {
+				factor = 0
+				NOT = {
+					FROM = {
+						any_neighbor_state = {
+							has_dynamic_modifier = {
+								modifier = JAP_state_under_rebel_control
+							}	
+						}
+					}
+				}
+			}
+		}
+		
+		available = {
+		}
+
+		state_target = any_owned_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	has_dynamic_modifier = {
+	        		modifier = JAP_state_under_army_control
+	        	}	
+	        	NOT = {
+	        		state = 531 # Osaka is secured by the army faster than you could, so not worth potentially wasting pp on 
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+	    cost = JAP_democratic_state_flipping_cost_cost	
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 42 # Should be quite slow, you shouldn't have more than half of the home islands states by the cw unless doign focuses that give some for free etc 
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = JAP_democratic_state_flipping_cost_cost_increase_tt
+			add_to_variable = {
+				var = JAP_democratic_state_flipping_cost_cost
+				value = 15
+			}	
+		}
+
+		remove_effect = {
+			FROM = {
+				remove_dynamic_modifier = {
+					modifier = JAP_state_under_army_control
+				}	
+				add_dynamic_modifier = {
+					modifier = JAP_state_under_rebel_control
+				}	
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { 
+					is_controlled_by = ROOT 
+					has_dynamic_modifier = {
+						modifier = JAP_state_under_army_control
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}

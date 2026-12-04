@@ -1,0 +1,113 @@
+
+		
+		completion_reward = {
+			if = {
+				limit = {
+					ENG = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						not = { has_completed_focus = ENG_decolonization }
+					}
+				}
+				every_country = {
+					limit = {
+						OR = {
+							original_tag = ENG
+							is_subject_of = ENG
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							target = PREV
+							type = puppet_wargoal_focus
+							expire = 0
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					ITA = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						any_state = {
+							is_controlled_by = ITA
+							not = { is_core_of = ITA }
+						}
+					}
+				}
+				every_country = {
+					limit = {
+						OR = {
+							original_tag = ITA
+							is_subject_of = ITA
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							target = PREV
+							type = puppet_wargoal_focus
+							expire = 0
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					FRA = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						any_state = {
+							is_controlled_by = FRA
+							not = { is_core_of = FRA }
+						}
+					}
+				}
+				every_country = {
+					limit = {
+						OR = {
+							original_tag = FRA
+							is_subject_of = FRA
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							target = PREV
+							type = puppet_wargoal_focus
+							expire = 0
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					GER = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						any_state = {
+							is_controlled_by = GER
+							not = { is_core_of = GER }
+						}
+					}
+				}
+				every_country = {
+					limit = {
+						OR = {
+							original_tag = GER
+							is_subject_of = GER
+						}
+					}
+					ROOT = {
+						create_wargoal = {
+							target = PREV
+							type = puppet_wargoal_focus
+							expire = 0
+						}
+					}
+				}
+			}
+		}

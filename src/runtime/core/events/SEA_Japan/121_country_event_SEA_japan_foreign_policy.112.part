@@ -1,0 +1,106 @@
+
+
+# [FROM.GetNameDefCap] Requests Control of our Asian Colonies - event for ENG
+country_event = { 
+	id = SEA_japan_foreign_policy.112
+	title = SEA_japan_foreign_policy.112.t
+	desc = SEA_japan_foreign_policy.112.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	# It allows us to focus our efforts on other areas
+	option = { 
+		name = SEA_japan_foreign_policy.112.a
+		ai_chance = {
+			base = 10 
+			modifier = {
+				add = 5
+				has_opinion = {
+					target = FROM
+					value > 74
+				}		
+			}
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.113
+				hours = 3
+			}	
+		}
+		every_subject_country = {
+			limit = {
+				capital_scope = { is_on_continent = asia }
+				NOT = {
+					original_tag = RAJ
+				}
+			}
+			set_country_flag = JAP_has_become_a_new_puppet_flag
+			drop_cosmetic_tag = yes
+			FROM = {
+				puppet = {
+					target = PREV
+					end_wars = no
+				}
+			}
+			country_event = {
+				# We have now become Japans puppet
+				id = SEA_japan_foreign_policy.121
+				hours = 6
+			}
+			display_individual_scopes = yes
+			effect_tooltip = {
+				every_controlled_state = {
+					limit = {
+						OR = {
+							state = 336
+							state = 916	#56 - North Borneo
+							state = 1014	#56 - Brunei
+#							state = 1023	#56
+							state = 333
+							state = 1131
+							state = 334
+							state = 724
+							state = 327
+						}
+					}
+					PREV = {
+						give_resource_rights = { receiver = ENG state = PREV }
+					}
+				}
+			}
+		}
+
+	}
+
+	# Compromise on our Empire? Never!
+	option = { 
+		name = SEA_japan_foreign_policy.112.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 5
+				has_opinion = {
+					target = FROM
+					value < 50
+				}		
+			}
+			modifier = {
+				add = 10
+				has_opinion = {
+					target = FROM
+					value < 24
+				}		
+			}
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.114
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+}

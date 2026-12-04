@@ -1,0 +1,10 @@
+		id = KOR_revenge_samjeondo
+		icon = GFX_focus_KOR_revenge_samjeondo
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_gando_revellion
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -2
+		y = 1
+		
+		cost = 5
+		available_if_capitulated = yes

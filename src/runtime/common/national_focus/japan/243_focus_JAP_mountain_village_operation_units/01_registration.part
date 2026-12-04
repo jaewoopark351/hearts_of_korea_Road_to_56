@@ -1,0 +1,6 @@
+		id = JAP_mountain_village_operation_units
+		icon = GFX_focus_JAP_mountain_village_operation_units
+		#mutually_exclusive = { focus = JAP_divert_military_funds }
+		x = 0
+		y = 1
+		relative_position_id = JAP_organize_underground_resistance

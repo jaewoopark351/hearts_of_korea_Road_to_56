@@ -1,0 +1,52 @@
+
+
+# [FROM.GetNameDefCap] Transfer Their Asian Colonies - event for JAP
+country_event = { 
+	id = SEA_japan_foreign_policy.113
+	title = SEA_japan_foreign_policy.113.t
+	desc = SEA_japan_foreign_policy.113.desc
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+
+	# We will guard the Pacific for them
+	option = { 
+		name = SEA_japan_foreign_policy.113.a
+
+		effect_tooltip = {
+			every_subject_country = {
+				limit = {
+					capital_scope = { is_on_continent = asia }
+					has_country_flag = JAP_has_become_a_new_puppet_flag
+				}
+				ROOT = {
+					puppet = {
+						target = PREV
+						end_wars = no
+					}
+				}
+			}
+		}		
+		every_subject_country = {
+			display_individual_scopes = yes
+			every_controlled_state = {
+				limit = {
+					OR = {
+						state = 336
+						state = 916	#56 - North Borneo
+						state = 1014	#56 - Brunei
+#							state = 1023	#56
+						state = 333
+						state = 1131
+						state = 334
+						state = 724
+						state = 327
+					}
+				}
+				PREV = {
+					give_resource_rights = { receiver = ENG state = PREV }
+				}
+			}
+		}
+
+	}
+}

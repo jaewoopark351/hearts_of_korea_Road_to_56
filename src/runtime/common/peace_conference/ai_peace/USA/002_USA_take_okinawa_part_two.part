@@ -1,0 +1,16 @@
+
+
+
+    # Don't give Okinawa to Japan
+    USA_take_okinawa_part_two = {
+        peace_action_type = { puppet force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                state = 526 # Okinawa
+            }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = -100
+    }

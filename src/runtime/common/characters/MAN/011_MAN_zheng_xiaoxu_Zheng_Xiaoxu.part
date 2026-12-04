@@ -1,0 +1,26 @@
+
+	
+	MAN_zheng_xiaoxu = {
+		name = "Zheng Xiaoxu"
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_political_advisor_asia_2.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = zheng_xiaoxu
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				silent_workhorse
+			}
+			available = {
+				has_country_leader = {
+					character = MAN_aisin_gioro_puyi
+					ruling_only = yes
+				}
+			}
+		}
+	}

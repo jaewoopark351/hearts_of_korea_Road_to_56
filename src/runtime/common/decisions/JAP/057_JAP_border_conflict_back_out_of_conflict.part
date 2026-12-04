@@ -1,0 +1,45 @@
+
+
+	#Decision to back down from conflict
+	JAP_border_conflict_back_out_of_conflict = {
+
+		allowed = { always = no } #Activated from effect
+
+		visible = {
+			has_border_war_with = FROM
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 1152	#56 - Hamgyong
+				state = 408
+			} 
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				
+			}
+		}
+
+		fire_only_once = yes #Reactivation handled in effect
+
+		complete_effect = {
+			if = {
+				limit = { original_tag = SOV }
+				finalize_border_war = {
+					attacker_win = yes
+					attacker = 1152	#56 - Hamgyong
+					defender = 408
+				}
+			}
+			else = {
+				finalize_border_war = {
+					attacker = 1152	#56 - Hamgyong
+					defender = 408
+					defender_win = yes
+				}
+			}
+		}
+	}

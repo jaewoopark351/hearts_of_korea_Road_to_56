@@ -1,0 +1,9 @@
+
+
+#20261119_kpopmodder: Share the inclusive CHI democratic-majority requirement between focus eligibility and formation.
+HOK_KOR_chinese_government_has_chi_democracy = {
+	CHI = {
+		exists = yes
+		NOT = { democratic < 0.50 }
+	}
+}

@@ -1,0 +1,26 @@
+
+
+	MAN_aisin_gioro_pujie = {
+		name= MAN_aisin_gioro_pujie
+		portraits={
+			civilian={
+				large="gfx/leaders/MAN/r56_portrait_MAN_Aisin_Gioro_Pujie.dds"
+			}
+		}
+		country_leader={
+			ideology= fascism_ideology
+			expire="1967.7.17.1"
+			id=-1
+		}
+		corps_commander = {
+			traits = { media_personality  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				has_country_flag = pujie_wins
+			}
+		}
+	}

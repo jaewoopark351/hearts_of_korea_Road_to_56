@@ -1,0 +1,55 @@
+
+	
+	MAN_yoshisuke_aikawa = {
+		name = MAN_yoshisuke_aikawa
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_political_advisor_asia_2.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MAN_yoshisuke_aikawa
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+				has_completed_focus = MAN_support_aikawa_2
+
+			}
+			traits = {
+				captain_of_industry
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.2
+							localization = MAN_yoshisuke_aikawa
+						}
+					}
+				}
+			}
+		}
+	}

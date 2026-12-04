@@ -1,0 +1,15 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_gms_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_gms_torpedo_fire_control }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			add_doctrine_cost_reduction = {
+				name = sub_op_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+		}

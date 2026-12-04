@@ -1,0 +1,31 @@
+
+SOV_get_centre_military_support = {
+	IF = {
+		limit = { SOV_is_left_opposition = yes }
+		set_variable = { SOV.SOV_centre_army_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_army_support = SOV.SOV_left_opposition_army_support }
+		set_variable = { SOV.SOV_centre_navy_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_navy_support = SOV.SOV_left_opposition_navy_support }
+		set_variable = { SOV.SOV_centre_air_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_air_support = SOV.SOV_left_opposition_air_support }
+	}
+	ELSE_IF = {
+		limit = { SOV_is_right_opposition = yes }
+		set_variable = { SOV.SOV_centre_army_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_army_support = SOV.SOV_right_opposition_army_support }
+		set_variable = { SOV.SOV_centre_navy_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_navy_support = SOV.SOV_right_opposition_navy_support }
+		set_variable = { SOV.SOV_centre_air_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_air_support = SOV.SOV_right_opposition_air_support }
+	}
+	ELSE_IF = {
+		limit = { SOV_is_exiles = yes }
+		set_variable = { SOV.SOV_centre_army_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_army_support = SOV.SOV_exiles_army_support }
+		set_variable = { SOV.SOV_centre_navy_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_navy_support = SOV.SOV_exiles_navy_support }
+		set_variable = { SOV.SOV_centre_air_support = 1 }
+		subtract_from_variable = { SOV.SOV_centre_air_support = SOV.SOV_exiles_air_support }
+	}
+
+}

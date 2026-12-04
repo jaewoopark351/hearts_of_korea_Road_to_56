@@ -1,0 +1,22 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					NOT = {
+						has_cosmetic_tag = JAP_emperor_dominant
+					}
+				}
+				hidden_effect = {
+					set_cosmetic_tag = JAP_emperor_dominant
+				}
+			}
+				
+			add_country_leader_trait = JAP_embodying_empress_jingu
+			
+			hidden_effect = {
+				#mark_focus_tree_layout_dirty = yes
+			}
+
+		}

@@ -1,0 +1,7 @@
+
+
+	available = {
+		NOT = { has_war_with = GER }
+		NOT = { has_global_flag = falkenhausen_recalled }
+		GER_will_support = yes
+	}

@@ -1,0 +1,144 @@
+
+
+	JAP_jeweled_spear_claim_decision = {
+
+		priority = 30
+
+		icon = GFX_decision_generic_planted_spear
+
+		on_map_mode = map_and_decisions_view
+
+		allowed = { 
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				is_owned_by = FROM
+			}
+		}
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				NOT = {
+					is_ally_with = ROOT
+				}
+				capital_scope = {
+					OR = {
+						is_on_continent = asia
+						is_on_continent = middle_east
+						is_on_continent = australia
+					}
+				}
+				NOT = {
+					is_in_array = {
+						array = country_whose_states_were_claimed_by_the_spear_array
+						value = THIS
+					}	
+				}
+			}
+		}
+
+		visible = {
+			has_completed_focus = JAP_the_jeweled_spear_has_struck
+			FROM = {
+				any_owned_state = {
+					NOT = { is_claimed_by = ROOT }
+				}
+			}
+			OR = {
+				any_controlled_state = {
+					any_neighbor_state = {
+						controller = {
+							original_tag = FROM
+						}
+					}
+				}
+				any_subject_country = {
+					any_controlled_state = {
+						any_neighbor_state = {
+							controller = {
+								original_tag = FROM
+							}
+						}
+					}
+				}
+				# This is the best way to also be able to target coastal nations with how the above targetting works
+				FROM = {
+					capital_scope = {
+						is_coastal = yes
+					}
+				}
+			}
+		}
+
+		available = {
+			is_subject = no
+			all_of_scopes = {
+				array = struck_by_the_jeweled_spear_array 
+				is_controlled_by = ROOT
+				tooltip = JAP_jeweled_spear_claim_availability_tt 
+			}
+		}
+
+		cost = 10
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 10
+		}
+
+		complete_effect = {
+
+			hidden_effect = {
+				FROM = {
+					add_to_array = {
+						array = country_whose_states_were_claimed_by_the_spear_array
+						value = PREV #optional, if not defined adds scope
+					} 
+				}
+				FROM = {
+					capital_scope = {
+						#add_to_array = {
+						#	array = claimed_countrys_capital_used_to_expel_barbarians_array
+						#	value = PREV #optional, if not defined adds scope
+						#} 
+						set_state_flag = can_renew_sonno_joi_flag
+					}
+				}
+			}
+
+			every_state = {
+				limit = { 
+					is_owned_by = FROM 
+					OR = {
+						is_on_continent = asia
+						is_on_continent = middle_east
+						is_on_continent = australia
+					}
+				}
+				ROOT = { 
+					add_to_array = {
+						array = struck_by_the_jeweled_spear_array
+						value = PREV #optional, if not defined adds scope
+					} 
+				}
+				add_claim_by = ROOT
+			}
+
+			IF = {
+				limit = {
+					NOT = {
+						has_war_with = FROM
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				create_wargoal = {
+					type = annex_everything
+					target = FROM
+				}	
+			}
+
+		}	
+	}

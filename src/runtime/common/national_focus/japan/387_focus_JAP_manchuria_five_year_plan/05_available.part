@@ -1,0 +1,11 @@
+
+
+		available = {
+			OR = {
+				has_subject = MAN
+				any_controlled_state = {
+					is_core_of = MAN
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}

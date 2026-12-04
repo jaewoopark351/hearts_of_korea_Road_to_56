@@ -1,0 +1,29 @@
+
+
+#jap refuse to return terri to china
+country_event = {
+	id = sfl.12
+	title = sfl.12.t
+	desc = sfl.12.d
+	picture = GFX_report_event_china_politicians_captured
+	
+	is_triggered_only = yes
+	
+	option = {
+		set_global_flag = jap_no_return_terri_to_both_china
+		name = sfl.12.a
+		add_opinion_modifier = {
+			modifier = jap_no_return_terri
+			target = JAP
+		}
+		create_wargoal = {
+			target = JAP
+			type = annex_everything
+		}
+		add_ai_strategy = {
+			type = antagonize
+			id = "JAP"
+			value = 200
+		}
+	}
+}

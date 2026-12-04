@@ -1,0 +1,48 @@
+
+
+#return indochina
+country_event = {
+	id = sfl.26
+	title = sfl.26.t
+	desc = sfl.26.d
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			transfer_state = 670
+			transfer_state = 671
+			transfer_state = 286
+			transfer_state = 741
+			transfer_state = 924
+			transfer_state = 925
+			transfer_state = 926
+			transfer_state = 927
+			transfer_state = 928
+			if = {
+				limit = {
+					ROOT = { tag = CHI }
+				}
+				FRA = {
+					country_event = { id = sfl.27 }
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = sfl.26.a
+		effect_tooltip = {
+			transfer_state = 670
+			transfer_state = 671
+			transfer_state = 286
+			transfer_state = 741
+			transfer_state = 924
+			transfer_state = 925
+			transfer_state = 926
+			transfer_state = 927
+			transfer_state = 928
+		}
+	}
+}

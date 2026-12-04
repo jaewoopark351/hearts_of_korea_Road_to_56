@@ -1,0 +1,26 @@
+
+	
+	MAN_xie_jieshi = {
+		name = MAN_xie_jieshi
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_political_advisor_asia_1.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MAN_xie_jieshi
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				AFG_minister_foreign_affairs
+			}
+			available = {
+				OR = {
+					NOT = { has_completed_focus = MAN_the_qing_restoration}
+					has_country_flag = MAN_secure_jieshi
+				}
+			}
+		}
+	}

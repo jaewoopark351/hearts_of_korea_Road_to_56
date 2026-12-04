@@ -1,0 +1,6 @@
+		id = JAP_democratic_women_in_the_workforce
+		icon = GFX_focus_ARG_women_in_industry
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -2
+		y = 1
+		relative_position_id = JAP_reform_the_education_system

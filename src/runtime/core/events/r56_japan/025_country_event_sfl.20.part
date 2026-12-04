@@ -1,0 +1,16 @@
+
+
+#peace with china
+country_event = {
+	id = sfl.20
+	title = sfl.20.t
+	desc = sfl.20.d
+	picture = GFX_report_event_japanese_chinese_surrender
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sfl.20.a
+		custom_effect_tooltip = sfl_jap_forfeit_land
+	}
+}

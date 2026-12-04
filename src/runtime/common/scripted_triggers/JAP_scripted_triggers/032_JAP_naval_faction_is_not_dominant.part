@@ -1,0 +1,13 @@
+
+
+JAP_naval_faction_is_not_dominant = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_naval_faction_is_not_dominant_tt
+		NOT = {
+			has_idea = JAP_naval_faction_tier_4_greater_1
+			has_idea = JAP_naval_faction_tier_4_greater_2
+			has_idea = JAP_naval_faction_tier_4_greater_3
+			has_idea = JAP_naval_faction_tier_4
+		}
+	}
+}

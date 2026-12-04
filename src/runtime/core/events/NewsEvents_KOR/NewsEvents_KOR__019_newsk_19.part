@@ -1,0 +1,30 @@
+
+
+#Greater Empire of Hwan
+news_event = {
+	id = newsk.19
+	title = newsk.19.title
+	desc = newsk.19.desc
+	picture = GFX_newsk_event_016
+
+	major = yes
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = newsk.19.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.19.b
+		trigger = {
+			tag = KOR
+		}
+	}
+}

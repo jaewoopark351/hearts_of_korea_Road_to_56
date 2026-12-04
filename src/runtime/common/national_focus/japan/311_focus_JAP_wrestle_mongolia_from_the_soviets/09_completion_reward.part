@@ -1,0 +1,40 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					MON = {
+						is_in_faction_with = SOV
+					}
+				}
+				MON = {
+					country_event = {
+						id = SEA_japan_foreign_policy.124
+						hours = 12
+					}	
+				}
+				custom_effect_tooltip = if_they_accept_tt
+				effect_tooltip = {
+					add_to_faction = MON
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					MON = {
+						is_in_faction = no
+					}
+				}
+				MON = {
+					country_event = {
+						id = SEA_japan_foreign_policy.118
+						hours = 12
+					}	
+				}
+				custom_effect_tooltip = if_they_accept_tt
+				effect_tooltip = {
+					add_to_faction = MON
+				}
+			}
+			
+		}

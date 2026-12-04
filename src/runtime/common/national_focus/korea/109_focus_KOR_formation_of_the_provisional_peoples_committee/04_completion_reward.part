@@ -1,0 +1,14 @@
+
+		completion_reward = {
+			set_victory_points = {
+				province = 13557
+				value = 30
+			}
+			set_capital = { state = 920 }
+			custom_effect_tooltip = KOR_commie_civil_war
+			country_event = { id = kor_events.2 }
+			
+			hidden_effect = {
+				SOV = { country_event = { id = kor_events.40 } }
+			}
+		}

@@ -1,0 +1,6 @@
+		id = JAP_found_the_great_japan_press_association
+		icon = GFX_focus_generic_printing_press
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -1
+		y = 1
+		relative_position_id = JAP_form_cabinet_intelligence_bureau

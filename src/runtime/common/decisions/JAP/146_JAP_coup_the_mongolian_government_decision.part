@@ -1,0 +1,105 @@
+
+
+	# Coup the Mongolian Government
+	JAP_coup_the_mongolian_government_decision  = {
+
+		priority = 25
+
+		icon = GFX_decision_generic_tank
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			OR = {
+				has_country_flag = JAP_sent_jodbajab_to_mongolia
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			MON = {
+				custom_trigger_tooltip = {
+					tooltip = JAP_coup_mongolia_trigger_tt
+					set_temp_variable = { MON_rw_support = party_popularity@neutrality }
+					add_to_temp_variable = { MON_rw_support = party_popularity@fascism }
+					check_variable = { MON_rw_support > 0.4 }
+				}
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+			OR = {
+				has_country_flag = JAP_sent_jodbajab_to_mongolia
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+		}
+
+		cost = 75
+
+		complete_effect = { 
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.57
+					days = 2
+					random_days = 2
+				}	
+			}	
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				puppet = MON
+				MON = {
+					set_politics = {
+						ruling_party = fascism
+						elections_allowed = no
+					}	
+					add_popularity = {
+						ideology = neutrality
+						popularity = 0.05
+					}	
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.2
+					}	
+					add_manpower = 3000
+					army_experience = 50
+					add_political_power = 100
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_couped_mongolia_flag
+			}
+
+			custom_effect_tooltip = JAP_coup_the_mongolian_government_decision_tt
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

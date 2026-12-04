@@ -1,0 +1,43 @@
+
+
+ ##  ### #  # ### ###   ##  #    ##     ###  ##      #   #  ##  #  # 
+#    #   ## # #   #  # #  # #   #        #  #  #     ## ## #  # ## # 
+# ## ##  # ## ##  ###  #### #    #       #  #  #     # # # #### # ## 
+#  # #   #  # #   #  # #  # #     #      #  #  #     #   # #  # #  # 
+ ##  ### #  # ### #  # #  # ### ##       #   ##      #   # #  # #  # 
+
+
+#Japan propse all samurai generals go to MAN
+country_event = {
+	id = wtt_japan.21
+	title = wtt_japan.21.t
+	desc = wtt_japan.21.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+	
+	#Accept generals
+	option = {
+		name = wtt_japan.21.a
+		ai_chance = {
+			base = 10
+		}
+		FROM = {		
+			every_army_leader = {
+				limit = { 
+					OR = {
+						has_trait = JAP_samurai_lineage
+						has_trait = JAP_royal_lineage
+					}
+				}
+				set_nationality = ROOT
+			}
+		}		
+		FROM = { 
+			country_event = { 
+				id = wtt_japan.22 
+				hours = 6
+			} 
+		}
+	}
+}

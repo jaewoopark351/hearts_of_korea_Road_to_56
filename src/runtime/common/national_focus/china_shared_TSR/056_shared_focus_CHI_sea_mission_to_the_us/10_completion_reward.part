@@ -1,0 +1,32 @@
+
+
+	completion_reward = {
+		USA = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = CHI_mission_to_the_us
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = ROOT
+				value = 100
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ROOT
+				value = 100
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = ROOT
+				value = 100
+			}
+			add_ai_strategy = {
+				type = support
+				id = ROOT
+				value = 100
+			}
+		}
+		USA = { unlock_decision_tooltip = USA_support_the_anti_fascist_war }
+		custom_effect_tooltip = CHI_mission_to_the_us_soong_us_decision
+	}

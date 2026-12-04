@@ -1,0 +1,36 @@
+
+
+		completion_reward = {
+
+			JAP_small_government_faction_gain = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_okadas_military_purge_speech_tt
+			
+			hidden_effect = {
+
+				# The Tokko will Assassinate Okada :0 
+				country_event = {
+					id = SEA_japan_popup_events.15
+					days = 14 # then 7 days until next event 
+				}	
+
+				IF = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+
+				news_event = { 
+					id = SEA_japan_news_events.01 
+					days = 4 
+				} 
+
+			}
+
+		}

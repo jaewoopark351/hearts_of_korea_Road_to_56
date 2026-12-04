@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_communist_party_modifier = yes
+
+			add_to_variable = { JAP_communist_party_political_power_factor = 0.1 tooltip = political_power_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_fukumotoism_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_fukumoto_kazuo
+				
+			
+		}

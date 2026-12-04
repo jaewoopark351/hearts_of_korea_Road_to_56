@@ -1,0 +1,23 @@
+
+
+	KOR_Jaehong_Ahn={
+		name=KOR_jaehong_ahn
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Jaehong_Ahn_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = jaehong_ahn
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { 
+				has_government = democratic 
+			}
+			traits  = {
+				KOR_liberal_journalist
+			}
+		}
+	}

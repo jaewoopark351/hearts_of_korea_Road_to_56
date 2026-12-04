@@ -1,0 +1,18 @@
+
+
+		CAN = {
+			minor = yes
+			history = "CAN_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_america }
+			ideas = {
+				r56_CAN_quebec_conscription_idea
+				r56_CAN_the_big_cut_01
+				r56_CAN_nonindependent_airforce_01
+			}
+			focuses = {
+				r56_CAN_commonwealth_air_training_plan
+				r56_CAN_forge_our_own_future
+				r56_CAN_frogmen_of_burma
+			}
+		}

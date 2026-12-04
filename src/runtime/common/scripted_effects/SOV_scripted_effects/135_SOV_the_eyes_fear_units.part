@@ -1,0 +1,85 @@
+
+
+SOV_the_eyes_fear_units = {
+	# Don't try to cheat ;)
+	hidden_effect = {
+		delete_unit_template_and_units = {
+			division_template = "Ruki"
+			disband = yes
+		}
+	}
+	division_template = {
+		name = "Ruki"			#
+		division_names_group = SOV_INF_03
+		regiments = {
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+		}
+	}
+	set_temp_variable = { temp_units_siberia_index = 0 }
+	# Add units in Siberia
+	while_loop_effect = {
+		limit = { check_variable = { temp_units_siberia_index < 8 }}
+		random_state = {
+			limit = {
+				OR = {
+					is_owned_by = SOS
+					is_owned_by = SOV
+				}
+				OR  = {
+					region = 149 # Eastern Siberia
+					region = 256
+					region = 257
+					region = 258
+					region = 259
+					region = 260
+					region = 151 # Western Siberia
+					region = 261 
+					region = 262 
+				}
+				NOT = { has_state_flag = SOV_ruki_flag } # Only one per state
+			}
+			create_unit = {
+				division = "division_template = \"Ruki\" start_experience_factor = 0.2"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+			add_to_temp_variable = { temp_units_siberia_index = 1}
+			set_state_flag = SOV_ruki_flag
+		}
+	}
+
+	# Add units in the Ukraine
+	set_temp_variable = { temp_units_ukraine_index = 0 }
+	while_loop_effect = {
+		limit = { check_variable = { temp_units_ukraine_index < 4 } }
+		random_state = {
+			limit = {
+				OR = {
+					is_owned_by = SOS
+					is_owned_by = SOV
+				}
+				OR  = {
+					region = 130 # Ukraine
+					region = 135 # Kuban
+				}
+				NOT = { has_state_flag = SOV_ruki_flag }  # Only one per state
+			}
+			create_unit = {
+				division = "division_template = \"Ruki\" start_experience_factor = 0.2"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+			add_to_temp_variable = { temp_units_ukraine_index = 1 }
+			set_state_flag = SOV_ruki_flag
+		}
+	}
+
+
+}

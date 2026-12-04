@@ -1,0 +1,20 @@
+
+
+	KOR_Namseon_Choi={
+		name=KOR_namseon_choi
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Namseon_Choi_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = namseon_choi
+			allowed  = {
+				original_tag = KOR
+			}
+			traits  = {
+				KOR_puppet_intellectual
+			}
+		}
+	}

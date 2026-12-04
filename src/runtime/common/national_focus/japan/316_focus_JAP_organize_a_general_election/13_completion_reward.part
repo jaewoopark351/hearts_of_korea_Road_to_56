@@ -1,0 +1,23 @@
+
+
+		completion_reward = {
+
+			add_political_power = 50
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			country_event = {
+				id = SEA_japan_popup_events.25
+			}	
+
+			IF = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				mark_focus_tree_layout_dirty = yes
+			}	
+			
+		}

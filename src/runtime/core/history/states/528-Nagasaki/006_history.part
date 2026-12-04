@@ -1,0 +1,30 @@
+
+
+	history={
+		owner = JAP
+		add_core_of = JAP
+		add_to_array = { state_victory_points = 1025 }
+		add_to_array = { state_victory_points = 9950 }
+		add_to_array = { state_victory_points = 10092 }
+		buildings = {
+			infrastructure = 4 #was: 7
+			air_base = 3
+			dockyard = 3
+			arms_factory = 2
+			industrial_complex = 1
+			steel_mill = 2 #Yahata Steel Works
+			9950 = {
+				naval_base = 6
+			}
+
+		}
+		victory_points = {
+			1025 10 
+		}
+		victory_points = {
+			9950 20
+		}
+		victory_points = {
+			10092 1
+		}
+	}

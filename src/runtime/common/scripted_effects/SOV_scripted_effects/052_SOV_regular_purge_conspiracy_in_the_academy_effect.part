@@ -1,0 +1,9 @@
+
+
+### CONSPIRACY IN THE ACADEMY ###
+SOV_regular_purge_conspiracy_in_the_academy_effect = {
+	country_event = NSB_soviet_paranoia_system_events.22 # TRIGGER EVENT
+
+	set_variable = { SOV_last_regular_purge_area = 2 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

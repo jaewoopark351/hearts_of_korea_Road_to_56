@@ -1,0 +1,87 @@
+
+
+
+#Korea asks Japan or Manchukuo for manchuria (manschlus)
+country_event = {
+	id = kor_events.13
+	title = kor_events.13.t
+	desc = kor_events.13.d
+	picture = GFX_report_event_K002
+	
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.13.a
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				NOT = {
+					OR = {
+						is_puppet_of = KOR
+						is_in_faction_with = KOR
+					}
+				}
+				KOR = {
+					surrender_progress > 0.09
+				}
+			}
+			modifier = {
+				factor = 0
+				any_other_country = {
+					is_in_faction_with = ROOT
+					has_war_with = KOR
+				}
+			}
+			modifier = {
+				factor = 0
+				any_other_country = { #Puppets shouldn't cede territory
+					NOT = {
+						tag = KOR
+					}
+					has_subject = ROOT
+				}
+			}
+		}
+		KOR = {
+			country_event = { id = kor_events.14 days = 1 }
+		}
+	}
+	
+	option = { #refuse
+		name = kor_events.13.b
+		ai_chance = {
+			base = 90
+			modifier = {
+				factor = 0.5
+				strength_ratio = {
+					tag = KOR
+					ratio > 1
+				}
+			}
+			modifier = {
+				factor = 0
+				strength_ratio = {
+					tag = KOR
+					ratio > 10
+				}
+				is_in_faction = no
+			}
+			modifier = {
+				factor = 0
+				is_subject = yes
+				NOT = { is_subject_of = KOR }
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					is_in_faction_with = KOR
+					is_subject_of = KOR
+				}
+			}
+		}
+		KOR = {
+			country_event = { id = kor_events.15 days = 1 }
+		}
+	}
+}

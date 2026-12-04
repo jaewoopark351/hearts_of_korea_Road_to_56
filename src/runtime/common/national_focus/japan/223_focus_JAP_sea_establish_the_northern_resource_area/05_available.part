@@ -1,0 +1,12 @@
+
+
+		available = {
+			has_tech = excavation1
+			564 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			OR = {
+				657 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				408 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				560 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				409 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			}
+		}

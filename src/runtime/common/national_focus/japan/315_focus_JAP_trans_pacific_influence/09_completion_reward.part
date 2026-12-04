@@ -1,0 +1,29 @@
+
+
+		completion_reward = {
+
+			every_country = {
+				limit = {
+					capital_scope = {
+						is_on_continent = south_america
+					}
+				}
+				country_event = {
+					id = SEA_japan_popup_events.36
+					hours = 6
+				}
+				custom_effect_tooltip = if_they_accept_tt
+				effect_tooltip = {
+					add_timed_idea = {
+						idea = JAP_fifth_international_agitation
+						days = 720
+					}
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_trans_pacific_influence_tt
+				
+			
+		}

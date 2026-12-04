@@ -1,0 +1,32 @@
+
+
+# [FROM.GetNameDefCap] Merges with Us - event for RNG
+country_event = {
+	id = SEA_japan_foreign_policy.64
+	title = SEA_japan_foreign_policy.64.t
+	desc = SEA_japan_foreign_policy.64.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# [ROOT.GetLeader] will gain a good position in our government, so we see why they accepted
+	option = { 
+		name = SEA_japan_foreign_policy.64.a
+		
+		annex_country = {
+			target = FROM
+			transfer_troops = yes
+		}	
+			
+		every_state = {
+			limit = {
+				is_core_of = FROM
+			}
+			add_core_of = ROOT
+		}
+
+	}
+
+}

@@ -1,0 +1,34 @@
+
+#Japan loses
+country_event = {
+	id = japan_border_conflict.3
+	title = japan_border_conflict.3.t
+	desc = japan_border_conflict.3.desc
+	picture = GFX_report_event_japanese_soldiers_03
+
+	is_triggered_only = yes
+
+	option = {
+		name = japan_border_conflict.3.a
+		trigger = {
+			original_tag = JAP
+		}
+		army_experience = 25
+		hidden_effect = {
+			#set_country_flag = JAP_did_the_border_war_flag
+			set_country_flag = JAP_lose_the_border_war_flag #R56
+		}
+	}
+	option = {
+		name = japan_border_conflict.3.b
+		trigger = {
+			original_tag = SOV
+		}
+		add_doctrine_cost_reduction = {
+			name = sov_jap_border_conflict_won
+			cost_reduction = 0.35
+			uses = 1
+			category = land_doctrine
+		}
+	}
+}

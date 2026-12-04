@@ -1,0 +1,420 @@
+
+
+#SunFall - Japan civil war
+country_event = {
+    id = sfl.1
+    title = sfl.1.t
+    desc = sfl.1.d
+    picture = GFX_report_event_japanese_officers
+	
+	mean_time_to_happen = { days = 27 }
+
+    trigger = {
+		tag = JAP
+		exists = yes
+		NOT = { #new marijn211, should work because of tag JAP
+			has_completed_focus = JAP_the_unthinkable_option #loses most Chinese possesions, should NOT get a civil war because of that
+			has_completed_focus = JAP_strengthen_civilian_government #presumed same as above, democratic civil war also would be odd
+			has_completed_focus = JAP_revoke_the_peace_preservation_law
+			is_subject = yes #another indicator of having lost a war already
+		}
+		529 = {
+			is_controlled_by = JAP
+		}
+		530 = {
+			is_controlled_by = JAP
+		}
+		531 = {
+			is_controlled_by = JAP
+		}
+		532 = {
+			is_controlled_by = JAP
+		}
+		282 = {
+			is_controlled_by = JAP
+		}
+		534 = {
+			is_controlled_by = JAP
+		}
+		535 = {
+			is_controlled_by = JAP
+		}
+		533 = {
+			is_controlled_by = JAP
+		}
+		OR = {
+			has_offensive_war_with = CHI
+			has_offensive_war_with = PRC
+			has_offensive_war_with = SHX
+			has_offensive_war_with = XSM
+			has_offensive_war_with = GXC
+			has_offensive_war_with = YUN
+			has_offensive_war_with = SIC
+			has_offensive_war_with = XIC
+			has_offensive_war_with = GDC
+			has_offensive_war_with = HBC
+			has_offensive_war_with = SND
+		}
+		NOT = {
+			AND = {
+				527 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+				1151 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			}
+			525 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			AND = {
+				917 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+				1153 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			}
+			AND = {
+				918 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+				1152 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			}
+			AND = {
+				919 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+				1150 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			}
+			AND = {
+				920 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+				1148 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			}
+			1144 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			AND = {
+				1145 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+				1149 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+			}
+			1146 = {
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+		}
+		NOT = {
+			any_state = {
+				NOT = { state = 524 }
+				OR = {
+					is_core_of = CHI
+					is_core_of = PRC
+				}
+				controller = {
+					OR = {
+						tag = JAP
+						is_puppet_of = JAP
+					}
+				}
+			}
+		}
+        NOT = {
+			has_global_flag = jap_civil_war_sf
+		}
+        NOT = {	#So Japan doesn't civil war if they are winning on another front
+			any_other_country = {
+				is_major = yes
+				has_war_with = ROOT
+				NOT  = {
+					original_tag = KOR
+					original_tag = MAN
+					original_tag = MEN
+					original_tag = SHX
+					original_tag = CHI
+					original_tag = PRC
+					original_tag = XSM
+					original_tag = SIK
+					original_tag = KHM
+					original_tag = GXC
+					original_tag = YUN
+					original_tag = SIC
+					original_tag = XIC
+					original_tag = GDC
+					original_tag = HBC
+					original_tag = SND
+				}
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			set_global_flag = jap_civil_war_sf
+			if = {
+				limit = {
+					JAP = { 
+						is_in_faction = yes
+						is_faction_leader = no
+					}
+				}
+				every_country = {
+					limit = {
+						is_in_faction_with = JAP
+						is_faction_leader = yes
+					}
+					remove_from_faction = JAP
+					add_ai_strategy = {
+						type = alliance
+						id = "JAP"
+						value = -1000
+					}
+					add_ai_strategy = {
+						type = ignore
+						id = "JAP"
+						value = 1000
+					}
+				}
+			}
+			if = {
+				limit = {
+					JAP = { is_faction_leader = yes }
+				}
+				every_country = {
+					limit = {
+						is_in_faction_with = JAP
+						NOT = { tag = JAP }
+					}
+					JAP = {
+						remove_from_faction = PREV
+					}
+					add_ai_strategy = {
+						type = alliance
+						id = "JAP"
+						value = -1000
+					}
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = JAP
+				}
+				JAP = { end_puppet = PREV }
+				add_ai_strategy = {
+					type = befriend
+					id = "JAP"
+					value = -1000
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = "JAP"
+					value = -1000
+				}
+			}
+			add_political_power = -500
+			add_ideas = sino_jap_war_fail_naisen
+			if = {
+				limit = {
+					524 = { is_controlled_by = JAP }
+					CHI = { exists = yes }
+				}
+				CHI = {
+					transfer_state = 524
+					load_oob = "CHI_taiwan_uprise"
+				}
+			}
+			if = {
+				limit = {
+					524 = { is_controlled_by = JAP }
+					CHI = { exists = no }
+					PRC = { exists = yes }
+				}
+				PRC = {
+					transfer_state = 524
+					load_oob = "CHI_taiwan_uprise"
+				}
+			}
+			start_civil_war = {
+				ideology = democratic
+				capital = 531
+				states = { 531 535 532 534 533 536 530 }
+				size = 0.4
+			}
+			news_event = { id = kns.1 hours = 6 }
+			random_country = {
+				limit = {
+					original_tag = JAP
+					has_government = democratic
+				}
+				load_oob = "JAP_sunfall_civil_war"
+				set_equipment_fraction = 0.9
+				set_stability = 0.85
+				add_popularity = {
+					ideology = democratic
+					popularity = 1
+				}
+				add_ideas = sino_jap_war_fail_naisen_overthrow
+			}
+			load_oob = "JAP_sunfall_emporor"
+		}
+}
+	
+	option = {
+		name = sfl.1.a
+		effect_tooltip = {
+			if = {
+				limit = {
+					JAP = { 
+						is_in_faction = yes
+						is_faction_leader = no
+					}
+				}
+				every_country = {
+					limit = {
+						is_in_faction_with = JAP
+						is_faction_leader = yes
+					}
+					remove_from_faction = JAP
+					add_ai_strategy = {
+						type = alliance
+						id = "JAP"
+						value = -1000
+					}
+					add_ai_strategy = {
+						type = ignore
+						id = "JAP"
+						value = 1000
+					}
+				}
+			}
+			if = {
+				limit = {
+					JAP = { is_faction_leader = yes }
+				}
+				every_country = {
+					limit = {
+						is_in_faction_with = JAP
+						NOT = { tag = JAP }
+					}
+					JAP = {
+						remove_from_faction = PREV
+					}
+					add_ai_strategy = {
+						type = alliance
+						id = "JAP"
+						value = -1000
+					}
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = JAP
+				}
+				JAP = { end_puppet = PREV }
+				add_ai_strategy = {
+					type = befriend
+					id = "JAP"
+					value = -1000
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = "JAP"
+					value = -1000
+				}
+			}
+			add_political_power = -500
+			add_ideas = sino_jap_war_fail_naisen
+			CHI = {
+				transfer_state = 524
+			}
+			start_civil_war = {
+				ideology = democratic
+			}
+		}
+	}
+}

@@ -1,0 +1,96 @@
+
+
+ #     #                                       #####       ######                                        #####
+ ##    #    ##    #    #    ##    #           #     #      #     #  #         ##     ####   #    #      #     #  ######    ##
+ # #   #   #  #   #    #   #  #   #                 #      #     #  #        #  #   #    #  #   #       #        #        #  #
+ #  #  #  #    #  #    #  #    #  #            #####       ######   #       #    #  #       ####         #####   #####   #    #
+ #   # #  ######  #    #  ######  #           #            #     #  #       ######  #       #  #              #  #       ######
+ #    ##  #    #   #  #   #    #  #           #            #     #  #       #    #  #    #  #   #       #     #  #       #    #
+ #     #  #    #    ##    #    #  ######      #######      ######   ######  #    #   ####   #    #       #####   ######  #    #
+
+
+SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
+	#BLACK SEA SHIPYARD
+	if = {
+		limit = {
+			has_idea = SOV_black_sea_shipyard
+		}
+		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
+		swap_ideas = {
+			remove_idea = SOV_black_sea_shipyard
+			add_idea = SOV_black_sea_shipyard_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_black_sea_shipyard_1
+		}
+		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
+		swap_ideas = {
+			remove_idea = SOV_black_sea_shipyard_1
+			add_idea = SOV_black_sea_shipyard_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_black_sea_shipyard_4
+		}
+		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
+		swap_ideas = {
+			remove_idea = SOV_black_sea_shipyard_4
+			add_idea = SOV_black_sea_shipyard_2_4
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_black_sea_shipyard_1_4
+		}
+		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
+		swap_ideas = {
+			remove_idea = SOV_black_sea_shipyard_1_4
+			add_idea = SOV_black_sea_shipyard_final_2
+		}
+	}
+
+	#SEVASTOPOL MARINE PLANT
+	else_if = {
+		limit = {
+			has_idea = SOV_sevastopol_marine_plant
+		}
+		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
+		swap_ideas = {
+			remove_idea = SOV_sevastopol_marine_plant
+			add_idea = SOV_sevastopol_marine_plant_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_sevastopol_marine_plant_1
+		}
+		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
+		swap_ideas = {
+			remove_idea = SOV_sevastopol_marine_plant_1
+			add_idea = SOV_sevastopol_marine_plant_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_sevastopol_marine_plant_4
+		}
+		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
+		swap_ideas = {
+			remove_idea = SOV_sevastopol_marine_plant_4
+			add_idea = SOV_sevastopol_marine_plant_2_4
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_sevastopol_marine_plant_1_4
+		}
+		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
+		swap_ideas = {
+			remove_idea = SOV_sevastopol_marine_plant_1_4
+			add_idea = SOV_sevastopol_marine_plant_final_2
+		}
+	}
+}

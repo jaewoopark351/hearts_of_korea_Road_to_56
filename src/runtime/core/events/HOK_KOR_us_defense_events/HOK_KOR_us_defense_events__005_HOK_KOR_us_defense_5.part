@@ -1,0 +1,11 @@
+
+
+news_event = {
+	id = HOK_KOR_us_defense.5
+	title = HOK_KOR_us_defense.5.t
+	desc = HOK_KOR_us_defense.5.d
+	picture = GFX_HOK_KOR_us_defense_agreement_news
+	major = yes
+	is_triggered_only = yes
+	option = { name = HOK_KOR_us_defense.5.a }
+}

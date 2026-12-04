@@ -1,0 +1,22 @@
+
+
+	KOR_Changnam_Ahn={
+		name=KOR_changnam_ahn
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Changnam_Ahn_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = changnam_ahn
+			ledger = air
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				air_close_air_support_1
+			}
+			cost = 50
+		}
+	}

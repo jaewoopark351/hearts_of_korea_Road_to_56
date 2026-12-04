@@ -1,0 +1,25 @@
+
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 1
+				category = industry
+			} 
+			add_ideas = JAP_influenced_economy
+			every_other_country = {
+				limit = {
+					is_in_faction_with = JAP
+					OR = {
+						is_faction_leader = yes
+						original_tag = USA
+						original_tag = ENG
+					}
+				}
+				country_event = { 
+					id = r56_japan.11
+					days = 14
+				}
+			}
+		}

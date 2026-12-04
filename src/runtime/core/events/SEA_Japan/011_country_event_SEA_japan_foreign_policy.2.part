@@ -1,0 +1,60 @@
+
+
+# FROM submits to our rule - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.2
+	title = SEA_japan_foreign_policy.2.t
+	desc = SEA_japan_foreign_policy.2.desc
+	picture = GFX_report_event_chinese_japanese_handshake
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Perfect!
+	option = {
+		name = SEA_japan_foreign_policy.2.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_political_power = 25
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		set_autonomy = {
+			target = FROM
+			autonomous_state = autonomy_wtt_imperial_protectorate
+			end_wars = no
+			end_civil_wars = no
+		}
+
+		IF = {
+			limit = {
+				has_government = neutrality
+			}
+			MEN = {
+				MEN_prince_demchugdongrub = {
+					add_country_leader_role = {
+						promote_leader = yes
+						country_leader = {
+							ideology = despotism
+							expire = "1965.1.1.1"
+							traits = { MEN_borjigin_descendant } 
+						}
+					}	
+				}
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		MEN = {
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = MEN_mongol_military_government_tag
+		}
+
+		JAP_setup_faction_wide_aoe_effects_root = yes
+
+	}
+}

@@ -1,0 +1,45 @@
+	MAN_aisin_gioro_puyi = {
+		name = MAN_aisin_gioro_puyi
+		portraits={
+			civilian={
+				large="gfx/leaders/MAN/Portrait_Manchuria_Henry_Pu_Yi.dds"
+				small = "gfx/interface/ideas/man/advisors/r56_idea_MAN_advisor_puyi_civ.dds"
+			}
+			army = {
+				large = "gfx/leaders/MAN/r56_portrait_MAN_Pu_Yi_Commander.dds"
+				small = "gfx/interface/ideas/man/advisors/r56_idea_MAN_Pu_Yi.dds"
+			}
+		}
+		country_leader={
+			ideology= fascism_ideology
+			expire="1967.7.17.1"
+			id=-1
+			traits={
+				puppet_emperor
+			}
+		}
+		country_leader={
+			ideology= absolute_monarchism
+			expire="1967.7.17.1"
+			id=-1
+			traits={
+				puppet_emperor
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+			visible = {
+				has_country_flag = MAN_pu_yi_lead_the_army_in_person
+				has_country_leader = {
+					character = MAN_aisin_gioro_puyi
+					ruling_only = yes
+				}
+			}
+		}
+	}

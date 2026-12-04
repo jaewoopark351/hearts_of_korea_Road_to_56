@@ -1,0 +1,53 @@
+
+
+		completion_reward = {
+
+			add_political_power = 75
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_seek_yakuza_support_2_tt
+			hidden_effect = {
+				every_army_leader = {
+					limit = {
+						has_trait = JAP_IJA_loyalist
+						NOT = {
+							is_character = JAP_tadaichi_wakamatsu
+						}
+						NOT = { has_character_flag = JAP_do_not_align_me_flag }
+					}
+					random_select_amount = 1
+					remove_trait = {
+						trait = JAP_IJA_loyalist
+					}	
+					add_trait = {
+						trait = JAP_government_supporter
+					}	
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_seek_yakuza_support_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.1
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				JAP_create_yoshio_kodama_operative = yes
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_noboru_yamaguchi
+			
+		}

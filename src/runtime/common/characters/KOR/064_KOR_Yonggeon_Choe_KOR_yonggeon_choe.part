@@ -1,0 +1,23 @@
+
+
+	KOR_Yonggeon_Choe={
+		name=KOR_yonggeon_choe
+		portraits={
+			army={
+				large="GFX_Portrait_Korea_Generic_land_2"
+				small="GFX_Portrait_Korea_Generic_land_2_small"
+			}
+		}
+		corps_commander={
+			traits = { infantry_officer politically_connected }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 4
+			
+			visible = { 
+				has_completed_focus = KOR_lessons_form_the_civil_war 
+			}
+		}
+	}

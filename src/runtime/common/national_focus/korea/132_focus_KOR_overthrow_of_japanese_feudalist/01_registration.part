@@ -1,0 +1,10 @@
+		id = KOR_overthrow_of_japanese_feudalist
+		icon = GFX_focus_attack_japan
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_support_the_japanese_communist_party
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = no

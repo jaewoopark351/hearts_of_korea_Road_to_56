@@ -1,0 +1,14 @@
+
+
+SOV_promote_to_country_leader_rykov = {
+	add_country_leader_role = {
+		character = "SOV_aleksey_rykov"
+		country_leader = {
+			ideology = marxism
+			traits = { labor_defense_organizer }
+			expire = "1965.1.1.1"
+		}
+		promote_leader = yes
+	}
+	SOV = { set_country_flag = SOV_rykov_country_leader_flag }
+}

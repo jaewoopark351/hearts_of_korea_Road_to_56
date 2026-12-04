@@ -1,0 +1,66 @@
+
+
+SOV_paranoia_update_portraits_ui = { #Expected to be called in the country scope
+	if = {
+		limit = {
+			NOT = { has_character = SOV_grigory_zinovyev }
+			check_variable = { SOV.SOV_paranoia_photo_zinovyev = 8 compare = not_equals }
+		}
+		set_variable = { SOV.SOV_paranoia_photo_zinovyev = 8 }
+		set_country_flag = SOV_added_purged_portrait_flag
+	}
+	if = {
+		limit = {
+			NOT = { has_character = SOV_karl_radek }
+			check_variable = { SOV.SOV_paranoia_photo_radek = 9 compare = not_equals }
+		}
+		set_variable = { SOV.SOV_paranoia_photo_radek = 9 }
+		set_country_flag = SOV_added_purged_portrait_flag
+	}
+	if = {
+		limit = {
+			NOT = { has_character = SOV_nikolay_bukharin }
+			check_variable = { SOV.SOV_paranoia_photo_bukharin = 10 compare = not_equals }
+		}
+		set_variable = { SOV.SOV_paranoia_photo_bukharin = 10 }
+		set_country_flag = SOV_added_purged_portrait_flag
+	}
+	if = {
+		limit = {
+			NOT = { has_character = SOV_lev_trotsky }
+			check_variable = { SOV.SOV_paranoia_photo_trotsky = 11 compare = not_equals }
+		}
+		set_variable = { SOV.SOV_paranoia_photo_trotsky = 11 }
+		set_country_flag = SOV_added_purged_portrait_flag
+	}
+	if = {
+		limit = {
+			NOT = { has_character = SOV_mikhail_tukhachevsky }
+			check_variable = { SOV.SOV_paranoia_photo_tukhachevsky = 12 compare = not_equals }
+		}
+		set_variable = { SOV.SOV_paranoia_photo_tukhachevsky = 12 }
+		set_country_flag = SOV_added_purged_portrait_flag
+	}
+	if = { #Generic
+		limit = {
+			NOT = { has_country_flag = SOV_added_purged_portrait_flag } #IMPORTANT: This flag needs to be cleared after the purge character effect in eevery event purging characters
+		}
+		set_temp_variable = { SOV_generic_portrait_frame = SOV_paranoia_portrait_index }
+		if = { #There are 6 portraits and 12 slots, so second round of generic portraits
+			limit = {
+				check_variable = { SOV_paranoia_portrait_index = 6 compare = greater_than }
+			}
+			subtract_from_temp_variable = { SOV_generic_portrait_frame = 6 }
+		}
+		add_to_temp_variable = { SOV_generic_portrait_frame = 1 }
+
+		add_to_array = {
+			array = SOV_paranoia_generic_portraits_array
+			value = SOV_generic_portrait_frame
+			index = SOV_paranoia_portrait_index
+		}
+		
+		add_to_variable = { SOV_paranoia_portrait_index = 1 }
+	}
+	clr_country_flag = SOV_added_purged_portrait_flag
+}

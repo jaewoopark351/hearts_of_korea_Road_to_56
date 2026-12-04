@@ -1,0 +1,46 @@
+
+
+# FROM refuses to submit to the Emperor - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.3
+	title = SEA_japan_foreign_policy.3.t
+	desc = SEA_japan_foreign_policy.3.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# They have disrespected the emperor, this cannot stand
+	option = {
+		name = SEA_japan_foreign_policy.3.a
+		ai_chance = {
+			base = 85
+		}
+
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+			expire = 0
+		}	
+
+	}
+
+	# It is simply not worth the effort
+	option = {
+		name = SEA_japan_foreign_policy.3.b
+		ai_chance = {
+			base = 15
+		}
+
+		JAP_small_government_faction_gain = yes
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_popularity = {
+			ideology = fascism
+			popularity = -0.05
+		}	
+
+	}
+}

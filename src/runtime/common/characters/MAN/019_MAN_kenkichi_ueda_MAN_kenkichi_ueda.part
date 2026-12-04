@@ -1,0 +1,31 @@
+
+	
+	#military theorists and advisors#
+	
+
+	MAN_kenkichi_ueda={
+		name= MAN_kenkichi_ueda
+		portraits={
+			army={
+				small = "gfx/interface/ideas/idea_JAP_kenkichi_ueda.dds"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = MAN_kenkichi_ueda
+			allowed = {
+				original_tag = MAN
+			}
+			
+			available = {
+				OR = {#56
+					has_completed_focus = MAN_establish_continental_frontier_army_2
+					has_completed_focus = MAN_the_kwantung_connection_2
+					has_completed_focus = MAN_embrace_the_status_quo
+				}
+			}
+			traits = {
+				army_regrouping_3
+			}
+		}
+	}

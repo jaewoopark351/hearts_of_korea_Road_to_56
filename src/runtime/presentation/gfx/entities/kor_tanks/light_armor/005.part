@@ -1,0 +1,11 @@
+
+	
+	pdxmesh = {
+		name = "KOR_light_armor_mesh"
+		file = "gfx/models/units/tanks/KOR_light_armor.mesh"
+
+		animation = { id = "attack"			type = "KOR_light_armor_attack_animation" }
+		animation = { id = "idle"			type = "KOR_light_armor_idle_animation" }
+		animation = { id = "move"			type = "KOR_light_armor_moving_animation" }
+		scale = 0.6
+	}

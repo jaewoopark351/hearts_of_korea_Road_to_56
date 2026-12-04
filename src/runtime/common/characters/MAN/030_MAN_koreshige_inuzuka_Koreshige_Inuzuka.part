@@ -1,0 +1,60 @@
+
+	
+	MAN_koreshige_inuzuka={
+		name= "Koreshige Inuzuka"
+		portraits={
+			navy={
+				large = "gfx/leaders/MAN/r56_portrait_MAN_koreshige_inuzuka.dds"
+				small = "gfx/interface/ideas/man/advisors/r56_idea_MAN_advisor_koreshige_inuzuka.dds"
+			}
+		}
+		advisor={
+			slot = theorist
+			idea_token = koreshige_inuzuka_theorist
+			allowed = {
+				original_tag  = MAN
+			}
+			traits = {
+				naval_theorist
+			}
+			cost = 100
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = koreshige_inuzuka_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			cost = 100
+		}
+		advisor={
+			slot = high_command
+			idea_token = koreshige_inuzuka_high_command
+			ledger = navy
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				NOT = {
+					has_idea = koreshige_inuzuka_navy_chief
+				}
+			}
+			traits = {
+				navy_screen_2
+			}
+			cost = 100
+		}
+		navy_leader = {
+			traits = { ironside }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+			legacy_id = -1
+		}
+	}

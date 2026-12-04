@@ -1,0 +1,8 @@
+
+		
+		#mutually_exclusive = {
+		#	focus = 
+		#}
+
+		prerequisite = { focus = JAP_improve_agricultural_output }
+		prerequisite = { focus = JAP_increase_crop_yields }

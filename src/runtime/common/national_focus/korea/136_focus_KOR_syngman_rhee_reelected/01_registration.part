@@ -1,0 +1,10 @@
+		id = KOR_syngman_rhee_reelected
+		icon = GFX_focus_kor_syngman_rhee_reelected
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_democracy_advance_forward
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = 4
+		y = 1
+		cost = 2
+		available_if_capitulated = no

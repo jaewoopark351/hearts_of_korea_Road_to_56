@@ -1,0 +1,11 @@
+
+
+		available = {
+			is_subject = no
+			surrender_progress < 0.05
+			has_war_support > 0.7
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}	
+		}

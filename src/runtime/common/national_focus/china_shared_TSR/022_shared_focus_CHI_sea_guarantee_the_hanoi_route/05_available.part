@@ -1,0 +1,20 @@
+
+
+	available = {
+		all_other_country = { NOT = { has_completed_focus = CHI_sea_guarantee_the_hanoi_route } }
+		FRA_will_support = yes
+		325 = { #Yunnan
+			CONTROLLER = {
+				NOT = { has_war_with = ROOT }
+			}
+		}
+		671 = { #Tonkin
+			CONTROLLER = {
+				NOT = { has_war_with = ROOT }
+				OR = {
+					original_tag = FRA
+					is_subject_of = FRA
+				}
+			}
+		}
+	}

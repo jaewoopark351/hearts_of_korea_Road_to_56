@@ -1,0 +1,36 @@
+
+
+		completion_reward = {
+
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = MEN
+						original_tag = MON
+						original_tag = TAN
+						original_tag = KUM
+						original_tag = BYA
+					}
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+						expire = 0
+					}	
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			add_timed_idea = {
+				idea = JAP_peoples_liberation_army_of_monglia_idea
+				days = 730
+			}	
+			
+		}

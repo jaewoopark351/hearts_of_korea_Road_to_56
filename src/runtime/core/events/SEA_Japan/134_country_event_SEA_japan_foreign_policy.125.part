@@ -1,0 +1,22 @@
+
+
+# FROM Accept our Offer - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.125
+	title = SEA_japan_foreign_policy.125.t
+	desc = SEA_japan_foreign_policy.125.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	# As they should
+	option = {
+		name = SEA_japan_foreign_policy.125.a
+
+		add_to_faction = FROM
+
+	}
+
+}

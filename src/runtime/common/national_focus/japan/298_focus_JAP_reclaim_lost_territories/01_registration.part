@@ -1,0 +1,6 @@
+		id = JAP_reclaim_lost_territories
+		icon = GFX_focus_JAP_reclaim_the_lost_territories
+		#mutually_exclusive = { focus =  }
+		x = 1
+		y = 2
+		relative_position_id = JAP_socialism_in_one_state

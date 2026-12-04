@@ -1,0 +1,80 @@
+
+
+
+# [FROM.GetNameDefCap] Hands over Chinese States - event for RNG
+country_event = {
+	id = SEA_japan_foreign_policy.58
+	title = SEA_japan_foreign_policy.58.t
+	desc = SEA_japan_foreign_policy.58.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# Splendid
+	option = { 
+		name = SEA_japan_foreign_policy.58.a
+
+		every_state = {
+			limit = {
+				is_fully_controlled_by = FROM
+				is_core_of = CHI
+				NOT = {
+					is_owned_by = FROM
+					is_owned_by = ROOT
+				}
+				NOT = {
+					state = 745 # Kwantung Leased Territory
+					state = 609 # Easty Hebei
+					state = 611 # South Chahar
+					state = 612 # Chahar
+					region = 155 # West Manchuria
+					region = 242 # North Manchuria
+					region = 243 # East Manchuria
+					state = 728 # Gouangzhouwan
+					state = 729 # Macau
+					state = 326 # Hong Kong
+					state = 743 # Qingdao
+					state = 524 # Taiwan
+				}
+			}
+			add_contested_owner = RNG
+			set_state_controller_to = ROOT
+			add_claim_by = ROOT
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_state = {
+			limit = {
+				is_fully_controlled_by = FROM
+				is_owned_by = FROM
+				is_core_of = CHI
+				NOT = {
+					is_owned_by = ROOT
+				}
+				NOT = {
+					state = 745 # Kwantung Leased Territory
+					state = 609 # Easty Hebei
+					state = 611 # South Chahar
+					state = 612 # Chahar
+					region = 155 # West Manchuria
+					region = 242 # North Manchuria
+					region = 243 # East Manchuria
+					state = 728 # Gouangzhouwan
+					state = 729 # Macau
+					state = 326 # Hong Kong
+					state = 743 # Qingdao
+					state = 524 # Taiwan
+				}
+			}
+			ROOT = {
+				transfer_state = PREV
+			}
+		}
+		
+
+	}
+
+}

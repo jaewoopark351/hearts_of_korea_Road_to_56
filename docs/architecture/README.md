@@ -1,5 +1,7 @@
 # HOK×RT56 구조 문서와 다크 다이어그램
 
+**2026-12-03 원본 정렬 후속:** 편집 원본·개별 정의·도구·생성 담당을 검토하거나 바꾸기 전에 [편집 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md), [소스 대응](../data/HOK_RT56_REFACTOR_SOURCE_INDEX.json), [현재 구현·검증 상태](../implementation/2026-12-03-donor-aligned-refactoring.md)를 읽는다. D01/D08/D20/D22는 공통 조립·개별 정의와 RT56 쓰기 경계를 반영했으며 다른 게임 관계는 유지한다. [최초 계획](../plans/2026-12-03-project-refactoring-plan.md)의 미구현 상태와 후속 적용을 구분한다.
+
 기준: **2026-11-20, Asia/Seoul**. 현재 미커밋 포트 소스를 읽고 전체 도표를 상세화한 문서다. **D01–D26 + S01–S12, 총38개**의 Mermaid 정본과 다크 파생물·갤러리를 제공한다. 최초32개 도입은 [도입 기록](../implementation/2026-11-20-architecture-diagram-adoption.md), 이번 보강·실제 문서 확인은 [상세화 기록](../implementation/2026-11-20-architecture-detail-expansion.md)을 따른다. 게임 UI·효과·저장은 [콘텐츠 구현 기록](../implementation/2026-11-20-korean-democratic-support-intelligence-port.md)의 당시 소스·조건에 한정한다.
 
 [전체 오프라인 다크 갤러리](images/index.html) · [State 갤러리](states/images/index.html) · [이미지 manifest](images/manifest.json) · [유지·갱신 안내](maintenance.md) · [문서 인덱스](../README.md)

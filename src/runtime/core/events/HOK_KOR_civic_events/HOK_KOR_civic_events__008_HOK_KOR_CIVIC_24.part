@@ -1,0 +1,16 @@
+
+
+#20261011_kpopmodder: Explain the fictional prosecutor coup, its deadline and both independent defensive decisions.
+country_event = {
+	id = HOK_KOR_CIVIC.24
+	title = HOK_KOR_CIVIC.24.t
+	desc = HOK_KOR_CIVIC.24.d
+	picture = GFX_HOK_KOR_civic_event_parliament
+	is_triggered_only = yes
+	trigger = { tag = KOR has_country_flag = HOK_KOR_prosecutor_crisis_active }
+	option = {
+		name = HOK_KOR_CIVIC.24.a
+		unlock_decision_tooltip = HOK_KOR_secure_prosecutorial_records
+		unlock_decision_tooltip = HOK_KOR_break_capture_networks
+	}
+}

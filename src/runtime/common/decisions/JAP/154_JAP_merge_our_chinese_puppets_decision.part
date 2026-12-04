@@ -1,0 +1,103 @@
+
+
+	# Merging the Chinese Puppet Administrations
+	JAP_merge_our_chinese_puppets_decision = {
+
+		priority = 7
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		ai_will_do = {
+			base = 250
+			modifier = {
+				factor = 0
+				has_political_power < 150
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_reorganized_national_government
+			has_subject = RNG
+			any_country_with_original_tag_of = {
+				target = constant:country_groups.literally_china
+				NOT = {
+					original_tag = RNG
+				}
+				is_subject_of = ROOT
+				is_ai = yes
+			}
+		}
+	
+		available = {
+			is_subject = no
+		}
+
+		days_re_enable = 180
+
+		cost = 100
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			every_country = {
+				limit = {
+					is_literally_china = yes
+					NOT = {
+						original_tag = RNG
+					}
+					is_subject_of = ROOT
+					is_ai = yes
+				}
+				country_event = {
+					id = SEA_japan_foreign_policy.63
+					hours = 8
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				every_country = {
+					limit = {
+						is_literally_china = yes
+						NOT = {
+							original_tag = RNG
+						}
+						is_subject_of = ROOT
+						is_ai = yes
+					}
+					RNG = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}	
+					}	
+					every_state = {
+						limit = {
+							is_core_of = PREV
+						}
+						add_core_of = RNG
+					}
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}

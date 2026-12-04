@@ -1,0 +1,31 @@
+
+
+		completion_reward = {
+
+			add_tech_bonus = {
+				name = JAP_supremacy_of_the_kempeitai
+				bonus = 0.75
+				uses = 2
+				category = military_police_tech
+			}	
+			
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_ideas = JAP_kempeitai_idea_lar
+				IF = {
+					limit = {
+						has_intelligence_agency = no
+					}
+					custom_effect_tooltip = generic_skip_one_line_tt
+					create_intelligence_agency = yes
+				}
+			}
+			ELSE = {
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_ideas = JAP_kempeitai_idea_no_lar
+			}
+			
+		}

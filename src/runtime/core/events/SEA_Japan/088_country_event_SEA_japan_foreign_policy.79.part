@@ -1,0 +1,42 @@
+
+
+country_event = { #FROM proposes tightened federation
+	id = SEA_japan_foreign_policy.79
+	title = SEA_japan_foreign_policy.79.t
+	desc = SEA_japan_foreign_policy.79.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = { #sounds good
+		name = SEA_japan_foreign_policy.79.a
+		ai_chance = {
+			base = 100
+		}
+
+		custom_effect_tooltip = MAN_we_can_be_annexed_by_kodoha_tt
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.80
+				hours = 12
+			}
+		}
+
+	}
+	option = { #no way
+		name = SEA_japan_foreign_policy.79.b
+		ai_chance = {
+			base = 0
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.81
+				hours = 12
+			}
+		}
+
+	}
+}

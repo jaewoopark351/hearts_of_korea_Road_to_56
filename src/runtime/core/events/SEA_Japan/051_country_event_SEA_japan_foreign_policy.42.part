@@ -1,0 +1,90 @@
+
+
+# A Sino-Japanese Alliance
+country_event = {
+	id = SEA_japan_foreign_policy.42
+	title = SEA_japan_foreign_policy.42.t
+	desc = SEA_japan_foreign_policy.42.desc
+	picture = GFX_report_event_molotov_ribbentrop_stalin_pact
+
+	is_triggered_only = yes
+
+	option = {
+		# It lies within our best interest
+		name = SEA_japan_foreign_policy.42.a
+
+		IF = {
+			limit = {
+				is_faction_leader = yes
+			}
+			dismantle_faction = yes
+		}
+		
+		add_timed_idea = {
+			idea = JAP_japanese_chinese_friendship
+			days = 730
+		}
+
+		every_other_country = {
+			limit = {
+				AND = {
+					NOT = { 
+						tag = JAP 
+						is_ally_with = JAP
+					}
+				}
+				capital_scope = {
+					is_on_continent = asia
+				}
+			}
+			add_opinion_modifier = { target = CHI modifier = sino_japanese_alliance_threat }
+		}
+
+		add_opinion_modifier = {
+			target = FROM
+			modifier = signed_the_sino_japanese_pact_opm
+		}
+
+		effect_tooltip = {
+			declare_war_on = {
+				target = PRC
+				type = annex_everything
+			}	
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.43
+				hours = 1
+			}		
+		}
+		effect_tooltip = {
+			FROM = {
+				add_timed_idea = {
+					idea = JAP_japanese_chinese_friendship
+					days = 730
+				}
+				
+				set_rule = { can_create_factions = yes }
+				create_faction_from_template = faction_template_JAP_sino_japanese_pact
+				add_to_faction = ROOT
+				add_named_threat = { threat = 3 name = SEA_japan_foreign_policy.42.t }
+			}
+		}
+
+	}
+
+	option = {
+		# This smells fishy
+		name = SEA_japan_foreign_policy.42.b
+		ai_chance = { factor = 0 }
+		
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.44
+				hours = 1
+			}		
+		}
+
+	}
+}

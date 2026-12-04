@@ -1,0 +1,66 @@
+
+
+		completion_reward = {
+				
+			every_state = {
+				limit = {
+					NOT = {
+						OR = {
+							is_owned_by = ROOT
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+					}
+					OR = {
+						region = 188
+						region = 229
+						region = 228
+						region = 142
+						region = 293
+						region = 294
+						region = 292
+						region = 295
+						region = 249
+					}
+				}
+				add_claim_by = ROOT
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_country = {
+				limit = {
+					AND = {
+						OR = {
+							any_owned_state = {
+								OR = {
+									region = 188
+									region = 229
+									region = 228
+									region = 142
+									region = 293
+									region = 294
+									region = 292
+									region = 295
+									region = 249
+								}
+							}
+						}
+						NOT = {
+							OR = {
+								has_war_with = ROOT
+								original_tag = ROOT
+								is_subject_of = ROOT
+							}
+						}
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						type = annex_everything
+						target = PREV
+					}
+				}
+			}
+			
+		}

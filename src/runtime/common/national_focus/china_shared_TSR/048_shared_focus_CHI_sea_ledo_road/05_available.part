@@ -1,0 +1,37 @@
+
+
+	available = {
+		OR = {
+			is_subject = no
+			is_subject_of = ENG
+		}
+		all_other_country = { NOT = { has_completed_focus = CHI_sea_ledo_road } }
+		ENG_will_support = yes
+		325 = { #Yunnan
+			CONTROLLER = {
+				OR = {
+					tag = ROOT
+					is_subject_of = ROOT
+					is_in_faction_with = ROOT
+				}
+			}
+		}
+		432 = { #Assam
+			CONTROLLER = {
+				NOT = { has_war_with = ROOT }
+				OR = {
+					original_tag = ENG
+					is_subject_of = ENG
+				}				
+			}
+		}
+		640 = { #Mandalay
+			CONTROLLER = {
+				NOT = { has_war_with = ROOT }
+				OR = {
+					original_tag = ENG
+					is_subject_of = ENG
+				}				
+			}
+		}
+	}

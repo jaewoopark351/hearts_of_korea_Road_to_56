@@ -1,0 +1,15 @@
+
+
+	#20261011_kpopmodder: Require paid field recovery while preserving the original contract cooldown.
+	HOK_KOR_recover_air_procurement = {
+		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		allowed = { tag = KOR }
+		visible = { has_idea = HOK_KOR_air_procurement_accident }
+		available = { NOT = { has_country_flag = HOK_KOR_air_recovery_active } }
+		cost = 150
+		days_remove = 60
+		fire_only_once = no
+		complete_effect = { set_country_flag = HOK_KOR_air_recovery_active }
+		remove_effect = { country_event = { id = HOK_KOR_CIVIC.3 } }
+		ai_will_do = { factor = 10 }
+	}

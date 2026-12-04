@@ -1,0 +1,29 @@
+
+
+ #Notification event for GER that ITA has accepted Tripartite Pact
+country_event = {
+	id = wtt_japan.113
+	title = wtt_japan.113.t
+	desc = wtt_japan.113.desc
+	picture = GFX_report_event_japan_europe_pact
+
+	is_triggered_only = yes
+	
+	option = {
+		name = excellent
+		effect_tooltip = {
+			event_target:JAP_initiator = {
+				give_guarantee = event_target:ITA_fascism
+				give_guarantee = event_target:GER_fascism
+			}
+			event_target:GER_fascism = {
+				give_guarantee = event_target:ITA_fascism
+				give_guarantee = event_target:JAP_initiator
+			}
+			event_target:ITA_fascism = {
+				give_guarantee = event_target:JAP_initiator
+				give_guarantee = event_target:GER_fascism
+			}
+		}
+	}
+}

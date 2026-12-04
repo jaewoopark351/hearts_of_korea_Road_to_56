@@ -1,0 +1,26 @@
+
+
+#Rhees presidency
+news_event = {
+	id = newsk.7
+	title = newsk.7.title
+	desc = newsk.7.desc
+	picture = GFX_newsk_event_004
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.7.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.7.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

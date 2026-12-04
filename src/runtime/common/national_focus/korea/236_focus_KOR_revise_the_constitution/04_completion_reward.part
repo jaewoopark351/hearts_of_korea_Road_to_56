@@ -1,0 +1,6 @@
+
+		
+		completion_reward = {
+			set_province_name = { id = 7125 name = VICTORY_POINTS_EOK_7125 }
+			add_timed_idea = { idea = FRA_constitutional_revision days = 365 }
+		}

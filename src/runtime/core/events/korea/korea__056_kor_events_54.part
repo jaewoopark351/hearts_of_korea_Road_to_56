@@ -1,0 +1,18 @@
+
+
+#america refuse to send macarthur (KOR)
+country_event = {
+	id = kor_events.54
+	title = kor_events.54.t
+	desc = kor_events.54.d
+	picture = GFX_report_event_usa_election_roosevelt_macarthur
+	
+	is_triggered_only = yes
+	
+	option = {	#no...
+		name = kor_events.54.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

@@ -1,0 +1,28 @@
+
+KOR_gms_organization = {
+	include = generic_raider_ship_organization
+	icon = GFX_idea_kor_gms
+	allowed = {
+		tag = KOR
+	}
+	available = {
+		owner = { has_completed_focus = KOR_invitation_of_foreign_naval_designers }
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_gms_torpedo_fire_control
+		name = HOK_KOR_mio_trait_gms_torpedo_fire_control
+		icon = GFX_HOK_KOR_mio_trait_gms_torpedo_fire_control
+		special_trait_background = yes
+		position = { x = 3 y = 1 }
+		relative_position_id = generic_mio_trait_long_range_raiding
+		any_parent = { generic_mio_trait_long_range_raiding generic_mio_trait_high_speed_raiding }
+		available = {
+			FROM = { has_completed_focus = KOR_commerce_raiding }
+		}
+		equipment_bonus = {
+			torpedo_attack = 0.1
+		}
+	}
+}

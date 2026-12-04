@@ -1,0 +1,309 @@
+
+
+#BLACK SEA MANUFACTURER - Based on Black Sea Shipyard (SOV)
+generic_black_sea_fleet_organization = {
+	icon = GFX_idea_generic_naval_manufacturer_2
+
+	allowed = {
+		always = no # Archetype only - countries using it have their own verisons
+	}
+
+	equipment_type = {
+		capital_ship
+		screen_ship
+		ship_hull_submarine
+	}
+
+	research_categories = {
+		naval_equipment
+	}
+	
+	tree_header_text = {
+		text = mio_header_systems
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_weapons
+		x = 4
+	}
+
+	tree_header_text = {
+		text = mio_header_production
+		x = 8
+	}
+
+	initial_trait = {
+		name = generic_mio_initial_trait_black_sea_fleet_designer
+		limit_to_equipment_type = { capital_ship screen_ship ship_hull_submarine }
+		equipment_bonus = {
+			anti_air_attack = 0.02
+			armor_value = 0.02
+			max_strength = 0.02
+			naval_range = -0.15
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_submarine_hunters_black_sea
+		name = generic_mio_trait_submarine_hunters_black_sea
+		icon = GFX_generic_mio_trait_icon_sub_detection
+
+		position = { x=1 y=0 }
+		
+		equipment_bonus = {
+			sub_detection = 0.05
+			patrol_coordination = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_efficient_patrolling_scheme
+		name = generic_mio_trait_efficient_patrolling_scheme
+		icon = GFX_generic_mio_department_icon_ship_capital_screen_utility
+
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_submarine_hunters_black_sea
+		
+		all_parents = { generic_mio_trait_submarine_hunters_black_sea }
+		
+		equipment_bonus = {
+			patrol_coordination = 0.1
+			naval_range = -0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_advanced_sub_scanners
+		name = generic_mio_trait_advanced_sub_scanners
+		icon = GFX_generic_mio_trait_icon_sub_detection
+		
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_submarine_hunters_black_sea
+		
+		all_parents = { generic_mio_trait_submarine_hunters_black_sea }
+		
+		limit_to_equipment_type = { capital_ship screen_ship }
+		
+		equipment_bonus = {
+			sub_detection = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_high_altitute_catapult
+		name = generic_mio_trait_high_altitute_catapult
+		icon = GFX_generic_mio_trait_icon_detection
+		
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_advanced_sub_scanners
+		
+		all_parents = { generic_mio_trait_advanced_sub_scanners }
+		
+		equipment_bonus = {
+			surface_detection = 0.04
+			sub_detection = 0.04
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_light_armor_piercing_guns
+		name = generic_mio_trait_light_armor_piercing_guns
+		icon = GFX_generic_mio_trait_icon_lg_attack
+		
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_high_altitute_catapult
+		
+		all_parents = { generic_mio_trait_advanced_sub_scanners }
+		
+		limit_to_equipment_type = { capital_ship screen_ship }
+		
+		equipment_bonus = {
+			lg_armor_piercing = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_brass_case_reloader
+		name = generic_mio_trait_brass_case_reloader
+		icon = GFX_generic_mio_department_icon_ship_screen_ship_offense
+		
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_light_armor_piercing_guns
+		
+		all_parents = { generic_mio_trait_light_armor_piercing_guns generic_mio_trait_piercing_rounds }
+		
+		limit_to_equipment_type = { capital_ship screen_ship }
+		
+		equipment_bonus = {
+			lg_attack = 0.06
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_anti_air_defense
+		name = generic_mio_trait_anti_air_defense
+		icon = GFX_generic_mio_trait_icon_anti_air_attack
+		
+		position = { x=4 y=0 }
+		
+		limit_to_equipment_type = { capital_ship screen_ship }
+
+		equipment_bonus = {
+			anti_air_attack = 0.06
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_heavy_guns
+		name = generic_mio_trait_heavy_guns
+		icon = GFX_generic_mio_trait_icon_hg_attack
+		
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_anti_air_defense
+		
+		all_parents = { generic_mio_trait_anti_air_defense }
+		
+		limit_to_equipment_type = { capital_ship screen_ship }
+		
+		equipment_bonus = {
+			hg_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_advanced_periscope
+		name = generic_mio_advanced_periscope
+		icon = GFX_generic_mio_trait_icon_sub_visibility
+		
+		position = { x=2 y=1 }
+		relative_position_id = generic_mio_trait_anti_air_defense
+		
+		all_parents = { generic_mio_trait_anti_air_defense }
+		
+		limit_to_equipment_type = { ship_hull_submarine }
+		
+		equipment_bonus = {
+			sub_visibility = -0.03
+			surface_detection = 0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_piercing_rounds
+		name = generic_mio_trait_piercing_rounds
+		icon = GFX_generic_mio_department_icon_ship_capital_ship_weapons
+		
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_heavy_guns
+		
+		all_parents = { generic_mio_trait_heavy_guns }
+		
+		limit_to_equipment_type = { capital_ship }
+		
+		equipment_bonus = {
+			hg_armor_piercing = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_base_defense
+		name = generic_mio_trait_base_defense
+		icon = GFX_generic_mio_department_icon_ship_capital_screen_armor
+		
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_heavy_guns
+		
+		all_parents = { generic_mio_trait_heavy_guns }
+		
+		limit_to_equipment_type = { capital_ship screen_ship }
+		
+		equipment_bonus = {
+			anti_air_attack = 0.06
+			naval_range = -0.1
+			armor_value = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_state_sponsored_growth
+		name = generic_mio_trait_state_sponsored_growth
+		icon = GFX_generic_mio_department_icon_facilities
+		
+		position = { x=4 y=0 }
+		relative_position_id = generic_mio_trait_anti_air_defense
+		
+		organization_modifier = {
+			military_industrial_organization_funds_gain = 0.1
+		}
+		
+	}
+
+	trait = {
+		token = generic_mio_trait_state_sponsored_research
+		name = generic_mio_trait_state_sponsored_research
+		icon = GFX_generic_mio_department_icon_facilities
+		
+		position = { x=-1 y=2 }
+		relative_position_id = generic_mio_trait_state_sponsored_growth
+		
+		all_parents = { generic_mio_trait_state_sponsored_growth }
+
+		mutually_exclusive = { generic_mio_trait_24h_shifts }
+		
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_24h_shifts
+		name = generic_mio_trait_24h_shifts
+		icon = GFX_generic_mio_department_icon_ship_general_production
+		
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_state_sponsored_research
+		
+		all_parents = { generic_mio_trait_state_sponsored_growth }
+
+		mutually_exclusive = { generic_mio_trait_state_sponsored_research }
+		
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_state_subsidizing
+		name = generic_mio_trait_state_subsidizing
+		icon = GFX_generic_mio_department_icon_facilities
+		
+		position = { x=1 y=2 }
+		relative_position_id = generic_mio_trait_state_sponsored_research
+		
+		any_parent = { generic_mio_trait_state_sponsored_research generic_mio_trait_24h_shifts }
+		
+		organization_modifier = {
+			military_industrial_organization_size_up_requirement = -0.25
+			military_industrial_organization_design_team_assign_cost = 0.15
+		}
+
+	}
+
+	trait = {
+		token = generic_mio_trait_deck_guns_black_sea
+		name = generic_mio_trait_deck_guns_black_sea
+		icon = GFX_generic_mio_trait_icon_anti_air_attack
+
+		position = { x=-1 y=2 } 
+		relative_position_id = generic_mio_trait_base_defense
+		
+		any_parent = { generic_mio_trait_base_defense generic_mio_trait_piercing_rounds }
+		
+		limit_to_equipment_type = { capital_ship }
+		
+		equipment_bonus = {
+			anti_air_attack = 0.06
+		}
+	}	
+}

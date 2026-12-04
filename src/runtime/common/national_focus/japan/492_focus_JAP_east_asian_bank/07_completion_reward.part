@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+			custom_effect_tooltip = JAP_invest_in_allies_tt
+			add_ideas = JAP_north_east_asian_bank
+			every_other_country = {
+				limit = {
+					is_in_faction_with = ROOT
+					OR = {
+						original_tag = CHI
+						original_tag = KOR
+						original_tag = SIA
+					}
+				}
+				add_ideas = JAP_north_east_asian_bank
+			}
+		}

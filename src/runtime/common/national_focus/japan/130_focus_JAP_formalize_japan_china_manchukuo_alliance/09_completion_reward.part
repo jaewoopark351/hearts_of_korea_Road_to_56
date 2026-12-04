@@ -1,0 +1,60 @@
+
+
+		completion_reward = {
+
+			CHI = {
+				country_event = {
+					id = SEA_japan_foreign_policy.42
+					hours = 6
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				CHI = {
+					IF = {
+						limit = {
+							is_faction_leader = yes
+						}
+						dismantle_faction = yes
+					}
+					
+					add_timed_idea = {
+						idea = JAP_japanese_chinese_friendship
+						days = 730
+					}
+
+					every_other_country = {
+						limit = {
+							AND = {
+								NOT = { 
+									tag = JAP 
+									is_ally_with = JAP
+								}
+							}
+							capital_scope = {
+								is_on_continent = asia
+							}
+						}
+						add_opinion_modifier = { target = CHI modifier = sino_japanese_alliance_threat }
+					}
+					declare_war_on = {
+						target = PRC
+						type = annex_everything
+					}	
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				ROOT = {
+					add_timed_idea = {
+						idea = JAP_japanese_chinese_friendship
+						days = 730
+					}
+					
+					set_rule = { can_create_factions = yes }
+					create_faction_from_template = faction_template_JAP_sino_japanese_pact
+					add_to_faction = CHI
+					add_named_threat = { threat = 3 name = SEA_japan_foreign_policy.42.t }
+				}
+			}
+			
+		}

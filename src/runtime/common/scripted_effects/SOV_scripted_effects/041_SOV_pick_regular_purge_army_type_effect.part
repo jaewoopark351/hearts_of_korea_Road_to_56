@@ -1,0 +1,72 @@
+
+
+SOV_pick_regular_purge_army_type_effect = {
+	set_temp_variable = { SOV_random_purge_test = 0 } #Testing purposes (to see if/when all those conditions fail)
+	random_list = {
+		25 = { # GENERAL ACCUSED
+			modifier = { #No pastia no comiercio
+				factor = 0
+				NOT = {
+					any_army_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_army_leader = {
+					is_corps_commander = yes
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			SOV_regular_purge_general_accused_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		25 = { # CONSPIRACY IN THE ACADEMY - ARMY
+			modifier = {
+				factor = 0
+				has_idea = SOV_anti_soviet_military_thinking_banned_army
+			}
+			SOV_regular_purge_conspiracy_in_the_academy_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		25 = { # ANTI-SABOTEUR CAMPAIGN - ARMY
+			modifier = {
+				factor = 0
+				has_idea = SOV_training_activities_curtailed
+			}
+			SOV_regular_purge_anti_saboteur_campaign_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		25 = { # GENERAL ACCUSES GENERAL
+			modifier = { #No pastia no comiercio
+				factor = 0
+				NOT = { #TODO_MANU: Need to check for 2 guys fulfilling these conditions here
+					any_army_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					OR = {
+						is_army_leader = yes
+						has_army_ledger = yes
+					}
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			SOV_regular_purge_general_accuses_general_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+	}
+	#if = { #TEST
+	#	limit = {
+	#		check_variable = { SOV_random_purge_test = 0 }
+	#	}
+	#	#log = "RANDOM PURGE FAILED. NO VALID PURGE AVAILABLE"
+	#}
+}

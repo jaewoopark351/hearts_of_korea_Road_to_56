@@ -1,0 +1,78 @@
+
+
+	JAP_develop_eastern_kalimantan_coal_mines_3_wtt = { #Kutai
+
+		icon = coal
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 334
+			}
+		}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			334 = { is_controlled_by_ROOT_or_subject = yes }
+			has_tech = excavation_d
+			num_of_civilian_factories_available_for_projects > 11
+		}
+
+		visible = {
+			has_completed_focus = JAP_sea_exploit_southern_resource_area
+			334 = {
+				has_state_flag = {
+					flag = kalimantan_coal_developed2
+					value = 3
+				}
+				NOT = {
+					has_state_flag = {
+						flag = kalimantan_coal_developed3
+						value = 5
+					}
+				}
+			}
+		}
+
+		cost = 50
+		days_remove = kalimantan_coal_duration3?60
+
+		modifier = {
+			civilian_factory_use = 12
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+		remove_effect = {
+			custom_effect_tooltip = repeatable_decision_tt
+			add_to_variable = { var = kalimantan_coal_duration3 value = 60 }
+			334 = {
+				if = {
+					limit = {
+						NOT = {
+							has_state_flag = kalimantan_coal_developed3
+						}
+					}
+					set_state_flag = {
+						flag = kalimantan_coal_developed3
+						value = 1
+					}
+				}
+				else = {
+					modify_state_flag = {
+						flag = kalimantan_coal_developed3
+						value = 1
+					}
+				}
+			}
+			334 = {
+				add_resource = {
+					type = coal
+					amount = 12
+				}
+			}
+		}
+	}

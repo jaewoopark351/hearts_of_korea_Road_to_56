@@ -1,0 +1,13 @@
+
+
+#20261011_kpopmodder: Apply one bounded action after either the decision loader or GUI wrapper has paid its cost.
+HOK_KOR_apply_support_chaebol = {
+	if = {
+		limit = { HOK_KOR_civic_action_state_available = yes check_variable = { HOK_KOR_chaebol_influence < 100 } }
+		add_to_variable = { HOK_KOR_chaebol_influence = 10 }
+		add_to_variable = { HOK_KOR_procurement_corruption = 5 }
+		add_to_variable = { HOK_KOR_institutional_capture = 3 }
+		set_country_flag = { flag = HOK_KOR_civic_action_cooldown value = 1 days = 90 }
+		HOK_KOR_sync_civic_state = yes
+	}
+}

@@ -1,0 +1,14 @@
+
+		
+		KOR_armed_forces_intelligence_command = {
+			picture = kor_armed_forces_intelligence_command
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				subversive_activites_upkeep = -0.5
+				root_out_resistance_effectiveness_factor = 0.1
+				resistance_damage_to_garrison = -0.05
+			}
+		}

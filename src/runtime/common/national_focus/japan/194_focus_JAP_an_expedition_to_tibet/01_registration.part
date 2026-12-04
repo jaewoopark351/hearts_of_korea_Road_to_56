@@ -1,0 +1,6 @@
+		id = JAP_an_expedition_to_tibet
+		icon = GFX_focus_prc_infiltration
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 3
+		y = 1
+		relative_position_id = JAP_reinforce_the_beijing_garrison

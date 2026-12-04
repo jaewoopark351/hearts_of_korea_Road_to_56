@@ -1,0 +1,87 @@
+ #Screens guy
+
+### DLC-SPECIFIC CHARACTERS ###
+IF = {
+	limit = {
+		has_dlc = "No Compromise, No Surrender"
+	}
+	recruit_character = JAP_abe_isoo
+	recruit_character = JAP_hitoshi_yamakawa
+	recruit_character = JAP_kanson_arahata
+	recruit_character = JAP_yamakawa_kikue
+	recruit_character = JAP_empress_nagako
+	recruit_character = JAP_yoshio_kodama
+	recruit_character = JAP_adachi_kenzo
+	recruit_character = JAP_saburo_aizawa
+	recruit_character = JAP_yoshiyuki_kawashima
+	recruit_character = JAP_teruzo_ando
+	recruit_character = JAP_shiro_nonaka
+	recruit_character = JAP_asaichi_isobe
+	recruit_character = JAP_yasuhide_kurihara
+	recruit_character = JAP_kiyosada_koda
+	recruit_character = JAP_takaji_muranaka
+	recruit_character = JAP_morihei_ueshiba
+	recruit_character = JAP_fukumoto_kazuo
+	recruit_character = JAP_nissho_inoue
+	recruit_character = JAP_bin_akao
+	recruit_character = JAP_yukio_ozaki
+	recruit_character = JAP_toyama_mitsuru
+	recruit_character = JAP_hajime_kawakami
+	recruit_character = JAP_osamu_shimomura
+	recruit_character = JAP_hideo_shima
+	recruit_character = JAP_ichikawa_fusae
+	recruit_character = JAP_komakichi_matsuoka
+	recruit_character = JAP_yoshio_shiga
+	recruit_character = JAP_hisachi_aso
+	recruit_character = JAP_suzuki_bunji
+	recruit_character = JAP_hakamada_satomi
+	recruit_character = JAP_noboru_yamaguchi
+	recruit_character = JAP_tsuji_jun
+	recruit_character = JAP_hiratsuka_raicho
+	recruit_character = JAP_masamichi_royama
+	recruit_character = JAP_kojiro_fukushi
+	recruit_character = JAP_hotsumi_ozaki
+	recruit_character = JAP_onisaburo_deguchi
+	recruit_character = JAP_saionji_kinmochi
+	recruit_character = JAP_gempo_yamamoto
+	recruit_character = JAP_akira_kurosawa
+	recruit_character = JAP_emperor_nobuhito
+	recruit_character = JAP_yoshihige_abe
+	recruit_character = JAP_kozo_sasaki
+	recruit_character = JAP_giro_senoo
+	recruit_character = JAP_taketora_ogata
+	ELSE_IF = {
+		limit = {
+			NOT = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+		}
+		recruit_character = JAP_random_general_1
+		recruit_character = JAP_random_general_2
+		recruit_character = JAP_random_general_3
+	}
+}
+
+# Tojo leads the army side of the cw, and should not be aligned
+JAP_hideki_tojo = {
+	set_character_flag = JAP_do_not_align_me_flag
+}
+
+# Do not align any scientists plz 
+JAP_yuzuru_hiraga = {
+	set_character_flag = JAP_do_not_align_me_flag
+}
+JAP_hideo_iwakuro = {
+	set_character_flag = JAP_do_not_align_me_flag
+}
+JAP_hideo_iwakuro = {
+	set_character_flag = JAP_do_not_align_me_flag
+}
+JAP_yoshitoshi_tokugawa = {
+	set_character_flag = JAP_do_not_align_me_flag
+}
+
+# Yamamoto will not join the militarists 
+JAP_isoroku_yamamoto = {
+	set_character_flag = JAP_do_not_align_me_flag
+}

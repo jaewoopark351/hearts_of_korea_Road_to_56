@@ -1,0 +1,10 @@
+
+
+		available = {
+			USA = {
+				exists = yes
+				NOT = {
+					is_ally_with = ROOT
+				}
+			}
+		}

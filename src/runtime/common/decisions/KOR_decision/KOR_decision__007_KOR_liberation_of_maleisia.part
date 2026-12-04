@@ -1,0 +1,106 @@
+
+	
+	KOR_liberation_of_maleisia = {
+		
+		icon = generic_form_nation
+		
+		available = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+			controls_state = 336
+			controls_state = 333
+			#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+			controls_state = 914
+			controls_state = 915
+			controls_state = 916
+			controls_state = 951
+			controls_state = 960
+			controls_state = 1014
+			controls_state = 1129
+			controls_state = 1130
+			controls_state = 1131
+		}
+		
+		cost = 0
+		
+		visible = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+		}
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = MAL
+					NOT = { MAL = { has_government = democratic } }
+				}
+				hidden_effect = {
+					MAL = {
+						set_state_controller = 336
+						set_state_controller = 333
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						set_state_controller = 914
+						set_state_controller = 915
+						set_state_controller = 916
+						set_state_controller = 951
+						set_state_controller = 960
+						set_state_controller = 1014
+						set_state_controller = 1129
+						set_state_controller = 1130
+						set_state_controller = 1131
+					}
+				}
+				MAL = {
+					start_civil_war = {
+						ideology = democratic
+						size = 1
+						
+						transfer_state = 336
+						transfer_state = 333
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						transfer_state = 914
+						transfer_state = 915
+						transfer_state = 916
+						transfer_state = 951
+						transfer_state = 960
+						transfer_state = 1014
+						transfer_state = 1129
+						transfer_state = 1130
+						transfer_state = 1131
+						
+						set_cosmetic_tag = MAL_free
+						
+						KOR = {
+							puppet = PREV
+							set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+						}
+					}
+				}
+			}
+			else = {
+				MAL = {
+					transfer_state = 336
+					transfer_state = 333
+					#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+					transfer_state = 914
+					transfer_state = 915
+					transfer_state = 916
+					transfer_state = 951
+					transfer_state = 960
+					transfer_state = 1014
+					transfer_state = 1129
+					transfer_state = 1130
+					transfer_state = 1131
+					
+					set_cosmetic_tag = MAL_free
+				}
+				set_autonomy = { target = MAL autonomy_state = autonomy_dominion }
+			}
+		}
+	}

@@ -1,0 +1,72 @@
+
+
+country_event = { #FROM proposes tightened federation
+	id = SEA_japan_foreign_policy.106
+	title = SEA_japan_foreign_policy.106.t
+	desc = SEA_japan_foreign_policy.106.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = { #sounds good
+		name = SEA_japan_foreign_policy.106.a
+		ai_chance = {
+			base = 95
+			modifier = {
+				factor = 3
+				strength_ratio = {
+					tag = FROM
+					ratio < 0.5
+				}
+			}
+			modifier = {
+				factor = 0.5
+				is_major = yes
+			}
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.107
+				hours = 12
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				puppet = ROOT
+			}
+		}
+
+	}
+	option = { #no way
+		name = SEA_japan_foreign_policy.106.b
+		ai_chance = {
+			base = 5
+			modifier = {
+				factor = 15
+				strength_ratio = {
+					tag = FROM
+					ratio > 1.5
+				}
+			}
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.108
+				hours = 12
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = ROOT 
+					expire = 0
+				}
+
+				remove_from_faction = ROOT
+			}
+		}
+
+	}
+}

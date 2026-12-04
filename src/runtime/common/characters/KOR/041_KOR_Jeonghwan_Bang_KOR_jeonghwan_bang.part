@@ -1,0 +1,23 @@
+
+
+	KOR_Jeonghwan_Bang={
+		name=KOR_jeonghwan_bang
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Jeonghwan_Bang_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = jeonghwan_bang
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { 
+				has_government = communism 
+			}
+			traits  = {
+				KOR_communist_intellectual
+			}
+		}
+	}

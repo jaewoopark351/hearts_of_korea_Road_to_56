@@ -1,0 +1,18 @@
+
+
+		BHU = {
+			minor = yes
+			history = "BHU_GATHERING_STORM_DESC"
+			ideology = neutrality
+			label = { country_asia }
+			ideas = {
+				BHU_treaty_with_britain
+				BHU_severe_economic_isolationism
+				TIB_mountainous_people
+			}
+			focuses = {
+            	BHU_aftermath_of_the_visit_to_india
+          		BHU_land_redistribution
+				BHU_create_an_army
+			}
+		}

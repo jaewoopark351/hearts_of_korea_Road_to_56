@@ -1,0 +1,6 @@
+		id = JAP_subdue_the_kwantung_army
+		icon = GFX_focus_SOV_military_purge
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 2
+		y = 1
+		relative_position_id = JAP_indoctrination_in_the_military_academy

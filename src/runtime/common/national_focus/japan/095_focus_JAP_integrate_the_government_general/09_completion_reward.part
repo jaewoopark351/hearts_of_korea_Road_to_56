@@ -1,0 +1,41 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					KOR = {
+						exists = yes
+						is_ally_with = ROOT
+					}
+				}
+				KOR = {
+					country_event = {
+						id = SEA_japan_foreign_policy.76
+						hours = 12
+						random_hours = 24
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					KOR = {
+						all_core_state = {
+							is_owned_by = ROOT
+						}
+					}
+				}
+				every_controlled_state = {
+					limit = {
+						is_core_of = KOR
+					}
+					add_compliance = 25
+					add_extra_state_shared_building_slots = 1
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_integrate_the_government_general_tt
+			
+		}

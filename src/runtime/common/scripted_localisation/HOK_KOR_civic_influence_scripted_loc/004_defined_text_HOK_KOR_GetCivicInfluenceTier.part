@@ -1,0 +1,18 @@
+
+
+defined_text = {
+	name = HOK_KOR_GetCivicInfluenceTier
+	text = {
+		trigger = { check_variable = { var = HOK_KOR_civic_influence value = 75 compare = greater_than_or_equals } }
+		localization_key = HOK_KOR_civic_ui_tier_dominant
+	}
+	text = {
+		trigger = { check_variable = { var = HOK_KOR_civic_influence value = 50 compare = greater_than_or_equals } }
+		localization_key = HOK_KOR_civic_ui_tier_intrusive
+	}
+	text = {
+		trigger = { check_variable = { var = HOK_KOR_civic_influence value = 25 compare = greater_than_or_equals } }
+		localization_key = HOK_KOR_civic_ui_tier_established
+	}
+	text = { localization_key = HOK_KOR_civic_ui_tier_weak }
+}

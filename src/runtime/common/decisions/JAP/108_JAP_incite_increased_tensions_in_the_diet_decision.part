@@ -1,0 +1,70 @@
+
+	### DECISIONS ###
+
+	# Incite Increased Tensions in the Diet
+	JAP_incite_increased_tensions_in_the_diet_decision  = {
+
+		priority = 950
+
+		icon = GFX_decision_generic_political_discourse
+
+		ai_will_do = {
+			base = 20
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes 
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_promulgate_the_military_ministers_system
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			NOT = {
+				has_completed_focus = JAP_the_harakiri_debate
+				has_completed_focus = JAP_reprimand_hamada_kunimatsu
+			}
+		}
+	
+		available = {
+			has_active_mission = JAP_conflict_between_faction_reaching_boiling_point_mission
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			# Allows you to spend some pp to speed up the mission and the focus branch progression 
+			add_days_mission_timeout = {
+			    mission = JAP_conflict_between_faction_reaching_boiling_point_mission
+			    days = -70 
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

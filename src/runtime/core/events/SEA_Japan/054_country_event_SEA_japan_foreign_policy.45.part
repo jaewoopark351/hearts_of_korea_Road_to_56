@@ -1,0 +1,90 @@
+
+
+# Japan invites us to further economic integration - event for person Japan wants to integrate
+country_event = { 
+	id = SEA_japan_foreign_policy.45
+	title = SEA_japan_foreign_policy.45.t
+	desc = SEA_japan_foreign_policy.45.desc
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = { # It would be our honor
+		name = SEA_japan_foreign_policy.45.a
+		ai_chance = {
+			base = 12
+			modifier = {
+				factor = 2
+				has_government = FROM
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+				    tag = FROM
+				    ratio < 0.75
+				}
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+				    tag = FROM
+				    ratio < 0.5
+				}
+			}
+		}
+
+		FROM = { # FROM Accepts
+			country_event = { 
+				id = SEA_japan_foreign_policy.46
+				hours = 5 
+				random_hours = 5 
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				puppet = {
+					target = ROOT
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+		}
+
+		hidden_effect = {
+			set_country_flag = JAP_country_that_accepted_economic_integration_flag
+		}
+	}
+
+	option = { # We do not need their friendship!
+		name = SEA_japan_foreign_policy.45.b
+		ai_chance = {
+			base = 2
+			modifier = {
+				factor = 5
+				strength_ratio = {
+				    tag = FROM
+				    ratio > 1
+				}
+			}
+			modifier = {
+				factor = 5
+				strength_ratio = {
+				    tag = FROM
+				    ratio > 1.25
+				}
+			}
+		}
+
+		FROM = { # FROM Rejects
+			country_event = { 
+				id = SEA_japan_foreign_policy.47
+				hours = 5 
+				random_hours = 5 
+			}
+		}
+
+		hidden_effect = {
+			set_country_flag = JAP_country_that_rejected_economic_integration_flag
+		}
+	}
+}

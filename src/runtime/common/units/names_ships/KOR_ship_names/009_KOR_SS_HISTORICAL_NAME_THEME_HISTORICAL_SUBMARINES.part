@@ -1,0 +1,24 @@
+
+
+KOR_SS_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+
+	for_countries = { KOR }
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	prefix = "ROKS "
+	fallback_name = "ROKS SS-%d"
+	
+	ordered = {
+		1 = {"SS-1"}
+		2 = {"SS-2"} 
+		3 = {"SS-3"} 
+		4 = {"SS-4"} 
+		5 = {"SS-5"} 
+		6 = {"SS-6"} 
+		7 = {"SS-7"} 
+		8 = {"SS-8"} 
+		9 = {"SS-9"} 
+		10 = {"SS-10"}
+	}
+}

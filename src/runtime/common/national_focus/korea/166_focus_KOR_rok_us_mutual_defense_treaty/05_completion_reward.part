@@ -1,0 +1,9 @@
+
+		
+		#20261111_kpopmodder: Explain the conditional defense-cost exchange while preserving the existing American treaty event.
+		completion_reward = {
+			custom_effect_tooltip = HOK_KOR_us_defense_treaty_request_tt
+			USA = {
+				country_event = kor_events.45
+			}
+		}

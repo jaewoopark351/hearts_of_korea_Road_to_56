@@ -1,0 +1,60 @@
+
+
+		available = {
+			
+			has_resources_in_collection = {
+				collection = collection:country_and_all_subjects
+				resource = steel
+				amount > 199
+				extracted = yes
+			}
+		
+		
+			has_resources_in_collection = {
+				collection = collection:country_and_all_subjects
+				resource = aluminium
+				amount > 199 
+				extracted = yes
+			}
+		
+		
+			has_resources_in_collection = {
+				collection = collection:country_and_all_subjects
+				resource = oil
+				amount > 249
+				extracted = yes
+			}
+		
+		
+			has_resources_in_collection = {
+				collection = collection:country_and_all_subjects
+				resource = tungsten
+				amount > 199
+				extracted = yes
+			}
+		
+		
+			has_resources_in_collection = {
+				collection = collection:country_and_all_subjects
+				resource = chromium
+				amount > 149 
+				extracted = yes
+			}
+		
+		
+			has_resources_in_collection = {
+				collection = collection:country_and_all_subjects
+				resource = rubber
+				amount > 299
+				extracted = yes
+			}
+		
+		
+			has_resources_in_collection = {
+				collection = collection:country_and_all_subjects
+				resource = coal
+				amount > 199
+				extracted = yes
+			}
+			
+		}

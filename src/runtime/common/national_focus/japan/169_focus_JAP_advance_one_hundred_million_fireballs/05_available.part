@@ -1,0 +1,15 @@
+
+
+		available = {
+			any_enemy_country = {
+				is_major = yes
+			}
+			any_core_state = {
+				JAP_is_home_islands_state = yes
+				NOT = {
+					is_fully_controlled_by = ROOT
+				}
+			}
+			has_stability > 0.4
+			has_war_support > 0.8
+		}

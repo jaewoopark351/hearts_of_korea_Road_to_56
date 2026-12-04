@@ -1,0 +1,12 @@
+		id = KOR_support_for_democracy_in_china
+		icon = GFX_goal_generic_dangerous_deal
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_the_vanguard_of_asian_democracy
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		#20261118_kpopmodder: Place the support branch beside its earlier democratic entry.
+		x = -6
+		y = 1
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = no

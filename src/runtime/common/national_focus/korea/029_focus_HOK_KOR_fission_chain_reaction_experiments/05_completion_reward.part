@@ -1,0 +1,16 @@
+
+		completion_reward = {
+			add_breakthrough_progress = {
+				specialization = specialization_nuclear
+				value = 1.00
+			}
+			#20261031_kpopmodder: Add one nuclear technology bonus reducing the ahead-of-time penalty by two years.
+			add_tech_bonus = {
+				name = HOK_KOR_fission_chain_reaction_experiments
+				ahead_reduction = 2
+				#20261111_kpopmodder: Add a 150% research bonus while preserving the two-year ahead-of-time reduction.
+				bonus = 1.5
+				uses = 1
+				category = nuclear
+			}
+		}

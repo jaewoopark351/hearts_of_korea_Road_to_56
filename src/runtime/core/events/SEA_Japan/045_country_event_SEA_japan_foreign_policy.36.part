@@ -1,0 +1,108 @@
+
+
+# [FROM.GetNameDefCap] Spreads Pro-[FROM.GetAdjective] Sentiments - event for Independent Asian Countries
+country_event = {
+	id = SEA_japan_foreign_policy.36
+	title = SEA_japan_foreign_policy.36.t
+	desc = SEA_japan_foreign_policy.36.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# We could use their friendship
+	option = { 
+		name = SEA_japan_foreign_policy.36.a
+		ai_chance = {
+			base = 100
+			modifier = {
+				has_government = communism
+				add = -75
+			}
+			modifier = {
+				is_subject = yes
+				NOT = {
+					is_subject_of = JAP
+				}
+				add = -50
+			}
+			modifier = {
+				is_ally_with = JAP
+				add = 100
+			}
+		}
+
+		add_offsite_building = {
+			type = industrial_complex
+			level = 2
+		}	
+		add_ideas = JAP_supported_pro_japanese_sentiments_idea
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = JAP_growing_pro_japanese_sentiment_opm
+			}	
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.37
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+		hidden_effect = {
+			set_country_flag = JAP_country_that_accepted_japanese_influence_flag
+		}
+
+	}
+
+	# Crack down on this nonsense now!
+	option = { 
+		name = SEA_japan_foreign_policy.36.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				has_government = communism
+				add = 100
+			}
+			modifier = {
+				is_subject = yes
+				NOT = {
+					is_subject_of = JAP
+				}
+				add = 50
+			}
+		}
+
+		FROM = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = JAP_cracked_down_on_growing_pro_japanese_sentiment_opm
+			}	
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.38
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+		hidden_effect = {
+			set_country_flag = JAP_country_that_rejected_japanese_influence_flag
+		}
+
+	}
+
+}

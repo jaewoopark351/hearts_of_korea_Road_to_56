@@ -1,0 +1,34 @@
+
+
+SOV_reset_propaganda_campaign_slot_effect = {
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { SOV_poster_left_icon_frame = SOV_propaganda_campaign_to_remove }
+			}
+			set_variable = { SOV_poster_left_icon_frame = SOV_propaganda_empty_slot_index }
+			#Clear aged posters
+			clear_variable = SOV_propaganda_left_poster_to_age
+			clr_country_flag = SOV_propaganda_left_slot_is_old_flag
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_poster_center_icon_frame = SOV_propaganda_campaign_to_remove }
+			}
+			set_variable = { SOV_poster_center_icon_frame = SOV_propaganda_empty_slot_index }
+			#Clear aged posters
+			clear_variable = SOV_propaganda_center_poster_to_age
+			clr_country_flag = SOV_propaganda_center_slot_is_old_flag
+		}
+		else_if = { #This could be turned into an else, but leaving it like this to hopefully make it easier to see
+			limit = {
+				check_variable = { SOV_poster_right_icon_frame = SOV_propaganda_campaign_to_remove }
+			}
+			set_variable = { SOV_poster_right_icon_frame = SOV_propaganda_empty_slot_index }
+			#Clear aged posters
+			clear_variable = SOV_propaganda_right_poster_to_age
+			clr_country_flag = SOV_propaganda_right_slot_is_old_flag
+		}
+		set_variable = { SOV_propaganda_campaign_to_remove = 0 } # Reset var
+	}
+}

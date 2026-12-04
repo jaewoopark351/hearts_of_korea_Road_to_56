@@ -1,0 +1,53 @@
+
+
+#PRC demands warlords join faction
+country_event = {
+	id = wtt_prc.10
+	title = wtt_prc.10.t
+	desc = wtt_prc.10.desc
+	picture = GFX_report_event_chinese_soldiers_02
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_prc.10.a #approve
+		ai_chance = {
+			base = 50
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_faction_leader = yes
+				}
+			}
+			FROM = {
+				add_to_faction = PREV
+			}
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = "PRC"
+			value = 200
+		}
+		
+		FROM = {
+			country_event = wtt_prc.11
+		}
+	}
+
+	option = {
+		name = wtt_prc.10.b #disapprove
+		ai_chance = {
+			base = 10
+		}
+		FROM = {
+			country_event = wtt_prc.12	
+		}
+		FROM = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = PREV
+			}
+		}
+	}
+}

@@ -1,0 +1,10 @@
+
+
+		bypass = {
+			KOR = {
+				exists = yes
+				NOT = {
+					is_subject_of = ROOT
+				}
+			}
+		}

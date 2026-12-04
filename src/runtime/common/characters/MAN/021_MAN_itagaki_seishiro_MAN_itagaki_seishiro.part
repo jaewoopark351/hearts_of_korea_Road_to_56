@@ -1,0 +1,71 @@
+
+
+	MAN_itagaki_seishiro={
+		name= MAN_itagaki_seishiro 
+		portraits={
+			army={
+				small = "gfx/interface/ideas/idea_JAP_seishiro_itagaki.dds"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = MAN_itagaki_seishiro_hc
+			allowed = {
+				original_tag = MAN
+			}
+			
+			available = {
+				OR = {#56
+					has_completed_focus = MAN_establish_continental_frontier_army_2
+					has_completed_focus = MAN_the_kwantung_connection_2
+					has_completed_focus = MAN_embrace_the_status_quo
+				}
+			}
+			traits = {
+				army_infantry_2
+			}
+		}
+		advisor={
+			slot = theorist
+			idea_token = itagaki_seishiro_theorist
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+			}
+			traits = {
+				military_theorist
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.1
+							localization = MAN_itagaki_seishiro
+						}
+					}
+				}
+			}
+		}
+	}

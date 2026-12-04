@@ -1,0 +1,58 @@
+
+
+
+SOV_clear_hostile_diplomacy_in_both_countries = { #It assumes you want to clear claims and wargoals against each other in both ROOT and FROM
+	#First clear ROOT
+	if = {
+		limit = {
+			any_owned_state = {
+				is_claimed_by = FROM
+			}
+		}
+		every_owned_state = {
+			limit = {
+				is_claimed_by = FROM
+			}
+			remove_claim_by = FROM
+		}
+	}
+	if = {
+		limit = {
+			FROM = { has_wargoal_against = ROOT }
+		}
+		FROM = {
+			remove_wargoal = {
+				type = all
+				target = ROOT
+			}
+		}
+	}
+
+	#Now clear FROM
+	if = {
+		limit = {
+			FROM = {
+				any_owned_state = {
+					is_claimed_by = ROOT
+				}
+			}
+		}
+		FROM = {
+			every_owned_state = {
+				limit = {
+					is_claimed_by = ROOT
+				}
+				remove_claim_by = ROOT
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_wargoal_against = FROM
+		}
+		remove_wargoal = {
+			type = all
+			target = FROM
+		}
+	}
+}

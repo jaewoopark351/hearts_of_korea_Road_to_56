@@ -1,0 +1,19 @@
+
+
+#20261011_kpopmodder: Clear queued-state flags even if conditions change, then activate exactly one warned crisis.
+country_event = {
+	id = HOK_KOR_CIVIC.20
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = KOR has_country_flag = HOK_KOR_prosecutor_crisis_pending }
+	immediate = {
+		clr_country_flag = HOK_KOR_prosecutor_crisis_pending
+		if = {
+			limit = { HOK_KOR_prosecutor_crisis_eligible = yes }
+			set_country_flag = HOK_KOR_prosecutor_crisis_active
+			add_ideas = HOK_KOR_prosecutor_pressure
+			activate_mission = HOK_KOR_prosecutor_coup_countdown
+			country_event = { id = HOK_KOR_CIVIC.24 }
+		}
+	}
+}

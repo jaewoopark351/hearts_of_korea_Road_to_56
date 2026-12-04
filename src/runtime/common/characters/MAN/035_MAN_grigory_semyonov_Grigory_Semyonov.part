@@ -1,0 +1,52 @@
+
+	
+	MAN_grigory_semyonov = {
+		name = "Grigory Semyonov"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/sov/advisors/r56_idea_SOV_Grigory_semenov.dds"
+				large = "gfx/leaders/SOV/r56_portrait_SOV_Grigory_semenov.dds"
+			}
+		}
+
+		corps_commander = {
+			traits = { cavalry_officer cavalry_leader }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 0
+			visible = {
+				OR = {#56
+					has_completed_focus = MAN_white_russian_advisers_2
+				}
+				SOV = {
+					NOT = {
+						has_completed_focus = SOV_approach_semyonov
+					}
+				}
+			}
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = MAN_grigory_semyonov
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = SOV_grigory_semyonov_man_tt
+					SOV_soviet_civil_war_not_started = yes 
+					NOT = { SOV = { has_completed_focus = SOV_approach_semyonov } }
+				}
+				OR = {#56
+					has_completed_focus = MAN_white_russian_advisers_2
+				}
+			}
+			traits = {
+				ataman_transbaikal_host
+			}
+		}		
+	}

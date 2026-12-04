@@ -1,0 +1,32 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_country_leader = {
+						ruling_only = yes
+						character = JAP_ichiro_hatoyama
+					}	
+				}
+				JAP_ichiro_hatoyama = {
+					swap_country_leader_traits = {
+					    remove = JAP_rikken_seiyukai_leader
+					    add = JAP_ldp_leader
+					    ideology = liberalism
+					}
+				}
+			}
+			ELSE = {
+				add_country_leader_trait = JAP_ldp_leader
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			set_party_name = {
+				ideology = democratic
+				long_name = JAP_ldp_party_long
+				name = JAP_ldp_party
+			}
+			
+		}

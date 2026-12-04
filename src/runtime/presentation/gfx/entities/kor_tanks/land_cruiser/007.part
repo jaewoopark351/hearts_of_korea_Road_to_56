@@ -1,0 +1,21 @@
+
+	
+	pdxmesh = {
+		name = "KOR_land_cruiser_armor_mesh"
+		file = "gfx/models/units/land_cruisers/GER_land_cruiser_armor_2.mesh"
+
+		animation = { id = "attack"			type = "GER_land_cruiser_armor_2_attack_animation" }
+		animation = { id = "idle"			type = "GER_land_cruiser_armor_2_idle_animation" }
+		animation = { id = "move"			type = "GER_land_cruiser_armor_2_moving_animation" }
+		animation = { id = "defend"			type = "GER_land_cruiser_armor_2_defend_animation" }
+		
+		meshsettings = {
+			name = "GER_land_cruiser_armor_2Shape"
+			index = 1
+			texture_diffuse = "KOR_land_cruiser_armor_diffuse.dds"
+			texture_normal = "KOR_land_cruiser_armor_normal.dds"
+			texture_specular = "KOR_land_cruiser_armor_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		
+	}

@@ -1,0 +1,35 @@
+
+
+#jap response to KOR
+country_event = {
+	id = sfl.7
+	title = sfl.7.t
+	desc = sfl.7.d
+	picture = GFX_report_event_china_politicians_captured
+	
+	is_triggered_only = yes
+	
+	option = {
+		ai_chance = { 
+			base = 95
+			modifier = {
+				OR = {
+					has_global_flag = jap_civil_war_sf
+					has_civil_war = yes
+				}
+				
+				factor = 0
+			}
+		}
+		name = sfl.7.a
+		declare_war_on = {
+			target = KOR
+			type = annex_everything
+		}
+	}
+	
+	option = {
+		ai_chance = { base = 5 }
+		name = sfl.7.b
+	}
+}

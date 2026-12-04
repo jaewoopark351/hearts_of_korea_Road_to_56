@@ -1,0 +1,71 @@
+
+
+	MAN_qi_xieyuan = {
+		name= MAN_qi_xieyuan
+		portraits={
+			civilian={
+				large="gfx/leaders/MAN/KR_portrait_MAN_qi_xieyuan.dds"
+				small = GFX_idea_advisor_CHI_carsun_chang
+			}
+		}
+		country_leader={
+			ideology= fascism_ideology
+			expire="1967.7.17.1"
+			id=-1
+		}
+		advisor={
+			slot = army_chief
+			idea_token = MAN_qi_xieyuan
+			allowed = {
+				original_tag = MAN
+			}
+			cost = 100
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+			}
+			traits = {
+				army_chief_organizational_2
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.05
+							localization = MAN_qi_xieyuan
+						}
+					}
+				}
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected old_guard organizer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 2
+			visible = {
+				has_country_flag = xieyuan_wins
+			}
+		}
+	}

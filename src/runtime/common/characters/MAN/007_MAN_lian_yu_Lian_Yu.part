@@ -1,0 +1,20 @@
+
+	
+	MAN_lian_yu = {
+		name = "Lian Yu"
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_fascist_asia.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = lian_yu
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				fascist_demagogue
+			}
+		}
+	}

@@ -1,0 +1,25 @@
+
+
+	history={
+		owner = KOR
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 1
+			10110 = {
+				naval_base = 1
+				coastal_bunker = 1
+			}
+		}
+		victory_points = {
+			13545 10
+		}
+		add_to_array = { state_victory_points = 13545 }
+		add_core_of = KOR
+
+		1939.3.14 = {
+			owner = JAP
+			controller = JAP
+		}
+
+	}

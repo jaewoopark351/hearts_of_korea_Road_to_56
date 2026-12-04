@@ -1,0 +1,6 @@
+
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 3 has_war = yes }
+			modifier = { factor = 1.5 has_government = fascism }
+		}

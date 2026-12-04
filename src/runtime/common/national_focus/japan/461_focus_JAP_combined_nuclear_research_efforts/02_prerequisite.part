@@ -1,0 +1,8 @@
+
+		
+		#mutually_exclusive = {
+		#	focus = 
+		#}
+
+		prerequisite = { focus = JAP_f_go_nuclear_project }
+		prerequisite = { focus = JAP_ni_go_nuclear_project }

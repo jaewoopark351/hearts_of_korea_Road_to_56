@@ -1,0 +1,48 @@
+
+
+		completion_reward = {
+
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.1
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_stability = 0.1
+			add_political_power = 50
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_army_faction_gain = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_sea_purge_the_kodoha_faction_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			activate_mission = JAP_kwantung_army_impatience
+				
+			hidden_effect = {
+				IF = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+
+				set_global_flag = { 
+					flag = JAP_marco_polo_remaining_days
+					days = 725
+				}
+
+				#CHI = {
+				#	activate_mission = CHI_kwantung_army_impatience_dummy
+				#}
+			}
+
+		}

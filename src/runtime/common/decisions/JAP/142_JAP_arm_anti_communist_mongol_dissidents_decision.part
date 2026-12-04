@@ -1,0 +1,87 @@
+
+
+	# Arms Anti-Communist Dissidents in Mongolia
+	JAP_arm_anti_communist_mongol_dissidents_decision  = {
+
+		priority = 29
+
+		icon = GFX_decision_CHL_carabineros
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.54
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				MON = {
+					add_stability = -0.05
+					
+					add_popularity = {
+						ideology = MON
+						popularity = -0.1
+					}	
+
+					add_political_power = -50
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_armed_mongol_dissidents_flag_flag
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

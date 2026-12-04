@@ -1,0 +1,18 @@
+
+
+#situation of army
+country_event = {
+	id = kor_events.4
+	title = kor_events.4.t
+	desc = kor_events.4.d
+	picture = GFX_report_event_K002
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.4.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

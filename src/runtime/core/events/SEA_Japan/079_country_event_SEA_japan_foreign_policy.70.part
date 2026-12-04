@@ -1,0 +1,160 @@
+
+
+# Japan Demands our Conditional Surrender - event for SOV
+country_event = { 
+	id = SEA_japan_foreign_policy.70
+	title = SEA_japan_foreign_policy.70.t
+	desc = SEA_japan_foreign_policy.70.desc
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = { # We will never surrender!
+		name = SEA_japan_foreign_policy.70.a
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 1.5
+				strength_ratio = {
+				    tag = FROM
+				    ratio > 1
+				}
+			}
+			modifier = {
+				factor = 1.5
+				strength_ratio = {
+				    tag = FROM
+				    ratio > 1.25
+				}
+			}
+		}
+
+		FROM = { # [FROM.GetNameDefCap] Refuses Surrender
+			country_event = { 
+				id = SEA_japan_foreign_policy.71
+				hours = 5 
+				random_hours = 5 
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				add_war_support = 0.05
+				add_command_power = 25
+			}
+		}
+
+
+	}
+
+	option = { # That will be one enemy of our backs
+		name = SEA_japan_foreign_policy.70.b
+		ai_chance = {
+			base = 25
+			modifier = {
+				factor = 2
+				has_government = FROM
+			}
+			modifier = {
+				factor = 5
+				strength_ratio = {
+				    tag = FROM
+				    ratio < 0.75
+				}
+			}
+			modifier = {
+				factor = 5
+				strength_ratio = {
+				    tag = FROM
+				    ratio < 0.5
+				}
+			}
+		}
+
+		FROM = { # That will be one enemy off our backs
+			country_event = { 
+				id = SEA_japan_foreign_policy.72
+				hours = 5 
+				random_hours = 5 
+			}
+		}
+		effect_tooltip = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 408
+						state = 409
+						state = 655
+						state = 657
+						state = 560
+						state = 561
+						state = 563
+						state = 564
+						state = 566
+						state = 565
+						state = 574
+						state = 876
+						state = 877
+						state = 644
+						state = 562
+						state = 874
+						state = 637
+						state = 822
+						state = 875
+						state = 575
+						state = 576
+						state = 567
+						state = 568
+						state = 569
+						state = 654
+						state = 878
+						state = 516
+					}
+					OR = {
+						is_owned_by = ROOT
+						any_country = {
+							is_subject_of = ROOT
+							owns_state = PREV
+						}
+					}
+				}
+				transfer_state_to = FROM
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_country = {
+				limit = {
+					has_war_with = FROM
+					OR = {
+						original_tag = ROOT
+						is_in_faction_with = ROOT
+						is_subject_of = ROOT
+					}
+				}
+				white_peace = FROM
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					is_faction_leader = yes
+				}
+				every_other_country = {
+					limit = {
+						is_in_faction_with = ROOT
+						is_subject = no
+						capital_scope = {
+							is_on_continent = asia
+						}
+					}
+					ROOT = {
+						remove_from_faction = PREV
+					}
+				}
+			}
+
+		}
+
+	}
+}

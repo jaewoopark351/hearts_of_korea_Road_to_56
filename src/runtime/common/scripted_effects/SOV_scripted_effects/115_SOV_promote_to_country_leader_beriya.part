@@ -1,0 +1,34 @@
+
+
+#######################
+### COUNTRY LEADERS ###
+#######################
+
+SOV_promote_to_country_leader_beriya = {
+	if = {
+		limit = {
+			has_dlc = "La Resistance"
+		}
+		add_country_leader_role = {
+			character = "SOV_lavrenty_beriya"
+			country_leader = {
+				ideology = stalinism
+				traits = { unscrupulous_orchestrator }
+				expire = "1953.12.23.1"
+			}
+			promote_leader = yes
+		}
+	}
+	else = {
+		add_country_leader_role = {
+			character = "SOV_lavrenty_beriya"
+			country_leader = {
+				ideology = stalinism
+				traits = { unscrupulous_orchestrator_no_lar }
+				expire = "1953.12.23.1"
+			}
+			promote_leader = yes
+		}
+	}
+	SOV = { set_country_flag = SOV_beriya_country_leader_flag }
+}

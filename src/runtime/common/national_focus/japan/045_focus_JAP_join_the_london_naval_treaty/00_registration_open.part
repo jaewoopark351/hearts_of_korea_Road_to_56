@@ -1,0 +1,96 @@
+
+
+#	focus = {	#56 - Cut due to Hokushin Ron branch being available
+#		id = JAP_prepare_for_war_with_the_soviet_union
+#		icon = GFX_goal_anti_comintern_pact
+#		prerequisite = { focus = JAP_modern_shogunate focus = JAP_showa_restoration }
+#		x = 1
+#		y = 1
+#		relative_position_id = JAP_modern_shogunate
+#		dynamic = yes  
+#
+#		cost = 10
+#
+#		ai_will_do = {
+#			factor = 2
+#		}
+#
+#		available = {
+#
+#		}
+#
+#		bypass = {
+#
+#		}
+#
+#		cancel_if_invalid = yes
+#		continue_if_invalid = no
+#		available_if_capitulated = no
+#
+#		search_filters = { FOCUS_FILTER_ANNEXATION }
+#		completion_reward = {
+#
+#			JAP_small_army_faction_gain = yes
+#
+#			add_doctrine_cost_reduction = {
+#				name = JAP_prepare_for_war_with_the_soviet_union
+#				cost_reduction = 0.5
+#				uses = 1
+#				category = land_doctrine	
+#			}
+#			every_owned_state = {
+#				limit = {
+#					is_fully_controlled_by = ROOT
+#					is_owned_by = ROOT
+#					any_neighbor_state = {
+#						OR = {
+#							is_controlled_by = SOV
+#							AND = {
+#								is_controlled_by = MON
+#								MON = { is_in_faction_with = SOV }
+#							}
+#							AND = {
+#								is_controlled_by = SIK
+#								SIK = { is_in_faction_with = SOV }
+#							}
+#						}
+#					}
+#				}
+#				add_building_construction = {
+#					type = infrastructure
+#					level = 1
+#					instant_build = yes
+#				}
+#			}
+#			MAN = {
+#				every_owned_state = {
+#					limit = {
+#						is_fully_controlled_by = MAN
+#						is_owned_by = MAN
+#						MAN = { is_puppet_of = JAP }
+#					}
+#					add_building_construction = {
+#						type = infrastructure
+#						level = 1
+#						instant_build = yes
+#					}
+#				}
+#			}
+#			MEN = {
+#				every_owned_state = {
+#					limit = {
+#						is_fully_controlled_by = MEN
+#						is_owned_by = MEN
+#						MEN = { is_puppet_of = JAP }
+#					}
+#					add_building_construction = {
+#						type = infrastructure
+#						level = 1
+#						instant_build = yes
+#					}
+#				}
+#			}
+#		}
+#	}
+
+	focus = {

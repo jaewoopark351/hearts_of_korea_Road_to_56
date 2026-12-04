@@ -1,0 +1,30 @@
+
+
+#20261011_kpopmodder: Tie a warned field hazard to an active paid contract and let investigation cancel the queued accident.
+country_event = {
+	id = HOK_KOR_CIVIC.1
+	title = HOK_KOR_CIVIC.1.t
+	desc = HOK_KOR_CIVIC.1.d
+	picture = GFX_HOK_KOR_civic_event_fighters
+	is_triggered_only = yes
+	trigger = { tag = KOR has_country_flag = HOK_KOR_air_contract_active }
+	option = {
+		name = HOK_KOR_CIVIC.1.a
+		trigger = { NOT = { has_political_power < 100 } }
+		add_political_power = -100
+		clr_country_flag = HOK_KOR_air_contract_active
+		remove_ideas = HOK_KOR_fast_air_procurement
+		set_country_flag = HOK_KOR_air_recovery_active
+		country_event = { id = HOK_KOR_CIVIC.3 days = 60 }
+		ai_chance = { factor = 90 }
+	}
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	option = {
+		name = HOK_KOR_CIVIC.1.b
+		add_to_variable = { HOK_KOR_procurement_corruption = 5 tooltip = HOK_KOR_procurement_corruption_change_tt }
+		#20261108_kpopmodder: Hide derived spirit synchronisation text while preserving the existing call and effect order.
+		hidden_effect = { HOK_KOR_sync_civic_state = yes }
+		country_event = { id = HOK_KOR_CIVIC.2 days = 15 random_days = 30 }
+		ai_chance = { factor = 10 modifier = { factor = 5 has_war = yes } }
+	}
+}

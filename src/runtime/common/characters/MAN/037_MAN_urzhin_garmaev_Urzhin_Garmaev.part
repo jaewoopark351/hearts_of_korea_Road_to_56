@@ -1,0 +1,22 @@
+
+	
+	#generals#
+	
+	MAN_urzhin_garmaev={
+		name= "Urzhin Garmaev"
+		portraits={
+			army={
+				large = "gfx/leaders/MAN/r56_portrait_MAN_Urzhin_Garmaev.dds"
+				small= "gfx/interface/ideas/man/advisors/r56_idea_MAN_advisor_yu_zhishan.dds"
+			}
+		}
+		corps_commander = {
+			traits = { combined_arms_expert }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}

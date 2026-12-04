@@ -1,0 +1,9 @@
+
+
+KOR_defeat_japan_category = {
+	icon = GFX_decision_category_saf_anti_colonialist_crusade
+	
+	allowed = {
+		tag = KOR
+	}
+}

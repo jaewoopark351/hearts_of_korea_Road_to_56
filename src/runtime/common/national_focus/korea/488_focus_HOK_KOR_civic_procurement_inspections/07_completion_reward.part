@@ -1,0 +1,9 @@
+
+		completion_reward = {
+			air_experience = 50
+			add_tech_bonus = { name = HOK_KOR_civic_procurement_inspections bonus = 1.0 uses = 1 category = electronics }
+			set_country_flag = HOK_KOR_air_procurement_unlocked
+			set_country_flag = HOK_KOR_rocket_procurement_unlocked
+			unlock_decision_tooltip = HOK_KOR_fast_track_air_contracts
+			unlock_decision_tooltip = HOK_KOR_fast_track_rocket_contracts
+		}

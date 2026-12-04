@@ -1,0 +1,60 @@
+
+
+	# Pull Back on Fanaticist Propaganda
+	JAP_pull_back_on_fanatiscist_propaganda_decision  = {
+
+		priority = 9
+
+		icon = GFX_decision_hol_war_on_pacifism
+
+		ai_will_do = {
+			base = 0
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_advance_one_hundred_million_fireballs
+			has_idea = JAP_advance_one_hundred_million_fireballs_idea
+		}
+	
+		available = {
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			remove_ideas = JAP_advance_one_hundred_million_fireballs_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_popularity = {
+				ideology = ROOT
+				popularity = -0.1
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

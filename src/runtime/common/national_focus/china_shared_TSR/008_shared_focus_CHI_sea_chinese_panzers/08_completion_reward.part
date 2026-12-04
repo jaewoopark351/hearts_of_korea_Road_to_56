@@ -1,0 +1,34 @@
+
+
+	completion_reward = {
+
+		add_tech_bonus = {
+			name = CHI_chinese_panzers
+			bonus = 1.0
+			uses = 1
+			category = armor
+		}
+		add_breakthrough_progress = {
+			specialization = specialization_land
+			value = 0.25
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			custom_effect_tooltip = available_mio_tt
+			show_mio_tooltip = CHI_sino_german_technical_mission_organization
+
+			mio:CHI_sino_german_technical_mission_organization = {
+				add_mio_size = 1
+				add_mio_funds = 500
+			}
+		}
+		ELSE = {
+			custom_effect_tooltip = available_designer
+			show_ideas_tooltip = german_chinese_tank_designer
+		}
+	}

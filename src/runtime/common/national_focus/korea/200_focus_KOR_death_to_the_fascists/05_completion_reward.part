@@ -1,0 +1,72 @@
+
+		
+		completion_reward = {
+			if = {
+				limit = {
+					GER = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						has_government = fascism
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						target = GER
+						type = puppet_wargoal_focus
+						expire = 0
+					}
+				}
+			}
+			if = {
+				limit = {
+					ITA = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						has_government = fascism
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						target = ITA
+						type = puppet_wargoal_focus
+						expire = 0
+					}
+				}
+			}
+			if = {
+				limit = {
+					FRA = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						has_government = fascism
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						target = FRA
+						type = puppet_wargoal_focus
+						expire = 0
+					}
+				}
+			}
+			if = {
+				limit = {
+					ENG = {
+						exists = yes
+						not = { has_war_with = ROOT }
+						not = { is_in_faction_with = ROOT }
+						has_government = fascism
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						target = ENG
+						type = puppet_wargoal_focus
+						expire = 0
+					}
+				}
+			}
+		}

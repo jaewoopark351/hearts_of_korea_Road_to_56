@@ -1,0 +1,11 @@
+		id = KOR_securing_the_former_commonwealth
+		icon = GFX_focus_eng_bring_the_dominions_back_into_the_fold
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_establish_ofn
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = 1
+		y = 2
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = no

@@ -1,0 +1,11 @@
+
+		available = {
+	 		is_puppet = no
+	 		NOT = { has_war_with = GER }
+			has_government = fascism
+	 		GER = {
+	 			exists = yes
+	 			has_government = fascism
+ 				is_faction_leader = yes
+	 		}
+		}

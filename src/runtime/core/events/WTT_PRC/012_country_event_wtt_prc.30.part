@@ -1,0 +1,16 @@
+
+
+#Provoke Japan - event for PRC - factory sabotaged
+country_event = {
+	id = wtt_prc.30
+	title = wtt_prc.30.t
+	desc = wtt_prc.30.desc
+	picture = GFX_report_event_generic_ruins
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_prc.30.a #okay
+		
+	}
+}

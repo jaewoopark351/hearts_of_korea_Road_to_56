@@ -1,0 +1,45 @@
+
+
+SOV_upgrade_appropriate_materiel_designer_1_motorized_effect = {
+	#GAZ
+	if = {
+		limit = {
+			has_idea = SOV_gaz
+		}
+		set_country_flag = SOV_merge_materiel_gaz_1_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz
+			add_idea = SOV_gaz_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_gaz_2
+		}
+		set_country_flag = SOV_merge_materiel_gaz_1_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz_2
+			add_idea = SOV_gaz_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_gaz_3
+		}
+		set_country_flag = SOV_merge_materiel_gaz_1_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz_3
+			add_idea = SOV_gaz_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_gaz_2_3
+		}
+		set_country_flag = SOV_merge_materiel_gaz_1_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz_2_3
+			add_idea = SOV_gaz_final
+		}
+	}
+}

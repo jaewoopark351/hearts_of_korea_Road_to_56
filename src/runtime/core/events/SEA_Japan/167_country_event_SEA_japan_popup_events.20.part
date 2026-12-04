@@ -1,0 +1,123 @@
+
+
+# Chinese Refuse Further Concessions
+country_event = {
+	id = SEA_japan_popup_events.20
+	title = SEA_japan_popup_events.20.t
+	desc = SEA_japan_popup_events.20.desc
+	picture = GFX_report_event_generic_shanghai_clash
+
+	is_triggered_only = yes
+	
+	option = {
+		name = SEA_japan_popup_events.20.a
+
+		add_war_support = 0.05
+
+		IF = {
+			limit = {
+				NOT = {
+					has_completed_focus = JAP_subdue_the_kwantung_army
+					has_completed_focus = JAP_revoke_the_peace_preservation_law
+				}
+			}
+			custom_effect_tooltip = JAP_first_strike_blocked_due_to_kwantung_army_tt
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				CHI = {
+					exists = yes
+					owns_state = 613
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+			}
+			hidden_effect = {
+				IF = {
+					limit = {
+						NOT = {
+							has_completed_focus = JAP_subdue_the_kwantung_army
+							has_completed_focus = JAP_revoke_the_peace_preservation_law
+						}
+					}
+					CHI = {
+						set_country_flag = JAP_first_strike_principle_blocked
+					}
+				}
+			}
+			declare_war_on = {
+				target = CHI
+				type = annex_everything
+			}
+			IF = {
+				limit = {
+					MAN = {
+						is_subject_of = ROOT
+						NOT = {
+							OR = {
+								has_completed_focus = MAN_the_qing_restoration	#56 - Hopefully an okay equivalent to MAN_assertiveness? Ideally it'd be nice if there was a flag of sorts we could use to check if Manchu is engaged with the conspiracy.
+								has_completed_focus = MAN_tsr_assertiveness
+							}
+						}
+					}
+				}
+				MAN = {
+					add_to_war = {
+					    targeted_alliance = ROOT
+					    enemy = CHI
+					    hostility_reason = asked_to_join
+					}
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+		}
+		ELSE_IF = {
+			limit = {
+				613 = {
+					OWNER = {
+						NOT = {
+							tag = CHI
+						}
+					}
+				}
+			}
+
+			hidden_effect = {
+				IF = {
+					limit = {
+						NOT = {
+							has_completed_focus = JAP_subdue_the_kwantung_army
+							has_completed_focus = JAP_revoke_the_peace_preservation_law
+						}
+					}
+					613 = {
+						OWNER = {
+							set_country_flag = JAP_first_strike_principle_blocked
+						}
+					}
+				}
+			}
+
+			613 = {
+				OWNER = {
+					ROOT = {
+						declare_war_on = {
+							target = PREV
+							type = annex_everything
+						}
+					}
+				}
+			}
+
+		}
+		
+		USA = { set_country_flag = { flag = USA_china_window days = 60 value = 1 } }
+
+	}
+	
+}

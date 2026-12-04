@@ -1,0 +1,51 @@
+
+
+		completion_reward = {
+
+			add_tech_bonus = {
+				name = JAP_sea_mountaineers
+				bonus = 1
+				uses = 1
+				category = mountaineers_tech
+			}
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				add_doctrine_cost_reduction = {
+					name = JAP_sea_mountaineers
+					cost_reduction = 0.25
+					uses = 2
+					category = special_forces_doctrine
+				}
+				custom_effect_tooltip = mountaineer_subdoctrines_default_add_mastery_bonus_effect_tooltip
+				hidden_effect = {
+					add_mastery_bonus = {
+						name = JAP_sea_mountaineers
+						bonus = 0.1
+						days = 240
+						sub_doctrine = mountaineers_1
+					}
+					add_mastery_bonus = {
+						name = JAP_sea_mountaineers
+						bonus = 0.1
+						days = 240
+						sub_doctrine = mountaineers_2
+					}
+				}				
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			random_army_leader = {	
+				limit = {
+					NOT = {
+						has_trait = trait_mountaineer
+					}
+				}	
+				add_trait = { trait = trait_mountaineer }
+			}
+			
+			JAP_add_or_modify_imperial_army = yes
+			add_to_variable = { JAP_army_acclimatization_cold_climate_gain_factor = 0.1 tooltip = acclimatization_cold_climate_gain_factor_tt }
+			
+		}

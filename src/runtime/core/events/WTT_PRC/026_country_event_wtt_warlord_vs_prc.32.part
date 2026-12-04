@@ -1,0 +1,15 @@
+
+
+# Answer from WTT_communist_china wtt_warlord_vs_prc.31 - Yes
+country_event = {
+	id = wtt_warlord_vs_prc.32
+	title = wtt_warlord_vs_prc.32.t
+	desc = wtt_warlord_vs_prc.32.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_warlord_vs_prc.32.a
+	}
+}

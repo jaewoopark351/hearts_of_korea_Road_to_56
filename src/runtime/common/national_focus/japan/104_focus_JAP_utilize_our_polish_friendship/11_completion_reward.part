@@ -1,0 +1,21 @@
+
+
+		completion_reward = {
+
+			POL = {
+				country_event = {
+					id = SEA_japan_foreign_policy.82
+					hours = 6
+					random_hours = 12
+				}	
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				add_ideas = JAP_POL_anti_soviet_pact
+				#custom_effect_tooltip = POL_JAP_pact_tt
+				POL = {
+					add_ideas = JAP_POL_anti_soviet_pact
+				}
+			}
+		}

@@ -1,0 +1,59 @@
+
+
+	# Publically Distance from the Soviet Union
+	JAP_publically_distance_from_sov_decision = {
+
+		icon = GFX_decision_generic_political_rally
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 25
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 200
+		}
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		visible = {
+			has_completed_focus = JAP_secretly_rebuild_the_party
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}	
+
+			custom_effect_tooltip = JAP_publically_distance_from_sov_decision_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_jcp_distanced_themselves_from_the_soviets_flag
+			}
+			
+		}
+
+	}

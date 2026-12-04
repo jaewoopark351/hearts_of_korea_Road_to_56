@@ -1,0 +1,43 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					has_country_leader = {
+						ruling_only = yes
+						character = JAP_emperor_yasuhito
+					}	
+					has_government = neutrality
+				}
+				add_country_leader_trait = JAP_meijis_true_successor_trait
+				hidden_effect = {
+					add_trait = {
+					    character = JAP_emperor_yasuhito
+					    ideology = emperor_fascism
+					    trait = JAP_meijis_true_successor_trait
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					has_country_leader = {
+						ruling_only = yes
+						character = JAP_emperor_yasuhito
+					}	
+					has_government = fascism
+				}
+				add_country_leader_trait = JAP_meijis_true_successor_trait
+				hidden_effect = {
+					add_trait = {
+					    character = JAP_emperor_yasuhito
+					    ideology = japan_militarism_ideology
+					    trait = JAP_meijis_true_successor_trait
+					}
+				}
+			}
+			ELSE = {
+				add_country_leader_trait = JAP_meijis_true_successor_trait
+			}
+			
+		}

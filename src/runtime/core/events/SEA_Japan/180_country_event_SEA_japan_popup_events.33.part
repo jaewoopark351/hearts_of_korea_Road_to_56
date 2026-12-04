@@ -1,0 +1,73 @@
+
+
+# The Fate of the Imperial Family - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.33
+	title = SEA_japan_popup_events.33.t
+	desc = SEA_japan_popup_events.33.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Make them live as normal people
+	option = {
+		name = SEA_japan_popup_events.33.a
+		ai_chance = { 
+			base = 50 
+		}
+		
+		add_stability = -0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_political_power = 50
+
+	}
+
+	# Let them serve their term in prison
+	option = {
+		name = SEA_japan_popup_events.33.b
+		ai_chance = { 
+			base = 40 
+		}
+		
+		add_stability = -0.1
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_political_power = 75
+		add_war_support = 0.05
+
+	}
+
+	# They are too dangerous to be kept alive!
+	option = {
+		name = SEA_japan_popup_events.33.c
+		ai_chance = { 
+			base = 10 
+		}
+		
+		add_stability = -0.15
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_war_support = 0.1
+
+	}
+
+	# Send them into exile
+	option = {
+		name = SEA_japan_popup_events.33.d
+		ai_chance = { 
+			base = 0 
+		}
+
+		MAN = {
+			add_ideas = MAN_exiled_imperial_family
+		}
+
+	}
+
+}

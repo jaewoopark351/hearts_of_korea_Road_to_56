@@ -1,0 +1,43 @@
+
+
+#20261031_kpopmodder: Connect the existing nuclear research focus to a facility and one independent scientist level.
+HOK_KOR_establish_nuclear_research_network = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HOK_KOR_nuclear_research_network_tt
+		hidden_effect = {
+			#20261031_kpopmodder: Use literal IDs after the target-version loader rejected this parameterized placement block.
+			if = {
+				limit = {
+					NOT = { has_facility_specialization = specialization_nuclear }
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ROOT
+						is_fully_controlled_by = ROOT
+						can_construct_building = nuclear_facility
+						air_facility < 1
+						land_facility < 1
+						naval_facility < 1
+						nuclear_facility < 1
+					}
+					#20261107_kpopmodder: Retain the original-ID regional capital as the preferred site, with the existing fallback rules.
+					prioritize = { 918 }
+					construct_building_in_random_province = {
+						nuclear_facility = 1
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_character = KOR_Sanglok_Do
+					NOT = { has_country_flag = HOK_KOR_nuclear_scientist_training_awarded }
+				}
+				KOR_Sanglok_Do = {
+					add_scientist_level = { specialization = specialization_nuclear level = 1 }
+				}
+				set_country_flag = HOK_KOR_nuclear_scientist_training_awarded
+			}
+		}
+	}
+}

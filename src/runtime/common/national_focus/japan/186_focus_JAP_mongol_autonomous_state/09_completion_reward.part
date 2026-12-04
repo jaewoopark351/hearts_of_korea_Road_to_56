@@ -1,0 +1,42 @@
+
+
+		completion_reward = {
+
+			MEN = {
+				country_event = {
+					id = SEA_japan_foreign_policy.27
+					hours = 2
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+
+				MEN = {
+					drop_cosmetic_tag = yes
+					set_cosmetic_tag = MEN_mongol_autonomy
+					add_political_power = 150
+					add_war_support = 0.1
+				}
+
+				MON = {
+					every_core_state = {
+						limit = {
+							NOT = {
+								is_core_of = MEN
+								is_claimed_by = MEN
+							}
+						}
+						add_claim_by = MEN
+					}
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				create_wargoal = {
+					type = annex_everything
+					target = MON
+					expire = 0
+				}
+			}
+			
+		}

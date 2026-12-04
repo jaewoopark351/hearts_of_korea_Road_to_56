@@ -1,0 +1,16 @@
+
+
+		HON = {
+			minor = yes
+			history = "HON_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_america }
+			ideas = {
+				HON_banana_republic
+			}
+			focuses = {
+				HON_go_communist
+				HON_free_other_latin_markets
+				HON_invite_juan
+			}
+		}

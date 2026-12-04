@@ -1,0 +1,30 @@
+
+
+# The Harakiri Debate - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.3
+	title = SEA_japan_popup_events.3.t
+	desc = SEA_japan_popup_events.3.desc
+	picture = GFX_report_event_JAP_diet_speech
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# This is a disaster!
+	option = {
+		name = SEA_japan_popup_events.3.a
+
+		add_ideas = JAP_collapsing_government_idea	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		JAP_small_army_faction_gain = yes
+
+		hidden_effect = {
+			set_country_flag = JAP_harakiri_debate_has_taken_place_flag
+		}
+
+	}
+
+}

@@ -1,0 +1,35 @@
+
+
+		completion_reward = {
+
+			add_political_power = 50
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			GER = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = JAP_enemy_of_our_enemy_opm
+				}	
+			}
+			add_opinion_modifier = {
+				target = GER
+				modifier = JAP_enemy_of_our_enemy_opm
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			GER = {
+				country_event = { 
+					id = generic.2 
+					days = 2
+					random_days = 4
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_hiroshi_oshima
+			
+		}

@@ -1,0 +1,45 @@
+
+
+SOV_pick_great_purge_army_type_effect = {
+#Pick from the different possibilities
+	set_temp_variable = { SOV_random_purge_test = 0 } #Testing purposes (to see if/when all those conditions fail)
+	random_list = {
+		50 = { # JUNIOR ARMY OFFICERS PURGED
+			modifier = {
+				factor = 0
+				has_idea = SOV_purged_junior_army_officers_3
+			}
+			SOV_great_purge_army_junior_officers_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		50 = { # TRIAL OF THE GENERALS
+			modifier = { #No pastia no comiercio
+				factor = 0
+				NOT = {
+					any_army_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					OR = {
+						is_army_leader = yes
+						has_army_ledger = yes
+					}
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			SOV_great_purge_army_trial_of_the_generals_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+	}
+	#if = { #TEST
+	#	limit = {
+	#		check_variable = { SOV_random_purge_test = 0 }
+	#	}
+	#	#log = "RANDOM PURGE FAILED. NO VALID PURGE AVAILABLE"
+	#}
+}

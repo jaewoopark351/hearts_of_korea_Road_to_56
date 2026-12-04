@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_link_power_grids"
+		texturefile = "gfx/interface/goals/HOK_KOR/link_power_grids.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_industrial_power_allocation"
+		texturefile = "gfx/interface/goals/HOK_KOR/industrial_power_allocation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_industrial_measurement_standards"
+		texturefile = "gfx/interface/goals/HOK_KOR/industrial_measurement_standards.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_factory_safety_inspections"
+		texturefile = "gfx/interface/goals/HOK_KOR/factory_safety_inspections.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_national_power_coordination"
+		texturefile = "gfx/interface/goals/HOK_KOR/national_power_coordination.dds"
+	}

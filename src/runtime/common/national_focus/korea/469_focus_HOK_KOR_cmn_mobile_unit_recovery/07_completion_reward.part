@@ -1,0 +1,4 @@
+
+		completion_reward = {
+			if = { limit = { has_idea = HOK_KOR_cmn_mobile_operations_1 } swap_ideas = { remove_idea = HOK_KOR_cmn_mobile_operations_1 add_idea = HOK_KOR_cmn_mobile_operations_2 } } else = { add_ideas = HOK_KOR_cmn_mobile_operations_2 }
+		}

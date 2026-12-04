@@ -1,0 +1,14 @@
+
+		
+		completion_reward = {
+			remove_trait = {
+				character = "KOR_Eun_Lee"
+				ideology = despotism
+				trait = inexperienced_imperialist
+			}
+			add_trait = {
+				character = "KOR_Eun_Lee"
+				ideology = despotism
+				trait = autocratic_imperialist
+			}
+		}

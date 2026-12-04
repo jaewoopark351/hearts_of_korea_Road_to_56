@@ -1,0 +1,21 @@
+
+
+# The End of the Suiyuan Campaign - event for SHX
+country_event = {
+	id = SEA_japan_foreign_policy.30
+	title = SEA_japan_foreign_policy.30.t
+	desc = SEA_japan_foreign_policy.30.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# Another threat dealt with
+	option = { 
+		name = SEA_japan_foreign_policy.30.a
+
+		add_political_power = 100	
+
+	}
+}

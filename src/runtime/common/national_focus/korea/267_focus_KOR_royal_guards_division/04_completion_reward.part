@@ -1,0 +1,45 @@
+
+		
+		completion_reward = {
+			add_ideas = { POL_royal_guard }
+			division_template = {
+				name = "Hwangsil-Geunwi-Sadan"
+				priority = 2
+				template_counter = 61
+				division_names_group = KOR_INF_01
+				regiments = {
+					mountaineers = { x = 0 y = 0 }
+					mountaineers = { x = 0 y = 1 }
+					mountaineers = { x = 0 y = 2 }
+		
+					mountaineers = { x = 1 y = 0 }
+					mountaineers = { x = 1 y = 1 }
+					mountaineers = { x = 1 y = 2 }
+		
+					mountaineers = { x = 2 y = 0 }
+					mountaineers = { x = 2 y = 1 }
+					mountaineers = { x = 2 y = 2 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					recon = { x = 0 y = 2 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 525 } #Gyeonggi
+				create_unit = {
+					division = "name = \"Je 1 Hwangsil-Geunwi-Sadan 'Yi-hwa'\" division_template = \"Hwangsil-Geunwi-Sadan\" start_experience_factor = 1.0" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 2 Hwangsil-Geunwi-Sadan 'Gyeong-eun'\" division_template = \"Hwangsil-Geunwi-Sadan\" start_experience_factor = 1.0" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 3 Hwangsil-Geunwi-Sadan 'Chung-jeol'\" division_template = \"Hwangsil-Geunwi-Sadan\" start_experience_factor = 1.0" 
+					owner = KOR
+				}
+			}
+		}

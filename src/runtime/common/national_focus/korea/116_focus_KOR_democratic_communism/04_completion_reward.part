@@ -1,0 +1,6 @@
+
+		completion_reward = {
+			set_politics = { ruling_party = communism elections_allowed = yes }
+			add_popularity = { ideology = communism popularity = 0.25 }
+			add_stability = 0.1
+		}

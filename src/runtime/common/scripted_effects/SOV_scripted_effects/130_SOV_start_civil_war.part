@@ -1,0 +1,567 @@
+
+
+#20261108_kpopmodder: Keep RT56 civil-war cleanup on the migrated North Hamgyeong border.
+SOV_start_civil_war = {
+	# Define the Player Country Ideology
+	IF= {
+		limit = { SOV_is_left_opposition = yes }
+		set_temp_variable = { temp_ideology = token:communism }
+	}
+	ELSE_IF= {
+		limit = { SOV_is_right_opposition = yes }
+		set_temp_variable = { temp_ideology = token:communism }
+	}
+	ELSE_IF= {
+		limit = { SOV_is_exiles = yes }
+		set_temp_variable = { temp_ideology = token:neutrality }
+	}
+
+	# Lose border war with JAP 
+	IF = {
+		limit = {
+			has_border_war_between = {
+				attacker = 1152
+				defender = 408
+			}
+		}
+		finalize_border_war = {
+			attacker_win = yes
+			attacker = 1152
+			defender = 408
+		}
+	}
+	ELSE_IF = {
+		limit = {
+			has_border_war_between = {
+				attacker = 408
+				defender = 1152
+			}
+		}
+		finalize_border_war = {
+			defender_win = yes
+			attacker = 408
+			defender = 1152
+		}
+	}
+
+	# Dismantle the comintern (if faction leader)
+	IF = { 
+		limit = {
+			ROOT = { is_faction_leader = yes }
+		}
+		ROOT = { dismantle_faction = yes }
+	}
+
+	# Launch The Civil War
+	start_civil_war = {
+		ideology = communism
+		ruling_party = var:temp_ideology
+		capital = var:ROOT.SOV_stalinist_civil_war_start_state
+		states = all
+		states_filter = {
+			IF= {
+				limit = { SOV_is_left_opposition = yes }
+				NOT = { has_state_flag = SOV_left_opposition_state }
+				is_fully_controlled_by = ROOT
+			}
+			ELSE_IF= {
+				limit = { SOV_is_right_opposition = yes }
+				NOT = { has_state_flag = SOV_right_opposition_state }
+				is_fully_controlled_by = ROOT
+			}
+			ELSE_IF= {
+				limit = { SOV_is_exiles = yes }
+				NOT = { has_state_flag = SOV_exiles_state }
+				is_fully_controlled_by = ROOT
+			}
+		}
+
+		size = 0.75
+		army_ratio = var:temp_centre_army
+		navy_ratio = var:temp_centre_navy
+		air_ratio = var:temp_centre_air
+
+		keep_political_leader = yes
+		keep_unit_leaders_trigger = {
+			IF = {
+				limit = { SOV_is_left_opposition = yes }
+				has_trait = trait_SOV_trotskyist
+			}
+			ELSE_IF = {
+				limit = { SOV_is_right_opposition = yes }
+				has_trait = trait_SOV_bukharinist
+			}
+			ELSE_IF = {
+				limit = { SOV_is_exiles = yes }
+				has_trait = trait_SOV_monarchist_sympathizer
+			}
+		}
+	}
+
+	# Set Up Stalinist Soviet Union ( tag = SOS )
+	random_country = {
+		limit = {
+			original_tag = SOV
+			has_war_with = ROOT
+			has_government = communism
+		}
+		set_cosmetic_tag = stalinist_soviet_union
+		set_popularities = {
+			communism = SOV.SOV_communist_support_before_civil_war
+			democratic = SOV.SOV_democratic_support_before_civil_war
+			fascism = SOV.SOV_fascist_support_before_civil_war
+			neutrality = SOV.SOV_neutrality_support_before_civil_war
+		}
+		# Set Stalin as Leader if alive, else set Beriya
+		# recruit_character = SOV_iosif_stalin
+		IF = { 
+			limit = { SOV = { has_character = SOV_iosif_stalin }}
+			SOV = { SOV_iosif_stalin = { set_nationality = SOS } }
+			promote_character = { character = SOV_iosif_stalin  ideology = stalinism }
+		}
+		ELSE = {
+			SOV = { SOV_lavrenty_beriya = { set_nationality = SOS } }
+			promote_character = { character = SOV_lavrenty_beriya  ideology = stalinism }
+		}
+
+		# Remove ideas 
+		remove_ideas = SOV_the_fourth_international_idea
+
+		# Rally the Red Army!
+		IF = {
+			limit = {
+				num_divisions < 5
+			}
+			multiply_temp_variable = { temp_centre_army = 20 }
+			set_variable = { civil_war_army_size = temp_centre_army }
+			SOV_set_up_red_army = yes
+		}
+
+		# Set up "extra" template (Stalin likes his basic infantry template, no messing with it)
+		delete_unit_template_and_units = {
+		    division_template = "Gvardia"
+		    disband = yes
+		}
+		division_template = {
+			name = "Gvardia"
+			division_names_group = SOV_INF_01
+
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 2 y = 2 }
+			}
+			support = {
+				artillery = { x = 0 y = 0 }
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_capital = yes }
+			create_unit = {
+				division = "division_template = \"Gvardia\" start_experience_factor = 0.1 start_equipment_factor = 1.0" owner = PREV count = 2
+			}
+		}
+
+		# The Support of the NKVD
+		IF = {
+			limit = {
+				NOT = { any_other_country = { has_country_flag = SOV_nkvd_aligned_flag } }
+			}
+			SOV_set_up_nkvd = yes
+		}
+		ELSE_IF = {
+			limit = {
+				OR = {
+					SOV = {
+						has_idea = SOV_genrikh_yagoda
+						NOT = { SOV_genrikh_yagoda = { has_character_flag = SOV_aligned_right_opposition_flag } }
+					}
+					SOV = {
+						has_idea = SOV_nikolay_yezhov
+						NOT = { SOV_nikolay_yezhov = { has_character_flag = SOV_aligned_right_opposition_flag } }
+					}
+					SOV = {
+						NOT = {
+							has_idea = SOV_nikolay_yezhov
+							has_idea = SOV_genrikh_yagoda
+						}
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"1ya NKVD Pogranichnaya Diviziya\" division_template = \"NKVD Pogranichnaya Diviziya\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = SOS
+				}
+				create_unit = {
+					division = "name = \"2ya NKVD Pogranichnaya Diviziya\" division_template = \"NKVD Pogranichnaya Diviziya\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = SOS
+				}
+				create_unit = {
+					division = "name = \"3ya NKVD Pogranichnaya Diviziya\" division_template = \"NKVD Pogranichnaya Diviziya\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = SOS
+				}
+				create_unit = {
+					division = "name = \"4ya NKVD Pogranichnaya Diviziya\" division_template = \"NKVD Pogranichnaya Diviziya\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = SOS
+				}
+			}
+		}
+
+		# Load the Focus Tree
+		load_focus_tree = { tree = soviet_focus keep_completed = yes }
+		if = {
+			limit = { has_completed_focus = SOV_the_left_opposition }
+			uncomplete_national_focus = { # That was Trotzky's doing, not Stalin's
+				focus = SOV_the_left_opposition
+				uncomplete_children = yes
+			}
+		}
+		if = {
+			limit = { has_completed_focus = SOV_the_right_opposition }
+			uncomplete_national_focus = { # Remove all traces of Bukharin's
+				focus = SOV_the_right_opposition
+				uncomplete_children = yes
+			}
+		}
+		if = {
+			limit = { has_completed_focus = SOV_beaten_but_not_defeated }
+			uncomplete_national_focus = { # Remove all traces of exiles'
+				focus = SOV_beaten_but_not_defeated
+				uncomplete_children = yes
+			}
+		}
+
+		complete_national_focus = SOV_the_path_of_marxism_leninism
+		complete_national_focus = SOV_the_centre
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_the_stalin_constitution_completed_flag } }
+			complete_national_focus = SOV_the_stalin_constitution
+		}
+
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_the_zinovyevite_terrorist_center_completed_flag } }
+			unlock_national_focus = SOV_the_zinovyevite_terrorist_center # effect already played out
+		}
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_the_anti_soviet_trotskyist_center_completed_flag } }
+			unlock_national_focus = SOV_the_anti_soviet_trotskyist_center # effect already played out
+		}
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_the_workers_dictatorship_completed_flag }}
+			complete_national_focus = SOV_the_workers_dictatorship
+		}
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_the_military_conspiracy_completed_flag } }
+			unlock_national_focus = SOV_the_military_conspiracy # effect already played out
+		}
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_socialism_in_one_country_completed_flag } }
+			complete_national_focus = SOV_socialism_in_one_country
+		}
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_secure_the_administration_completed_flag } }
+			complete_national_focus = SOV_secure_the_administration
+		}
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_the_bloc_of_rights_and_trotskyites_completed_flag } }
+			unlock_national_focus = SOV_the_bloc_of_rights_and_trotskyites # effect already played out
+		}
+		IF = {
+			limit = { SOV = { has_country_flag = SOV_behead_the_snake_completed_flag } }
+			unlock_national_focus = SOV_behead_the_snake # effect already played out
+		}
+		# Set the Surrender Limit Modifier
+		set_variable = { SOV_surrender_modifier = SOV.SOV_opposition_popular_support }
+		divide_variable = { SOV_surrender_modifier = 100 } # convert to fraction
+		clamp_variable = {
+			var = SOV_surrender_modifier
+			min = 0
+			max = 0.9
+		}
+		multiply_variable = { SOV_surrender_modifier = -1 } # make negative
+		SOV_set_up_dynamic_modifiers_civil_war = yes # Add Modifiers and Copy variables
+
+		# Ensure no Stalinist Leaders side with the Opposition
+		SOV = {
+			every_unit_leader = {
+				limit = {
+					has_trait = trait_SOV_stalinist
+				}
+				set_nationality = SOS
+			}
+		}
+
+		# give germany Wargoal if needed
+		IF = {
+			limit = {
+				GER = { 
+					has_completed_focus = GER_war_with_the_ussr # has completed War with the USSR
+					NOT = { has_war_with = SOV } # Not has started the war already
+					has_wargoal_against = SOV # Still has the wargoal
+				}
+			}
+			GER = {
+				create_wargoal = {
+					type = annex_everything
+					target = SOS
+					expire = 0
+				}
+			}
+		}
+	}
+	### Opposition country - new SOV 
+	IF = {
+		limit = {
+			has_template = "NKVD Pogranichnaya Diviziya"
+		}
+		set_division_template_lock = {
+			division_template = "NKVD Pogranichnaya Diviziya"
+			is_locked = no
+		}
+	}
+	# Exiles don't get any NKVD templates unless they later desert
+	IF = {
+		limit = { SOV_is_exiles = yes }
+		SOV = {
+			delete_unit_template_and_units = {
+				division_template = "NKVD Pogranichnaya Diviziya"
+				disband = no
+			}
+		}
+	}	
+	# Stalinist military will no longer be a thing in this country 
+	IF = {
+		limit = { has_country_flag = SOV_stalinist_military_flag }
+		clr_country_flag = SOV_stalinist_military_flag
+	}
+	# Return non-converted states
+	IF = {
+		limit = { SOV_is_left_opposition = yes }
+		every_controlled_state = {
+			limit = { #This is a bit silly, but necessary.
+				NOT = { has_state_flag = SOV_left_opposition_state }
+				is_fully_controlled_by = ROOT
+				is_owned_by = ROOT
+			}
+			SOS = {
+				transfer_state = PREV
+			}
+		}
+	}
+	ELSE_IF = {
+		limit = { SOV_is_right_opposition = yes }
+		every_controlled_state = {
+			limit = { 
+				NOT = { has_state_flag = SOV_right_opposition_state }
+				is_fully_controlled_by = ROOT
+				is_owned_by = ROOT
+			}
+			SOS = {
+				transfer_state = PREV
+			}
+		}
+	}
+	ELSE_IF = {
+		limit = { SOV_is_exiles = yes }
+		every_controlled_state = {
+			limit = { 
+				NOT = { has_state_flag = SOV_exiles_state }
+				is_fully_controlled_by = ROOT
+				is_owned_by = ROOT
+			}
+			SOS = {
+				transfer_state = PREV
+			}
+		}
+	}
+
+	## Return controlled states in other countries
+	# Fully controlled states go to stalin 
+	every_state = {
+		limit = { 
+			is_fully_controlled_by = ROOT 
+			NOT = { is_owned_by = ROOT }
+			NOT = { has_state_flag = SOV_left_opposition_state } 
+			NOT = { has_state_flag = SOV_right_opposition_state }
+			NOT = { has_state_flag = SOV_exiles_state }
+		}
+		set_state_controller_to = SOS
+	}
+	# controlled, but not fully go back to the owner, if they have anything bordering 
+	every_state = {
+		limit = { 
+			is_controlled_by = ROOT 
+			NOT = { is_owned_by = ROOT }
+			NOT = { has_state_flag = SOV_left_opposition_state } 
+			NOT = { has_state_flag = SOV_right_opposition_state }
+			NOT = { has_state_flag = SOV_exiles_state }
+			any_neighbor_state = {
+				is_controlled_by = PREV.OWNER
+			}
+		}
+		set_state_controller_to = THIS.OWNER
+	}
+	# rest will have to sort itself out
+
+
+
+	# Bring exiled characters back:
+	IF = {
+		limit = { SOV_is_left_opposition = yes }
+		every_character = {
+			limit = {
+				has_character_flag = SOV_exiled_flag
+				has_character_flag = SOV_aligned_left_opposition_flag
+			}
+			clr_character_flag = SOV_exiled_flag
+		}
+	}
+	ELSE_IF = {
+		limit = { SOV_is_right_opposition = yes }
+		every_character = {
+			limit = {
+				has_character_flag = SOV_exiled_flag
+				has_character_flag = SOV_aligned_right_opposition_flag
+			}
+			clr_character_flag = SOV_exiled_flag
+		}
+	}
+	ELSE_IF = { # Political Advisors handled individually in post-CW focuses
+		limit = { SOV_is_exiles = yes }
+		every_character = {
+			limit = {
+				has_character_flag = SOV_exiled_flag
+				OR = {
+					has_character_flag = SOV_exiled_army_leader
+					has_character_flag = SOV_exiled_military_advisor_flag
+				}
+			}
+			clr_character_flag = SOV_exiled_flag
+		}
+	}
+
+	# Ensure no Communist Commanders end up with exiles
+	IF = {
+		limit = { SOV_is_exiles = yes }
+		SOV = {
+			every_unit_leader = {
+				limit = {
+					NOT = { has_trait = trait_SOV_monarchist_sympathizer}
+					NOT = { has_character_flag = SOV_exiled_army_leader }
+				}
+				set_nationality = SOS
+			}
+		}
+	}
+
+	IF = {
+		limit = { check_variable = { SOV_opposition_popular_support > 1 } }
+		country_event = {
+			id = NSB_soviet_civil_war_common.006
+			days = 2
+			random_days = 2
+		}
+	}
+
+	# Remove home of the revolution idea
+	SOV = { remove_ideas = home_of_revolution }
+
+	# set non recognized country = no factions allowed 
+	SOV = { set_rule = { can_join_factions = no }}
+	
+	# add Supply hub
+	IF = {
+		limit = { 
+			has_country_flag = SOV_supply_hub_flag
+		}
+		every_owned_state = {
+			limit = {
+				supply_node < 1
+				OR = {
+					state = var:ROOT.SOV_civil_war_start_state
+					any_neighbor_state = { state = var:ROOT.SOV_civil_war_start_state }
+				}
+			}
+			add_building_construction = {
+				type = supply_node
+				province = {
+					all_provinces = yes
+					limit_to_victory_point = yes
+				}
+				level = 1
+				instant_build = yes
+			}
+		}
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				any_neighbor_state = { state = var:ROOT.SOV_civil_war_start_state }
+				NOT = { state = var:ROOT.SOV_civil_war_start_state }
+			}
+			set_variable = { ROOT.temp_target_state = THIS.id }
+			ROOT = {
+				build_railway = {
+					level = 1 # Defaults to 1
+					start_state = var:ROOT.SOV_civil_war_start_state
+					target_state = var:ROOT.temp_target_state
+				}
+			}
+			build_railway = {
+				level = 2
+				start_province = 4705
+				target_province = 7860
+			}
+		}
+		
+		clear_variable = ROOT.temp_target_state
+	}
+
+	# Anti Comintern Pact 
+	IF = {
+		limit = {
+			GER = { has_completed_focus = GER_anti_comintern_pact }
+		}
+		# Add effects to SOS
+		IF = {
+			limit = {
+				GER = { has_completed_focus = GER_anti_soviet_pact }
+			}
+			SOS = { add_opinion_modifier = { target = GER modifier = worse_pact_against_us } }
+		}
+		ELSE = {
+			SOS = { add_opinion_modifier = { target = GER modifier = pact_against_us } }
+		}
+		every_country = {
+			limit = {
+				has_country_flag = anti_comintern_member
+				NOT = { has_idea = anti_soviet_pact }
+			}
+			SOS = { add_opinion_modifier = { target = PREV modifier = pact_against_us } }
+		}
+		every_country = {
+			limit = { has_idea = anti_soviet_pact }
+			SOS = { add_opinion_modifier = { target = PREV modifier = worse_pact_against_us } }
+		}
+		# Clear effect for non-communist Russias
+		IF = { 
+			limit = { NOT = { has_government = communism } }
+			every_country = {
+				limit = {
+					OR = {
+						tag = GER
+						has_idea = anti_soviet_pact
+						has_country_flag = anti_comintern_member
+					}
+				}
+				ROOT = { remove_opinion_modifier = { target = PREV modifier = pact_against_us } }
+				ROOT = { remove_opinion_modifier = { target = PREV modifier = worse_pact_against_us  } }
+			}
+		}
+	}
+
+	# Let the world know
+	news_event = { id = nsb_news.9 hours = 8 }
+}

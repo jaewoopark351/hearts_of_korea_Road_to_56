@@ -1,0 +1,19 @@
+
+	### Leaders ###
+
+	# Jirō Minami
+	KOR_jiro_minami = {
+		name = KOR_jiro_minami
+		portraits = {
+			civilian = {
+				large = GFX_portrait_KOR_jiro_minami
+				small = GFX_portrait_KOR_jiro_minami_small
+			}
+		}
+		#country_leader = {
+		#	ideology = oligarchism
+		#	traits = { JAP_governor_general_of_korea }
+		#	expire = "1965.1.1.1"
+		#	id = -1
+		#}
+	}

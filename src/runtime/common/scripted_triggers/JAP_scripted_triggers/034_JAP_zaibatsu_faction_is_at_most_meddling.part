@@ -1,0 +1,11 @@
+
+
+JAP_zaibatsu_faction_is_at_most_meddling = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_zaibatsu_faction_is_at_most_meddling_tt
+		NOT = {
+			has_idea = JAP_zaibatsu_faction_tier_3
+			has_idea = JAP_zaibatsu_faction_tier_4
+		}
+	}
+}

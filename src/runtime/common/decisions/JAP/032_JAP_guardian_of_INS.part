@@ -1,0 +1,45 @@
+
+
+	JAP_guardian_of_INS = {
+
+		icon = jap_pacific_guardian
+
+		visible = {
+			has_completed_focus = JAP_pacific_guardian
+		}
+
+		available = {
+			HOL = {
+				#has_capitulated = yes
+				NOT =  { has_war_with = ROOT}
+			}
+			"INS" = {
+				is_puppet_of = HOL
+			}
+		}
+
+		fire_only_once = yes
+
+
+		modifier = {
+
+		}
+
+		days_remove = 0
+		days_re_enable = 0
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			HOL = { 
+				country_event = { 
+					id = wtt_japan.1 
+					hours = 6
+				} 
+			}
+		}
+	}

@@ -1,0 +1,21 @@
+
+
+		completion_reward = {
+			
+			add_breakthrough_progress = {
+				specialization = specialization_air
+				value = 1
+			}
+
+			add_tech_bonus = {
+				name = JAP_sea_jet_prototypes
+				bonus = 0.33
+				uses = 2
+				category = jet_technology
+			}		
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_advanced_weapon_projects = yes
+			add_to_variable = { JAP_advanced_weapons_sp_tag_jet_speed_factor = 0.1 tooltip = sp_tag_jet_speed_factor_tt }
+		}

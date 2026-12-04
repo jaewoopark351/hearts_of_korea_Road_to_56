@@ -1,0 +1,23 @@
+
+
+add_ideas = {
+	KOR_home_of_the_free
+	KOR_legacy_of_resistance
+	KOR_disjointed_government
+	KOR_great_depression
+	KOR_agrarian_society
+	KOR_ridiculed_army
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1930.12.31"
+	election_frequency = 60
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 55
+	neutrality = 1
+	communism = 25
+	fascism = 19
+}

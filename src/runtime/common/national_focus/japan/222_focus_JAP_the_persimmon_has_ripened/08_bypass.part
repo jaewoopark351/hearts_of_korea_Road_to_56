@@ -1,0 +1,12 @@
+
+
+		bypass = {
+			OR = {				
+				has_war_with = SOV
+				has_wargoal_against = SOV
+				has_subject = SOV
+				SOV = {
+					exists = no
+				}
+			}
+		}

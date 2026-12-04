@@ -1,0 +1,10 @@
+
+		completion_reward = {
+			set_cosmetic_tag = KOR_Balhae
+			
+			unlock_decision_category_tooltip = KOR_decision_expend_federation_of_balhae_category
+
+			hidden_effect = {
+				news_event = { id = newsk.4 hours = 6 }
+			}
+		}

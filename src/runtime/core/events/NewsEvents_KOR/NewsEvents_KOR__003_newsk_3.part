@@ -1,0 +1,26 @@
+
+
+#Korean Civilwar(Fasci)
+news_event = {
+	id = newsk.3
+	title = newsk.3.title
+	desc = newsk.3.desc
+	picture = GFX_newsk_event_001
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.3.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.3.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

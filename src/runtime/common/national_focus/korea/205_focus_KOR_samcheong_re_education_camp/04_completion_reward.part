@@ -1,0 +1,12 @@
+
+		
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.2
+			}
+			add_stability = 0.2
+			525 = {
+				add_manpower = -20000
+			}
+		}

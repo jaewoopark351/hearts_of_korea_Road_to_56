@@ -1,0 +1,12 @@
+
+
+		completion_reward = {
+				
+			add_faction_influence_ratio = 0.15
+			add_faction_initiative = 1
+			add_faction_goal_slot = {
+				category  = long_term 
+				value = 1 
+			}
+			
+		}

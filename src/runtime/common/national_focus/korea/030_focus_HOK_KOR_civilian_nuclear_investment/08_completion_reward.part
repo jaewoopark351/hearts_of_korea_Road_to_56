@@ -1,0 +1,10 @@
+
+		completion_reward = {
+			custom_effect_tooltip = HOK_KOR_civilian_nuclear_technology_tt
+			hidden_effect = {
+				set_technology = {
+					commercial_nuclear_reactor_tech = 1
+					popup = no
+				}
+			}
+		}

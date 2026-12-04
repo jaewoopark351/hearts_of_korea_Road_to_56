@@ -1,0 +1,43 @@
+
+
+	KOR_Beomdo_Hong = {
+		name=KOR_beomdo_hong
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Beomdo_Hong"
+				small="GFX_Portrait_KOR_Beomdo_Hong_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = beomdo_hong
+			allowed  = {
+				original_tag = KOR
+			}
+			available = {
+				has_completed_focus = KOR_prepare_for_the_next_war
+			}
+			traits  = {
+				KOR_minister_of_defense
+			}
+		}
+		field_marshal={
+			traits={ inflexible_strategist trait_cautious war_hero trickster defensive_doctrine }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
+			
+			#20261114_kpopmodder: Gate new-game military unlocks by the focus and preserve legacy gook commanders.
+			visible = { 
+				OR = {
+					has_completed_focus = KOR_prepare_for_the_next_war
+					AND = {
+						has_global_flag = kor_hok_gookppong_enabled_flag
+						NOT = { has_country_flag = HOK_KOR_commander_focus_unlock_v1 }
+					}
+				}
+			}
+		}
+	}

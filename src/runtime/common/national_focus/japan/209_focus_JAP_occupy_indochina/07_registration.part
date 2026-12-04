@@ -1,0 +1,12 @@
+
+
+		will_lead_to_war_with = FRA
+		will_lead_to_war_with = VIN
+		will_lead_to_war_with = CAM
+		will_lead_to_war_with = LAO
+		will_lead_to_war_with = CHM
+		will_lead_to_war_with = FRI	#56
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no

@@ -1,0 +1,23 @@
+
+		
+		gyeongwon = {
+			picture = kor_gms
+			
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			available = {
+				has_completed_focus = KOR_invitation_of_foreign_naval_designers
+			}
+			
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { raiding_fleet_naval_manufacturer }
+		}	
+	}
+
+	materiel_manufacturer = {

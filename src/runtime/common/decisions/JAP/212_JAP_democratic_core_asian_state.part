@@ -1,0 +1,103 @@
+
+
+	JAP_democratic_core_asian_state = {
+
+		icon = GFX_decision_generic_form_nation
+
+		ai_will_do = {
+			base = 50
+		}
+
+		priority = 25
+
+		#highlight_states = {
+		#	highlight_state_targets = {
+		#		state = FROM 
+		#	} 
+		#}
+	
+		allowed = {
+			original_tag = JAP
+		}
+		
+		visible = {
+			has_completed_focus = JAP_greater_east_asian_federation
+		}
+		
+		available = {
+			FROM = {
+				NOT = { has_state_flag = JAP_coring_this_asian_state_in_progress_flag }
+			}
+			FROM = {
+				compliance > 50
+			}
+		}
+
+		state_target = any_controlled_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	NOT = { is_core_of = ROOT }
+	        	is_fully_controlled_by = ROOT
+	        	OR = {
+	        		is_on_continent = asia
+	        		is_on_continent = middle_east
+	        		is_on_continent = australia
+	        	}
+	        	OR = {
+	        		any_neighbor_state = {
+	        			is_core_of = ROOT
+	        		}
+	        		is_coastal = yes
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+	    cost = 50		
+
+		fire_only_once = yes
+
+		days_remove = 35
+
+		complete_effect = {
+			hidden_effect = {
+				FROM = {
+					set_state_flag = { flag = JAP_coring_this_asian_state_in_progress_flag value = 1 days = 31 }
+				}
+			}
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				FROM = {
+					clr_state_flag = JAP_coring_this_asian_state_in_progress_flag
+				}
+			}
+
+			FROM = {
+				add_core_of = ROOT
+			}
+			
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { is_fully_controlled_by = ROOT }
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				FROM = {
+					clr_state_flag = JAP_coring_this_asian_state_in_progress_flag
+				}
+			}
+		}
+	}
+
+}
+
+
+
+JAP_anti_colonialism_category = {

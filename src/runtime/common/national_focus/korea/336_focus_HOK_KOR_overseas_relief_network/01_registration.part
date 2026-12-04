@@ -1,0 +1,9 @@
+		id = HOK_KOR_overseas_relief_network
+		#20260922_kpopmodder: Distinguish relief with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_overseas_relief_network
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = HOK_KOR_expeditionary_lessons
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		cost = 5

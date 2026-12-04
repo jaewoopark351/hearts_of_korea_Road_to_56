@@ -1,0 +1,402 @@
+
+
+
+
+	on_capitulation = { # ROOT is capitulated country, FROM is winner
+
+		effect = {
+			#Yulbars Khan flees
+			IF = {
+				limit = {
+					ROOT = {
+						OR = {
+							original_tag = KUM
+							original_tag = KHM
+						}
+						has_character = KUM_yulbars_khan
+						has_war_with = SIK
+					}
+				}
+				IF = {
+					limit = {
+						original_tag = KUM
+						is_subject_of = KHM
+					}
+					IF = {
+						limit = {
+							KHM = {
+								has_capitulated = no
+							}
+						}
+						KHM = {
+							country_event = {
+								id = SEA_warlords.10
+								hours = 6
+							}
+						}
+					}
+					ELSE = {
+						IF = {
+							limit = {
+								CHI = {
+									exists = yes
+								}
+							}
+							CHI = {
+								country_event = {
+									id = SEA_warlords.11
+									hours = 6
+								}
+							}
+						}
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						original_tag = KUM
+						NOT = {
+							is_subject_of = KHM
+						}
+					}
+					IF = {
+						limit = {
+							CHI = {
+								exists = yes
+							}
+						}
+						CHI = {
+							country_event = {
+								id = SEA_warlords.11
+								hours = 6
+							}
+						}
+					}
+				}
+				ELSE = {
+					IF = {
+						limit = {
+							CHI = {
+								exists = yes
+							}
+						}
+						CHI = {
+							country_event = {
+								id = SEA_warlords.11
+								hours = 6
+							}
+						}
+					}
+				}
+			}
+		}
+
+		# Ma Hongbin flees 
+		effect = {
+
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = KHM
+						has_character = XSM_ma_hongbin
+					}
+				}
+				IF = {
+					limit = {
+						NXM = {
+							exists = yes
+						}
+					}
+					NXM = {
+						country_event = {
+							id = SEA_warlords.12
+							hours = 6
+						}
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						XSM = {
+							exists = yes
+						}
+					}
+					XSM = {
+						country_event = {
+							id = SEA_warlords.12
+							hours = 6
+						}
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						GSM = {
+							exists = yes
+						}
+					}
+					GSM = {
+						country_event = {
+							id = SEA_warlords.12
+							hours = 6
+						}
+					}
+				}
+			}
+
+		}
+
+		# Mahmut Muhiti offers to return to Sinkiangi service 
+		effect = {
+
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = KHM
+						has_character = KHM_mahmut_muhiti
+					}
+					FROM = {
+						original_tag = SIK
+					}
+				}
+				SIK = {
+					country_event = {
+						id = SEA_warlords.13
+						hours = 6
+					}
+				}
+			}
+		}
+
+		# Ma Hushan flees with gold to India 
+		effect = {
+
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = KHM
+						has_character = KHM_ma_hushan
+					}
+					FROM = {
+						original_tag = SIK
+					}
+					RAJ = {
+						exists = yes
+					}
+				}
+				RAJ = {
+					country_event = {
+						id = SEA_warlords.64
+						hours = 12
+					}
+				}
+			}
+		}
+
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						original_tag = PHI
+					}
+				}
+				if = {
+					limit = {
+						has_character = USA_douglas_macarthur
+					}
+					set_nationality = {
+						target_country = USA
+						character = USA_douglas_macarthur
+					}
+				}
+				if = {
+					limit = {
+						has_character = USA_dwight_d_eisenhower
+						NOT = {
+							has_completed_focus = PHI_police_chief_eisenhower
+						}
+					}
+					USA = {
+						country_event = SEA_PHI_political_events.52
+					}
+				}
+			}
+		}
+
+		effect = { # Trigger the dissolutuion of the HBC event
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = HBC
+						is_ally_with = CHI
+					}
+
+					FROM = {
+						has_war_with = HBC
+						has_war_with = CHI
+						OR = {
+							original_tag = JAP
+							AND = {
+								original_tag = RNG
+								is_ally_with = JAP
+							}
+							AND = {
+								original_tag = MAN
+								is_ally_with = JAP
+							}
+							AND = {
+								original_tag = MEN
+								is_ally_with = JAP
+							}
+						}
+					}
+					
+					NOT = { has_global_flag = hbc_has_been_dissolved }
+				}
+				CHI = {
+					country_event = {
+						id = SEA_warlords.69 
+						hours = 6
+					}
+				}
+			}
+		}
+
+		#PRC capitulates
+		effect = {
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = PRC
+						owns_state = 1125
+					}
+					1125 = {
+						has_dynamic_modifier = { modifier = PRC_the_yulin_garrison }
+					}
+				}
+				1125 = {
+					remove_dynamic_modifier = { modifier = PRC_the_yulin_garrison }
+				}
+			}
+			IF = { #If PRC capitulates after having completed Burn the Paper tiger and is faction leader, then make China a major so they can continue the fight against Japan
+				limit = {
+					ROOT = {
+						original_tag = PRC
+						has_completed_focus = PRC_burn_the_paper_tigers
+						is_faction_leader = yes
+						is_in_faction_with = CHI
+					}
+					FROM = {
+						OR = {
+							original_tag = JAP
+							is_in_faction_with = JAP
+						}
+					}
+				}
+				if = {
+					limit = {
+						CHI = {
+							is_major = no
+							is_subject = no
+							exists = yes
+							has_capitulated = no
+						}
+					}
+					CHI = {
+						set_faction_leader = yes
+					}
+				}
+			}
+		}
+
+		# Three way civil war - demo Japan is defeated and should be annexed into com JAP 
+		effect = {
+
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = JAP
+						has_government = democratic
+						has_country_flag = JAP_is_demo_in_three_way_cw_country_flag
+					}
+					FROM = {
+						original_tag = JAP
+					}
+				}
+				JAP = {
+					annex_country = {
+						target = ROOT
+						transfer_troops = no 
+					}	
+				}
+			}
+		}
+
+		# Remove nine-power treaty signatory
+		effect = {
+			IF = {
+				limit = {
+					is_in_array = {
+						array = CHI.nine_power_treaty_signatories
+						value = ROOT
+					}
+					has_global_flag = chi_dlc_focus_tree #R56
+				}
+				CHI = {
+					country_event = {
+						id = SEA_china.24
+						hours = 8 	
+						random_hours = 8 
+					}
+				}
+			}
+		}
+
+		#ACHIEVEMENTS
+		effect = {
+			if = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+					is_ironman = yes #This only applies if you can get achievements
+					date < 1941.1.1
+					has_global_flag = achievement_PRC_battle_royale
+					FROM = {
+						tag = PRC #using tag here instead of original_tag because that's what the achievement needs
+					}
+					ROOT = {
+						OR = {
+							tag = CHI
+							tag = JAP
+						}
+					}
+				}
+				if = {
+					limit = {
+						ROOT = { tag = CHI}
+					}
+					FROM = { set_country_flag = PRC_capitulated_CHI }
+				}
+				if = {
+					limit = {
+						ROOT = { tag = JAP}
+					}
+					FROM = { set_country_flag = PRC_capitulated_JAP }
+				}
+			}
+			if = {
+				limit = {
+					date < 1941.1.1
+					has_global_flag = achievement_PRC_battle_royale
+					FROM = {
+						tag = JAP #using tag here instead of original_tag because that's what the achievement needs
+						has_government = democratic
+					}
+					ROOT = {
+						tag = GER
+						GER = {
+							has_government = fascism
+						}
+					}
+				}
+				set_global_flag = achievement_JAP_capitulated_fascist_germany
+			}
+		}
+
+	}

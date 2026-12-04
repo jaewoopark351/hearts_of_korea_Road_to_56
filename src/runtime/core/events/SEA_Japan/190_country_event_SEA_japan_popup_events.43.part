@@ -1,0 +1,100 @@
+
+
+# The Kyūjō Incident - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.43
+	title = SEA_japan_popup_events.43.t
+	desc = SEA_japan_popup_events.43.desc
+	picture = GFX_report_event_JAP_kodoha_coup_attempt_occupation
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	# How dare they oppose the Emperors wish? 
+	option = {
+		name = SEA_japan_popup_events.43.a
+		ai_chance = { 
+			base = 100 
+		}
+
+		add_country_leader_role = {
+			character = JAP_naruhiko_higashikuni
+			promote_leader = yes
+			country_leader = {
+				ideology = emperor_fascism
+				expire = "1952.1.1.1"
+				traits = { JAP_noble_prime_minister }
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				has_idea = korechika_anami
+			}
+			remove_ideas = korechika_anami
+		}
+		retire_character = JAP_korechika_anami
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		swap_ideas = {
+			remove_idea = JAP_crumbling_military_cabinet_idea_2
+			add_idea = JAP_crumbling_military_cabinet_idea_3
+		}	
+
+		custom_effect_tooltip = JAP_unlock_surrender_broadcast_tt
+		
+		set_country_flag = JAP_kyujo_incident_rebels_lost_flag 
+
+		hidden_effect = {
+			JAP_tetsu_katayama = {
+				promote_character = {
+				    ideology = liberalism
+				}
+			}
+		}
+
+	}
+
+	# The dark clouds must disappear from the reign of the Emperor!
+	option = {
+		name = SEA_japan_popup_events.43.b
+		ai_chance = { 
+			base = 0 
+		}
+
+		add_country_leader_role = {
+			character = JAP_yasuhiko_asaka
+			promote_leader = yes
+			country_leader = {
+				ideology = emperor_fascism
+				expire = "1952.1.1.1"
+				traits = { JAP_noble_prime_minister }
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		swap_ideas = {
+			remove_idea = JAP_crumbling_military_cabinet_idea_2
+			add_idea = JAP_crumbling_military_cabinet_idea_4
+		}	
+
+		custom_effect_tooltip = JAP_unlock_japans_longest_day_tt
+		
+		set_country_flag = JAP_kyujo_incident_rebels_won_flag 
+
+		hidden_effect = {
+			JAP_tetsu_katayama = {
+				promote_character = {
+				    ideology = liberalism
+				}
+			}
+		}
+
+	}
+
+}

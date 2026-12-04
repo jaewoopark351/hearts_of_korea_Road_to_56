@@ -1,0 +1,22 @@
+
+
+	KOR_Ilhan_Yu={
+		name=KOR_ilhan_yu
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Ilhan_Yu_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = ilhan_yu
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { has_completed_focus = KOR_eight_province_development_committee }
+			traits  = {
+				#20261101_kpopmodder: Replace the production-efficiency trait with vanilla consumer-goods reduction.
+				financial_expert
+			}
+		}
+	}

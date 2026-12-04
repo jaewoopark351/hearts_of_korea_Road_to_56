@@ -1,0 +1,11 @@
+		id = KOR_aeguk_gongchae
+		icon = GFX_focus_SWI_issue_war_bonds
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_return_of_the_king
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -4
+		y = 5
+		
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = yes

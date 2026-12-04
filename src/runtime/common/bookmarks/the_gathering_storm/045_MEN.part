@@ -1,0 +1,18 @@
+
+
+		MEN = {
+            minor = yes
+            history = "MEN_GATHERING_STORM_DESC"
+            ideology = neutrality
+			label = { country_asia }
+            ideas = {
+                MEN_kwantungs_invisible_hand
+                MEN_the_long_winter
+				MEN_disorganized_military
+            }
+            focuses = {
+                MEN_strengthen_ties_with_japan
+                MEN_reform_rather_then_change
+                MEN_our_place_under_the_red_sun
+			}
+		}

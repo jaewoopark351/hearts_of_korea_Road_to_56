@@ -1,0 +1,29 @@
+
+
+		completion_reward = {
+
+			add_war_support = 0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_country_leader_role = {
+				character = JAP_isoroku_yamamoto
+				promote_leader = yes
+				country_leader = {
+					ideology = emperor_fascism
+					expire = "1952.1.1.1"
+					traits = { JAP_IJN_prime_minister_trait } 
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_big_naval_faction_gain = yes
+			
+			hidden_effect = {
+
+				set_cosmetic_tag = JAP_navy_dominant
+
+			}	
+			
+		}

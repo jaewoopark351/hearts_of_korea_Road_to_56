@@ -1,0 +1,112 @@
+
+
+
+
+# Japan demands our Submission - event for MEN
+country_event = {
+	id = SEA_japan_foreign_policy.1
+	title = SEA_japan_foreign_policy.1.t
+	desc = SEA_japan_foreign_policy.1.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# This is an opportunity for us 
+	option = { 
+		name = SEA_japan_foreign_policy.1.a
+		ai_chance = {
+			factor = 70
+			modifier = {
+				has_war_support < 0.5
+				factor = 2
+			}
+			modifier = {
+				strength_ratio = { tag = JAP ratio < 0.8 }
+				factor = 2
+			}
+			modifier = {
+				is_in_faction = no
+				JAP = { is_in_faction = yes }
+				factor = 2
+			}
+		}
+
+		IF = {
+			limit = {
+				FROM = {
+					has_government = neutrality
+				}
+			}
+			effect_tooltip = {
+				MEN_prince_demchugdongrub = {
+					add_country_leader_role = {
+						promote_leader = yes
+						country_leader = {
+							ideology = despotism
+							expire = "1965.1.1.1"
+							traits = { MEN_borjigin_descendant } 
+						}
+					}	
+				}
+			}
+		}
+		custom_effect_tooltip = MEN_li_shouxin_available_tt
+
+		effect_tooltip = {
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = MEN_mongol_military_government_tag
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				# FROM folds
+				id = SEA_japan_foreign_policy.2
+				days = 1
+				random_days = 2
+			}
+		}
+
+	}
+
+	# We must maintain our independence at all costs!
+	option = { 
+		name = SEA_japan_foreign_policy.1.b
+		ai_chance = {
+			factor = 30
+			modifier = {
+				has_war_support > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				strength_ratio = { tag = JAP ratio > 1.5 }
+				factor = 2
+			}
+			modifier = {
+				has_stability < 0.5
+				factor = 0.5
+			}
+			modifier = {
+				is_historical_focus_on = yes 
+				factor = 0
+			}
+		}
+
+		add_war_support = 0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				# FROM refuses to fold
+				id = SEA_japan_foreign_policy.3
+				days = 1
+				random_days = 2
+			}
+		}
+
+	}
+}

@@ -1,0 +1,20 @@
+
+
+	KOR_Jinwoo_Song={
+		name=KOR_jinwoo_song
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Jinwoo_Song_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = jinwoo_song
+			allowed  = {
+				original_tag = KOR
+			}
+			traits  = {
+				KOR_compassionate_gentleman
+			}
+		}
+	}

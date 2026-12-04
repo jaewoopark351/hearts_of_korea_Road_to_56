@@ -1,0 +1,21 @@
+
+
+	KOR_Geungmo_Jeong={
+		name=KOR_geungmo_jeong
+		portraits={
+			army={
+				small="GFX_Portrait_Korea_Generic_navy_2_small"
+			}
+		}
+		#advisor={
+		#	slot = navy_chief
+		#	idea_token = geungmo_jeong
+		#	allowed = {
+		#		original_tag = KOR
+		#	}
+		#	traits = {
+		#		
+		#	}
+		#	cost = 100
+		#}
+	}

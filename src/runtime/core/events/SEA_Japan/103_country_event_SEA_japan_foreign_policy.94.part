@@ -1,0 +1,18 @@
+
+
+# [FROM.GetLeader] Doesn't Sign any Agreement
+country_event = {
+	id = SEA_japan_foreign_policy.94
+	title = SEA_japan_foreign_policy.94.t
+	desc = SEA_japan_foreign_policy.94.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+
+	# Dreadful
+	option = {
+		name = SEA_japan_foreign_policy.94.a
+
+		
+
+	}
+}

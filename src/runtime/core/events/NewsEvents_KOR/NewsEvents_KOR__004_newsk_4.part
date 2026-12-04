@@ -1,0 +1,40 @@
+
+
+#Korea proclaim Federation of Balhae
+news_event = {
+	id = newsk.4
+	title = newsk.4.title
+	desc = newsk.4.desc
+	picture = GFX_news_event_generic_parliament
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.4.a
+		trigger = {
+			NOT = { tag = KOR }
+			NOT = { tag = JAP }
+			NOT = { tag = CHI }
+		}
+	}
+	option = {
+		name = newsk.4.b
+		trigger = {
+			tag = JAP
+		}
+	}
+	option = {
+		name = newsk.4.c
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsk.4.d
+		trigger = {
+			tag = CHI
+		}
+	}
+}

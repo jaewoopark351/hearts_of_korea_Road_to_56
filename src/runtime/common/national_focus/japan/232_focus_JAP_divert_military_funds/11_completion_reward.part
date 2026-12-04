@@ -1,0 +1,35 @@
+
+
+		completion_reward = {
+
+			add_political_power = 100
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_civilian_cabinet = yes
+
+			add_to_variable = { JAP_civilian_cabinet_mobilization_laws_cost_factor = 0.1 tooltip = mobilization_laws_cost_factor_tt }
+			add_to_variable = { JAP_civilian_cabinet_consumer_goods_factor = -0.1 tooltip = consumer_goods_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			add_ideas = civilian_economy
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_limit_military_power_tt
+			show_ideas_tooltip = JAP_low_on_funds_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_divert_military_funds_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_big_army_faction_loss = yes
+
+			hidden_effect = {
+				set_country_flag = JAP_diverted_military_funds_flag 
+			}
+			
+		}

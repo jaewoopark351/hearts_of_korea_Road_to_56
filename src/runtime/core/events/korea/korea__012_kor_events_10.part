@@ -1,0 +1,18 @@
+
+
+#german or italy reject our ask
+country_event = {
+	id = kor_events.10
+	title = kor_events.10.t
+	desc = kor_events.10.d
+	picture = GFX_report_event_japanese_siam_politicians
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.10.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

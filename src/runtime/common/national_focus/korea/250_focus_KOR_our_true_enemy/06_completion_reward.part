@@ -1,0 +1,11 @@
+
+		
+		completion_reward = {
+			KOR = {
+				create_wargoal = {
+					type = annex_everything
+					target = FIN
+					expire = 0
+				}
+			}
+		}

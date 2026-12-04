@@ -1,0 +1,11 @@
+
+		completion_reward = {
+			add_research_slot = 1
+			714 = { 
+				add_manpower = 254862 
+				add_dynamic_modifier = { modifier = jewish_autonomous_community }
+			}
+			454 = {
+				remove_core_of = ISR
+			}
+		}

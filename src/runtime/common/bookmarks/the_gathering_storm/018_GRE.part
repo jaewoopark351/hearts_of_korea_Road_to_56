@@ -1,0 +1,18 @@
+
+
+		GRE = {
+			minor = yes
+			history = "GRE_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_europe }
+			ideas = {
+				GRE_depression_1
+				GRE_government_crisis
+				GRE_shadow_of_1921
+			}
+			focuses = {
+				GRE_reinforce_4th_of_august_regime
+				GRE_third_hellenic_civilization
+				GRE_Reinforce_the_hierarchy
+			}
+		}

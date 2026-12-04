@@ -1,0 +1,6 @@
+
+		#20261031_kpopmodder: Use the native naval-base source type verified by the source-only reachability comparison.
+		starting_point = {
+			types = { naval_base }
+			allow_faction_buildings = yes
+		}

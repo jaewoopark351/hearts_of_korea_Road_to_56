@@ -1,0 +1,70 @@
+
+
+	# Increase Security Around Jōtarō Watanabe
+	JAP_increase_jotaro_watanabe_security_decision  = {
+
+		priority = 70
+
+		icon = GFX_decision_generic_belgian_colonial_helmet
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 10
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_DEMOCRATIC
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = DEMOCRATIC
+					}
+				}
+			}
+		}
+
+		allowed = {  
+		}
+
+		visible = { 
+			has_active_mission = JAP_aizawa_trial_ongoing # This is to make it dissappear afterwards
+			has_country_flag = JAP_can_now_save_advisors_flag
+		}
+
+		available = {
+			has_active_mission = JAP_aizawa_trial_ongoing # This is to show that it will dissappear afterwards
+		}
+
+		fire_only_once = yes
+
+		cost = 40
+
+		complete_effect = {
+
+			custom_effect_tooltip = JAP_increase_jotaro_watanabe_security_decision_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_will_not_impact_focus_choices_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			show_ideas_tooltip = JAP_jotaro_watanabe
+
+			hidden_effect = {
+				set_country_flag = JAP_watanabe_protected_flag
+			}
+
+		}
+
+		#modifier = {
+		#	command_power_gain = -0.2
+		#}
+
+		remove_effect = {
+		}
+
+	}
+
+}
+
+# The Kwantung Army
+JAP_kwantung_army_decisions = {

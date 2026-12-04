@@ -1,0 +1,33 @@
+
+
+#korea want to buy our destroyers(ENG)
+country_event = {
+	id = kor_events.48
+	title = kor_events.48.t
+	desc = kor_events.48.d
+	picture = GFX_report_event_usa_destroyers
+	
+	is_triggered_only = yes
+	
+	option = {	#sure why not?
+		name = kor_events.48.a
+		ai_chance = {
+			base = 10
+		}
+		
+		KOR = {
+			country_event = { id = kor_events.49 days = 1 }
+		}
+	}
+	
+	option = {	#nope.
+		name = kor_events.48.b
+		ai_chance = {
+			base = 0
+		}
+		
+		KOR = {
+			country_event = { id = kor_events.50 days = 1 }
+		}
+	}
+}

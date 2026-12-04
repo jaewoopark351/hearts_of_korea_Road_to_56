@@ -1,0 +1,13 @@
+
+
+# North Korean states
+is_north_korean_state = {
+	OR = {
+		state = 527
+		state = 1151
+		state = 918
+		state = 1152
+		state = 917
+		state = 1153
+	}
+}

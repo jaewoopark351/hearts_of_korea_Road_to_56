@@ -1,0 +1,21 @@
+
+
+	KOR_Yongdeuck_Choi={
+		name=KOR_yongdeuck_choi
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Yongdeuck_Choi_small"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = yongdeuck_choi
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			cost = 100
+		}
+	}

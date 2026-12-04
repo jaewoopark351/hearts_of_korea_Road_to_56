@@ -1,0 +1,16 @@
+
+		
+		hanhwa = {
+			
+			picture = kor_hanhwa
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				artillery = 0.15
+			}
+			
+			traits = { artillery_manufacturer }
+		}

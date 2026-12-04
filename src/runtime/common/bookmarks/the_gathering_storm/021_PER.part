@@ -1,0 +1,17 @@
+
+
+		PER = {
+			minor = yes
+			history = "PER_GATHERING_STORM_DESC"
+			ideology = neutrality
+			label = { country_asia }
+			ideas = {
+				PER_anglo_iranian_oil_company
+				PER_corrupted_bureaucracy
+			}
+			focuses = {
+				PER_continue_government_purges
+				PER_appoint_zahedi
+				PER_restore_constitutionalism
+			}
+		}

@@ -1,0 +1,44 @@
+
+
+##8th Presidential Election 1941(democratic KOR, when Prince Rhee is leader)
+country_event = {
+	id = kor_events.70
+	title = kor_events.70.t
+	desc = kor_events.70.d
+	picture = GFX_report_event_K006
+
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = KOR
+		has_completed_focus = KOR_syngman_rhee_reelected
+		date > 1940.12.1
+		date < 1941.2.1
+	}
+	
+	option = { # Prince Rhee
+		name = kor_events.70.a
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = { # Ahn Changho
+		name = kor_events.70.b
+		ai_chance = {
+			factor = 10
+		}
+		
+		add_country_leader_role = {
+			character = KOR_Changho_Ahn
+			country_leader={
+				ideology=liberalism
+				traits={ KOR_national_integrationist }
+				expire="1965.1.1.1"
+			}
+			promote_leader = yes
+		}
+		
+		set_party_name = { ideology = democratic long_name = KOR_independence_party_long name = KOR_independence_party }
+		set_party_name = { ideology = neutrality long_name = KOR_liberal_party_long name = KOR_liberal_party }
+	}
+}

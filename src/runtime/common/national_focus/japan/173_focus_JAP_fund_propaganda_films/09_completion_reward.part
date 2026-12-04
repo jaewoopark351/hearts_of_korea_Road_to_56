@@ -1,0 +1,29 @@
+
+
+		completion_reward = {
+
+			add_political_power = 50
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_showa_statism = yes
+
+			add_to_variable = { JAP_showa_statism_weekly_casualties_war_support = 0.001 tooltip = weekly_casualties_war_support_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					has_country_flag = has_taken_the_war_propaganda_film_industry_decision
+				}
+				custom_effect_tooltip = JAP_fund_propaganda_films_tt
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE = {
+				custom_effect_tooltip = JAP_fund_propaganda_films_2_tt
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			JAP_small_naval_faction_gain = yes
+
+		}

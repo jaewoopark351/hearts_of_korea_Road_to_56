@@ -1,0 +1,61 @@
+
+
+	JAP_further_increase_froms_dependency_decision = {
+		icon = GFX_decision_eng_trade_unions_demand
+		priority = 2
+
+		ai_will_do = {
+			base = 50
+		}
+		
+		fire_only_once = yes
+
+		target_array = ROOT.allies
+
+		target_trigger = {
+			FROM = {
+				is_in_faction_with = ROOT
+				capital_scope = { 
+					OR = {
+						is_on_continent = asia 
+						is_on_continent = australia 
+						is_on_continent = middle_east 
+					}
+				}
+				is_subject = no
+				has_idea = JAP_pacific_integrated_customs_union_member
+				NOT = { has_country_flag = JAP_sent_puppet_proposal_flag }
+			}
+		}
+
+		visible = {
+			has_completed_focus = JAP_an_integrated_union
+		}
+
+		available = {
+			is_subject = no
+			is_faction_leader = yes
+		}
+
+		days_remove = 35
+
+		cost = 50
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.106 
+					hours = 12
+				}
+				set_country_flag = JAP_sent_puppet_proposal_flag
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				puppet = FROM
+			}
+			
+		}
+	}

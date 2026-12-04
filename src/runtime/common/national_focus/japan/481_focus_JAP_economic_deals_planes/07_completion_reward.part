@@ -1,0 +1,37 @@
+
+
+		completion_reward = {
+			add_ideas = JAP_economy_by_japan_planes
+			random_core_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size = 1
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+				}
+			}
+			random_core_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size = 1
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+				}
+			}
+			every_other_country = {
+				limit = {
+					has_country_flag = JAP_importer_wants_planes_flag
+				}
+				add_ideas = JAP_economy_by_japan_planes
+			}
+		}

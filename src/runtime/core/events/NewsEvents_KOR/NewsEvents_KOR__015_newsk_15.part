@@ -1,0 +1,33 @@
+
+
+#Rise of OFN
+news_event = {
+	id = newsk.15
+	title = newsk.15.title
+	desc = newsk.15.desc
+	picture = GFX_newsk_event_013
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.15.a
+		trigger = {
+			NOT = { tag = KOR }
+			NOT = { tag = USA }
+		}
+	}
+	option = {
+		name = newsk.15.b
+		trigger = {
+			tag = USA
+		}
+	}
+	option = {
+		name = newsk.15.c
+		trigger = {
+			tag = KOR
+		}
+	}
+}

@@ -1,0 +1,33 @@
+
+
+#facist Korea asks guarantee to german and italy
+country_event = {
+	id = kor_events.8
+	title = kor_events.8.t
+	desc = kor_events.8.d
+	picture = GFX_report_event_generic_sign_treaty3
+	
+	is_triggered_only = yes
+	
+	option = {	#sure why not?
+		name = kor_events.8.a
+		ai_chance = {
+			base = 10
+		}
+		PREV = {
+			give_guarantee = KOR
+		}
+		KOR = {
+			country_event = { id = kor_events.9 days = 1 }
+		}
+	}
+	option = {	#nope.
+		name = kor_events.8.b
+		ai_chance = {
+			base = 0
+		}
+		KOR = {
+			country_event = { id = kor_events.10 days = 1 }
+		}
+	}
+}

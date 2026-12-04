@@ -1,0 +1,55 @@
+
+
+KOR_MNT_01 = 
+{
+	name = "Mountain Division"
+
+	for_countries = { KOR }
+
+	can_use = { always = yes }
+
+	division_types = { "mountaineers" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je %d Sanak-Sadan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je %d Sanak-Sadan 'Tae-baek'" }		# Historical 1st Mountain Brigade 'Tae-baek'
+		2 = { "Je %d Sanak-Sadan 'Jeon-gal'" }		# ROKA Professional Opposing Force Regiment 'Scorpion'
+		3 = { "Je %d Sanak-Sadan 'Nang-rim'" }		# fictional divisions start here
+		5 = { "Je %d Sanak-Sadan 'Cha-ryeong'" }
+		6 = { "Je %d Sanak-Sadan 'No-ryeong'" }
+		7 = { "Je %d Sanak-Sadan 'Myeol-ak'" }
+		8 = { "Je %d Sanak-Sadan 'Ma-sik-ryeong'" }
+		9 = { "Je %d Sanak-Sadan 'Ham-gyeong'" }
+		11 = { "Je %d Sanak-Sadan 'Eon-jin'" }
+		12 = { "Je %d Sanak-Sadan 'Jeok-yu-ryeong'" }
+		13 = { "Je %d Sanak-Sadan 'Myo-hyang'" }
+		15 = { "Je %d Sanak-Sadan 'Ma-cheon-ryeong'" }
+		16 = { "Je %d Sanak-Sadan 'Cheon-ma-san'" }
+		17 = { "Je %d Sanak-Sadan 'Gu-weol-san'" }
+		19 = { "Je %d Sanak-Sadan 'Wan-dal'" }
+		20 = { "Je %d Sanak-Sadan 'Cheon-san'" }
+		21 = { "Je %d Sanak-Sadan 'Gang-nam'" }
+		22 = { "Je %d Sanak-Sadan 'Yong-gang'" }
+		23 = { "Je %d Sanak-Sadan 'Chil-bo-san'" }
+		25 = { "Je %d Sanak-Sadan 'Bu-yi-ryeong'" }
+		26 = { "Je %d Sanak-Sadan 'Ga-ya'" }
+		27 = { "Je %d Sanak-Sadan 'Mun-su-san'" }
+		28 = { "Je %d Sanak-Sadan 'Wi-ho-ryeong'" }
+		29 = { "Je %d Sanak-Sadan 'Bang-tae'" }
+		30 = { "Je %d Sanak-Sadan 'Weol-myeong-san'" }
+		31 = { "Je %d Sanak-Sadan 'Guk-mang-bong'" }
+		32 = { "Je %d Sanak-Sadan 'Nae-jang-san'" }
+		33 = { "Je %d Sanak-Sadan 'Jeom-bong'" }
+		35 = { "Je %d Sanak-Sadan 'Ham-baek'" }
+		36 = { "Je %d Sanak-Sadan 'Gye-bang'" }
+		37 = { "Je %d Sanak-Sadan 'Baek-seok'" }
+		38 = { "Je %d Sanak-Sadan 'Sok-ri-san'" }
+	}
+}

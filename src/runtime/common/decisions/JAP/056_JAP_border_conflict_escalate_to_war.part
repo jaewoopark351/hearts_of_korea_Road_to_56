@@ -1,0 +1,105 @@
+
+
+	#Decision to escalate conflict further
+	JAP_border_conflict_escalate_to_war = {
+
+		icon = generic_ignite_civil_war
+
+		allowed = { always = no } #Activated from effect
+
+		visible = {
+			NOT = { has_country_flag = WTT_border_conflict_escalate_to_war_cooldown }
+			has_border_war_with = FROM
+		}
+		cancel_trigger = {
+			NOT = { has_border_war = yes }
+		}
+
+		highlight_states = {
+ 			highlight_state_targets = {
+				state = 408
+				state = 1152	#56 - Hamgyong
+			} 
+		}
+
+		cost = 150
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100 
+				is_historical_focus_on = no 
+			}
+			modifier = {
+				add = 50 
+				AND = {
+					tag = JAP 
+					has_completed_focus = JAP_support_the_kodoha_faction
+				}
+			}
+			modifier = {
+				factor = 0
+				has_war = yes 
+			}
+		}
+
+		days_remove = 10
+
+		fire_only_once = yes #Reactivation handled in effect
+
+		war_with_target_on_remove = yes
+
+		complete_effect = {
+			if = {
+				limit = { original_tag = SOV }
+				408 = { save_event_target_as = their_state }
+				1152 = { save_event_target_as = our_state }	#Hamgyong
+				JAP = {
+					country_event = { id = japan_border_conflict.6 hours = 1 }
+					hidden_effect = {
+						remove_targeted_decision = { target = SOV decision = JAP_border_conflict_escalate_to_war }
+					}
+			 	}
+			}
+			else = {
+				1152 = { save_event_target_as = our_state }	#56 - Hamgyong
+				408 = { save_event_target_as = their_state }
+				SOV = {
+					country_event = { id = japan_border_conflict.5 hours = 1 }
+					hidden_effect = {
+						remove_targeted_decision = { target = JAP decision = JAP_border_conflict_escalate_to_war }
+					}
+			 	}
+			}
+			
+		}
+
+		remove_effect = {
+			cancel_border_war = {
+				dont_fire_events = yes
+				defender = 408
+				attacker = 1152	#56 - Hamgyong
+			}
+			declare_war_on = { target = FROM type = annex_everything }
+			if = {
+				limit = { original_tag = SOV }
+				1152 = {	#56 - Hamgyong
+					clr_state_flag = border_incident_active
+				}
+				408 = {
+					clr_state_flag = border_incident_active
+				}
+				
+			}
+			else = {
+				FROM = {
+					1152 = {	#56 - Hamgyong
+						clr_state_flag = border_incident_active
+					}
+					408 = {
+						clr_state_flag = border_incident_active
+					}
+				}
+			}
+		}
+	}

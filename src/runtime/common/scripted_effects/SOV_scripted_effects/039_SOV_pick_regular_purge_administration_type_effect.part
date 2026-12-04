@@ -1,0 +1,65 @@
+
+
+
+###############
+### PHASE 3 ###
+###############
+# Set the purge type [TYPE]
+
+SOV_pick_regular_purge_administration_type_effect = {
+	set_temp_variable = { SOV_random_purge_test = 0 } #Testing purposes (to see if/when all those conditions fail)
+	random_list = {
+		33 = { # ADVISOR PURGED
+			modifier = { #No pastia no comiercio
+				factor = 0
+				NOT = {
+					any_character = {
+						is_character_slot = political_advisor
+						SOV_character_can_be_purged = yes
+					}
+				}
+			}
+			modifier = { #If someone is already suspicious, then it's more likely that a purge to get rid of him happens
+				factor = 3
+				any_character = {
+					is_character_slot = political_advisor
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			SOV_trigger_regular_purge_advisor_accused_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		33 = { # CIVIL SERVANTS PURGED
+			modifier = {
+				factor = 0
+				has_idea = SOV_understaffed_bureaucracy
+			}
+			SOV_trigger_regular_purge_civil_servants_purged_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		33 = { # NKVD PURGE
+			modifier = { #Beriya is huevo pocho
+				factor = 0
+				has_idea = SOV_lavrenty_beriya
+			}
+			modifier = { #Yagoda is in the NKVD -> He shall be purged
+				factor = 3
+				has_idea = SOV_genrikh_yagoda
+				date > 1938.1.1
+			}
+			modifier = { #Yezhov is in the NKVD -> He should be purged
+				factor = 2
+				has_idea = SOV_nikolay_yezhov
+				date > 1939.1.1
+			}
+			SOV_trigger_regular_purge_nkvd_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+	}
+	#if = { #TEST
+	#	limit = {
+	#		check_variable = { SOV_random_purge_test = 0 }
+	#	}
+	#	#log = "RANDOM PURGE FAILED. NO VALID PURGE AVAILABLE"
+	#}
+}

@@ -1,0 +1,10 @@
+
+		completion_reward = {
+			custom_effect_tooltip = HOK_KOR_customs_offers_tt
+			every_other_country = {
+				limit = { is_in_faction_with = ROOT NOT = { has_war_with = ROOT } }
+				set_country_flag = { flag = HOK_KOR_customs_offer_cooldown value = 1 days = 180 }
+				country_event = { id = HOK_KOR_democratic_expansion.1 hours = 6 }
+			}
+			unlock_decision_tooltip = HOK_KOR_offer_customs_convention
+		}

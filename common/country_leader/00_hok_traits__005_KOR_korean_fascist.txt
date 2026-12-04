@@ -1,0 +1,19 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_korean_fascist = {
+		random = no
+		
+		war_support_factor = 0.1
+		justify_war_goal_time = -0.25
+		fascism_acceptance = 50
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+}

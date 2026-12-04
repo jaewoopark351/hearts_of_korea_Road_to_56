@@ -1,0 +1,8 @@
+
+
+# Start creating HQ for Civil war
+SOV_start_setting_up_hq_state = {
+	set_country_flag = { flag = SOV_align_state_in_process days = 5 value = 1 }
+	FROM = { set_state_flag = SOV_hq_state_selected }
+	set_country_flag = SOV_hq_state_selected_country_flag
+}

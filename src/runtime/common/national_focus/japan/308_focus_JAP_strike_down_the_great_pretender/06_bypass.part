@@ -1,0 +1,14 @@
+
+
+		bypass = {
+			SOV = {
+				OR = {
+					exists = no
+					NOT = {
+						has_government = communism
+					}
+					has_war_with = ROOT
+					is_subject = yes 
+				}
+			}
+		}

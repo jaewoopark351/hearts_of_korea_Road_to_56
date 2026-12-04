@@ -1,0 +1,18 @@
+
+
+		ENG = {
+			history = "ENG_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				MTG_naval_treaty_adherent
+				stiff_upper_lip
+				ENG_the_war_to_end_all_wars
+				george_v
+			}
+			focuses = {
+				ENG_decolonization
+				ENG_imperial_federation
+				ENG_enact_the_mosley_manifesto
+			}
+		}

@@ -1,0 +1,15 @@
+
+
+#Provoke Japan - event for PRC - patrol ambushed
+country_event = {
+	id = wtt_prc.32
+	title = wtt_prc.30.t
+	desc = wtt_prc.32.desc
+	picture = GFX_report_event_dead_soldiers
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_prc.30.a #okay
+	}
+}

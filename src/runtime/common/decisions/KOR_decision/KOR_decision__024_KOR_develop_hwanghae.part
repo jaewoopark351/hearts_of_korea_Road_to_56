@@ -1,0 +1,33 @@
+
+	KOR_develop_hwanghae = {
+		icon = GFX_decision_generic_construction
+		allowed = {
+			tag = KOR
+		}
+		available = { 
+			has_tech = construction3
+			num_of_civilian_factories_available_for_projects > 5
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { controls_state = 917 controls_state = 1153 }
+		}
+		fire_only_once = yes
+		cost = 150
+		days_remove = 180
+		modifier = { civilian_factory_use = 5 }
+		
+		remove_effect = {
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			917 = {
+				set_state_category = large_town
+				add_extra_state_shared_building_slots = 1
+			}
+			1153 = {
+				add_victory_points = {
+					province = 11915 
+					value = 1
+				}
+			}
+		}
+		#20261108_kpopmodder: Keep original regional contracts exclusively for unversioned saves.
+		visible = { has_completed_focus = KOR_comprehensive_national_development_plan NOT = { has_country_flag = HOK_KOR_cndp_state_projects_v1 } }
+	}

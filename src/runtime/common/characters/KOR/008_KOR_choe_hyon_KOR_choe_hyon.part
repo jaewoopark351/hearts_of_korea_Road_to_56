@@ -1,0 +1,27 @@
+
+
+	# Choe Hyon
+	KOR_choe_hyon = {
+		name = KOR_choe_hyon
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Syngman_Rhee
+			}
+		}
+		
+		corps_commander = {
+			traits = { trickster trait_mountaineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = -1
+			visible = {
+				NOT = {
+					is_subject_of = JAP
+				}
+			}
+		}
+
+	}

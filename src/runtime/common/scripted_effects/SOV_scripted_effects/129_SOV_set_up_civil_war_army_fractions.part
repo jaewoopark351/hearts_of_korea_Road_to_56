@@ -1,0 +1,165 @@
+
+
+SOV_set_up_civil_war_army_fractions = {
+	# Verify armed forces fractions
+	IF = {
+		limit = { SOV_is_right_opposition = yes }
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_right_opposition_army_support }
+			}
+			set_variable = { ROOT.SOV_right_opposition_army_support = 0.2 }
+		}
+		IF = { 
+			limit = { 
+				SOV = { is_ai = yes } 
+				check_variable = { ROOT.SOV_right_opposition_army_support < 0.55 }
+			}
+			add_to_variable = { ROOT.SOV_right_opposition_army_support = 0.25 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_right_opposition_army_support
+			min = 0
+			max = 0.9
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_right_opposition_navy_support }
+			}
+			set_variable = { ROOT.SOV_left_opposition_navy_support = 0.1 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_right_opposition_navy_support
+			min = 0
+			max = 0.9
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_right_opposition_air_support }
+			}
+			set_variable = { ROOT.SOV_right_opposition_air_support = 0 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_right_opposition_air_support
+			min = 0
+			max = 0.9
+		}
+		set_temp_variable = { temp_centre_army = 1 }
+		subtract_from_temp_variable = { temp_centre_army = ROOT.SOV_right_opposition_army_support }
+		set_temp_variable = { temp_centre_navy = 1 }
+		subtract_from_temp_variable = { temp_centre_navy = ROOT.SOV_right_opposition_navy_support }
+		set_temp_variable = { temp_centre_air = 1 }
+		subtract_from_temp_variable = { temp_centre_air = ROOT.SOV_right_opposition_air_support }
+	}
+	ELSE_IF = {
+		limit = {
+			SOV_is_left_opposition = yes
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_left_opposition_army_support }
+			}
+			set_variable = { ROOT.SOV_left_opposition_army_support = 0.2 }
+		}
+		IF = { 
+			limit = { 
+				SOV = { is_ai = yes } 
+				check_variable = { ROOT.SOV_left_opposition_army_support < 0.55 }
+			}
+			add_to_variable = { ROOT.SOV_left_opposition_army_support = 0.25 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_left_opposition_army_support
+			min = 0
+			max = 0.9
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_left_opposition_navy_support }
+			}
+			set_variable = { ROOT.SOV_left_opposition_navy_support = 0.1 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_left_opposition_navy_support
+			min = 0
+			max = 0.9
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_left_opposition_air_support }
+			}
+			set_variable = { ROOT.SOV_left_opposition_air_support = 0 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_left_opposition_air_support
+			min = 0
+			max = 0.9
+		}
+		set_temp_variable = { temp_centre_army = 1 }
+		subtract_from_temp_variable = { temp_centre_army = ROOT.SOV_left_opposition_army_support }
+		set_temp_variable = { temp_centre_navy = 1 }
+		subtract_from_temp_variable = { temp_centre_navy = ROOT.SOV_left_opposition_navy_support }
+		set_temp_variable = { temp_centre_air = 1 }
+		subtract_from_temp_variable = { temp_centre_air = ROOT.SOV_left_opposition_air_support }
+	}
+	ELSE_IF = {
+		limit = {
+			SOV_is_exiles = yes
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_exiles_army_support }
+			}
+			set_variable = { ROOT.SOV_exiles_army_support = 0.2 }
+		}
+		IF = { 
+			limit = { 
+				SOV = { is_ai = yes }
+				check_variable = { ROOT.SOV_exiles_army_support < 0.55 }
+			}
+			add_to_variable = { ROOT.SOV_exiles_army_support = 0.25 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_exiles_army_support
+			min = 0
+			max = 0.9
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_exiles_navy_support }
+			}
+			set_variable = { ROOT.SOV_exiles_navy_support = 0.1 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_exiles_navy_support
+			min = 0
+			max = 0.9
+		}
+		IF = {
+			limit = {
+				NOT = { has_variable = ROOT.SOV_exiles_air_support }
+			}
+			set_variable = { ROOT.SOV_exiles_air_support = 0 }
+		}
+		IF = { 
+			limit = { 
+				SOV = { is_ai = yes } 
+				check_variable = { ROOT.SOV_exiles_air_support < 0.55 }
+			}
+			add_to_variable = { ROOT.SOV_exiles_air_support = 0.25 }
+		}
+		clamp_variable = {
+			var = ROOT.SOV_exiles_air_support
+			min = 0
+			max = 0.9
+		}
+
+		set_temp_variable = { temp_centre_army = 1 }
+		subtract_from_temp_variable = { temp_centre_army = ROOT.SOV_exiles_army_support }
+		set_temp_variable = { temp_centre_navy = 1 }
+		subtract_from_temp_variable = { temp_centre_navy = ROOT.SOV_exiles_navy_support }
+		set_temp_variable = { temp_centre_air = 1 }
+		subtract_from_temp_variable = { temp_centre_air = ROOT.SOV_exiles_air_support }
+	}
+
+}

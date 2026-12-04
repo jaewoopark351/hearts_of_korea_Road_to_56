@@ -1,0 +1,22 @@
+
+
+	KOR_Seongho_Lee={
+		name=KOR_seongho_lee
+		portraits={
+			army={
+				small="GFX_Portrait_Korea_Generic_navy_1_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = seongho_lee
+			ledger = navy
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				navy_fleet_logistics_1
+			}
+			cost = 50
+		}
+	}

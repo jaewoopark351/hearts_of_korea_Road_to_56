@@ -1,0 +1,22 @@
+
+
+	KOR_Sin_Kim={
+		name=KOR_sin_kim
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Sin_Kim_small"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = sin_kim
+			ledger = air
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				air_warfare_theorist
+			}
+		}
+	}

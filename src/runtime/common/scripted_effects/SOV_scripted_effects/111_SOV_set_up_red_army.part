@@ -1,0 +1,94 @@
+
+
+SOV_set_up_red_army = {
+
+	delete_unit_template_and_units = {
+	    division_template = "Strelkovaya Diviziya"
+	    disband = yes
+	}
+	division_template = {
+		name = "Strelkovaya Diviziya"
+		division_names_group = SOV_INF_01
+
+		regiments = {
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+			infantry = { x = 2 y = 0 }
+			infantry = { x = 2 y = 1 }
+			infantry = { x = 2 y = 2 }
+		}
+		support = {
+			artillery = { x = 0 y = 0 }
+		}
+	}
+	delete_unit_template_and_units = {
+	    division_template = "Motostrelkovaya Diviziya"
+	    disband = yes
+	}
+
+	division_template = {
+		name = "Motostrelkovaya Diviziya"
+		division_names_group = SOV_MOT_01
+		regiments = {
+			motorized = { x = 0 y = 0 }
+			motorized = { x = 0 y = 1 }
+			motorized = { x = 0 y = 2 }
+			motorized = { x = 1 y = 0 }
+			motorized = { x = 1 y = 1 }
+			motorized = { x = 1 y = 2 }
+		}
+	}
+	delete_unit_template_and_units = {
+	    division_template = "Kavaleriyskaya Diviziya"
+	    disband = yes
+	}
+	division_template = {
+		name = "Kavaleriyskaya Diviziya" 	# Cavalry Division
+		division_names_group = SOV_CAV_01
+
+		regiments = {
+			cavalry = { x = 0 y = 0 }
+			cavalry = { x = 0 y = 1 }
+			cavalry = { x = 1 y = 0 }
+			cavalry = { x = 1 y = 1 }
+		}
+	}
+	var:SOV.SOV_stalinist_civil_war_start_state = {
+
+		create_unit = {
+			division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_experience_factor = 0.1 start_equipment_factor = 1.0" owner = PREV count = var:PREV.civil_war_army_size
+		}
+	}
+	random_owned_state = {
+		limit = {
+			NOT = { state = var:SOV.SOV_stalinist_civil_war_start_state  }
+		}
+		create_unit = {
+			division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_experience_factor = 0.1 start_equipment_factor = 1.0" owner = PREV count = var:PREV.civil_war_army_size
+		}
+	}
+	random_owned_state = {
+		limit = {
+			NOT = { state = var:SOV.SOV_stalinist_civil_war_start_state  }
+			any_neighbor_state = { state = var:SOV.SOV_stalinist_civil_war_start_state  }
+		}
+		create_unit = {
+			division = "name = \"Moskva Proletarskaya Motostrelkovaya Diviziya\" division_template = \"Motostrelkovaya Diviziya\" start_experience_factor = 0.1 start_equipment_factor = 1.0" owner = PREV count = 1
+		}
+	}
+	random_owned_state = {
+		limit = {
+			any_neighbor_state = { state = var:SOV.SOV_stalinist_civil_war_start_state }
+		}
+		create_unit = {
+			division = "name = \"Kavaleriyskaya Diviziya\" division_template = \"Kavaleriyskaya Diviziya\" start_experience_factor = 0.1 start_equipment_factor = 1.0" owner = PREV count = var:PREV.civil_war_army_size
+		}
+	}
+	clear_variable = PREV.civil_war_army_size
+
+
+}

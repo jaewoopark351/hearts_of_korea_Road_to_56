@@ -1,0 +1,79 @@
+
+
+	# Influence the Mongolian People
+	JAP_influence_mongolian_people_decision  = {
+
+		priority = 28
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+		}
+
+		#days_remove = 70
+
+		days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.23
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				MON = {
+					add_timed_idea = {
+						idea = JAP_japanese_influence_growing_mongolia
+						days = 176
+					}		
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}

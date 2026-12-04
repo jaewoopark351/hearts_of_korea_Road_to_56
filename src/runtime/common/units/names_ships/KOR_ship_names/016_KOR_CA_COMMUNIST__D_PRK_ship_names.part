@@ -1,0 +1,28 @@
+
+
+KOR_CA_COMMUNIST = {
+	name = "(D)PRK ship names"
+
+	for_countries = { KOR NKR }
+
+	can_use = {
+		OR = {
+			tag = NKR
+			AND = {
+				tag = KOR
+				has_government = communism
+			}
+		}
+	}
+
+	type = ship
+	ship_types = { ship_hull_cruiser heavy_cruiser }
+
+	prefix = "KPNS "
+	fallback_name = "Heavy Cruiser %d"
+
+	unique = {
+		"Najin" "Amnok" "Nampo" "Sariwon" "Fugas" "Wonju" "Bucheon" "Seongnam" "Jecheon" "Daecheon" "Sokcho" "Yeongju" "Namwon" "Gwangmyeong" "Sinseong"
+		"Gongju"
+	}
+}

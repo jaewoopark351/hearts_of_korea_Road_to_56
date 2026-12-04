@@ -1,0 +1,99 @@
+
+
+### GENERAL ACCUSES GENERAL ###
+SOV_regular_purge_general_accuses_general_effect = {
+	hidden_effect = {
+		# ACCUSER
+		if = { # PRIO stalinist or politically connected
+			limit ={
+				any_army_leader = {
+					OR = {
+						has_trait = trait_SOV_stalinist
+						has_trait = politically_connected
+					}
+					skill < 4
+				}
+			}
+			random_army_leader = {
+				limit = {
+					OR = {
+						has_trait = trait_SOV_stalinist
+						has_trait = politically_connected
+					}
+					skill < 4
+				}
+				set_character_flag = SOV_purge_accuser_flag
+				SOV = {
+					set_variable = { SOV_accuser_unit_leader_level = PREV.skill_level }
+					multiply_variable = { SOV_accuser_unit_leader_level = SOV_paranoia_based_on_level_multiplier }
+				}
+				ROOT = { set_variable = { SOV_accuser_character_for_loc = PREV } }
+			}
+		}
+		else = {
+			random_army_leader = {
+				set_character_flag = SOV_purge_accuser_flag
+				SOV = {
+					set_variable = { SOV_accuser_unit_leader_level = PREV.skill_level }
+					multiply_variable = { SOV_accuser_unit_leader_level = SOV_paranoia_based_on_level_multiplier }
+				}
+				ROOT = { set_variable = { SOV_accuser_character_for_loc = PREV } }
+			}
+		}
+
+		# ACCUSED
+		if = { # PRIO more level
+			limit ={
+				any_army_leader = {
+					SOV_character_can_be_purged = yes
+					OR = {
+						has_character_flag = SOV_potential_target_flag
+						AND = {
+							NOT = { has_trait = trait_SOV_stalinist }
+							NOT = { has_trait = politically_connected }
+						}
+					}
+					skill > 3
+				}
+			}
+			random_army_leader = {
+				limit = {
+					SOV_character_can_be_purged = yes
+					OR = {
+						has_character_flag = SOV_potential_target_flag
+						AND = {
+							NOT = { has_trait = trait_SOV_stalinist }
+							NOT = { has_trait = politically_connected }
+						}
+					}
+					skill > 3
+				}
+				set_character_flag = SOV_purge_accused_flag
+				SOV = {
+					set_variable = { SOV_accused_unit_leader_level = PREV.skill_level }
+					multiply_variable = { SOV_accused_unit_leader_level = SOV_paranoia_based_on_level_multiplier }
+				}
+				ROOT = { set_variable = { SOV_accused_character_for_loc = PREV } }
+
+			}
+		}
+		else = {
+			random_army_leader = {
+				set_character_flag = SOV_purge_accused_flag
+				SOV = {
+					set_variable = { SOV_accused_unit_leader_level = PREV.skill_level }
+					multiply_variable = { SOV_accused_unit_leader_level = SOV_paranoia_based_on_level_multiplier }
+				}
+				ROOT = { set_variable = { SOV_accused_character_for_loc = PREV } }
+			}
+		}
+
+		set_variable = { SOV_combined_unit_leader_level = SOV_accuser_unit_leader_level }
+		add_to_variable = { SOV_combined_unit_leader_level = SOV_accused_unit_leader_level }
+	}
+
+	var:SOV_accused_character_for_loc = { unit_leader_event = NSB_soviet_paranoia_system_events.24 } # TRIGGER EVENT
+
+	set_variable = { SOV_last_regular_purge_area = 2 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

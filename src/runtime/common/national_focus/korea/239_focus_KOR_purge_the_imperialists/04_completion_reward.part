@@ -1,0 +1,18 @@
+
+		
+		completion_reward = {
+			add_country_leader_role = {
+				character = KOR_Yeonsu_Gye
+				country_leader={
+					ideology = despotism
+					expire="1965.3.1.1"
+					traits = { supreme_representative_of_god_on_earth }
+				}
+				promote_leader = yes
+			}
+			set_party_name = { ideology = neutrality long_name = KOR_taebaek_cult_long name = KOR_taebaek_cult }
+			add_ideas = KOR_puppet_lee_eun
+			hidden_effect = {
+				news_event = { id = newsk.26 hours = 6 }
+			}
+		}

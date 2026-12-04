@@ -1,0 +1,93 @@
+
+
+# The Kwantung Army's Coup D'etat - event for MAN 
+country_event = {
+	id = SEA_japan_popup_events.26
+	title = SEA_japan_popup_events.26.t
+	desc = SEA_japan_popup_events.26.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# There is no use resisting them
+	option = {
+		name = SEA_japan_popup_events.26.a
+		ai_chance = { 
+			base = 100 
+		}
+		
+		set_cosmetic_tag = MAN_kwantung_army
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				has_idea = MAN_kwantung_veto 
+			}
+			remove_ideas = MAN_kwantung_veto 
+			custom_effect_tooltip = generic_skip_one_line_tt
+		}
+
+		add_ideas = MAN_militarism 
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.25
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		custom_effect_tooltip = MAN_kwantung_will_try_to_occupy_east_hebei_tt
+
+		hidden_effect = {
+			set_country_flag = MAN_kwantung_army_took_control_flag
+			IF = {
+				limit = {
+					609 = {
+						OWNER = {
+							OR = {
+								original_tag = JAP
+								is_ally_with = JAP
+							}
+							NOT = {
+								tag = ROOT
+							}
+						}
+					}
+				}
+				country_event = {
+					id = SEA_japan_popup_events.45 
+					days = 4
+					random_days = 7
+				}	
+			}
+		}
+
+	}
+
+	# It is time to crush this Japanese yoke!
+	option = {
+		name = SEA_japan_popup_events.26.b
+		ai_chance = { 
+			base = 0 
+		}
+		
+		IF = {
+			limit = {
+				has_idea = MAN_kwantung_veto 
+			}
+			remove_ideas = MAN_kwantung_veto 
+			custom_effect_tooltip = generic_skip_one_line_tt
+		}
+
+		add_manpower = -7500
+		add_war_support = -0.1
+		add_stability = -0.1
+
+	}
+
+}

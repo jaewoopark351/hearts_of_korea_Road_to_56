@@ -1,0 +1,18 @@
+
+
+		GUA = {
+			minor = yes
+			history = "GUA_GATHERING_STORM_DESC"
+			ideology = neutrality
+			label = { country_america }
+			ideas = {
+				GUA_banana_republic
+				GUA_police_state
+				GUA_indigenous_military
+			}
+			focuses = {
+				GUA_the_ubiquista_youth
+				GUA_reassure_the_americans
+				GUA_concessions_to_the_UFCo
+			}
+		}

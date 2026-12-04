@@ -1,0 +1,24 @@
+
+		
+		KOR_prepare_for_the_next_war = {
+			picture = generic_production_bonus
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_bunker_factor = 0.2
+				production_speed_coastal_bunker_factor = 0.2
+				production_speed_arms_factory_factor = 0.05
+				bunker_max_level_terrain_limit = 1
+			}
+		}
+		
+		
+	}
+	
+	# MILITARY
+
+	tank_manufacturer = { 

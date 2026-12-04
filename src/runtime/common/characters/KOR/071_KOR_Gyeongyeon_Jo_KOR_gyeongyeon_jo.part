@@ -1,0 +1,14 @@
+
+
+	KOR_Gyeongyeon_Jo = {
+		name=KOR_gyeongyeon_jo
+		portraits={
+			army={
+				large = GFX_Portrait_KOR_Gyeongyeon_Jo
+			}
+		}
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist }
+			skills = { specialization_air = 1 }
+		}
+	}

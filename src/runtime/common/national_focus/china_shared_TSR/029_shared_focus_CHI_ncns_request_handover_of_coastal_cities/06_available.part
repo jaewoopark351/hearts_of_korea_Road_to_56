@@ -1,0 +1,69 @@
+
+
+	available = {
+
+		is_subject = no
+
+		OR = {
+			1033 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes
+			}
+			592 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes
+			}
+			593 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes
+			}
+		}
+
+		OR = {
+			NOT = {
+				is_in_faction_with = ENG
+			}
+			326 = {
+				state_is_fully_controlled_by_ROOT_or_subject = no
+				controller = {
+					OR = {	
+						is_literally_china_tooltip = no
+						NOT = {
+							has_war_with = ROOT
+						}
+					}
+				}
+			}
+			729 = {
+				state_is_fully_controlled_by_ROOT_or_subject = no
+				controller = {
+					OR = {	
+						is_literally_china_tooltip = no
+						NOT = {
+							has_war_with = ROOT
+						}
+					}
+				}
+			}
+			728 = {
+				state_is_fully_controlled_by_ROOT_or_subject = no
+				controller = {
+					OR = {	
+						is_literally_china_tooltip = no
+						NOT = {
+							has_war_with = ROOT
+						}
+					}
+				}
+			}
+			743 = {
+				state_is_fully_controlled_by_ROOT_or_subject = no
+				controller = {
+					OR = {	
+						is_literally_china_tooltip = no
+						NOT = {
+							has_war_with = ROOT
+						}
+					}
+				}
+			}
+		}
+
+	}

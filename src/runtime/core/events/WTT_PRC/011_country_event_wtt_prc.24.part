@@ -1,0 +1,51 @@
+
+
+#Provoke Japan - event for Japan - patrol ambushed
+country_event = {
+	id = wtt_prc.24
+	title = wtt_prc.24.t
+	desc = wtt_prc.24.desc
+	picture = GFX_report_event_dead_soldiers
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			FROM = {
+				country_event = { id = wtt_prc.32 days = 2 }
+			}
+		}
+	}
+	
+	option = {
+		name = wtt_prc.21.a #okay
+		country_event = { id = wtt_prc.20 days = 2 }
+		if = {
+			limit = {
+				MAN = {
+					is_subject_of = JAP
+					has_cosmetic_tag = MAN_kwantung_army
+				}
+			}
+			MAN = {
+				add_manpower = -200
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					controls_state = 525
+					AND = { controls_state = 527 controls_state = 1151 }
+					AND = { controls_state = 917 controls_state = 1153 }
+					AND = { controls_state = 918 controls_state = 1152 }
+					AND = { controls_state = 919 controls_state = 1150 }
+					AND = { controls_state = 920 controls_state = 1148 }
+					controls_state = 1144
+					AND = { controls_state = 1145 controls_state = 1149 }
+					controls_state = 1146
+				} 
+			}
+			add_manpower = -200
+		}
+	}
+}

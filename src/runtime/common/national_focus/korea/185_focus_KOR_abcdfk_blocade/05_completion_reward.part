@@ -1,0 +1,10 @@
+
+		
+		completion_reward = {
+			send_embargo = JAP
+			USA = { country_event = kor_events.55 }
+			ENG = { country_event = kor_events.55 }
+			CHI = { country_event = kor_events.55 }
+			HOL = { country_event = kor_events.55 }
+			FRA = { country_event = kor_events.55 }
+		}

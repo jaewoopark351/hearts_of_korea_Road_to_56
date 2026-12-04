@@ -1,0 +1,833 @@
+
+
+SOV_permanent_revolution_spawn_fifth_columnists_effect = {
+	if = {
+		limit = {
+			FROM = {
+				any_controlled_state = {
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+			}
+		}
+		FROM = {
+			random_controlled_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			FROM = {
+				any_controlled_state = {
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 1500
+						}
+					}
+				}
+			}
+		}
+		random_state = {
+			limit = {
+				is_controlled_by = FROM
+				is_in_home_area = yes
+				is_capital = no
+				NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+				any_state = {
+					is_controlled_by = ROOT
+					distance_to = {
+						target = PREV
+						value < 1500
+					}
+				}
+			}
+			set_state_flag = SOV_permanent_revolution_uprising_flag
+			create_unit = {
+				division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+				owner = ROOT
+				allow_spawning_on_enemy_provs = yes
+			}
+			create_unit = {
+				division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+				owner = ROOT
+				allow_spawning_on_enemy_provs = yes
+			}
+			create_unit = {
+				division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+				owner = ROOT
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	else = {
+		random_state = {
+			limit = {
+				is_controlled_by = FROM
+				is_in_home_area = yes
+				is_capital = no
+				NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+			}
+			set_state_flag = SOV_permanent_revolution_uprising_flag
+			create_unit = {
+				division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+				owner = ROOT
+				allow_spawning_on_enemy_provs = yes
+			}
+			create_unit = {
+				division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+				owner = ROOT
+				allow_spawning_on_enemy_provs = yes
+			}
+			create_unit = {
+				division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+				owner = ROOT
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			FROM = {
+				num_of_controlled_states > 4
+				communism > 0.1
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							distance_to = {
+								target = PREV
+								value < 750
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							distance_to = {
+								target = PREV
+								value < 1500
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 1500
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else = {
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			FROM = {
+				num_of_controlled_states > 6
+				communism > 0.2
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+							distance_to = {
+								target = PREV
+								value < 750
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+							distance_to = {
+								target = PREV
+								value < 1500
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 1500
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else = {
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			FROM = {
+				num_of_controlled_states > 8
+				communism > 0.3
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							distance_to = {
+								target = PREV
+								value < 750
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							distance_to = {
+								target = PREV
+								value < 1500
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 1500
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 1500
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else = {
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			FROM = {
+				num_of_controlled_states > 10
+				communism > 0.4
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							distance_to = {
+								target = PREV
+								value < 750
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 750
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					any_controlled_state = {
+						is_in_home_area = yes
+						is_capital = no
+						NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+						any_state = {
+							is_controlled_by = ROOT
+							distance_to = {
+								target = PREV
+								value < 1500
+							}
+						}
+					}
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 1500
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+					any_state = {
+						is_controlled_by = ROOT
+						distance_to = {
+							target = PREV
+							value < 1500
+						}
+					}
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		else = {
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			random_state = {
+				limit = {
+					is_controlled_by = FROM
+					is_in_home_area = yes
+					is_capital = no
+					NOT = { has_state_flag = SOV_permanent_revolution_uprising_flag }
+				}
+				set_state_flag = SOV_permanent_revolution_uprising_flag
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "division_template = \"Trotskyist Revolutionary Militias\" start_experience_factor = 0.1"
+					owner = ROOT
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+}

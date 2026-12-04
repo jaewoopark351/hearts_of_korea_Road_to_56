@@ -1,0 +1,16 @@
+
+
+		available = {
+			JAP_army_faction_is_at_least_influential = yes
+			IF = {
+				limit = {
+					has_dlc = "No Step Back"
+				}
+				has_tech = basic_heavy_tank_chassis
+			}
+			ELSE_IF = {
+				limit = {
+					has_tech = basic_heavy_tank
+				}
+			}
+		}

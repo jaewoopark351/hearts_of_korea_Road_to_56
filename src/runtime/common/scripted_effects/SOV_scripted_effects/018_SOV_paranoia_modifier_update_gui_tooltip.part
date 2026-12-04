@@ -1,0 +1,6 @@
+
+
+SOV_paranoia_modifier_update_gui_tooltip = { #Only updates the tooltip in the decision GUI
+	ROOT = { set_variable = { SOV_paranoia_weekly_modifier_ui = SOV_paranoia_modifier_increase } } #Get default weekly modifier increase value
+	ROOT = { multiply_variable = { SOV_paranoia_weekly_modifier_ui = SOV_paranoia_weekly_modifiers_amount } } #Multiply default weekly modifier increase by the number of active weekly modifiers
+}

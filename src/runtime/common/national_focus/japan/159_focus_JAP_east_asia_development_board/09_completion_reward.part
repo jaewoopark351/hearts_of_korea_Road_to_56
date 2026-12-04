@@ -1,0 +1,26 @@
+
+
+		completion_reward = {
+				
+			add_timed_idea = {
+				idea = JAP_invesments_into_minor_asian_states_cost
+				days = 180
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_other_country = {
+				limit = {
+					is_ally_with = ROOT
+				}
+				add_timed_idea = {
+					idea = JAP_industrial_development_support
+					days = 730
+				}	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_east_asia_development_board_tt
+
+		}

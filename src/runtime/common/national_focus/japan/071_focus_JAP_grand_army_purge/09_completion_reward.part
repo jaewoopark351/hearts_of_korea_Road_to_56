@@ -1,0 +1,44 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_grand_army_purge_tt
+
+			IF = {
+				limit = { # So that the tooltip doesn't break as much once the focus has been taken
+					NOT = {
+						has_completed_focus = JAP_grand_army_purge
+					}
+				}
+				effect_tooltip = {
+					retire_character = JAP_hideki_tojo
+					retire_character = JAP_fushimi_hiroyasu
+					retire_character = JAP_shunroku_hata
+					retire_character = JAP_hisaichi_terauchi
+					retire_character = JAP_kanin_kotohito
+					retire_character = JAP_nashimoto_morimasa
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_timed_idea = {
+				idea = JAP_double_leaf_society_idea
+				days = 365
+			}	
+
+			hidden_effect = {
+				retire_character = JAP_hideki_tojo
+				retire_character = JAP_fushimi_hiroyasu
+				retire_character = JAP_shunroku_hata
+				retire_character = JAP_hisaichi_terauchi
+				retire_character = JAP_kanin_kotohito
+				retire_character = JAP_nashimoto_morimasa
+				#retire_character = JAP_kuniaki_koiso
+				retire_character = JAP_hatazo_adachi
+				retire_character = JAP_tsuneyoshi_takeda
+				retire_character = JAP_naruhiko_higashikuni
+				retire_character = JAP_seishiro_itagaki
+				retire_character = JAP_yasuhiko_asaka
+			}
+		}

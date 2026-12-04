@@ -1,0 +1,9 @@
+
+		completion_reward = {
+			add_ideas = KOR_vision_1950
+			navy_experience = 50
+			#20261020_kpopmodder: Announce the repeatable emergency shipbuilding decision unlocked by Vision 1950.
+			unlock_decision_tooltip = HOK_KOR_enact_emergency_special_shipbuilding
+			#20261031_kpopmodder: Also announce the existing first fleet milestone without changing its fleet requirements.
+			unlock_decision_tooltip = KOR_vision_1950_step_1
+		}

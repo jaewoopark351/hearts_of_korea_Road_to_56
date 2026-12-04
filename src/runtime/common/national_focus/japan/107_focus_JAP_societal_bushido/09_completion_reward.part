@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+			
+			country_event = {
+				id = SEA_japan_popup_events.9
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_way = yes
+
+			add_to_variable = { JAP_the_imperial_way_war_support_factor = 0.05 tooltip = war_support_factor_tt }
+			add_to_variable = { JAP_the_imperial_way_army_core_attack_factor = 0.05 tooltip = army_core_attack_factor_tt }
+			add_to_variable = { JAP_the_imperial_way_army_core_defence_factor = 0.05 tooltip = army_core_defence_factor_tt }
+			
+		}

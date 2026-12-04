@@ -1,0 +1,7 @@
+		id = KOR_go_with_kaiserreich
+		icon = GFX_focus_ger_revive_kaiserreich
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_revive_bibyeonsa
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -6
+		y = 1

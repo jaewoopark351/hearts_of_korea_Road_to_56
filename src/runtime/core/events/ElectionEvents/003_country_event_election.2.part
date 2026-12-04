@@ -1,0 +1,67 @@
+
+
+# Public Opposes Rearmament
+country_event = {
+	id = election.2
+	title = election.2.t
+	desc = election.2.d
+	picture = GFX_report_event_airplane_factory
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		# HOK owns Korea's post-focus election flow.
+		NOT = {
+			AND = {
+				tag = KOR
+				has_completed_focus = KOR_democracy_advance_forward
+			}
+		}
+		NOT = { 
+			AND = { 
+				tag = USA 
+				date < 1949.1.1
+			} 
+			AND = {
+				tag = GER
+				has_completed_focus = GER_hold_new_elections
+			}
+		}
+		DEN_aat = no #Denmark has custom election events
+		OR = { NOT = { original_tag = SPR } NOT = { date < 1937.1.1 } }
+		has_government = democratic
+		NOT = {
+			OR = {
+				has_war = yes
+				any_neighbor_country = {
+					has_war = yes
+				}
+				any_allied_country = {
+					has_war = yes
+				}
+			}
+		}
+		has_idea = partial_economic_mobilisation
+	}
+
+	option = {
+		ai_chance = { 
+			base = 1
+		}
+		name = election.2.a
+		add_ideas = low_economic_mobilisation
+	}
+
+	option = {
+		name = election.2.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 10
+				can_lose_unity = yes
+			}
+		}
+		add_stability = -0.05
+		add_war_support = -0.05
+	}
+}

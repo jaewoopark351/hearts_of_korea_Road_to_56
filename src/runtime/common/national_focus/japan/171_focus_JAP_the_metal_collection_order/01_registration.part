@@ -1,0 +1,6 @@
+		id = JAP_the_metal_collection_order
+		icon = GFX_focus_CONGO_copper_cartridges
+		#mutually_exclusive = { focus = JAP_yamamotos_premiership focus = JAP_the_crysanthemum_throne }
+		x = 2
+		y = 2
+		relative_position_id = JAP_tojos_premiership

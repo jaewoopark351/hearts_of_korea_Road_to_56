@@ -1,0 +1,16 @@
+
+
+#Warlord accepts
+country_event = {
+	id = wtt_prc.11
+	title = wtt_prc.11.t
+	desc = wtt_prc.11.desc
+	picture = GFX_report_event_chinese_japanese_handshake
+
+	is_triggered_only = yes
+	
+	option = {
+		name = excellent
+		
+	}
+}

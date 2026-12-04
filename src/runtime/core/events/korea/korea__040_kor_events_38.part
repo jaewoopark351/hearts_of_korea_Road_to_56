@@ -1,0 +1,21 @@
+
+
+#mengjiang accept our demand
+country_event = {
+	id = kor_events.38
+	title = kor_events.38.t
+	desc = kor_events.38.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#good.
+		name = kor_events.38.a
+		ai_chance = {
+			factor = 10
+		}
+		KOR = {
+			puppet = MEN
+		}
+	}
+}

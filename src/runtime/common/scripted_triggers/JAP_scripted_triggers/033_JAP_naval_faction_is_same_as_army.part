@@ -1,0 +1,13 @@
+
+
+JAP_naval_faction_is_same_as_army = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_naval_faction_is_same_as_army_tt
+		OR = {
+			has_idea = JAP_naval_faction_tier_1_equal_army
+			has_idea = JAP_naval_faction_tier_2_equal_army
+			has_idea = JAP_naval_faction_tier_3_equal_army
+			has_idea = JAP_naval_faction_tier_3
+		}
+	}
+}

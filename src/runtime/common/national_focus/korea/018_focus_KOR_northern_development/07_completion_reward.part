@@ -1,0 +1,16 @@
+
+		#20261110_kpopmodder: Apply the donor reward to each approved successor state.
+		completion_reward = {
+			527 = {
+					add_extra_state_shared_building_slots = 3
+			}
+			1151 = {
+					add_extra_state_shared_building_slots = 3
+			}
+			918 = {
+					add_extra_state_shared_building_slots = 3
+			}
+			1152 = {
+					add_extra_state_shared_building_slots = 3
+			}
+		}

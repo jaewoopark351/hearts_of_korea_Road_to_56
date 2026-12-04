@@ -1,0 +1,60 @@
+
+
+	#20261011_kpopmodder: Disable each action at its saved influence limit to match shared state effects.
+	scripted_buttons = {
+		HOK_KOR_support_chaebol_button = {
+			available = {
+				tag = KOR
+				has_country_flag = HOK_KOR_civic_system_initialized
+				has_country_flag = HOK_KOR_civic_panel_unlocked
+				has_capitulated = no
+				has_civil_war = no
+				NOT = { has_political_power < 50 }
+				NOT = { has_country_flag = HOK_KOR_civic_action_cooldown }
+				check_variable = { HOK_KOR_chaebol_influence < 100 }
+			}
+			click_effect = { HOK_KOR_support_chaebol = yes }
+		}
+
+		HOK_KOR_suppress_chaebol_button = {
+			available = {
+				tag = KOR
+				has_country_flag = HOK_KOR_civic_system_initialized
+				has_country_flag = HOK_KOR_civic_panel_unlocked
+				has_capitulated = no
+				has_civil_war = no
+				NOT = { has_political_power < 50 }
+				NOT = { has_country_flag = HOK_KOR_civic_action_cooldown }
+				check_variable = { HOK_KOR_chaebol_influence > 0 }
+			}
+			click_effect = { HOK_KOR_suppress_chaebol = yes }
+		}
+
+		HOK_KOR_support_civic_button = {
+			available = {
+				tag = KOR
+				has_country_flag = HOK_KOR_civic_system_initialized
+				has_country_flag = HOK_KOR_civic_panel_unlocked
+				has_capitulated = no
+				has_civil_war = no
+				NOT = { has_political_power < 50 }
+				NOT = { has_country_flag = HOK_KOR_civic_action_cooldown }
+				check_variable = { HOK_KOR_civic_influence < 100 }
+			}
+			click_effect = { HOK_KOR_support_civic = yes }
+		}
+
+		HOK_KOR_suppress_civic_button = {
+			available = {
+				tag = KOR
+				has_country_flag = HOK_KOR_civic_system_initialized
+				has_country_flag = HOK_KOR_civic_panel_unlocked
+				has_capitulated = no
+				has_civil_war = no
+				NOT = { has_political_power < 50 }
+				NOT = { has_country_flag = HOK_KOR_civic_action_cooldown }
+				check_variable = { HOK_KOR_civic_influence > 0 }
+			}
+			click_effect = { HOK_KOR_suppress_civic = yes }
+		}
+	}

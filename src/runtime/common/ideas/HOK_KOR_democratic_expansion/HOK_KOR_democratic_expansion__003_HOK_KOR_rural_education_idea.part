@@ -1,0 +1,10 @@
+
+		#20260921_kpopmodder: Give rural education a bounded research benefit without China's initial countryside penalty.
+		HOK_KOR_rural_education_idea = {
+			# [2026-09-22]_kpopmodder: Import the reviewed HOK policy icon.
+			picture = HOK_KOR_icon_rural_education_idea
+			allowed = { original_tag = KOR }
+			removal_cost = -1
+			#20260921_kpopmodder: Strengthen rural research; permanent granting is handled by the focus reward.
+			modifier = { research_speed_factor = 0.10 }
+		}

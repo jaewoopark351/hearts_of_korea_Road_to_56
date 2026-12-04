@@ -1,0 +1,7 @@
+		id = HOK_KOR_civic_social_settlement
+		icon = GFX_HOK_KOR_focus_civic_social_settlement
+		#20261012_kpopmodder: Separate the two-parent settlement nameplate from both prerequisite connections.
+		relative_position_id = HOK_KOR_civic_labor_compact
+		x = 0
+		y = 3
+		cost = 5

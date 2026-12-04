@@ -1,0 +1,21 @@
+
+
+country_event = { #More Trucks
+	id = SEA_imperial_influence_events.150
+	title = SEA_imperial_influence_events.150.t
+	desc = SEA_imperial_influence_events.150.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+
+	trigger = {
+		JAP_army_faction_is_tier_3_at_least = yes
+		check_variable = { JAP_num_of_faction_demands < 3 } #Don't have more than 2 Demands ongoing at the same time
+	}
+	
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_army_faction_demands_more_trucks
+	}
+}

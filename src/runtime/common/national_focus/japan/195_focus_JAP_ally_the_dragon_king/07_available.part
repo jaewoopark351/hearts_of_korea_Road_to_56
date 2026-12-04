@@ -1,0 +1,14 @@
+
+
+		available = {
+			is_subject = no
+			is_faction_leader = yes
+			BHU = {
+				exists = yes
+				is_subject = no
+				is_in_faction = no
+				NOT = {
+					has_war_with = ROOT
+				}
+			}
+		}

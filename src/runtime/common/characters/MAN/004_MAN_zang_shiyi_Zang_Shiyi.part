@@ -1,0 +1,71 @@
+
+	
+	MAN_zang_shiyi = {
+		name = "Zang Shiyi"
+		portraits={
+			civilian={
+				large="gfx/leaders/MAN/r56_portrait_MAN_zang_shiyi.dds"
+				small="GFX_idea_MAN_advisor_zang_shiyi"
+			}
+			army={
+				large="gfx/leaders/MAN/r56_portrait_MAN_zang_shiyi.dds"
+				small="GFX_idea_MAN_advisor_zang_shiyi_military"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = zang_shiyi
+			allowed = {
+				original_tag  = MAN
+			}
+			available = {
+				NOT = { 
+					has_country_leader = { 
+						character = MAN_zang_shiyi
+						ruling_only = yes 
+					} 
+				}
+				OR = {
+					IF = {
+						limit = {
+							JAP = {
+								OR = {
+									has_government = democratic
+									has_government = communism
+								}
+							}
+
+						}
+						OR = {
+							has_government = fascism
+							has_government = neutrality
+						}
+					}
+					else = {
+						is_subject_of = JAP
+					}
+					has_country_flag = MAN_shiyi_conscripted
+				}
+			}
+			traits = {
+				MAN_speaker_of_the_senate
+			}
+		}
+		country_leader={
+			ideology= conservatism
+			expire="1965.1.1"
+			id=-1
+			traits={
+				army_connections MAN_speaker_of_the_senate
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected cavalry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}

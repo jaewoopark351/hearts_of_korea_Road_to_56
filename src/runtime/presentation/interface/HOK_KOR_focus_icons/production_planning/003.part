@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_production_review"
+		texturefile = "gfx/interface/goals/HOK_KOR/production_review.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_standardized_mass_production"
+		texturefile = "gfx/interface/goals/HOK_KOR/standardized_mass_production.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_flexible_production_lines"
+		texturefile = "gfx/interface/goals/HOK_KOR/flexible_production_lines.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_production_quality_assurance"
+		texturefile = "gfx/interface/goals/HOK_KOR/production_quality_assurance.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_integrated_production_planning"
+		texturefile = "gfx/interface/goals/HOK_KOR/integrated_production_planning.dds"
+	}

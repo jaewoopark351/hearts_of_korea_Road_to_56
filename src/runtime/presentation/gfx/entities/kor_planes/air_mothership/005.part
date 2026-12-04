@@ -1,0 +1,11 @@
+
+	
+	pdxmesh = {
+		name = "KOR_mothership_mesh"
+		file = "gfx/models/units/motherships/KOR_mothership.mesh"
+
+		animation = { id = "idle1" type = "mothership_idle1_animation" }
+		animation = { id = "idle2" type = "mothership_idle2_animation" }
+		animation = { id = "idle3" type = "mothership_idle2_animation" }
+
+	}

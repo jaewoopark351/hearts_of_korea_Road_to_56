@@ -1,0 +1,64 @@
+
+
+# Warlord asks Soviet for support
+country_event = {
+	id = wtt_warlord_vs_prc.1
+	title = wtt_warlord_vs_prc.1.t
+	desc = wtt_warlord_vs_prc.1.desc
+	picture = GFX_report_event_stalin_meeting
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			FROM = { save_event_target_as = warlord }
+			save_event_target_as = soviet
+			event_target:WTT_communist_china = { save_event_target_as = communist_china }
+		}
+	}
+	
+	#Accept support
+	option = {
+		name = wtt_warlord_vs_prc.1.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				PRC = {
+					is_ai = no
+				}
+			}
+		}
+		custom_effect_tooltip = wtt_warlord_vs_prc.1.a_tooltip
+
+		#Clear flag on old support, if any.
+		hidden_effect = {
+			random_country = {
+				limit = { has_country_flag = WTT_support_from_soviet }
+				clr_country_flag = WTT_support_from_soviet
+			}
+			FROM = { set_country_flag = WTT_support_from_soviet }
+		}
+
+		event_target:communist_china = {
+			country_event = { id = wtt_warlord_vs_prc.2 }
+		}
+	}
+
+	#Refuse support
+	option = {
+		name = wtt_warlord_vs_prc.1.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				FROM = {
+					is_ai = no
+				}
+			}
+		}
+		FROM = {
+			country_event = { id = wtt_warlord_vs_prc.3 }
+		}
+	}
+}

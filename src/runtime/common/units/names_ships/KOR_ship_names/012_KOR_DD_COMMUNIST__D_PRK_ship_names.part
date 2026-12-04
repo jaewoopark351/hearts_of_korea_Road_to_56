@@ -1,0 +1,60 @@
+
+
+######################## EOK SHIPNAMES #############################
+####KOR_DD_IMPERIAL
+####KOR_CL_IMPERIAL
+####KOR_CA_IMPERIAL
+####KOR_PZ_IMPERIAL
+####KOR_BC_IMPERIAL
+####KOR_BB_IMPERIAL
+####KOR_CVL_IMPERIAL
+####KOR_CV_IMPERIAL
+####KOR_SS_IMPERIAL
+####KOR_TB_IMPERIAL
+####KOR_FISH_IMPERIAL
+
+
+
+######################## PROK SHIPNAMES #############################
+####KOR_DD_COMMUNIST
+####KOR_CL_COMMUNIST
+####KOR_CA_COMMUNIST
+####KOR_PZ_COMMUNIST
+####KOR_BC_COMMUNIST
+####KOR_BB_COMMUNIST
+####KOR_CVL_COMMUNIST
+####KOR_CV_COMMUNIST
+####KOR_SS_COMMUNIST
+####KOR_TB_COMMUNIST
+####KOR_FISH_COMMUNIST
+
+
+######################## RT56 IDEOLOGY SHIPNAMES #############################
+# RT56-only groups retained alongside the larger inherited HOK historical lists.
+
+KOR_DD_COMMUNIST = {
+	name = "(D)PRK ship names"
+
+	for_countries = { KOR NKR }
+
+	can_use = {
+		OR = {
+			tag = NKR
+			AND = {
+				tag = KOR
+				has_government = communism
+			}
+		}
+	}
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+
+	prefix = "KPNS "
+	fallback_name = "Destroyer %d"
+
+	unique = {
+		"Nongo" "Soju" "Huangfeng" "Komar" "Sin Hung" "Ku Song" "Daedong" "Chungmu" "Seoul" "Busan" "Chungbuk" "Jeonbuk" "Daegu" "Incheon" "Daejeon" "Gwangju" "Gangwon" "Gyeonggi" "Jeonju" "Chungnam" "Gyeongnam" "Asan" "Ungpo" "Gyeongbuk"
+		"Jeonnam" "Jeju" "Sejong Daewang" "Yulgok Yi I" "Seoae Ryu Sungryong" "Chungmugong Yi Sunshin" "Munmu Daewang" "Dae Joyeong" "Wang Geon" "Kang Gam-chan" "Choi Young" "Kwanggaeto Daewang" "Ulchi Moonduk" "Yang Manchoon"
+	}
+}

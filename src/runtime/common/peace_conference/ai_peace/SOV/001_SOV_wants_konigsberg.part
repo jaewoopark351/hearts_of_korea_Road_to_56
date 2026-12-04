@@ -1,0 +1,12 @@
+
+    # Soviet really wants that Königsberg place for themselves, don't they?
+    SOV_wants_konigsberg = {
+        peace_action_type = { take_states }
+        enable = {
+            tag = SOV  # Negotiatior is soviet union
+            FROM = { tag = ROOT }  # And the negotiator is also taking for themselves
+            FROM.FROM.FROM = { state = 763 }  # Königsberg
+        }
+
+        ai_desire = 75  # 75 percent higher desire
+    }

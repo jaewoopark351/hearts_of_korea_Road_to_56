@@ -1,0 +1,38 @@
+
+
+# [FROM.GetNameDefCap] Joins the Fifth International - event for SOV 
+country_event = {
+	id = SEA_japan_foreign_policy.127
+	title = SEA_japan_foreign_policy.127.t
+	desc = SEA_japan_foreign_policy.127.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# No, we must let this go...
+	option = { 
+		name = SEA_japan_foreign_policy.127.a
+		ai_chance = {
+			base = 90
+		}
+
+		add_political_power = 50
+
+	}
+
+	# Yes, they will pay for this!
+	option = { 
+		name = SEA_japan_foreign_policy.127.b
+		ai_chance = {
+			base = 10
+		}
+
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+		}	
+
+	}
+}

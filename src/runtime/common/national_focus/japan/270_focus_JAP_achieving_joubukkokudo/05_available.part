@@ -1,0 +1,25 @@
+
+
+		available = {
+			is_subject = no
+			has_government = communism
+			has_country_leader = {
+				ruling_only = yes
+				character = JAP_giro_senoo
+			}	
+			surrender_progress < 0.01
+			has_war_support > 0.8
+			has_stability > 0.8
+			282 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			525 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			608 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			671 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+		}

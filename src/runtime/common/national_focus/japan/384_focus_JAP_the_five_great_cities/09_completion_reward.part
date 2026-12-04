@@ -1,0 +1,87 @@
+
+
+		completion_reward = {
+
+			#Kanto (Tokyo)
+			if = {
+				limit = {
+					282 = { 
+						infrastructure < 5
+					}
+				}
+				282 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_regional_development }
+				}
+			}
+			else = {
+				282 = {
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_regional_development }
+				}
+			}
+
+			#Tokai
+			if = {
+				limit = {
+					532 = { 
+						infrastructure < 5
+					}
+				}
+				532 = { 
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_regional_development }
+				}
+			}
+			else = {
+				532 = { 
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_regional_development }
+				}
+			}
+
+			#Kansai (Kyoto)
+			if = {
+				limit = {
+					531 = { 
+						infrastructure < 5
+					}
+				}
+				531 = { 
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_regional_development }
+				}
+			}
+			else = {
+				531 = { 
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_regional_development }
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_early_industrialization = yes
+			add_to_variable = { JAP_industry_industry_air_damage_factor = -0.05 tooltip = industry_air_damage_factor_tt }
+	
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_uzo_nishiyama
+			
+		}

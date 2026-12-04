@@ -1,0 +1,28 @@
+
+	
+	MAN_lu_ronghuan = {
+		name = "Lu Ronghuan"
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_political_advisor_asia_3.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MAN_lu_ronghuan
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				OR = {#56
+					has_completed_focus = MAN_the_qing_restoration
+					NOT = {
+						is_subject_of = JAP
+					}
+				}	
+			}
+			traits = {
+				captain_of_industry
+			}
+		}
+	}

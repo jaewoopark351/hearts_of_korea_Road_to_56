@@ -1,0 +1,48 @@
+
+
+		completion_reward = {
+			IF = {
+				limit = {
+					country_exists = KOR
+					has_government = democratic
+				}
+				KOR = { 
+					country_event = {
+						id = generic.5
+						hours = 2 
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					country_exists = KOR
+					NOT = { has_government = democratic }
+					is_subject = no
+				}
+				KOR = { add_timed_idea = { idea = democratic_influence days = 360 } }
+			}
+			ELSE_IF = {
+				limit = {
+					has_full_control_of_state = 525
+					AND = { has_full_control_of_state = 527 has_full_control_of_state = 1151 }
+					KOR = { exists = no }
+				}
+				activate_mission_tooltip = JAP_release_korea
+				set_country_flag = JAP_release_korea_activate
+			}
+			ELSE_IF = {
+				limit = {
+					MAN = {
+						has_government = fascism
+						has_full_control_of_state = 525
+						AND = { has_full_control_of_state = 527 has_full_control_of_state = 1151 }
+					}
+				}
+				create_wargoal = {
+					type = take_state_focus
+					target = MAN
+					expire = 0
+					generator = { 525 527 1151 }
+				}
+			}
+		}

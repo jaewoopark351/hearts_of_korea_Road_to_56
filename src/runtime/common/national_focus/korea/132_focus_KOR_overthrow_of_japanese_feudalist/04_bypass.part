@@ -1,0 +1,7 @@
+
+		bypass = {
+			OR = {
+				JAP = { is_in_faction_with = KOR }
+				JAP = { has_government = communism }
+			}
+		}

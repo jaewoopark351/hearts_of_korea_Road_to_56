@@ -1,0 +1,93 @@
+
+	
+	MAN_tong_jixu={
+		name= "Tong Jixu"
+		portraits={
+			army={
+				large = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+				small = "gfx/interface/ideas/idea_asia_generic_land_1.dds"
+			}
+		}
+		advisor={
+			slot = theorist
+			idea_token = tong_jixu
+			allowed = {
+				original_tag  = MAN
+			}
+			available = {
+				OR = {#56
+					has_completed_focus = MAN_the_qing_restoration
+					NOT = {
+						is_subject_of = JAP
+					}
+				}					
+			}
+			traits = {
+				air_warfare_theorist
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = tong_jixu_air_chief
+			ledger = air
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				OR = {#56
+			
+					has_completed_focus = MAN_the_qing_restoration
+					NOT = {
+						is_subject_of = JAP
+					}
+				}	
+				NOT = {
+					has_idea = tong_jixu_high_command
+				}
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			cost = 100
+		}
+		advisor={
+			slot = high_command
+			idea_token = tong_jixu_high_command
+			ledger = air
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				OR = {#RT56
+					has_completed_focus = MAN_the_qing_restoration
+					NOT = {
+						is_subject_of = JAP
+					}
+				}					
+				NOT = {
+					has_idea = tong_jixu_air_chief
+				}
+			}
+			traits = {
+				air_air_combat_training_2
+			}
+			cost = 100
+		}
+		corps_commander = {
+			traits = { air_force_ties }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+			visible = {
+				OR = {#RT
+					has_completed_focus = MAN_the_qing_restoration
+					NOT = {
+						is_subject_of = JAP
+					}
+				}	
+			}
+		}
+	}

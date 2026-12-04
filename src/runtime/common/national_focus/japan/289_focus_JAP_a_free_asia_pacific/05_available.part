@@ -1,0 +1,37 @@
+
+
+		available = {
+			has_government = communism 
+			is_subject = no
+			surrender_progress < 0.02
+			282 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			613 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			336 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			1020 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			524 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			328 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			327 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			1134 = {	#Bangkok
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			523 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+			408 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+		}

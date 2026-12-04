@@ -1,0 +1,29 @@
+
+
+# News event for Japanese Young Officer Coup leading to Okada's speech 
+news_event = {
+	id = SEA_japan_news_events.01
+	title = SEA_japan_news_events.01.t
+	desc = SEA_japan_news_events.01.desc
+	picture = GFX_news_event_japanese_army_parade
+
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = SEA_japan_news_events.01.a
+		trigger = {
+			original_tag = JAP
+		}
+	}
+	option = {
+		name = SEA_japan_news_events.01.b
+		trigger = {
+			NOT = {
+				original_tag = JAP
+			}
+		}
+	}
+	
+}

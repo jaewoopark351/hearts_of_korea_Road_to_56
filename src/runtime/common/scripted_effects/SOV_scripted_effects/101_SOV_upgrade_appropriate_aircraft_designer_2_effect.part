@@ -1,0 +1,180 @@
+
+
+    #                                                            #####
+   # #    #  #####    ####   #####     ##    ######  #####      #     #
+  #   #   #  #    #  #    #  #    #   #  #   #         #              #
+ #     #  #  #    #  #       #    #  #    #  #####     #         #####
+ #######  #  #####   #       #####   ######  #         #        #
+ #     #  #  #   #   #    #  #   #   #    #  #         #        #
+ #     #  #  #    #   ####   #    #  #    #  #         #        #######
+
+
+SOV_upgrade_appropriate_aircraft_designer_2_effect = {
+	#MIG
+	if = {
+		limit = {
+			has_idea = SOV_mig_design_bureau
+		}
+		set_country_flag = SOV_merge_aircraft_mig_2_flag
+		swap_ideas = {
+			remove_idea = SOV_mig_design_bureau
+			add_idea = SOV_mig_design_bureau_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_mig_design_bureau_1
+		}
+		set_country_flag = SOV_merge_aircraft_mig_2_flag
+		swap_ideas = {
+			remove_idea = SOV_mig_design_bureau_1
+			add_idea = SOV_mig_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_mig_design_bureau_3
+		}
+		set_country_flag = SOV_merge_aircraft_mig_2_flag
+		swap_ideas = {
+			remove_idea = SOV_mig_design_bureau_3
+			add_idea = SOV_mig_design_bureau_2_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_mig_design_bureau_1_3
+		}
+		set_country_flag = SOV_merge_aircraft_mig_2_flag
+		swap_ideas = {
+			remove_idea = SOV_mig_design_bureau_1_3
+			add_idea = SOV_mig_design_bureau_final
+		}
+	}
+
+	#ILYUSHIN
+	else_if = {
+		limit = {
+			has_idea = SOV_ilyushin_design_bureau
+		}
+		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_ilyushin_design_bureau
+			add_idea = SOV_ilyushin_design_bureau_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_ilyushin_design_bureau_1
+		}
+		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_ilyushin_design_bureau_1
+			add_idea = SOV_ilyushin_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_ilyushin_design_bureau_3
+		}
+		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_ilyushin_design_bureau_3
+			add_idea = SOV_ilyushin_design_bureau_2_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_ilyushin_design_bureau_1_3
+		}
+		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_ilyushin_design_bureau_1_3
+			add_idea = SOV_ilyushin_design_bureau_final
+		}
+	}
+
+	#TUPOLEV
+	else_if = {
+		limit = {
+			has_idea = SOV_tupolev_design_bureau
+		}
+		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tupolev_design_bureau
+			add_idea = SOV_tupolev_design_bureau_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tupolev_design_bureau_1
+		}
+		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tupolev_design_bureau_1
+			add_idea = SOV_tupolev_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tupolev_design_bureau_3
+		}
+		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tupolev_design_bureau_3
+			add_idea = SOV_tupolev_design_bureau_2_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tupolev_design_bureau_1_3
+		}
+		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tupolev_design_bureau_1_3
+			add_idea = SOV_tupolev_design_bureau_final
+		}
+	}
+
+	#YAKOVLEV
+	else_if = {
+		limit = {
+			has_idea = SOV_yakovlev_design_bureau
+		}
+		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_yakovlev_design_bureau
+			add_idea = SOV_yakovlev_design_bureau_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_yakovlev_design_bureau_1
+		}
+		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_yakovlev_design_bureau_1
+			add_idea = SOV_yakovlev_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_yakovlev_design_bureau_3
+		}
+		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_yakovlev_design_bureau_3
+			add_idea = SOV_yakovlev_design_bureau_2_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_yakovlev_design_bureau_1_3
+		}
+		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
+		swap_ideas = {
+			remove_idea = SOV_yakovlev_design_bureau_1_3
+			add_idea = SOV_yakovlev_design_bureau_final
+		}
+	}
+}

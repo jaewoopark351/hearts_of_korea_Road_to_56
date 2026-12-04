@@ -1,0 +1,8 @@
+
+		completion_reward = {
+			add_tech_bonus = { name = HOK_KOR_pak_technical_delegates bonus = 1.5 uses = 1 category = industry }
+			#20260922_kpopmodder: Show the shared category unlock when this parallel module is completed first.
+			unlock_decision_category_tooltip = HOK_KOR_communist_governance_programs
+			unlock_decision_tooltip = HOK_KOR_pak_process_conversion_project
+			unlock_decision_tooltip = HOK_KOR_pak_new_production_lines_project
+		}

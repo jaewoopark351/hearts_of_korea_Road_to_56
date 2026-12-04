@@ -1,0 +1,105 @@
+
+
+# The [FROM.GetAdjective] Wish for Closer Ties - event for USA
+country_event = { 
+	id = SEA_japan_foreign_policy.92
+	title = SEA_japan_foreign_policy.92.t
+	desc = SEA_japan_foreign_policy.92.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	# Ties can be strengthened through trade
+	option = { 
+		name = SEA_japan_foreign_policy.92.a
+		ai_chance = {
+			base = 10
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.93
+				hours = 6
+				random_hours = 12
+			}	
+		}
+		effect_tooltip = {
+			FROM = {
+				add_ideas = JAP_usa_jap_trade_agreement_idea
+			}
+			add_to_tech_sharing_group = jap_usa_japan_research
+			FROM = {
+				add_to_tech_sharing_group = jap_usa_japan_research 
+			}
+		}
+
+	}
+
+	# Perhaps we can reach a research agreement
+	option = { 
+		name = SEA_japan_foreign_policy.92.b
+		ai_chance = {
+			base = 0
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.94
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+
+	# We should establish a proper defensive agreement with them
+	option = { 
+		name = SEA_japan_foreign_policy.92.c
+		ai_chance = {
+			base = 10
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.95
+				hours = 6
+				random_hours = 12
+			}	
+		}
+		effect_tooltip = {
+			give_guarantee = FROM
+			FROM = {
+				give_guarantee = ROOT
+			}
+		}
+
+	}
+
+	# We should sign all of the proposed agreements!
+	option = { 
+		name = SEA_japan_foreign_policy.92.d
+		ai_chance = {
+			base = 70
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.96
+				hours = 6
+				random_hours = 12
+			}	
+		}
+		effect_tooltip = {
+			FROM = {
+				add_ideas = JAP_usa_jap_trade_agreement_idea
+				add_to_tech_sharing_group = jap_usa_japan_research 
+				give_guarantee = ROOT
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_to_tech_sharing_group = jap_usa_japan_research
+			give_guarantee = FROM
+		}
+
+	}
+}

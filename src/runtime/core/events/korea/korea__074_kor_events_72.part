@@ -1,0 +1,45 @@
+
+
+##8th Presidential Election 1941(democratic KOR, when Kim Gu is leader and peace time)
+country_event = {
+	id = kor_events.72
+	title = kor_events.72.t
+	desc = kor_events.72.d
+	picture = GFX_report_event_K005
+
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = KOR
+		has_completed_focus = KOR_president_kim_gu
+		date > 1940.12.1
+		date < 1941.2.1
+		has_war = no
+	}
+	
+	option = { # Kim Gu
+		name = kor_events.72.a
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = { # Ahn Changho
+		name = kor_events.72.b
+		ai_chance = {
+			factor = 10
+		}
+		
+		add_country_leader_role = {
+			character = KOR_Changho_Ahn
+			country_leader={
+				ideology=liberalism
+				traits={ KOR_national_integrationist }
+				expire="1965.1.1.1"
+			}
+			promote_leader = yes
+		}
+		
+		set_party_name = { ideology = democratic long_name = KOR_liberal_party_long name = KOR_liberal_party }
+		set_party_name = { ideology = neutrality long_name = KOR_independence_party_long name = KOR_independence_party }
+	}
+}

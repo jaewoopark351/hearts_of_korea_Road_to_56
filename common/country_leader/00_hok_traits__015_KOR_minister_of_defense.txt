@@ -1,0 +1,21 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_minister_of_defense = {
+		random = no
+		sprite = 13
+			
+		surrender_limit = 0.1
+		army_core_attack_factor = 0.05
+		army_core_defence_factor = 0.05
+		democratic_acceptance = -25
+		
+		ai_will_do = {
+			factor = 100
+		}
+	}
+	
+	
+	
+}

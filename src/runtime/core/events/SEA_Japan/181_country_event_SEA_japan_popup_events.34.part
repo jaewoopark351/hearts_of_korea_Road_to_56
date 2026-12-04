@@ -1,0 +1,64 @@
+
+
+# Debates on the Ainu Revolution Theory - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.34
+	title = SEA_japan_popup_events.34.t
+	desc = SEA_japan_popup_events.34.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# We should make use of their fascinating traditions
+	option = {
+		name = SEA_japan_popup_events.34.a
+		ai_chance = { 
+			base = 75
+		}
+		
+		every_owned_state = {
+			limit = {
+				is_core_of = ANU
+			}
+			add_dynamic_modifier = {
+				modifier = JAP_ainu_revoluton_theory_implemented_dm
+				scope = ROOT
+			}	
+		}
+
+	}
+
+	# These revolutionary leaders must be granted the autonomy the deserve!
+	option = {
+		name = SEA_japan_popup_events.34.b
+		ai_chance = { 
+			base = 25 
+		}
+		trigger = {
+			ANU = {
+				exists = no
+			}
+		}
+		
+		every_owned_state = {
+			limit = {
+				is_core_of = ANU
+			}
+			transfer_state_to = ANU
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		puppet = ANU
+
+		ANU = {
+			add_political_power = 150
+			add_stability = 0.1
+			add_war_support = 0.1
+		}
+
+	}
+
+}

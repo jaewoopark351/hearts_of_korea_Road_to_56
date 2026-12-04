@@ -1,0 +1,9 @@
+		id = HOK_KOR_hw_provincial_inventory
+		icon = GFX_HOK_KOR_focus_hw_provincial_inventory
+		#20261010_kpopmodder: Connect the supply branch to Hwan restoration and move its diamond beside the conquest sector.
+		#20260923_kpopmodder: Move the Hwan supply module clear of the royal exclusion line and adjacent focus plates.
+		relative_position_id = KOR_empire_of_hwan
+		#20260923_kpopmodder: Place the Hwan supply branch in the upper-right space, clear of the court branch entry line.
+		x = 6
+		y = 1
+		cost = 5

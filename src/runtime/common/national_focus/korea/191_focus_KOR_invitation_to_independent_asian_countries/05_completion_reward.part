@@ -1,0 +1,45 @@
+
+		
+		completion_reward = {
+			every_country = {
+				limit = {
+					is_in_faction = no
+					is_subject = no
+					not = { has_war_with = ROOT }
+					OR = {
+						original_tag = PHI
+						original_tag = VIN
+						original_tag = LAO
+						original_tag = CAM
+						original_tag = SIA
+						original_tag = BRM
+						original_tag = RAJ
+						original_tag = BAN
+						original_tag = PAK
+						original_tag = TIB
+						original_tag = NEP
+						original_tag = BHU
+						original_tag = MAL
+						original_tag = INS
+						original_tag = MON
+						original_tag = TAN
+						original_tag = AFG
+						original_tag = PER
+						original_tag = IRQ
+						original_tag = SYR
+						original_tag = LEB
+						original_tag = PAL
+						original_tag = JOR
+						original_tag = SAU
+						original_tag = YEM
+						original_tag = OMA
+						original_tag = UAE
+						original_tag = QAT
+						original_tag = KUW
+						original_tag = SRL
+						original_tag = MLD
+					}
+				}
+				country_event = generic.5
+			}
+		}

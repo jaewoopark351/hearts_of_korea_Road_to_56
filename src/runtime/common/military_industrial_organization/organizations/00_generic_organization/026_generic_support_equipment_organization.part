@@ -1,0 +1,266 @@
+
+
+
+###################################
+######## Support Equipment ########
+###################################
+
+generic_support_equipment_organization = {
+	icon = GFX_idea_generic_infantry_equipment_manufacturer_1
+
+	allowed = {
+		always = no # Archetype only - countries using it have their own verisons
+	}
+
+	equipment_type = { infantry_equipment support_equipment }
+	research_categories = { infantry_weapons support_tech }
+
+	tree_header_text = {
+		text = mio_header_support
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_weapons
+		x = 6.5
+	}
+	
+	initial_trait = {
+		name = generic_mio_initial_trait_support_equipment_manufacturer
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_material_recycling
+		name = generic_mio_trait_material_recycling
+		icon = GFX_generic_mio_department_icon_support_materials
+		
+		position = { x=1 y=0 }
+		
+		limit_to_equipment_type = { support_equipment }
+		
+		production_bonus = {
+			production_resource_need_factor = -0.15
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_scrap_melting
+		name = generic_mio_trait_scrap_melting
+		icon = GFX_generic_mio_trait_icon_resources
+		
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_material_recycling
+		
+		all_parents = { generic_mio_trait_material_recycling }
+		
+		mutually_exclusive = { generic_mio_trait_high_quality_material_blend }
+		
+		limit_to_equipment_type = { support_equipment }
+		
+		equipment_bonus = {
+			reliability = -0.1
+		}
+
+		production_bonus = {
+			production_resource_need_factor = -0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_high_quality_material_blend
+		name = generic_mio_trait_high_quality_material_blend
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_material_recycling
+		
+		all_parents = { generic_mio_trait_material_recycling }
+		
+		mutually_exclusive = { generic_mio_trait_scrap_melting }
+		
+		limit_to_equipment_type = { support_equipment }
+		
+		production_bonus = {
+			production_efficiency_cap_factor = 0.05
+			production_resource_need_factor = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_mass_production
+		name = generic_mio_trait_mass_production
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		
+		position = { x=-1 y=2 }
+		relative_position_id = generic_mio_trait_high_quality_material_blend
+		
+		any_parent = { generic_mio_trait_high_quality_material_blend generic_mio_trait_scrap_melting }
+		
+		limit_to_equipment_type = { support_equipment }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_research_program
+		name = generic_mio_trait_research_program
+		icon = GFX_generic_mio_department_icon_facilities
+		
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_mass_production
+		
+		all_parents = { generic_mio_trait_mass_production }
+		
+		mutually_exclusive = { generic_mio_trait_efficient_scale_up }
+		
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.06
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_efficient_scale_up
+		name = generic_mio_trait_efficient_scale_up
+		icon = GFX_generic_mio_department_icon_support_production
+		
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_research_program
+		
+		all_parents = { generic_mio_trait_mass_production }
+
+		mutually_exclusive = { generic_mio_trait_research_program }
+		
+		limit_to_equipment_type = { support_equipment }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_private_scientists_program
+		name = generic_mio_trait_private_scientists_program
+		icon = GFX_generic_mio_department_icon_facilities		
+		
+		position = { x=4 y=0 }
+		relative_position_id = generic_mio_trait_material_recycling
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+	}
+
+
+	trait = {
+		token = generic_mio_trait_private_tenders
+		name = generic_mio_trait_private_tenders
+		icon = GFX_generic_mio_department_icon_facilities
+		
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_private_scientists_program
+		
+		all_parents = { generic_mio_trait_private_scientists_program }
+
+		organization_modifier = {
+			military_industrial_organization_funds_gain = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_anti_tank_rifle #elephant gun
+		name = generic_mio_trait_anti_tank_rifle
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		
+		position = { x=3 y=0 }
+		relative_position_id = generic_mio_trait_private_scientists_program
+		
+		limit_to_equipment_type = { infantry_equipment }
+
+		equipment_bonus = {
+			ap_attack = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_single_shot_man_portable_anti_tank_system #Bazooka boom tank ded
+		name = generic_mio_trait_single_shot_man_portable_anti_tank_system
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		
+		position = { x=0 y=4 }
+		relative_position_id = generic_mio_trait_anti_tank_rifle
+		
+		all_parents = { generic_mio_trait_anti_tank_rifle }
+		
+		mutually_exclusive = { generic_mio_trait_light_mortar }
+		
+		limit_to_equipment_type = { infantry_equipment }
+
+		equipment_bonus = {
+			hard_attack = 0.1
+			build_cost_ic = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_small_sidearms
+		name = generic_mio_trait_small_sidearms
+		icon = GFX_generic_mio_trait_icon_defense
+		
+		position = { x=1 y=2 }
+		relative_position_id = generic_mio_trait_private_tenders
+		
+		all_parents = { generic_mio_trait_private_tenders }
+		
+		limit_to_equipment_type = { infantry_equipment }
+
+		equipment_bonus = {
+			defense = 0.02
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_light_mortar
+		name = generic_mio_trait_light_mortar
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_small_sidearms
+		
+		all_parents = { generic_mio_trait_small_sidearms }
+
+		mutually_exclusive = { generic_mio_trait_single_shot_man_portable_anti_tank_system }
+
+		limit_to_equipment_type = { infantry_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+			soft_attack = 0.02
+			build_cost_ic = 0.06
+		}
+	}
+
+
+	trait = {
+		token = generic_mio_trait_pontoons
+		name = generic_mio_trait_pontoons
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_private_tenders
+		
+		all_parents = { generic_mio_trait_private_tenders }
+
+		limit_to_equipment_type = { infantry_equipment }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+			build_cost_ic = 0.035
+		}
+	}
+}

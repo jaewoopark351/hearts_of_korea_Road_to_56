@@ -1,0 +1,25 @@
+
+
+		completion_reward = {
+
+			create_wargoal = {
+				target = MAN
+				type = puppet_wargoal_focus
+				expire = 0
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_timed_idea = {
+				idea = JAP_cleaning_up_our_own_mess
+				days = 425
+			}	
+
+			hidden_effect = {
+				set_country_flag = {
+					flag = JAP_dont_surrender_instantly_lock
+					days = 360
+				}
+			}
+
+		}

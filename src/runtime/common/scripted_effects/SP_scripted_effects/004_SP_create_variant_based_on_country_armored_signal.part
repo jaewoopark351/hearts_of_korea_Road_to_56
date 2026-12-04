@@ -1,0 +1,162 @@
+
+
+# COMMAND TANK - ARMORED SIGNAL 
+SP_create_variant_based_on_country_armored_signal = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Panzerbefehlswagen"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 3
+			}
+			icon = "GFX_GER_armored_support_vehicle_command_medium"
+			model = GER_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ITA
+		}
+		create_equipment_variant = {
+			name = "M41 Carro Comando"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_ITA_armored_support_vehicle_command_medium"
+			model = ITA_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = JAP
+		}
+		create_equipment_variant = {
+			name = "Type 97 Shi-Ki"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_JAP_armored_support_vehicle_command_medium"
+			model = JAP_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = SOV
+		}
+		create_equipment_variant = {
+			name = "BT-7K"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_SOV_armored_support_vehicle_command_medium"
+			model = SOV_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		create_equipment_variant = {
+			name = "Cromwell Command Tank"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_ENG_armored_support_vehicle_command_medium"
+			model = ENG_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = FRA
+		}
+		create_equipment_variant = {
+			name = "AMC35 TSF"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_FRA_armored_support_vehicle_command_medium"
+			model = FRA_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = USA
+		}
+		create_equipment_variant = {
+			name = "M4 Sherman Command Tank"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_USA_armored_support_vehicle_command_medium"
+			model = USA_armored_signal_entity
+		}
+	}
+	else_if = { # Hearts of Korea
+		limit = { original_tag = KOR }
+		create_equipment_variant = {
+			name = "K-1 C/TMR Wanggom"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_KOR_armored_support_vehicle_command_medium"
+			model = armored_signal_entity
+		}
+	}
+	else = { #GENERIC
+		create_equipment_variant = {
+			name = "Command Vehicle"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_armored_support_vehicle_command_medium"
+			model = armored_signal_entity
+		}
+	}
+}

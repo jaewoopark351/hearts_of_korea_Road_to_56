@@ -1,0 +1,10 @@
+#20261119_kpopmodder: Restrict government donors to existing Chinese countries outside direct or second-level Japanese rule.
+HOK_KOR_chinese_government_is_donor = {
+	HOK_KOR_is_chinese_democratic_support_target = yes
+	NOT = { is_subject_of = JAP }
+	#20261119_kpopmodder: Evaluate the overlord scope only for subjects; independent countries have no valid overlord.
+	if = {
+		limit = { is_subject = yes }
+		NOT = { overlord = { is_subject_of = JAP } }
+	}
+}

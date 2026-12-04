@@ -1,0 +1,16 @@
+
+
+country_event = { #FROM agrees to industrial relocation
+	id = SEA_japan_foreign_policy.90
+	title = SEA_japan_foreign_policy.90.t
+	desc = SEA_japan_foreign_policy.90.desc
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = { #yay
+		name = SEA_japan_foreign_policy.90.a
+
+		
+	}
+}

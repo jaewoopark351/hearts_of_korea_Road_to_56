@@ -1,0 +1,43 @@
+
+
+##freedom to malaysia(KOR)
+country_event = {
+	id = kor_events.63
+	title = kor_events.63.t
+	desc = kor_events.63.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.63.a
+		ai_chance = {
+			factor = 60
+		}
+		
+		MAL = {
+						#20261108_kpopmodder: Transfer only the British-controlled RT56 Singapore state; Penang is already in MAL-owned Kedah.
+			if = {
+				limit = { 336 = { is_owned_by = ENG is_core_of = MAL is_fully_controlled_by = ENG } }
+				transfer_state = 336
+			}
+			set_cosmetic_tag = MAL_democratic
+			
+			add_timed_idea = {
+				idea = KOR_democrat_sponsored_by_korea
+				days = 720
+			}
+		}
+		
+		KOR = { country_event = { id = kor_events.66 days = 1 } puppet = MAL }
+	}
+	
+	option = { #refuse
+		name = kor_events.63.b
+		ai_chance = {
+			factor = 40
+		}
+		
+		KOR = { country_event = { id = kor_events.67 days = 1 } }
+	}
+}

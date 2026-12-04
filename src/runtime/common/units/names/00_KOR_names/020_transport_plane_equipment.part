@@ -1,0 +1,17 @@
+
+
+	#jet_strat_bomber_equipment = {
+	#	prefix = ""
+	#	generic = { "Pokgyeok-Bihaengdan" }
+	#	generic_pattern = AIR_WING_NAME_KOR_GENERIC
+	#	unique = {
+	#	}	
+	#}
+
+	transport_plane_equipment = {
+		prefix = ""
+		generic = { "Susong-Bihaengdan" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}

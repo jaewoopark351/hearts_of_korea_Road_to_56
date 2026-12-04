@@ -1,0 +1,12 @@
+
+
+		completion_reward = {
+				
+			add_ideas = JAP_the_final_war_theory_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_gain_national_defense_state_remove_total_mob_tt
+			add_ideas = national_defense_state
+
+		}

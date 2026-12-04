@@ -1,0 +1,67 @@
+
+
+# The Defense Brotherhood on the Verge of Collapse! - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.2
+	title = SEA_japan_popup_events.2.t
+	desc = SEA_japan_popup_events.2.desc
+	picture = GFX_report_event_JAP_national_defense_brotherhood
+
+	trigger = {
+
+		original_tag = JAP
+		
+		has_completed_focus = JAP_national_defense_brotherhood
+
+		has_idea = JAP_national_defense_brotherhood_idea
+
+		has_country_flag = {
+			flag = JAP_national_defense_brotherhood_started_flag
+			days > 100
+		}
+
+		has_civil_war = no
+
+		is_subject = no
+
+		has_war = yes
+
+	}
+
+	mean_time_to_happen = { days = 35 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	# It wasn't made to last
+	option = {
+		name = SEA_japan_popup_events.2.a
+		ai_chance = {
+			base = 50
+		}
+
+		add_stability = 0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		remove_ideas = JAP_national_defense_brotherhood_idea
+		
+	}
+
+	# We must maintain it at all costs!
+	option = {
+		name = SEA_japan_popup_events.2.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 50
+				is_historical_focus_on = no
+			}
+		}
+
+		add_stability = -0.05
+		add_political_power = -50
+
+	}
+}

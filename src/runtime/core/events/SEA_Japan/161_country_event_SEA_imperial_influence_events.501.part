@@ -1,0 +1,29 @@
+
+
+# Naval Officers Resign in Anger - event for JAP
+country_event = {
+	id = SEA_imperial_influence_events.501
+	title = SEA_imperial_influence_events.501.t
+	desc = SEA_imperial_influence_events.501.desc
+	picture = GFX_report_event_JAP_imperial_influence
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Such a dishonorable act!
+	option = {
+		name = SEA_imperial_influence_events.501.a
+
+		navy_experience = -50
+		add_command_power = -50
+		add_political_power = -50
+		add_war_support = -0.1
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		JAP_small_naval_faction_loss = yes
+
+	}
+
+}

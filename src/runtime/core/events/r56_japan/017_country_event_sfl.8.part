@@ -1,0 +1,158 @@
+
+
+#jap demo cabinet discuss return chinese territory
+country_event = {
+	id = sfl.8
+	title = sfl.8.t
+	desc = sfl.8.d
+	picture = GFX_report_event_china_politicians_captured
+	
+	trigger = {
+		original_tag = JAP
+		any_state = {
+			OR = {
+				is_core_of = CHI
+				is_core_of = PRC
+			}
+			is_owned_by = JAP
+		}
+		has_government = democratic
+		has_global_flag = jap_civil_war_sf
+		has_civil_war = no
+		OR = {
+			country_exists = PRC
+			country_exists = CHI
+		}
+		OR = {
+			CHI = {
+				is_puppet = no
+			}
+			PRC = {
+				is_puppet = no
+			}
+		}
+		OR = {
+			NOT = { has_war_with = CHI }
+			NOT = { has_war_with = PRC }
+		}
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 7 }
+	
+	option = {
+		trigger = {
+			country_exists = CHI
+			CHI = {
+				is_puppet = no
+			}
+			NOT = { has_war_with = CHI }
+			any_state = {
+				is_core_of = CHI
+				is_owned_by = JAP
+			}
+		}
+		ai_chance = { 
+			base = 15
+			modifier = {
+				factor = 0
+				CHI = {
+					has_government = fascism
+				}
+			}
+		}
+		set_global_flag = jap_return_to_kmt
+		name = sfl.8.a
+		CHI = {
+			country_event = { id = sfl.4 hours = 6 }
+		}
+		PRC = {
+			country_event = { id = sfl.11 hours = 6 }
+		}
+		effect_tooltip = {
+			PRC = {
+				add_opinion_modifier = {
+					modifier = jap_no_return_terri
+					target = JAP
+				}
+			}
+		}
+	}
+	
+	option = {
+		trigger = {
+			country_exists = PRC
+			PRC = {
+				is_puppet = no
+			}
+			NOT = { has_war_with = PRC }
+			any_state = {
+				is_core_of = PRC
+				is_owned_by = JAP
+			}
+		}
+		set_global_flag = jap_return_to_prc
+		ai_chance = { 
+			base = 80
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					all_neighbor_state = {
+						NOT = {
+							owner = { tag = PRC }
+						}
+					}
+				}
+			}
+		}
+		name = sfl.8.b
+		PRC = {
+			country_event = { id = sfl.4 hours = 6 }
+		}
+		CHI = {
+			country_event = { id = sfl.11 hours = 6 }
+		}
+		effect_tooltip = {
+			CHI = {
+				add_opinion_modifier = {
+					modifier = jap_no_return_terri
+					target = JAP
+				}
+			}
+		}
+	}
+	
+	option = {
+		ai_chance = { base = 0 }
+		name = sfl.8.c
+		CHI = {
+			country_event = { id = sfl.12 hours = 6 }
+		}
+		PRC = {
+			country_event = { id = sfl.12 hours = 6 }
+		}
+		effect_tooltip = {
+			PRC = {
+				add_opinion_modifier = {
+					modifier = jap_no_return_terri
+					target = JAP
+				}
+				create_wargoal = {
+					target = JAP
+					type = annex_everything
+				}
+			}
+			CHI = {
+				add_opinion_modifier = {
+					modifier = jap_no_return_terri
+					target = JAP
+				}
+				create_wargoal = {
+					target = JAP
+					type = annex_everything
+				}
+			}
+		}
+	}
+}

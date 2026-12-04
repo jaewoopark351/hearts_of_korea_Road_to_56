@@ -1,0 +1,22 @@
+
+		
+		KOR_vision_1950 = {
+			
+			allowed = {
+				original_tag = KOR
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = kor_vision_1950
+			
+			modifier = {
+				#20261020_kpopmodder: Increase Vision 1950 dockyard output from 20 to 30 percent as requested.
+				industrial_capacity_dockyard = 0.3
+			}
+		}

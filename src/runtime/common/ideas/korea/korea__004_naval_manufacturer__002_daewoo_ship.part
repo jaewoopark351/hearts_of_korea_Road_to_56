@@ -1,0 +1,19 @@
+
+		
+		daewoo_ship = {
+			picture = kor_daewoo_ship
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			available = {
+				has_completed_focus = KOR_invitation_of_foreign_naval_designers
+			}
+			
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { naval_manufacturer }
+		}

@@ -1,0 +1,13 @@
+
+
+		available = {
+			NOT = {
+				has_country_leader = {
+					ruling_only = yes
+					character = JAP_abe_isoo
+				}	
+			}
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}

@@ -1,0 +1,16 @@
+
+
+	available = {
+		SOV = { has_government = communism }
+		OR = {
+			has_government = neutrality
+			SOV = { has_government = ROOT }
+			SOV_will_support = yes
+		}
+		not = {
+			has_War_with = SOV
+		}
+		SOV = {
+			has_capitulated = no
+		}
+	}

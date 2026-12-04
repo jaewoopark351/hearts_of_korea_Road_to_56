@@ -1,0 +1,9 @@
+		id = KOR_anticommunism_agreement_signed
+		icon = GFX_focus_ger_bulwark_against_bolshevism
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_korea_reigns_above_the_world
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		cost = 5
+		available_if_capitulated = yes

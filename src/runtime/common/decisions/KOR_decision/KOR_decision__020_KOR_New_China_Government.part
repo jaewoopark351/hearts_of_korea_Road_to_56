@@ -1,0 +1,29 @@
+
+	KOR_New_China_Government = {
+		icon = generic_form_nation
+		allowed = { original_tag = KOR }
+		available = {
+			is_subject = no
+			KOR = { is_in_faction_with = KCH }
+			CHI = { is_subject_of = KOR }
+		}
+		cost = 0
+		visible = {
+			original_tag = KOR
+			has_completed_focus = KOR_overthrow_the_chinese_dictators
+		}
+		fire_only_once = yes
+		
+		complete_effect = {
+			hidden_effect = { KOR = { set_global_flag = kor_superevent_globalflag_02 } }
+			KCH = {
+				annex_country = { target = CHI }
+				set_cosmetic_tag = KCH_china
+				#20261120_kpopmodder: Integrate democratic support, intelligence and Shandong with RT56 geography.
+				hidden_effect = { HOK_KOR_chinese_government_grant_mainland_cores = yes }
+			}
+		}
+	}
+}
+
+KOR_decision_CNDP_category = {

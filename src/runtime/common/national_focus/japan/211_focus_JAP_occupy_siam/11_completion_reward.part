@@ -1,0 +1,48 @@
+
+
+		completion_reward = {
+
+			SIA = {
+				every_core_state = {
+					limit = {
+						NOT = {
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+					}
+					add_claim_by = ROOT
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			if = {
+				limit = {
+					has_non_aggression_pact_with = SIA
+				}
+
+				diplomatic_relation = { 
+					country = SIA
+					relation = non_aggression_pact 
+					active = no 
+				}
+			}
+
+			if = {
+				limit = {
+					is_ai = yes
+					is_historical_focus_on = yes
+				}
+				declare_war_on = {
+					target = SIA
+					type = annex_everything
+				}
+			}
+			else = {
+				create_wargoal = {
+					type = annex_everything
+					target = SIA
+					expire = 0
+				}	
+			}
+
+		}

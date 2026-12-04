@@ -1,0 +1,10 @@
+
+SOV_opposition_support_medium_increase_effect = {
+	custom_effect_tooltip = SOV_opposition_support_medium_increase_effect_tt
+	add_to_variable = { SOV_opposition_popular_support = 3 }
+	clamp_variable = {
+		var = SOV_opposition_popular_support
+		max = 60
+		min = 0
+	}
+}

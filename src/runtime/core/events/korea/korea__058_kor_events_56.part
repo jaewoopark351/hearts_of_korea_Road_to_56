@@ -1,0 +1,28 @@
+
+
+##OFN absorb the allies (ENG and its factions)
+#first event : join the OFN? (ENG)
+country_event = {
+	id = kor_events.56
+	title = kor_events.56.t
+	desc = kor_events.56.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.56.a
+		ai_chance = {
+			factor = 100
+		}
+		FROM = { country_event = kor_events.57 }
+	}
+
+	option = { #refuse
+		name = kor_events.56.b
+		ai_chance = {
+			factor = 0
+		}
+		FROM = { country_event = kor_events.58 }
+	}
+}

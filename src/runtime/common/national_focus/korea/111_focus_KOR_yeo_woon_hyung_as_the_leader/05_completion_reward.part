@@ -1,0 +1,13 @@
+
+		completion_reward = {
+			retire_character = KOR_provisional_peoples_committee
+			add_country_leader_role = {
+				character = KOR_Woonhyung_Yeo
+				country_leader={
+					ideology = stalinism
+					traits={ KOR_popular_politician }
+					expire="1965.3.1.1"
+				}
+				promote_leader = yes
+			}
+		}

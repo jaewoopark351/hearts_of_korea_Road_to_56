@@ -1,0 +1,85 @@
+
+
+	# FROM is the faction Leader, ROOT is the country leaving the faction 
+	on_leave_faction = {
+
+
+		effect = {
+			IF = {
+				limit = {
+					FROM = {
+						original_tag = JAP
+						has_completed_focus = JAP_educate_the_peasants
+					}
+				}
+				FROM = {
+					JAP_one_less_member_decrease_peasants_education_strength = yes
+				}
+			}
+		}
+
+		effect = {	#PHI: return oil/advisors if no longer allied with USA/JAP
+			if = {
+				limit = {
+					original_tag = PHI
+				}
+				if = {
+					limit = {
+						has_resources_rights = {
+							state = 371
+						}
+						NOT = {
+							is_ally_with = USA
+						}
+					}
+					remove_resource_rights = 371
+				}
+				if = {
+					limit = {
+						has_character = JAP_kiyoshi_hasegawa
+						NOT = {
+							is_ally_with = JAP
+						}
+					}
+					set_nationality = {
+						target_country = JAP
+						character = JAP_kiyoshi_hasegawa
+					}
+				}
+			}
+		}
+
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						original_tag = PRC
+						has_completed_focus = PRC_asian_democratic_union
+					}
+				}
+				FROM = {
+					PRC_decrease_asian_democratic_union_modfier_strength = yes
+				}
+				ROOT = {
+					remove_ideas = PRC_asian_democratic_union_idea
+				}
+			}
+		}
+
+		effect = {
+			if = {
+				limit = {
+					original_tag = PHI
+					FROM = {
+						original_tag = USA
+					}
+				}
+				set_country_flag = {
+					flag = PHI_recently_broke_USA_alliance
+					days = 45
+					value = 1
+				}
+			}
+		}
+
+	}

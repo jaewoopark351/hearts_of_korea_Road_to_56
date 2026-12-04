@@ -1,0 +1,10 @@
+
+
+country_event = {
+	id = HOK_KOR_us_defense.4
+	title = HOK_KOR_us_defense.4.t
+	desc = HOK_KOR_us_defense.4.d
+	picture = GFX_HOK_KOR_us_defense_talks
+	is_triggered_only = yes
+	option = { name = HOK_KOR_us_defense.4.a }
+}

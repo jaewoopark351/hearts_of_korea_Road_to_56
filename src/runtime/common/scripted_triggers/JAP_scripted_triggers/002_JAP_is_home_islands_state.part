@@ -1,0 +1,27 @@
+
+
+
+# Japanese Home Islands states
+JAP_is_home_islands_state = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_is_home_islands_state_tt
+		OR = {
+			state = 536 # Hokkaido 
+			state = 533 # Kita-Tohoku
+			state = 1019 # Minami-Tohoku
+			state = 534 # Koshinetsu
+			state = 535 # Hokuriku
+			state = 282 # Kanto
+			state = 532 # Tokai
+			state = 531 # Kansai
+			state = 530 # Shikoku
+			state = 529 # Sanyo
+			state = 1020 # Sanin
+			state = 528 # Hokubu Kyushu
+			state = 1018 # Minami Kyushu
+			state = 526 # Okinawa
+			state = 1147 # HOK-RT56: Tsushima split from state 528
+			#state = 537 # Karafuto
+		}
+	}
+}

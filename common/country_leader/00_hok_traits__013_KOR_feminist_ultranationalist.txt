@@ -1,0 +1,20 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_feminist_ultranationalist = {
+		random = no
+		sprite = 12
+
+		stability_factor = -0.1
+		war_support_factor = 0.10
+		conscription = 0.001
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+}

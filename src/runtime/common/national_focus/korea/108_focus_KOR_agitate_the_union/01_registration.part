@@ -1,0 +1,9 @@
+		id = KOR_agitate_the_union
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_long_live_the_dictatorship_of_the_proletariat
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		cost = 2
+		available_if_capitulated = no

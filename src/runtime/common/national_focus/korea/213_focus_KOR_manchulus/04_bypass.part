@@ -1,0 +1,8 @@
+
+		bypass = {
+			OR = {
+				MAN = { exists = no }
+				KOR = { has_war_with = MAN }
+				KOR = { has_global_flag = kor_triumph_for_the_manchuria_flag }
+			}
+		}

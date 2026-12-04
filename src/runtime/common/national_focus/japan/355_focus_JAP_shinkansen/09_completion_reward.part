@@ -1,0 +1,20 @@
+
+
+		completion_reward = {
+
+			add_timed_idea = {
+				idea = JAP_shinkansen_construction_idea
+				days = 730
+			}	
+			custom_effect_tooltip = JAP_shinkansen_tt
+			effect_tooltip = {
+				add_ideas = JAP_shinkansen_in_operation_idea
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_hideo_shima
+				
+			
+		}

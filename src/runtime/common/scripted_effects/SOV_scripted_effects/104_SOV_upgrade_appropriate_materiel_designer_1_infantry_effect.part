@@ -1,0 +1,45 @@
+
+
+SOV_upgrade_appropriate_materiel_designer_1_infantry_effect = {
+	#TULA
+	if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant
+		}
+		set_country_flag = SOV_merge_materiel_tula_1_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant
+			add_idea = SOV_tula_arms_plant_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant_2
+		}
+		set_country_flag = SOV_merge_materiel_tula_1_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant_2
+			add_idea = SOV_tula_arms_plant_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant_3
+		}
+		set_country_flag = SOV_merge_materiel_tula_1_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant_3
+			add_idea = SOV_tula_arms_plant_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant_2_3
+		}
+		set_country_flag = SOV_merge_materiel_tula_1_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant_2_3
+			add_idea = SOV_tula_arms_plant_final
+		}
+	}
+}

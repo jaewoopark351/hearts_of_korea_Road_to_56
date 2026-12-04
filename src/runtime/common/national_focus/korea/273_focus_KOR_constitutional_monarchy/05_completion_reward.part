@@ -1,0 +1,25 @@
+
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = GER_reestablish_free_elections
+				days = 720
+			}
+			set_party_name = { ideology = democratic long_name = KOR_constitutional_democratic_party_long name = KOR_constitutional_democratic_party }
+			custom_effect_tooltip = available_political_advisor
+		    show_ideas_tooltip = changho_ahn
+			
+			hidden_effect = {
+				add_country_leader_role = {
+					character = KOR_Eun_Lee
+					country_leader={
+						ideology = conservatism
+						expire="1965.3.1.1"
+						traits = {
+							inexperienced_monarch
+						}
+					}
+					promote_leader = yes
+				}
+			}
+		}

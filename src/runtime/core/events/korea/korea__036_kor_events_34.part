@@ -1,0 +1,34 @@
+
+
+#democratic korea proposal establish OFN
+country_event = {
+	id = kor_events.34
+	title = kor_events.34.t
+	desc = kor_events.34.d
+	picture = GFX_report_event_K003
+	
+	is_triggered_only = yes
+	
+	option = {	#accept their demand
+		name = kor_events.34.a
+		ai_chance = {
+			factor = 99
+		}
+		USA = {
+			#20261031_kpopmodder: Retain the US-founded OFN event chain and register its modern democratic faction template.
+			create_faction_from_template = HOK_KOR_faction_template_organization_of_free_nations
+		}
+		KOR = {
+			country_event = { id = kor_events.35 days = 1 }
+		}
+	}
+	option = {	#ignore their demand
+		name = kor_events.34.b
+		ai_chance = {
+			factor = 1
+		}
+		KOR = {
+			country_event = { id = kor_events.36 days = 1 }
+		}
+	}
+}

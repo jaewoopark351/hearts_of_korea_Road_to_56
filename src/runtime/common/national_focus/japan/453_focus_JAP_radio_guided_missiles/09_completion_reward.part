@@ -1,0 +1,15 @@
+
+
+		completion_reward = {
+			
+			add_breakthrough_progress = {
+				specialization = specialization_air
+				value = 0.75
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_advanced_weapon_projects = yes
+			add_to_variable = { JAP_advanced_weapons_sp_tag_rocket_speed_factor = 0.1 tooltip = sp_tag_rocket_speed_factor_tt }
+
+		}

@@ -1,0 +1,6 @@
+		id = JAP_build_an_anti_army_coalition
+		icon = GFX_focus_generic_conspiracy
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 4
+		y = 1
+		relative_position_id = JAP_okadas_military_purge_speech

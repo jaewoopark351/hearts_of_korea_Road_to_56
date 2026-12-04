@@ -1,0 +1,11 @@
+
+
+		available = {
+			OR = {
+				has_idea = JAP_yamakawa_kikue
+				has_country_leader = {
+					ruling_only = yes
+					character = JAP_yamakawa_kikue
+				}
+			}	
+		}

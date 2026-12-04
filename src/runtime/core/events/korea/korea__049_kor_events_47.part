@@ -1,0 +1,19 @@
+
+
+#us defuse to rok-us alliance(KOR)
+country_event = {
+	id = kor_events.47
+	title = kor_events.47.t
+	desc = kor_events.47.d
+	#20261111_kpopmodder: Use the project-owned AI illustration for Korean-American treaty notifications.
+	picture = GFX_HOK_KOR_us_defense_talks
+	
+	is_triggered_only = yes
+	
+	option = {	#no...
+		name = kor_events.47.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

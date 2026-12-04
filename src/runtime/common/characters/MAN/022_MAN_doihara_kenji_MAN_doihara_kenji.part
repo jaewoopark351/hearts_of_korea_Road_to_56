@@ -1,0 +1,70 @@
+
+	
+	MAN_doihara_kenji={
+		name= MAN_doihara_kenji
+		portraits={
+			army={
+				small = "gfx/interface/ideas/idea_JAP_kenji_doihara.dds"
+				
+			}
+			civilian = {
+				large = "gfx/leaders/JAP/Portrait_Japan_Kenji_Doihara.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire="1967.7.17.1"
+			traits = {
+				army_connections
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = doihara_kenji
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+				NOT = {
+					has_country_leader = {
+						character = MAN_doihara_kenji
+					}
+				}
+			}
+			cost = 100
+			traits = {
+				lawrence_of_manchuria
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.1
+							localization = MAN_doihara_kenji
+						}
+					}
+				}
+			}
+		}
+	}

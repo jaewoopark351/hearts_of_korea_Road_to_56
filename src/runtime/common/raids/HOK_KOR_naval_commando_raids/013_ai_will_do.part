@@ -1,0 +1,24 @@
+
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 5
+				FROM = {
+					ships_in_state_ports = {
+						state = var:target_state
+						size > 0
+					}
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = {
+					ships_in_state_ports = {
+						type = capital_ship
+						state = var:target_state
+						size > 0
+					}
+				}
+			}
+		}

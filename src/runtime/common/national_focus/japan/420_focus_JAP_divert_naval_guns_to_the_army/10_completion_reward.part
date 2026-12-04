@@ -1,0 +1,36 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					NOT = { has_tech = railway_gun }
+				}
+				set_technology = { railway_gun = 1 }
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			JAP_mobilize_railway_guns = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					has_dlc = "Gotterdammerung"
+				}
+				JAP_add_or_modify_advanced_weapon_projects = yes
+				add_to_variable = { JAP_advanced_weapons_sp_tag_tank_speed_factor = 0.05 tooltip = sp_tag_tank_speed_factor_tt }
+				add_to_variable = { JAP_advanced_weapons_sp_tag_artillery_speed_factor = 0.05 tooltip = sp_tag_artillery_speed_factor_tt }
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			IF = {
+				limit = {
+					NOT = {
+						has_completed_focus = JAP_end_the_interservice_rivalry
+					}
+				}
+				JAP_big_naval_faction_loss = yes
+			}
+
+		}

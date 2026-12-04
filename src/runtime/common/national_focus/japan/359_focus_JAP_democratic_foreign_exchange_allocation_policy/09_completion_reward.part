@@ -1,0 +1,9 @@
+
+
+		completion_reward = {
+				
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_consumer_goods_factor = -0.15 tooltip = consumer_goods_factor_tt }
+			
+		}

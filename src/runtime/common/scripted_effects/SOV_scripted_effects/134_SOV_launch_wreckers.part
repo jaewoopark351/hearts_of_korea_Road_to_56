@@ -1,0 +1,15 @@
+
+
+SOV_launch_wreckers = {
+	IF = {
+		limit = {
+			has_country_flag = SOV_organize_wreckers_flag
+		}
+		SOS = {
+			add_timed_idea = {
+				idea = SOV_organized_wreckers_idea
+				days = 365
+			}
+		}
+	}
+}

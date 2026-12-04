@@ -1,0 +1,126 @@
+
+
+# ARMORED RECOVERY TANK - ARMORED MAINTENANCE 
+SP_create_variant_based_on_country_armored_maintenance = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Bergepanzer IV"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 0
+			}
+			icon = "GFX_GER_armored_support_vehicle_recovery_medium"
+			model = GER_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = JAP
+		}
+		create_equipment_variant = {
+			name = "Sōkō Sagyō Ki"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_JAP_armored_support_vehicle_recovery_medium"
+			model = JAP_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = SOV
+		}
+		create_equipment_variant = {
+			name = "T-34-T"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 3
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 0
+			}
+			icon = "GFX_SOV_armored_support_vehicle_recovery_medium"
+			model = SOV_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		create_equipment_variant = {
+			name = "Churchill ARV"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_ENG_armored_support_vehicle_recovery_1_medium"
+			model = ENG_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = USA
+		}
+		create_equipment_variant = {
+			name = "M31 ARV"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 3
+			}
+			icon = "GFX_USA_armored_support_vehicle_recovery_medium"
+			model = USA_armored_maintenance_entity
+		}
+	}
+	else_if = { # Hearts of Korea
+		limit = { original_tag = KOR }
+		create_equipment_variant = {
+			name = "K-1 ARV Heukgom"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 3
+			}
+			icon = "GFX_KOR_armored_support_vehicle_recovery_1_medium"
+			model = armored_maintenance_entity
+		}
+	}
+	else = { #GENERIC
+		create_equipment_variant = {
+			name = "Armored Recovery Vehicle"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_armored_support_vehicle_recovery_1_medium" 
+			model = armored_maintenance_entity
+		}
+	}
+}

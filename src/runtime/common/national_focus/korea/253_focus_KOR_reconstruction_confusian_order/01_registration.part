@@ -1,0 +1,10 @@
+		id = KOR_reconstruction_confusian_order
+		icon = GFX_focus_kor_reconstruction_confusian_order
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_oppose_gyeyeonsu
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -6
+		y = 1
+		
+		cost = 3
+		available_if_capitulated = yes

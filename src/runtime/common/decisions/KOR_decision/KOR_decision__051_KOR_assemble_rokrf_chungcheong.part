@@ -1,0 +1,48 @@
+
+	
+	KOR_assemble_rokrf_chungcheong = {
+		icon = GFX_decision_generic_military
+		priority = 99
+		allowed = { original_tag = KOR }
+		available = {
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = {
+				1145 = { is_controlled_by = ROOT }
+				1149 = { is_controlled_by = ROOT }
+			}		#Chungcheong
+		}
+		days_remove = 3
+		complete_effect = {
+		}
+		cancel_trigger = {
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			OR = {
+				1145 = {	#Chungcheong
+					is_not_controlled_by_ROOT_or_subject = yes
+				}
+				1149 = {	#Chungcheong
+					is_not_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = KOR_assemble_rokrf_tt
+			hidden_effect = {
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				1145 = {
+					create_unit = {
+					    division = "name = \"Je 6 Yugyeok-Yeodan 'Chungcheong'\" division_template = \"Yugyeok-Yeodan\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					    owner = ROOT
+					}
+				}
+				1149 = {
+					create_unit = {
+					    division = "name = \"Je 7 Yugyeok-Yeodan 'Chungcheong'\" division_template = \"Yugyeok-Yeodan\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					    owner = ROOT
+					}
+				}
+			}
+		}
+		ai_will_do = { base = 100 }
+		fire_only_once = yes
+	}

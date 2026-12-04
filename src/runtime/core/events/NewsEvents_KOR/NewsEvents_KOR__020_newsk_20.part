@@ -1,0 +1,46 @@
+
+
+#Fall of Seoul (CHI)
+news_event = {
+	id = newsk.20
+	title = newsk.20.title
+	desc = newsk.20.desc
+	picture = GFX_newsk_event_021
+
+	major = yes
+	
+	trigger = {
+		525 = { is_controlled_by = CHI }
+		525 = { is_owned_by = KOR }
+		CHI = { has_war_with = KOR }
+		NOT = { has_global_flag = fall_of_seoul_chi }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_seoul_chi
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.20.a
+		trigger = {
+			NOT = { tag = KOR }
+			NOT = { tag = CHI }
+		}
+	}
+	option = {
+		name = newsk.20.b
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsk.20.c
+		trigger = {
+			tag = CHI
+		}
+	}	
+}

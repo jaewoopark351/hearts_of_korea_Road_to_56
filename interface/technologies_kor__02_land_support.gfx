@@ -1,0 +1,90 @@
+#20261203_kpopmodder: Match the original HOK presentation responsibilities while preserving sprite IDs, assets and declaration order.
+spriteTypes = {
+
+
+
+
+	######## Infantry & mechs
+	
+	
+	SpriteType = {
+		name = "GFX_KOR_tech_trucks_medium"
+		texturefile = "gfx/interface/technologies/KOR_motorized_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_motorized_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/KOR_motorized_equipment_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_motorised_infantry_medium"
+		texturefile = "gfx/interface/technologies/KOR_motorised_infantry.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_motorized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/KOR_motorised_infantry.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mechanised_infantry_medium"
+		texturefile = "gfx/interface/technologies/KOR_mechanised_infantry.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mechanised_infantry2_medium"
+		texturefile = "gfx/interface/technologies/KOR_mechanised_infantry2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mechanised_infantry3_medium"
+		texturefile = "gfx/interface/technologies/KOR_mechanised_infantry3.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_amphibious_mechanized_infantry_medium"
+		texturefile = "gfx/interface/technologies/KOR_amphibious_mech_1.dds"
+	}	
+	SpriteType = {
+		name = "GFX_KOR_amphibious_mechanized_infantry_2_medium"
+		texturefile = "gfx/interface/technologies/KOR_amphibious_mech_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_motorized_rocket_unit_medium"
+		texturefile = "gfx/interface/technologies/KOR_motorized_rocket_unit.dds"
+    }
+	SpriteType = {
+		name = "GFX_KOR_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/KOR_basic_equipment.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/KOR_infantry_equipment_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_improved_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/KOR_infantry_equipment_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/KOR_infantry_equipment_3.dds"
+	}
+	
+	#LaR armored cars
+	SpriteType = {
+	    name = "GFX_KOR_armored_car1_medium"
+	    texturefile = "gfx/interface/technologies/KOR_armored_car_equipment_1.dds"
+	}
+    SpriteType = {
+	    name = "GFX_KOR_armored_car2_medium"
+	    texturefile = "gfx/interface/technologies/KOR_armored_car_equipment_2.dds"
+    }
+    SpriteType = {
+	    name = "GFX_KOR_armored_car3_medium"
+	    texturefile = "gfx/interface/technologies/KOR_armored_car_equipment_3.dds"
+    }
+    SpriteType = {
+	    name = "GFX_KOR_armored_car_at_upgrade_medium"
+		texturefile = "gfx/interface/technologies/KOR_armored_car_equipment_3.dds"
+	}
+	
+	# NSB railway guns
+	SpriteType = {
+		name = "GFX_KOR_railway_gun_medium"
+		texturefile = "gfx/interface/technologies/KOR_railway_gun.dds"
+	}
+}

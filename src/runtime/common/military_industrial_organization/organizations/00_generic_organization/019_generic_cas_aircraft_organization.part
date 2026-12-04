@@ -1,0 +1,258 @@
+
+
+
+#CAS AIRCRAFT MANUFACTURER - Based on Junkers / Ilyushin
+generic_cas_aircraft_organization = {
+	icon = GFX_idea_generic_air_manufacturer_1
+
+	allowed = {
+		always = no # Archetype only - countries using it have their own verisons
+	}
+
+	equipment_type = {
+		small_plane_cas_airframe
+		cv_small_plane_cas_airframe
+	}
+
+	research_categories = {	mio_cat_all_cas_and_modules }
+	
+	tree_header_text = {
+		text = mio_header_production
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_engines
+		x = 3
+	}
+
+	tree_header_text = {
+		text = mio_header_wings
+		x = 5
+	}
+
+	tree_header_text = {
+		text = mio_header_weapons
+		x = 7
+	}
+
+	initial_trait = {
+		name = generic_mio_initial_trait_cas_aircraft_designer
+
+		equipment_bonus = {
+			air_ground_attack = 0.05
+			maximum_speed = -0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_selectional_construction
+		name = generic_mio_trait_selectional_construction
+		icon = GFX_generic_mio_department_icon_plane_cas_line_efficiency
+
+		position = { x=0 y=0 }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_low_altitude_attacks
+		name = generic_mio_trait_low_altitude_attacks
+		icon = GFX_generic_mio_trait_icon_defense
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_selectional_construction
+
+		equipment_bonus = {
+			air_defence = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_canopies_and_firewalls
+		name = generic_mio_trait_canopies_and_firewalls
+		icon = GFX_generic_mio_trait_icon_reliability
+
+		position = { x=1 y=0 }
+		relative_position_id = generic_mio_trait_selectional_construction
+
+		equipment_bonus = {
+			air_defence = 0.05
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_automatic_pull_out
+		name = generic_mio_trait_automatic_pull_out
+		icon = GFX_generic_mio_department_icon_plane_cas_quality
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_canopies_and_firewalls
+
+		all_parents = { generic_mio_trait_canopies_and_firewalls }
+
+		equipment_bonus = {
+			air_ground_attack = 0.05
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_integrated_armor_designs
+		name = generic_mio_trait_integrated_armor_designs
+		icon = GFX_generic_mio_trait_icon_defense
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_canopies_and_firewalls
+
+		all_parents = { generic_mio_trait_canopies_and_firewalls }
+
+		equipment_bonus = {
+			air_defence = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_gull_wings
+		name = generic_mio_trait_gull_wings
+		icon = GFX_generic_mio_trait_icon_air_ground_attack		
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_low_altitude_attacks
+
+		mutually_exclusive = { generic_mio_trait_reinforced_wings }
+
+		equipment_bonus = {
+			air_ground_attack = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_reinforced_wings
+		name = generic_mio_trait_reinforced_wings
+		icon = GFX_generic_mio_department_icon_plane_cas_combat
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_gull_wings
+
+		mutually_exclusive = { generic_mio_trait_gull_wings }
+
+		equipment_bonus = {
+			air_ground_attack = 0.03
+			air_attack = 0.03
+			air_defence = 0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_heavily_armed_aircraft
+		name = generic_mio_trait_heavily_armed_aircraft
+		icon = GFX_generic_mio_department_icon_plane_cv_cas_offense
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_gull_wings
+
+		any_parent = { generic_mio_trait_gull_wings generic_mio_trait_reinforced_wings }
+
+		equipment_bonus = {
+			air_attack = 0.05
+			air_ground_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_air_brakes
+		name = generic_mio_trait_air_brakes
+		icon = GFX_generic_mio_trait_icon_air_ground_attack			
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_gull_wings
+
+		all_parents = { generic_mio_trait_gull_wings }
+
+		equipment_bonus = {
+			air_ground_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_wingborne_fuel_tanks
+		name = generic_mio_trait_wingborne_fuel_tanks
+		icon = GFX_generic_mio_trait_icon_naval_range
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_reinforced_wings
+
+		all_parents = { generic_mio_trait_reinforced_wings }
+
+		equipment_bonus = {
+			air_range = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_bombs
+		name = generic_mio_trait_bombs
+		icon = GFX_generic_mio_trait_icon_air_ground_attack			
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_air_brakes
+
+		all_parents = { generic_mio_trait_air_brakes }
+
+		mutually_exclusive = { generic_mio_trait_rockets }
+
+		equipment_bonus = {
+			air_ground_attack = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_rockets
+		name = generic_mio_trait_rockets
+		icon = GFX_generic_mio_department_icon_plane_cas_combat		
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_wingborne_fuel_tanks
+
+		all_parents = { generic_mio_trait_wingborne_fuel_tanks }
+
+		mutually_exclusive = { generic_mio_trait_bombs }
+
+		equipment_bonus = {
+			air_ground_attack = 0.05
+			air_agility = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_heat_bombs
+		name = generic_mio_heat_bombs
+		icon = GFX_generic_mio_department_icon_plane_cas	
+
+		position = { x=1 y=0 }
+		relative_position_id = generic_mio_trait_reinforced_wings
+
+		equipment_bonus = {
+			air_ground_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_cluster_bombs
+		name = generic_mio_cluster_bombs
+		icon = GFX_generic_mio_trait_icon_air_ground_attack	
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_heat_bombs
+
+		all_parents = { generic_mio_heat_bombs }
+
+		equipment_bonus = {
+			air_ground_attack = 0.05
+		}
+	}
+}

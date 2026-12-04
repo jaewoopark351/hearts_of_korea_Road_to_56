@@ -1,0 +1,30 @@
+
+
+	completion_reward = {
+		FRA = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = CHI_reach_out_to_france
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = ROOT
+				value = 100
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ROOT
+				value = 100
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = ROOT
+				value = 100
+			}
+			add_ai_strategy = {
+				type = support
+				id = ROOT
+				value = 100
+			}
+		}
+	}

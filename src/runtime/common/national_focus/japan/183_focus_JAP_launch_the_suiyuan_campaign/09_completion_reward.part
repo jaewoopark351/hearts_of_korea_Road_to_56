@@ -1,0 +1,33 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_launch_the_suiyuan_campaign_tt
+			declare_war_on = {
+				target = SHX
+				type = take_state_focus
+			}	
+			MEN = {
+				add_to_war = {
+				    targeted_alliance = ROOT
+				    enemy = SHX
+				    hostility_reason = asked_to_join
+				}
+			}
+			add_named_threat = { threat = 1 name = JAP_began_the_suiyuan_campaign }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			SHX = {
+				country_event = {
+					id = SEA_japan_foreign_policy.31
+					hours = 1
+				}	
+			}
+
+			hidden_effect = {
+				activate_mission = JAP_the_suiyuan_offensive_mission
+				set_country_flag = JAP_suiyuan_campaign_has_started_flag
+			}
+
+		}

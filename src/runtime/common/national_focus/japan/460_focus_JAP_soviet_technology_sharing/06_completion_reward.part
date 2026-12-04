@@ -1,0 +1,29 @@
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = JAP_soviet_technology_sharing
+				uses = 1
+				bonus = 0.5
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				name = JAP_soviet_technology_sharing
+				uses = 1
+				bonus = 0.5
+				category = support_tech
+			}
+			SOV = {
+				add_tech_bonus = {
+					name = JAP_soviet_technology_sharing
+					uses = 1
+					bonus = 0.5
+					category = infantry_weapons
+				}
+				add_tech_bonus = {
+					name = JAP_soviet_technology_sharing
+					uses = 1
+					bonus = 0.5
+					category = support_tech
+				}
+			}
+		}

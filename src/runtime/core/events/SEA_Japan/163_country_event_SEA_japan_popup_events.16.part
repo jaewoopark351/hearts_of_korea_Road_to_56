@@ -1,0 +1,169 @@
+
+
+# The Emperor Nominates a new Prime Minister - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.16
+	title = SEA_japan_popup_events.16.t
+	desc = SEA_japan_popup_events.16.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# The Liberal Machida Chūji
+	option = {
+		name = SEA_japan_popup_events.16.a
+		ai_chance = {
+			base = 50 
+			modifier = {
+				factor = 0 
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_COMMUNIST
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = COMMUNIST
+					}
+					has_country_flag = JAP_AI_RANDOM_COMMUNIST_2
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = COMMUNIST_2
+					}
+				}
+			}
+		}
+		
+		IF = {
+			limit = {
+				NOT = {
+					has_country_leader = {
+						ruling_only = yes
+						character = JAP_machida_chuuji
+					}	
+				}
+			}
+			add_country_leader_role = {
+				character = JAP_machida_chuuji
+				promote_leader = yes
+				country_leader = {
+					ideology = liberalism
+					expire = "1989.1.1.1"
+					traits = { HUN_popular_liberal } 
+				}
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = JAP_unity_cabinet_party_long
+				name = JAP_unity_cabinet_party
+			}	
+		}
+		ELSE = {
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.05
+			}	
+			add_political_power = 75
+			set_party_name = {
+				ideology = democratic
+				long_name = JAP_unity_cabinet_party_long
+				name = JAP_unity_cabinet_party
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		country_event = {
+			id = SEA_japan_popup_events.17
+			days = 7
+		}
+
+	}
+
+	# The Socialist Abe Isoo
+	option = {
+		name = SEA_japan_popup_events.16.b
+		ai_chance = {
+			base = 30 
+			modifier = {
+				factor = 0
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_DEMOCRATIC
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = DEMOCRATIC
+					}
+				}
+			}
+		}
+		
+		add_country_leader_role = {
+			character = JAP_abe_isoo
+			promote_leader = yes
+			country_leader = {
+				ideology = socialism
+				expire = "1989.1.1.1"
+				traits = { JAP_socialist_politician } 
+			}
+		}
+		set_party_name = {
+			ideology = democratic
+			long_name = JAP_unity_cabinet_party_long
+			name = JAP_unity_cabinet_party
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		country_event = {
+			id = SEA_japan_popup_events.17
+			days = 7
+		}
+
+	}
+
+	# President of the House of Peers, Tokugawa Iesato
+	option = {
+		name = SEA_japan_popup_events.16.c
+		ai_chance = {
+			base = 20 
+			modifier = {
+				factor = 0 
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_COMMUNIST
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = COMMUNIST
+					}
+					has_country_flag = JAP_AI_RANDOM_COMMUNIST_2
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = COMMUNIST_2
+					}
+				}
+			}
+		}
+		
+		add_country_leader_role = {
+			character = JAP_tokugawa_iesato
+			promote_leader = yes
+			country_leader = {
+				ideology = conservatism
+				expire = "1989.1.1.1"
+				traits = { JAP_popular_diplomat } 
+			}
+		}
+		set_party_name = {
+			ideology = democratic
+			long_name = JAP_unity_cabinet_party_long
+			name = JAP_unity_cabinet_party
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		country_event = {
+			id = SEA_japan_popup_events.17
+			days = 7
+		}
+
+	}
+
+}

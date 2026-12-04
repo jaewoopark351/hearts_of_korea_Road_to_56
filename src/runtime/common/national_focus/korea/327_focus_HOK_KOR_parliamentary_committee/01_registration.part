@@ -1,0 +1,10 @@
+		id = HOK_KOR_parliamentary_committee
+		#20260922_kpopmodder: Distinguish parliament with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_parliamentary_committee
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_strengthen_government_support
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = -5
+		y = 2
+		cost = 5

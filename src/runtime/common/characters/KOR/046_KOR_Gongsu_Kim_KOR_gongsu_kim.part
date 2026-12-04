@@ -1,0 +1,39 @@
+
+
+	KOR_Gongsu_Kim={
+		name=KOR_gongsu_kim
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Gongsu_Kim"
+				small="GFX_Portrait_KOR_Gongsu_Kim_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = gongsu_kim
+			ledger = air
+			allowed = {
+				has_completed_focus = KOR_organization_rokasf
+			}
+			traits = {
+				air_airborne_1
+			}
+			cost = 50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		corps_commander={
+			traits = { commando paratrooper }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			
+			visible = { 
+				has_completed_focus = KOR_organization_rokasf 
+			}
+		}
+		
+	}

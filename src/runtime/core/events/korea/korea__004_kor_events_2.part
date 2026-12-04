@@ -1,0 +1,143 @@
+
+
+#Civilwar_Commie
+country_event = {
+	id = kor_events.2
+	title = kor_events.2.t
+	desc = kor_events.2.d
+	picture = GFX_report_event_ger_civil_war
+
+	is_triggered_only = yes
+	
+	#civil war starts
+	option = {
+		name = kor_events.2.a
+		hidden_effect = {
+			start_civil_war = {
+				ruling_party = communism
+				ideology = democratic
+				size = 0.5
+				navy_ratio = 0.01
+				capital = 525
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				states = { 525 919 1150 918 1152 1144 1145 1149 527 1151 917 1153 716 745 328 717 714 761 715 }
+			}
+			division_template = {
+				name = "Nonong-jeokwi-Sadan"
+				priority = 1
+				template_counter = 69
+				division_names_group = KOR_INF_01
+				regiments = {
+					militia = { x = 0 y = 0 }
+					militia = { x = 0 y = 1 }
+					militia = { x = 0 y = 2 }
+			
+	      		 	militia = { x = 1 y = 0 }
+					militia = { x = 1 y = 1 }
+					militia = { x = 1 y = 2 }
+			
+	     		 	militia = { x = 2 y = 0 }
+					militia = { x = 2 y = 1 }
+					militia = { x = 2 y = 2 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }      		
+					artillery = { x = 0 y = 1 }
+					engineer = { x = 0 y = 2 }
+				}
+			}
+			
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 920 }
+				create_unit = {
+					division = "name = \"Je 1 Nonong-jeokwi-Sadan 'Jeok-gi'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 2 Nonong-jeokwi-Sadan 'Seoul-Nodongja'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 3 Nonong-jeokwi-Sadan 'Yesulin-Dongmaeng'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 4 Nonong-jeokwi-Sadan 'Busanhang-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 5 Nonong-jeokwi-Sadan 'Maleukeuseu'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 6 Nonong-jeokwi-Sadan 'Geumsok-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 7 Nonong-jeokwi-Sadan 'Hae-bang'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 8 Nonong-jeokwi-Sadan 'Minjoo-Nochong'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 9 Nonong-jeokwi-Sadan 'Jinbo-Daehaksaeng'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 10 Nonong-jeokwi-Sadan 'Jeonguk-Gyowon-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 11 Nonong-jeokwi-Sadan 'Geonseol-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 12 Nonong-jeokwi-Sadan 'Yeosong-Haebang'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 13 Nonong-jeokwi-Sadan 'Jeon Bong-jun'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+			}
+			news_event = { id = newsk.2 hours = 6 }
+		}
+		custom_effect_tooltip = GER_fascism_civil_war_tt
+		
+		random_other_country = {
+			limit = {
+				original_tag = KOR
+				has_government = democratic
+			}
+			load_oob = "KOR_Korean_Civil_War_democratic"
+			remove_ideas = KOR_legacy_of_resistance
+		}
+
+		KOR_provisional_peoples_committee = {
+			add_country_leader_role = {
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = stalinism
+				}
+				promote_leader = yes
+			}
+		}
+		
+		add_field_marshal_role = {
+			character = KOR_Wonbong_Kim
+			traits = { infantry_officer trait_cautious militias_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		
+		KOR_Gyungcheon_Kim = {
+			promote_leader = yes
+		}
+	}
+}

@@ -1,0 +1,21 @@
+
+
+	completion_reward = {
+		every_army_leader = {
+			add_logistics = 1
+		}
+		add_ideas = CHI_modern_logistics
+		add_tech_bonus = {
+			name = CHI_modern_logistics
+			bonus = 1.0
+			uses = 1
+			technology = tech_field_hospital
+			technology = tech_field_hospital2
+			technology = tech_field_hospital3
+			technology = tech_field_hospital4
+			technology = tech_logistics_company
+			technology = tech_logistics_company2
+			technology = tech_logistics_company3
+			technology = tech_logistics_company4
+		}
+	}

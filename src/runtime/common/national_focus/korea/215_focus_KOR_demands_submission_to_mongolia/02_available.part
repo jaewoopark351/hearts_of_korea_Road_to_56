@@ -1,0 +1,5 @@
+
+		available = {
+			is_subject = no
+			not = { has_war_with = MON }
+		}

@@ -1,0 +1,22 @@
+
+
+		completion_reward = {
+
+			add_timed_idea = {
+				idea = JAP_striking_the_sleeping_bear
+				days = 365
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			create_wargoal = {
+				type = topple_government
+				target = SOV
+				expire = 0
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_peace_out_soviets_dec_tt
+			
+		}

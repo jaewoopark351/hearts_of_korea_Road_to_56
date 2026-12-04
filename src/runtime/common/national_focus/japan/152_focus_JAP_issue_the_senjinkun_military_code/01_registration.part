@@ -1,0 +1,6 @@
+		id = JAP_issue_the_senjinkun_military_code
+		icon = GFX_focus_SOV_mobilization_plan
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 4
+		y = 1
+		relative_position_id = JAP_imperial_rule_assistance_association

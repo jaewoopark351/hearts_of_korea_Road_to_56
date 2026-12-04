@@ -1,0 +1,18 @@
+
+
+		completion_reward = {
+				
+			add_ideas = JAP_senbu_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_unlock_senbu_occupation_law_tt
+			show_ideas_tooltip = senbu_occupation_law_fake_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			country_event = {
+				id = SEA_japan_foreign_policy.41
+			}	
+
+		}

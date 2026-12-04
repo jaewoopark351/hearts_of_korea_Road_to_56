@@ -1,0 +1,66 @@
+
+
+country_event = { #FROM proposes tightened federation
+	id = SEA_japan_foreign_policy.76
+	title = SEA_japan_foreign_policy.76.t
+	desc = SEA_japan_foreign_policy.76.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = { #sounds good
+		name = SEA_japan_foreign_policy.76.a
+		ai_chance = {
+			base = 100
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.77
+				hours = 12
+			}
+		}
+		custom_effect_tooltip = GAME_OVER_TT
+		effect_tooltip = {
+			FROM = {
+				annex_country = {
+					target = ROOT
+					transfer_troops = yes
+				}
+			}
+		}
+
+	}
+	option = { #no way
+		name = SEA_japan_foreign_policy.76.b
+		ai_chance = {
+			base = 0
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.78
+				hours = 12
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				set_autonomy = {
+					target = ROOT
+					autonomy_state = autonomy_free
+					end_wars  = no
+					end_civil_wars = no
+				}	
+				remove_from_faction = ROOT
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				create_wargoal = {
+					type = annex_everything
+					target = ROOT 
+					expire = 0
+				}
+			}
+		}
+
+	}
+}

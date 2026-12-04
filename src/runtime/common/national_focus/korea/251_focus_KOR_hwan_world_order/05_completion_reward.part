@@ -1,0 +1,7 @@
+
+		
+		completion_reward = {
+			unlock_decision_tooltip = kor_rise_of_greater_hwan
+			add_ideas = KOR_the_hwan_empire_idea
+			every_state = { add_claim_by = KOR }
+		}

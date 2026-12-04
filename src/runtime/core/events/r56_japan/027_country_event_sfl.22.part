@@ -1,0 +1,15 @@
+
+
+#no peace with china
+country_event = {
+	id = sfl.22
+	title = sfl.22.t
+	desc = sfl.22.d
+	picture = GFX_report_event_chinese_soldiers_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sfl.22.a
+	}
+}

@@ -1,0 +1,68 @@
+
+
+#SOV accept east siberia
+country_event = {
+	id = kor_events.12
+	title = kor_events.12.t
+	desc = kor_events.12.d
+	picture = GFX_report_event_SOV_demands
+	
+	is_triggered_only = yes
+	
+	option = {	#great!
+		name = kor_events.12.a
+		ai_chance = {
+			base = 10
+		}
+		KOR = {
+			transfer_state = 408
+			transfer_state = 409
+			transfer_state = 657
+			transfer_state = 560
+			transfer_state = 655
+			transfer_state = 561
+			transfer_state = 574
+			transfer_state = 644
+			transfer_state = 562
+			transfer_state = 822
+			transfer_state = 637
+			transfer_state = 874
+			transfer_state = 877
+			transfer_state = 876
+			transfer_state = 875
+			
+			add_state_core = 408
+			add_state_core = 409
+			add_state_core = 657
+			add_state_core = 560
+			add_state_core = 655
+			add_state_core = 561
+			add_state_core = 574
+			add_state_core = 644
+			add_state_core = 562
+			add_state_core = 822
+			add_state_core = 637
+			add_state_core = 874
+			add_state_core = 877
+			add_state_core = 876
+			add_state_core = 875
+		}
+		SOV = {
+			remove_state_core = 408
+			remove_state_core = 409
+			remove_state_core = 657
+			remove_state_core = 560
+			remove_state_core = 655
+			remove_state_core = 561
+			remove_state_core = 574
+			remove_state_core = 644
+			remove_state_core = 562
+			remove_state_core = 822
+			remove_state_core = 637
+			remove_state_core = 874
+			remove_state_core = 877
+			remove_state_core = 876
+			remove_state_core = 875
+		}
+	}
+}

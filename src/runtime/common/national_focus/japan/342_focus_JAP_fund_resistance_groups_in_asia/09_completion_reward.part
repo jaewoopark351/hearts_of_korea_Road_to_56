@@ -1,0 +1,14 @@
+
+
+		completion_reward = {
+
+			add_political_power = 50
+			add_command_power = 25
+			set_rule = { can_send_volunteers = yes }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			custom_effect_tooltip = JAP_fund_resistance_groups_in_asia_tt
+			JAP_set_up_asian_resistance_states = yes
+
+		}

@@ -1,0 +1,20 @@
+
+
+
+# Answer from WTT_communist_china wtt_warlord_vs_prc.31 - No
+country_event = {
+	id = wtt_warlord_vs_prc.33
+	title = wtt_warlord_vs_prc.33.t
+	desc = wtt_warlord_vs_prc.33.desc
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_warlord_vs_prc.33.a
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+		}
+	}
+}

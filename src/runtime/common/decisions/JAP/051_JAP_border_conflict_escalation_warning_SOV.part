@@ -1,0 +1,51 @@
+
+
+	# Mission for defender warning FROM can escalate to war at any point is coming
+	JAP_border_conflict_escalation_warning_SOV = {
+
+		icon = border_war
+
+		allowed = { always = no } #Activated from effect
+		visible = { hidden_trigger = { NOT = { has_border_war_with = JAP } } }
+		cancel_if_not_visible = yes 
+
+		available = {
+			#var:ROOT.defender_state_vs_@FROM = {
+			#	has_ROOT_at_least_1_div_in_current_state_scope = yes
+			#}
+			hidden_trigger = { always = no }
+		}
+
+		war_with_target_on_timeout = yes
+		ai_will_do = {
+			base = 0
+			modifier = {
+				
+			}
+		}
+
+		days_mission_timeout = 30
+
+		fire_only_once = yes
+
+		is_good = no
+
+		timeout_effect = {
+			custom_effect_tooltip = from_cannot_escalate
+			custom_effect_tooltip = effects_if_border_conflict_is_lost
+			effect_tooltip = {
+				JAP = {
+					add_doctrine_cost_reduction = {
+						name = sov_jap_border_conflict_won
+						category = land_doctrine
+						cost_reduction = 0.5
+					}
+					add_tech_bonus = {
+						name = sov_jap_border_conflict_won
+						category = armor
+						bonus = 1.0
+					}
+				}
+			}
+		}		
+	}

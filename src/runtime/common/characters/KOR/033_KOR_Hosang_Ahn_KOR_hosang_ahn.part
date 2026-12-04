@@ -1,0 +1,21 @@
+
+
+	KOR_Hosang_Ahn={
+		name=KOR_hosang_ahn
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Hosang_Ahn_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = hosang_ahn
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { has_completed_focus = KOR_empowering_the_nrsc }
+			traits  = {
+				fascist_demagogue propaganda_expert
+			}
+		}
+	}

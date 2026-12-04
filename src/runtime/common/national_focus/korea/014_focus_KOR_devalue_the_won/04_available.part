@@ -1,0 +1,13 @@
+
+		available = {
+			KOR = {
+				has_civil_war = no
+			}
+			OR = {
+				KOR = { has_completed_focus = KOR_independent_party_in_power }
+				KOR = { has_completed_focus = KOR_liberal_party_sole_power }
+				KOR = { has_completed_focus = KOR_formation_of_the_provisional_peoples_committee }
+				KOR = { has_completed_focus = KOR_establishment_of_the_national_salvation_army }
+				KOR = { has_completed_focus = KOR_take_control_the_radio_media }
+			}
+		}

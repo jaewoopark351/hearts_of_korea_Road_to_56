@@ -1,0 +1,38 @@
+
+
+# Siam Submits to out Demands - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.8
+	title = SEA_japan_foreign_policy.8.t
+	desc = SEA_japan_foreign_policy.8.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# And order is restored
+	option = {
+		name = SEA_japan_foreign_policy.8.a
+		ai_chance = {
+			base = 100
+		}
+
+		set_autonomy = {
+			target = FROM
+			autonomous_state = autonomy_wtt_imperial_protectorate
+			end_wars = no
+			end_civil_wars = no
+		}
+
+		add_ai_strategy = {
+			type = protect
+			id = SIA
+			value = 100
+		}
+
+		JAP_setup_faction_wide_aoe_effects_root = yes
+
+	}
+
+}

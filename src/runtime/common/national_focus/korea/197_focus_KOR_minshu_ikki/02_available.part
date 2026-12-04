@@ -1,0 +1,13 @@
+
+		available = {
+			KOR = { has_government = democratic 
+					is_subject = no
+					#20261119_kpopmodder: Allow this uprising focus without requiring Korean faction leadership.
+			}
+			JAP = {
+				#20261119_kpopmodder: Allow the Korean uprising focus against either AI- or human-controlled Japan.
+				NOT = {
+					has_government = democratic
+				}
+			}
+		}

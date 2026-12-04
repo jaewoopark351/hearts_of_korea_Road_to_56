@@ -1,0 +1,83 @@
+
+
+	# Send Jodbajab to Mongolia
+	JAP_send_jodbajab_to_mongolia_decision  = {
+
+		priority = 27
+
+		icon = GFX_decision_onmap_recruit_operative
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			NOT = {
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+			NOT = {
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+			MON = {
+				custom_trigger_tooltip = {
+					tooltip = JAP_send_collabs_to_mongolia_trigger_tt
+					set_temp_variable = { MON_rw_support = party_popularity@neutrality }
+					add_to_temp_variable = { MON_rw_support = party_popularity@fascism }
+					check_variable = { MON_rw_support > 0.35 }
+				}
+			}
+			OR = {
+				MEN = {
+					exists = yes
+					is_ally_with = ROOT
+				}
+				MEN = {
+					exists = no
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 50
+
+		complete_effect = { 
+
+			custom_effect_tooltip = JAP_send_jodbajab_to_mongolia_decision_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.55
+					hours = 12
+					random_hours = 24
+				}	
+			}
+
+			set_country_flag = JAP_sent_jodbajab_to_mongolia
+
+		}
+
+	}

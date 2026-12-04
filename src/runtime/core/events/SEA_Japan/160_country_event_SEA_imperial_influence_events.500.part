@@ -1,0 +1,66 @@
+
+
+# The Navy Demands we Strike South - event for JAP
+country_event = {
+	id = SEA_imperial_influence_events.500
+	title = SEA_imperial_influence_events.500.t
+	desc = SEA_imperial_influence_events.500.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	trigger = {
+
+		original_tag = JAP
+
+		# So that the 1-year timer on the mission allows a hisotrical date to happen within
+		date > 1941.06.01
+
+		date < 1942.02.01
+		
+		# So that you are going down a branch that actually has the specified focus 
+		OR = {
+			has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors
+			has_completed_focus = JAP_sea_purge_the_kodoha_faction
+		}
+
+		# So that said focus hasn't already been taken 
+		NOT = {
+			has_completed_focus = JAP_strike_the_southern_road
+		}
+
+		# They can't do this if they are subdued
+		JAP_naval_faction_is_not_subdued = yes
+
+		# They won't do this if you are at war with the Soviets
+		NOT = {
+			has_war_with = SOV
+		}
+
+		# They won't do this if you are already at war with the West
+		NOT = {
+			has_war_with = USA
+			has_war_with = ENG
+		}
+
+		has_civil_war = no
+		is_subject = no
+
+	}
+
+	mean_time_to_happen = { days = 35 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	# Preparations must be made with haste!
+	option = {
+		name = SEA_imperial_influence_events.500.a
+
+		activate_mission = JAP_naval_faction_demands_strike_south_happen_mission 
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		custom_effect_tooltip = take_the_strike_south_focus_tt
+		
+	}
+}

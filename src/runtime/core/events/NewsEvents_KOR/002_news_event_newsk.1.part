@@ -1,0 +1,44 @@
+
+
+# Humiliation in Manchuria
+news_event = {
+	id = newsk.1
+	title = newsk.1.title
+	desc = newsk.1.desc
+	picture = GFX_news_event_072
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		set_global_flag = humiliation_in_manchuria
+	}
+	
+	option = {
+		name = newsk.1.a
+		trigger = {
+			NOT = { tag = KOR }
+			NOT = { tag = JAP }
+			NOT = { tag = CHI }
+		}
+	}
+	option = {
+		name = newsk.1.b
+		trigger = {
+			tag = JAP
+		}
+	}
+	option = {
+		name = newsk.1.c
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsk.1.d
+		trigger = {
+			tag = CHI
+		}
+	}
+}

@@ -1,0 +1,41 @@
+
+
+# Manchurian Guerillas Spotted in the East - event for MON
+country_event = {
+	id = SEA_japan_foreign_policy.56
+	title = SEA_japan_foreign_policy.56.t
+	desc = SEA_japan_foreign_policy.56.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# It is now do or die, prepare for the worst!
+	option = { 
+		name = SEA_japan_foreign_policy.56.a
+
+		add_stability = -0.05
+
+		add_popularity = {
+			ideology = ROOT
+			popularity = -0.05
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_possible_country = {
+			limit = {
+				has_character = MAN_jonjurjab
+			}
+			set_nationality = {
+			    target_country = ROOT
+			    character = MAN_jonjurjab
+			}
+		}
+
+		set_country_flag = MON_jonjurjab_arrived_in_the_country_flag
+
+	}
+
+}

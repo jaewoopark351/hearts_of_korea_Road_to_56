@@ -1,0 +1,34 @@
+
+
+# Notification event for Phillipines upon USA giving full sovereignty to the Phillipines
+country_event = {
+	id = wtt_japan.107
+	title = wtt_japan.104.t
+	desc = wtt_japan.107.desc
+	picture = GFX_report_event_generic_usa_treaty
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.107.a
+		ai_chance = {
+			base = 1
+		}
+		effect_tooltip = {
+			FROM = { set_autonomy = { target = PHI autonomy_state = autonomy_free } }
+		}
+		IF = {
+			limit = {
+				JAP = {
+					is_faction_leader = yes
+				}
+			}
+			JAP = {
+				add_to_faction = ROOT
+			}
+		}
+		hidden_effect = {
+			news_event = { id = wtt_news.26 hours = 6 }
+		}
+	}
+}

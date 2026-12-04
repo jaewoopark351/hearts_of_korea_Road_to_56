@@ -1,0 +1,7 @@
+		HOK_KOR_us_defense_cost_sharing_1 = {
+			picture = HOK_KOR_us_defense_cost_sharing_1
+			allowed = { original_tag = KOR }
+			removal_cost = -1
+			cancel = { OR = { NOT = { country_exists = USA } has_war_with = USA } }
+			modifier = { consumer_goods_factor = 0.05 }
+		}

@@ -1,0 +1,23 @@
+
+
+		completion_reward = {
+
+			TIB = {
+				country_event = {
+					id = SEA_japan_foreign_policy.22
+					days = 2
+					random_days = 4
+				}	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_an_expedition_to_tibet_tt
+			
+			add_ai_strategy = {
+				type = protect
+				id = TIB
+				value = 100
+			}
+			
+		}

@@ -1,0 +1,39 @@
+
+
+#	focus = {	#56 CUT FOCUS
+#		id = JAP_reeducation_campaign
+#		icon = GFX_goal_generic_propaganda
+#		prerequisite = { focus = JAP_the_fate_of_the_imperial_family }
+#		x = 1
+#		y = 1
+#		relative_position_id = JAP_the_fate_of_the_imperial_family
+#
+#		cost = 10
+#
+#		ai_will_do = {
+#			factor = 2
+#		}
+#
+#		available = {
+#			has_stability < 0.7
+#		}
+#
+#		bypass = {
+#
+#		}
+#
+#		cancel_if_invalid = yes
+#		continue_if_invalid = no
+#		available_if_capitulated = no
+#
+#		search_filters = { FOCUS_FILTER_STABILITY }
+#		completion_reward = {
+#			JAP_big_government_faction_gain = yes
+#
+#			custom_effect_tooltip = generic_skip_one_line_tt
+#
+#			add_ideas = JAP_reeducation_campaign
+#		}
+#	}
+
+	focus = {

@@ -1,0 +1,10 @@
+
+
+	shortcut = { 
+		name = JAP_okadas_military_purge_speech_shortcut
+		target = JAP_okadas_military_purge_speech
+		scroll_wheel_factor = 0.6
+		trigger = {
+			has_dlc = "No Compromise, No Surrender"
+		}
+	}

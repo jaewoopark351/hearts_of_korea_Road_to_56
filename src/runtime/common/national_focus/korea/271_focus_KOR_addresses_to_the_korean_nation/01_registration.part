@@ -1,0 +1,11 @@
+		id = KOR_addresses_to_the_korean_nation
+		icon = GFX_focus_generic_support_the_left_right
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_emperors_order
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 3
+		
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = yes

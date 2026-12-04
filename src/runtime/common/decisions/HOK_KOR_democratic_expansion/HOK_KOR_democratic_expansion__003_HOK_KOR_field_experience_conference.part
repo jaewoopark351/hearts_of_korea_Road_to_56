@@ -1,0 +1,47 @@
+
+	#20260921_kpopmodder: Bound the optional field-experience exchange to one paid activity with real wartime or volunteer participation.
+	HOK_KOR_field_experience_conference = {
+		icon = generic_army_support
+		visible = { has_completed_focus = HOK_KOR_expeditionary_lessons }
+		available = {
+			has_government = democratic
+			has_capitulated = no
+			OR = {
+				has_war = yes
+				any_other_country = { has_volunteers_amount_from = { tag = ROOT count > 0 } }
+			}
+		}
+		cost = 35
+		days_remove = 30
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_government = democratic }
+				AND = {
+					has_war = no
+					NOT = { any_other_country = { has_volunteers_amount_from = { tag = ROOT count > 0 } } }
+				}
+			}
+		}
+		cancel_effect = { }
+		remove_effect = {
+			if = {
+				limit = {
+					has_government = democratic
+					has_capitulated = no
+					OR = {
+						has_war = yes
+						any_other_country = { has_volunteers_amount_from = { tag = ROOT count > 0 } }
+					}
+				}
+				#20260921_kpopmodder: Strengthen the paid one-time field-experience conference without changing its participation or cancellation rules.
+				army_experience = 25
+			}
+		}
+	}
+}
+
+#20260921_kpopmodder: Adapt Japanese customs invitations for later or previously declining faction members; agreements remain voluntary and finite.
+HOK_KOR_asian_cooperation_category = {

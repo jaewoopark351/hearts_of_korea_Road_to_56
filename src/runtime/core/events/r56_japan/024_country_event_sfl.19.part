@@ -1,0 +1,130 @@
+
+
+#peace with japan?
+country_event = {
+	id = sfl.19
+	title = sfl.19.t
+	desc = sfl.19.d
+	picture = GFX_report_event_chinese_soldiers_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			NOT = {
+				has_country_flag = KMT_no_seperate_peace_with_JAP_flag
+			}
+		}
+		name = sfl.19.a
+		ai_chance = { base = 100 }
+		JAP = {
+			country_event = { id = sfl.20 }
+		}
+		custom_effect_tooltip = sfl_jap_forfeit_land
+		hidden_effect = {
+			if = {
+				limit = {
+					MEN = {
+						exists = yes
+						has_war_with = CHI
+					}
+				}
+				annex_country = {
+					target = MEN
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					MAN = {
+						exists = yes
+						has_government = fascism
+						has_war_with = CHI
+					}
+				}
+				annex_country = {
+					target = MAN
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					PGR = {
+						exists = yes
+						has_war_with = CHI
+					}
+				}
+				annex_country = {
+					target = PGR
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					RGR = {
+						exists = yes
+						has_war_with = CHI
+					}
+				}
+				annex_country = {
+					target = RGR
+					transfer_troops = no
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = CHI
+					OR = {
+						is_owned_by = JAP
+					}
+				}
+				CHI = {
+					transfer_state = PREV
+				}
+			}
+		}
+		white_peace = JAP
+	}
+	
+	option = {
+		trigger = {
+			NOT = {
+				has_country_flag = KMT_no_seperate_peace_with_JAP_flag
+			}
+		}
+		name = sfl.19.b
+		ai_chance = { base = 0 }
+		JAP = {
+			country_event = { id = sfl.20 }
+		}
+		custom_effect_tooltip = sfl_jap_forfeit_land
+		hidden_effect = {
+			every_state = {
+				limit = {
+					is_core_of = CHI
+					OR = {
+						is_owned_by = JAP
+						is_owned_by = MEN
+					}
+				}
+				CHI = {
+					transfer_state = PREV
+				}
+			}
+		}
+		white_peace = JAP
+		custom_effect_tooltip = sfl_later_war_with_jap
+		hidden_effect = {
+			country_event = { id = sfl.21 days = 30 }
+		}
+	}
+	
+	option = {
+		name = sfl.19.c
+		custom_effect_tooltip = sfl_cant_peace_with_axis_later
+		ai_chance = { base = 0 }
+		JAP = {
+			country_event = { id = sfl.22 }
+		}
+	}
+}

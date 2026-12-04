@@ -1,0 +1,53 @@
+
+
+		completion_reward = {
+
+			add_political_power = 100
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_way = yes
+
+			add_to_variable = { JAP_the_imperial_way_drift_defence_factor = 0.15 tooltip = drift_defence_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					NOT = {
+						has_country_flag = banned_democratic_flag
+					}
+				}
+				hidden_effect = {
+					set_temp_variable = {
+						var = ban_ideology_var
+						value = party_popularity@democratic
+					}
+					multiply_temp_variable = {
+						var = ban_ideology_var
+						value = -1
+					}
+					add_popularity = {
+						ideology = democratic
+						popularity = ban_ideology_var
+					}
+					multiply_temp_variable = {
+						var = ban_ideology_var
+						value = 0.66
+					}
+					set_country_flag = banned_democratic_flag				
+				}
+				remove_democratic_spirits_effect = yes 
+				custom_effect_tooltip = ban_democratic_party_tt
+				add_stability = ban_ideology_var
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_can_no_longer_manually_promote_civ_government_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_blocked_from_favoring_the_government_flag
+			}
+
+		}

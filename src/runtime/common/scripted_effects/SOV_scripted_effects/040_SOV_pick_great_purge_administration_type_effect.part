@@ -1,0 +1,22 @@
+
+
+SOV_pick_great_purge_administration_type_effect = {
+	#JUST IN CASE WE ADD AN EXTRA GREAT PURGE. COULD BE DELETED AND THE EXTRA STEP SKIPPED IF NOT
+	if = {
+		limit = { #As long as someone can be purged, go ahead
+			any_character = {
+				is_character_slot = political_advisor
+				NOT = { #NKVDs have their own purge
+					is_character = SOV_genrikh_yagoda
+					is_character = SOV_nikolay_yezhov
+					is_character = SOV_lavrenty_beriya
+				}
+				SOV_character_can_be_purged = yes
+			}
+		}
+		SOV_trigger_great_purge_moscow_trial_effect = yes
+	}
+	else = {
+		#log = "What are you doing the Great Purge of administration is not available you madman"
+	}
+}

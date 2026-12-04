@@ -1,0 +1,21 @@
+
+
+		CHL = {
+			minor = yes
+			history = CHL_GATHERING_STORM_DESC
+			ideology = democratic
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			label = { country_america }
+			ideas = {
+				idea_CHL_near_anarchic_society
+				idea_CHL_the_Hacienda_inquilinaje_system
+				idea_CHL_repubican_guard
+				CHL_the_mapuche_conflict
+			}
+			focuses = {
+				CHL_policies_of_arturo_alessandri
+				CHL_commence_the_counter_revolution
+				CHL_avenge_the_pacification_of_araucania
+			}
+		}

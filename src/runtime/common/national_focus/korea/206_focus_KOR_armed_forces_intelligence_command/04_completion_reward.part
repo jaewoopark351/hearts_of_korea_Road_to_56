@@ -1,0 +1,14 @@
+
+		
+		completion_reward = {
+			add_ideas = KOR_armed_forces_intelligence_command
+			if = {
+				limit = { 
+					has_dlc = "La Resistance" 
+				}
+				create_intelligence_agency = {
+					name = "Gukgun-Jeongbo-Saryeongbu"
+					icon = GFX_intelligence_agency_logo_kor
+				}
+			}
+		}

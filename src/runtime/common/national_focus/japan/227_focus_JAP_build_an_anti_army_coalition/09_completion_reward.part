@@ -1,0 +1,22 @@
+
+
+		completion_reward = {
+				
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.05
+			}	
+
+			add_political_power = 75
+
+			add_war_support = -0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			unlock_decision_tooltip = {
+			    decision = JAP_hold_speech_in_the_imperial_diet_decision
+			    show_effect_tooltip = yes
+			    show_modifiers = yes
+			}
+			
+		}

@@ -1,0 +1,96 @@
+
+
+SOV_approach_sinkiang_diplomacy_effect = {
+	add_ai_strategy = {
+		type = befriend
+		id = SIK			
+		value = 15
+	}
+	add_ai_strategy = {
+		type = alliance
+		id = SIK		
+		value = 15
+	}
+	SIK = {
+		add_ai_strategy = {
+			type = befriend
+			id = SOV			
+			value = 10
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = CHI		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = PRC		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = XSM		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = SHX		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = YUN		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = GXC		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = MEN		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = MAN		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = GDC		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = XIC		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = SND		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = KHM		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = NXM		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = GSM		
+			value = -5
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = HBC		
+			value = -5
+		}
+	}
+}

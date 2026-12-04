@@ -1,0 +1,22 @@
+
+
+		available = {
+			has_tech = excavation1
+			OR = {
+				333 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				672 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				334 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				1014 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				916 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+				669 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			}
+			951 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			671 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			336 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			605 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			325 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			597 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			614 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			602 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+			564 = { state_is_fully_controlled_by_ROOT_or_subject = yes }
+		}

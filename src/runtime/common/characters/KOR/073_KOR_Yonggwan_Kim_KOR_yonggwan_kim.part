@@ -1,0 +1,14 @@
+
+
+	KOR_Yonggwan_Kim = {
+		name=KOR_yonggwan_kim
+		portraits={
+			army={
+				large = GFX_Portrait_KOR_Yonggwan_Kim
+			}
+		}
+		scientist = {
+			traits = { scientist_trait_armored_specialist }
+			skills = { specialization_land = 1 }
+		}
+	}

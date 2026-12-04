@@ -1,0 +1,7 @@
+
+
+		completion_reward = {
+			JAP_add_or_modify_imperial_navy = yes
+			add_to_variable = { JAP_navy_naval_detection = 0.05 tooltip = naval_detection_tt }
+			add_to_variable = { JAP_navy_convoy_escort_efficiency = 0.1 tooltip = convoy_escort_efficiency_tt }
+		}

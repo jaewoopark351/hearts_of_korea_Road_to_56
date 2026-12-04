@@ -1,0 +1,15 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					has_completed_focus = JAP_empower_the_emperor
+				}
+				add_country_leader_trait = JAP_the_heavenly_sovereign_trait
+			}
+			ELSE = {
+				add_country_leader_trait = JAP_guided_by_amaterasu_trait
+			}
+			
+		}

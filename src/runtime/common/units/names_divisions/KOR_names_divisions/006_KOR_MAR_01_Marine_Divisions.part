@@ -1,0 +1,45 @@
+
+
+
+KOR_MAR_01 = 
+{
+	name = "Marine Divisions"
+
+	for_countries = { KOR }
+
+	can_use = { always = yes }
+
+	division_types = { "marine" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je %d Haebyeong-Sadan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je %d Haebyeong-Sadan 'Hae-ryong'" }						#1~2 Historical ROKMC Divisions
+		2 = { "Je %d Haebyeong-Sadan 'Cheong-ryong'" }
+		3 = { "Je %d Haebyeong-Sadan 'Hwang-ryong'" }					#Marine Corps Universe Easter-egg
+		5 = { "Je %d Haebyeong-Sadan 'Jeok-ryong'" }					#Fictional Marine Division starts here
+		6 = { "Je %d Haebyeong-Sadan 'Heuk-ryong'" }
+		7 = { "Je %d Haebyeong-Sadan 'Chang-ryong'" }
+		8 = { "Je %d Haebyeong-Sadan 'Un-ryong'" }
+		9 = { "Je %d Haebyeong-Sadan 'Baek-ryong'" }
+		11 = { "Je %d Haebyeong-Sadan 'Nok-ryong'" }
+		12 = { "Je %d Haebyeong-Sadan 'Gong-ryong'" }
+		13 = { "Je %d Haebyeong-Sadan 'Seo-ryong'" }
+		15 = { "Je %d Haebyeong-Sadan 'In-ryong'" }
+		16 = { "Je %d Haebyeong-Sadan 'Sang-ryong'" }
+		17 = { "Je %d Haebyeong-Sadan 'Geom-ryong'" }
+		19 = { "Je %d Haebyeong-Sadan 'Hwa-ryong'" }
+		20 = { "Je %d Haebyeong-Sadan 'Shin-ryong'" }
+		21 = { "Je %d Haebyeong-Sadan 'Geum-ryong'" }
+		22 = { "Je %d Haebyeong-Sadan 'Deung-ryong'" }
+		23 = { "Je %d Haebyeong-Sadan 'Myeong-ryong'" }
+		25 = { "Je %d Haebyeong-Sadan 'Do-ryong'" }
+		26 = { "Je %d Haebyeong-Sadan 'Su-ryong'" }
+	}
+}

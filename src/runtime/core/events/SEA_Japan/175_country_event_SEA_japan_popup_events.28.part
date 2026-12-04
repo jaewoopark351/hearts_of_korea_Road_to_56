@@ -1,0 +1,194 @@
+
+
+# A Rural Base of Operations - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.28
+	title = SEA_japan_popup_events.28.t
+	desc = SEA_japan_popup_events.28.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+	
+	# Hokkaido is perfect
+	option = {
+		name = SEA_japan_popup_events.28.a
+		ai_chance = {
+			base = 50
+		}
+		trigger = {
+
+			536 = {
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = JAP_state_infiltrated_by_the_jcp
+					}	
+				}
+			}
+
+		}
+		
+		IF = {
+			limit = {
+				536 = {
+					NOT = {
+						has_dynamic_modifier = {
+							modifier = JAP_state_infiltrated_by_the_jcp
+						}	
+					}
+				}
+			}
+			536 = {
+				IF = {
+					limit = {
+						has_dynamic_modifier = {
+							modifier = JAP_state_under_army_control
+						}
+					}
+					remove_dynamic_modifier = {
+						modifier = JAP_state_under_army_control
+					}
+				}
+				IF = {
+					limit = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = JAP_state_under_rebel_control
+							}
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = JAP_state_under_rebel_control
+					}
+				}
+				add_dynamic_modifier = {
+					modifier = JAP_state_infiltrated_by_the_jcp
+				}
+				set_state_flag = JAP_communists_chose_this_state_as_headquarters_flag
+			}
+		}
+
+
+	}
+
+	# Shikoku is remote enough
+	option = {
+		name = SEA_japan_popup_events.28.b
+		ai_chance = {
+			base = 30
+		}
+		trigger = {
+
+			530 = {
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = JAP_state_infiltrated_by_the_jcp
+					}	
+				}
+			}
+
+		}
+		
+		IF = {
+			limit = {
+				530 = {
+					NOT = {
+						has_dynamic_modifier = {
+							modifier = JAP_state_infiltrated_by_the_jcp
+						}	
+					}
+				}
+			}
+			530 = {
+				IF = {
+					limit = {
+						has_dynamic_modifier = {
+							modifier = JAP_state_under_army_control
+						}
+					}
+					remove_dynamic_modifier = {
+						modifier = JAP_state_under_army_control
+					}
+				}
+				IF = {
+					limit = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = JAP_state_under_rebel_control
+							}
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = JAP_state_under_rebel_control
+					}
+				}
+				add_dynamic_modifier = {
+					modifier = JAP_state_infiltrated_by_the_jcp
+				}
+				set_state_flag = JAP_communists_chose_this_state_as_headquarters_flag
+			}
+		}
+
+
+	}
+
+	# Establish a branch in Kagoshima
+	option = {
+		name = SEA_japan_popup_events.28.c
+		ai_chance = {
+			base = 20
+		}
+		trigger = {
+
+			1105 = {	#56 -	South Kyushu
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = JAP_state_infiltrated_by_the_jcp
+					}	
+				}
+			}
+
+		}
+		
+
+		IF = {
+			limit = {
+				1105 = {	#56 -	South Kyushu
+					NOT = {
+						has_dynamic_modifier = {
+							modifier = JAP_state_infiltrated_by_the_jcp
+						}	
+					}
+				}
+			}
+			1105 = {	#56 -	South Kyushu
+				IF = {
+					limit = {
+						has_dynamic_modifier = {
+							modifier = JAP_state_under_army_control
+						}
+					}
+					remove_dynamic_modifier = {
+						modifier = JAP_state_under_army_control
+					}
+				}
+				IF = {
+					limit = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = JAP_state_under_rebel_control
+							}
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = JAP_state_under_rebel_control
+					}
+				}
+				add_dynamic_modifier = {
+					modifier = JAP_state_infiltrated_by_the_jcp
+				}
+				set_state_flag = JAP_communists_chose_this_state_as_headquarters_flag
+			}
+		}
+
+	}
+}

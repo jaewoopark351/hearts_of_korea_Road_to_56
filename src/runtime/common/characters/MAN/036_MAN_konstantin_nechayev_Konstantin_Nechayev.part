@@ -1,0 +1,49 @@
+
+	
+	MAN_konstantin_nechayev = {
+		name = "Konstantin Nechayev"
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAN/r56_portrait_MAN_konstantin_nechayev.dds"
+				small = "gfx/interface/ideas/man/advisors/r56_idea_MAN_advisor_konstantin_nechayev.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MAN_konstantin_nechayev
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				NOT = {
+					SOV = { 
+						has_idea = SOV_konstantin_nechaev
+					}
+				}
+				OR = {#56
+					has_completed_focus = MAN_white_russian_advisers_2
+				}
+			}
+			traits = {
+				army_chief_morale_1
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer war_hero }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			visible = {
+				NOT = {
+					SOV = { 
+						has_idea = SOV_konstantin_nechaev
+					}
+				}
+				OR = {#56
+					has_completed_focus = MAN_white_russian_advisers_2
+				}
+			}
+		}
+	}

@@ -1,0 +1,5 @@
+
+
+SOV_reset_specific_random_target_override_effect = {
+	set_variable = { SOV_specific_random_purge_targets_override = -1 }
+}

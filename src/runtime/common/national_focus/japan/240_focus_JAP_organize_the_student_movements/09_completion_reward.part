@@ -1,0 +1,24 @@
+
+
+		completion_reward = {
+
+			add_political_power = 50
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_organize_the_student_movements_tt
+			show_ideas_tooltip = JAP_widespread_protests_and_sabotage_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			unlock_decision_tooltip = {
+			    decision = JAP_spread_socialist_propaganda_in_campuses_decision
+			    show_effect_tooltip = yes
+			    show_modifiers = no
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_organized_student_protests_flag
+			}
+			
+		}

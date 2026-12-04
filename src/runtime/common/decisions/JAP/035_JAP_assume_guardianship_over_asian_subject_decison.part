@@ -1,0 +1,108 @@
+
+
+	# Assume Guardianship over §Y[FROM.GetNameDef]§! (SEA verison guardian decision)
+	JAP_assume_guardianship_over_asian_subject_decison = {
+		icon = GFX_decision_jap_pacific_guardian
+
+		priority = 50
+	
+		allowed = {
+		}
+
+		ai_will_do = {
+			base = 25
+		}
+		
+		visible = {
+			has_completed_focus = JAP_free_colonized_asian_countries
+		}
+		available = {
+			NOT = { has_country_flag = JAP_currently_trying_to_become_a_nations_guardian_flag }
+		}
+
+		target_array = global.asian_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_subject = yes
+	        	NOT = {
+	        		# Shouldn't be doable on India 
+	        		original_tag = RAJ
+	        	}
+	        	OVERLORD = {
+	        		capital_scope = {
+	        			NOT = {
+	        				is_on_continent = asia
+	        			}
+	        		}
+	        	}
+	        	NOT = {
+	        		has_war_with = ROOT
+	        		is_subject_of = ROOT
+	        	}
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 75		
+		fire_only_once = yes
+
+		days_remove = 30
+
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = { flag = JAP_currently_trying_to_become_a_nations_guardian_flag value = 1 days = 31 }
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_trying_to_become_a_nations_guardian_flag
+			}
+			IF = {
+				limit = {
+					# This is only to avoid being spammed with errors for no particular reason when scoping to their overlord
+					FROM = {
+						is_subject = yes
+					}
+				}
+				FROM = {
+					OVERLORD = {
+						country_event = {
+							id = SEA_japan_foreign_policy.115
+							hours = 6
+							random_hours = 12
+						}	
+					}
+					set_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+				}
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				FROM = {
+					drop_cosmetic_tag = yes
+				}
+				puppet = {
+				    target = FROM
+				    end_wars = yes
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					exists = no
+					is_subject = no
+					is_subject_of = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_trying_to_become_a_nations_guardian_flag
+			}
+		}
+	}

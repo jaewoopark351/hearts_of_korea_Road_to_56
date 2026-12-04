@@ -1,0 +1,18 @@
+
+
+#situation of house of lee
+country_event = {
+	id = kor_events.42
+	title = kor_events.42.t
+	desc = kor_events.42.d
+	picture = GFX_report_event_jap_imperial_family
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.42.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

@@ -1,0 +1,10 @@
+
+		bypass = {
+			OR = {
+				NOT = { country_exists = KOR }
+				NOT = { country_exists = NKR }
+				MAN = { has_government = communism }
+				is_in_faction_with = KOR
+				is_in_faction_with = NKR
+			}
+		}

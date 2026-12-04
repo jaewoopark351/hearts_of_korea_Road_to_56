@@ -1,0 +1,65 @@
+
+
+country_event = { # Proclamation of the Reorganized Government - event for RNG
+	id = SEA_japan_foreign_policy.49
+	title = SEA_japan_foreign_policy.49.t
+	desc = SEA_japan_foreign_policy.49.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Prosperity is within sight!
+		name = SEA_japan_foreign_policy.49.a	
+		
+		JAP_setup_faction_wide_aoe_effects_from = yes	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		hidden_effect = {
+
+			delete_unit_template_and_units = {
+				division_template = "Peacebuilding National Army Division"
+				disband = yes #if yes, will refund equipment/manpower.
+			}
+
+			division_template = {
+				name = "Peacebuilding National Army Division"
+				division_names_group = CHI_INF_01
+				role = garrison
+				template_counter = 110
+				is_locked = no
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+				}
+			}
+
+		}
+
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				is_fully_controlled_by = ROOT
+			}
+			create_unit = {
+			    division = "name = \"1st Peacebuilding National Army Division\" division_template = \"Peacebuilding National Army Division\" start_experience_factor = 0.3 start_equipment_factor = 0.9"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"2nd Peacebuilding National Army Division\" division_template = \"Peacebuilding National Army Division\" start_experience_factor = 0.3 start_equipment_factor = 0.9"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"3rd Peacebuilding National Army Division\" division_template = \"Peacebuilding National Army Division\" start_experience_factor = 0.3 start_equipment_factor = 0.9"
+			    owner = ROOT
+			}
+		}
+
+	}
+}

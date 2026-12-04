@@ -1,0 +1,75 @@
+
+
+		completion_reward = {
+
+			add_political_power = 75
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			USA = {
+				country_event = {
+					id = SEA_japan_foreign_policy.35
+					hours = 12
+					random_hours = 24
+				}	
+			}
+			effect_tooltip = {
+				USA = {
+					IF = {
+						limit = {
+							NOT = {
+								has_war_with = JAP
+							}
+						}
+						add_war_support = -0.05
+					}
+					ELSE = {
+						add_timed_idea = {
+							idea = JAP_pro_japanese_sentiments_for_usa_idea
+							days = 180
+						}	
+					}
+				}
+			}
+			
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				JAP_create_john_farnsworth_operative = yes
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			IF = {
+				limit = {
+					USA = {
+						NOT = {
+							has_war_with = ROOT
+						}
+					}
+				}
+				add_opinion_modifier = {
+					target = USA
+					modifier = japanese_committee_on_trade_and_information_pom
+				}	
+				USA = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = japanese_committee_on_trade_and_information_pom
+					}	
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = CHI_reach_out_for_help_tt
+
+			hidden_effect = {
+				set_global_flag = { 
+					flag = JAP_has_recently_tried_to_block_usa_support_for_china_flag 
+					value = 1 
+					days = 121 
+				}
+			}
+			
+		}

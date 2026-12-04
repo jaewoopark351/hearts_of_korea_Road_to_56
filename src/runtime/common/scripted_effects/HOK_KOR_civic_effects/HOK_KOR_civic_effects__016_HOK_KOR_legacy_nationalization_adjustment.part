@@ -1,0 +1,14 @@
+
+
+#20261011_kpopmodder: Register an inherited legacy focus once while leaving the selected new policy untouched.
+HOK_KOR_legacy_nationalization_adjustment = {
+	HOK_KOR_initialize_civic_system = yes
+	if = {
+		limit = { tag = KOR NOT = { has_country_flag = HOK_KOR_legacy_nationalization_registered } }
+		add_to_variable = { HOK_KOR_chaebol_influence = -20 }
+		add_to_variable = { HOK_KOR_civic_influence = 10 }
+		add_to_variable = { HOK_KOR_institutional_capture = -5 }
+		set_country_flag = HOK_KOR_legacy_nationalization_registered
+		HOK_KOR_sync_civic_state = yes
+	}
+}

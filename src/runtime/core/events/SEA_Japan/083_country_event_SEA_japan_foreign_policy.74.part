@@ -1,0 +1,39 @@
+
+
+# [FROM.GetNameDefCap] Seeks our Protection - event for JAP
+country_event = { 
+	id = SEA_japan_foreign_policy.74
+	title = SEA_japan_foreign_policy.74.t
+	desc = SEA_japan_foreign_policy.74.desc
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	option = { # Very well
+		name = SEA_japan_foreign_policy.74.a
+		ai_chance = {
+			base = 100
+		}
+		
+		effect_tooltip = {
+			puppet = {
+			    target = FROM
+			    end_wars = yes
+			}
+		}
+
+	}
+
+	#option = { # We don't need them
+	#	name = SEA_japan_foreign_policy.74.b
+	#	ai_chance = {
+	#		base = 0
+	#	}
+	#	
+	#	remove_from_faction = FROM
+	#
+	#}
+
+}

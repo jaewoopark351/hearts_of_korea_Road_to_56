@@ -1,0 +1,33 @@
+
+
+SOV_clear_targeted_relation_modifiers_effect = {
+	#log = "Effect Called"
+	every_other_country = {
+		limit = {
+			capital_scope = { is_on_continent = europe }
+			SOV = {
+				has_relation_modifier = {
+					target = PREV
+					modifier = SOV_face_western_fascism_static
+				}
+			}
+		}
+		#log = "Removing shit in [THIS.GetName]"
+		SOV = {
+			remove_relation_modifier = {
+				target = PREV
+				modifier = SOV_face_western_fascism_static
+			}
+		}
+	}
+	#log = "------- SPACE -------"
+	GER = {
+		SOV = {
+			remove_relation_modifier = {
+				target = PREV
+				modifier = SOV_face_western_fascism_static
+			}
+			#log = "[GER.getname] is now clean"
+		}
+	}
+}

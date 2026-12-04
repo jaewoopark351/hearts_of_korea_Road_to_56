@@ -1,0 +1,31 @@
+
+
+	KOR_Eungjun_Lee={
+		name=KOR_eungjun_lee
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Eungjun_Lee"
+				small="GFX_Portrait_KOR_Eungjun_Lee_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = eungjun_lee
+			ledger = army
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				army_logistics_2
+			}
+			cost = 100
+		}
+		corps_commander={
+			traits={ career_officer infantry_officer organizer }
+			skill=3
+			attack_skill=2
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=3
+		}
+	}

@@ -1,0 +1,56 @@
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+KOR_alternate_plan_neutrality = {
+	name = "Neutrality Korea Plan"
+	desc = ""
+
+	allowed = {
+		original_tag = KOR
+	}
+	enable = {
+		has_game_rule = {
+			rule = KOR_ai_behavior
+			option = NEUTRALITY
+		}
+	}
+	abort = {
+
+	}
+
+	ai_national_focuses = {
+		KOR_urihwangsilsaranghoe
+		KOR_take_control_the_radio_media
+		KOR_devalue_the_won
+		KOR_support_light_industry_export
+		KOR_ask_the_ifc_to_invest
+		KOR_seoul_national_university_expansion
+		KOR_gyeongbu_expressway
+		KOR_gyeongui_expressway
+		KOR_first_new_city_plan
+		KOR_construction_boom
+		KOR_deoksugung_pyeonguihoe
+		KOR_revise_the_constitution
+		KOR_return_of_the_king
+		KOR_oppose_gyeyeonsu
+		KOR_reconstruction_confusian_order
+		KOR_revive_bibyeonsa
+		KOR_reform_military
+		KOR_emperors_order
+		KOR_modern_sejong_the_great
+		KOR_dedication_of_emperor
+		KOR_royal_guards_division
+		KOR_march_of_the_king
+		KOR_addresses_to_the_korean_nation
+	}
+
+	
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

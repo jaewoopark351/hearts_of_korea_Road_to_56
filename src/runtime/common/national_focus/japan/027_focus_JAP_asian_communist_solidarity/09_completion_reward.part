@@ -1,0 +1,29 @@
+
+
+		completion_reward = {
+			if = {
+				limit = {
+					event_target:WTT_communist_china = { is_faction_leader = yes }
+				}
+				event_target:WTT_communist_china = { country_event = generic.2 }
+			}
+			else_if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				event_target:WTT_communist_china = { country_event = generic.5 }
+			}
+			else = {
+				hidden_effect = {
+					save_event_target_as = alliance_inviter
+				}
+				create_faction_from_template = {
+					template = faction_template_JAP_pan_asian_revolutuonary_front
+					name = JAP_asian_communist_solidarity
+				}
+				custom_effect_tooltip = JAP_asian_communist_solidarity_tt
+				hidden_effect = {
+					event_target:WTT_communist_china = { country_event = generic.5 }
+				}
+			}
+		}

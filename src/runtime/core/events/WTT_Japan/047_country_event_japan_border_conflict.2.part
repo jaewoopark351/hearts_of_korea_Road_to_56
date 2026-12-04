@@ -1,0 +1,39 @@
+
+#Japan wins
+country_event = {
+	id = japan_border_conflict.2
+	title = japan_border_conflict.2.t
+	desc = japan_border_conflict.2.desc
+	picture = GFX_report_event_japanese_transport_soldiers
+
+	is_triggered_only = yes
+
+	option = {
+		name = japan_border_conflict.2.a
+		trigger = {
+			original_tag = JAP
+		}
+		add_tech_bonus = {
+			name = sov_jap_border_conflict_won
+			category = armor
+			bonus = 1.0
+		}
+		add_doctrine_cost_reduction = {
+			name = sov_jap_border_conflict_won
+			cost_reduction = 0.35
+			uses = 1
+			category = land_doctrine
+		}
+		hidden_effect = {
+			#set_country_flag = JAP_did_the_border_war_flag
+			set_country_flag = JAP_win_the_border_war_flag #R56
+		}
+	}
+	option = {
+		name = japan_border_conflict.2.b
+		trigger = {
+			original_tag = SOV
+		}
+		army_experience = 20
+	}
+}

@@ -1,0 +1,13 @@
+
+
+		completion_reward = {
+			add_political_power = 50
+			if = {
+				limit = {
+					has_country_leader = { character = JAP_emperor_hirohito } #Hirohito
+				}
+				remove_country_leader_trait = warrior_code
+			}
+			unlock_decision_category_tooltip = JAP_seek_alliances
+			news_event = {id = r56.news_event.31 hours = 6 }
+		}

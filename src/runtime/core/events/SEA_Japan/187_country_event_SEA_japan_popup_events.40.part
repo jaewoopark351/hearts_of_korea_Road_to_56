@@ -1,0 +1,194 @@
+
+
+# Worrying Reports of [JAP.GetAdjective] Expansionism - event for ENG, FRA, USA and HOL to embargo Japan 
+country_event = {
+	id = SEA_japan_popup_events.40
+	title = SEA_japan_popup_events.40.t
+	desc = SEA_japan_popup_events.40.desc
+	picture = GFX_report_event_generic_shanghai_clash
+
+	trigger = {
+
+		JAP = {
+			exists = yes
+			has_capitulated = no
+			has_civil_war = no
+			is_subject = no
+			has_added_tension_amount > 10 
+			has_offensive_war = yes
+			any_country = {
+				is_literally_china = yes
+				has_war_with = PREV
+			}
+		}
+
+		OR = {
+			# Wuhan 
+			1036 = {
+				OR = {
+					is_controlled_by = JAP
+					JAP = {
+						any_subject_country = {
+							controls_state = PREV
+						}
+					}
+				}
+			}
+			# Hanoi
+			671 = {
+				OR = {
+					is_controlled_by = JAP
+					JAP = {
+						any_subject_country = {
+							controls_state = PREV
+						}
+					}
+				}
+			}
+			# Changde 
+			750 = {
+				OR = {
+					is_controlled_by = JAP
+					JAP = {
+						any_subject_country = {
+							controls_state = PREV
+						}
+					}
+				}
+			}
+			# Yanan
+			1032 = {
+				OR = {
+					is_controlled_by = JAP
+					JAP = {
+						any_subject_country = {
+							controls_state = PREV
+						}
+					}
+				}
+			}
+		}
+
+		OR = {
+			original_tag = ENG
+			original_tag = FRA
+			original_tag = USA
+			original_tag = HOL
+		}
+
+		OR = {
+			any_controlled_state = {
+				OR = {
+					is_on_continent = asia
+					is_on_continent = australia
+				}
+			}
+			any_subject_country = {
+				any_controlled_state = {
+					OR = {
+						is_on_continent = asia
+						is_on_continent = australia
+					}
+				}
+			}
+		}
+
+		NOT = {
+			has_country_flag = country_has_gotten_warrying_reports_of_japanese_expansion_flag
+			is_embargoing = JAP
+		}
+
+		JAP = {
+			NOT = {
+				has_government = ROOT
+			}
+		}
+		
+		NOT = {
+			has_war_with = JAP
+		}
+
+		has_civil_war = no
+
+		is_subject = no
+
+	}
+
+	mean_time_to_happen = { days = 70 }
+
+	hidden = no
+
+	fire_only_once = no
+
+	immediate = {
+		set_country_flag = country_has_gotten_warrying_reports_of_japanese_expansion_flag
+	}
+
+	# We can not keep supplying their war with our materials! 
+	option = {
+		name = SEA_japan_popup_events.40.a
+		ai_chance = { 
+			base = 75 
+		}
+
+		IF = {
+			limit = {
+				has_dlc = "By Blood Alone"
+			}
+			send_embargo = JAP
+			JAP = {
+				every_subject_country = {
+					ROOT = {
+						send_embargo = PREV
+					}
+				}
+			}
+		}
+		ELSE = {
+			add_opinion_modifier = {
+				target = JAP 
+				modifier = embargo
+			}
+			JAP = {
+				every_subject_country = {
+					ROOT = {
+						add_opinion_modifier = {
+							target = PREV 
+							modifier = embargo
+						}
+					}
+				}
+			}
+		}
+
+		JAP = {
+			country_event = {
+				id = SEA_japan_popup_events.41
+				hours = 6
+				random_hours = 30
+			}	
+		}
+		
+	}
+
+	# An Asian country won't pose a threat to us, it's fine
+	option = {
+		name = SEA_japan_popup_events.40.b
+		ai_chance = { 
+			base = 25 
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+
+		JAP = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = JAP_looked_the_other_way_opm
+			}	
+		}
+		
+	}
+
+}

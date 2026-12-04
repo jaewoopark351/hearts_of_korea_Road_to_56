@@ -1,0 +1,21 @@
+
+
+
+#check if the jap exist
+country_event = {
+	id = sfl.21
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		if = {
+			limit = {
+				JAP = {
+					exists = yes
+				}
+			}
+			country_event = { id = sfl.23 }
+		}
+	}
+}

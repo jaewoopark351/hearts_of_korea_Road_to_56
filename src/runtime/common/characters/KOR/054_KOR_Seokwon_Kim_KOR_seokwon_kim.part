@@ -1,0 +1,31 @@
+
+
+	KOR_Seokwon_Kim={
+		name=KOR_seokwon_kim
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Seokwon_Kim"
+				small="GFX_Portrait_KOR_Seokwon_Kim_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = seokwon_kim
+			ledger = army
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				army_regrouping_2
+			}
+			cost = 100
+		}
+		corps_commander={
+			traits={ infantry_officer ranger }
+			skill=3
+			attack_skill=4
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=1
+		}
+	}

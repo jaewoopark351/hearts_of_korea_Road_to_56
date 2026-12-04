@@ -1,0 +1,21 @@
+
+
+# [FROM.GetLeader] Signs a Defense Agreement - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.95
+	title = SEA_japan_foreign_policy.95.t
+	desc = SEA_japan_foreign_policy.95.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+
+	# Excellent!
+	option = {
+		name = SEA_japan_foreign_policy.95.a
+
+		give_guarantee = FROM
+		FROM = {
+			give_guarantee = ROOT
+		}
+
+	}
+}

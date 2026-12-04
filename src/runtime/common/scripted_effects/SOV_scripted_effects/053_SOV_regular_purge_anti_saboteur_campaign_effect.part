@@ -1,0 +1,9 @@
+
+
+### ANTI-SABOTEUR CAMPAIGN ###
+SOV_regular_purge_anti_saboteur_campaign_effect = {
+	country_event = NSB_soviet_paranoia_system_events.23 # TRIGGER EVENT
+
+	set_variable = { SOV_last_regular_purge_area = 2 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

@@ -1,0 +1,69 @@
+
+
+	JAP_establish_state_of_ceylon_decision = {
+
+		icon = GFX_decision_JAP_establish_state_of_ceylon
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 422
+			}
+		}
+
+		priority = 26
+
+		fire_only_once = yes
+
+		cost = 10
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			SRL = {
+				exists = no
+			}
+		}
+
+		available = {
+			
+			422 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = state_of_ceylon_tt
+
+			hidden_effect = {
+
+				# Sri Lankan States
+				422 = {
+					transfer_state_to = SRL
+					add_core_of = SRL
+				}
+
+				set_autonomy = {
+					target = SRL
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				SRL = {
+					set_cosmetic_tag = SRL_state_of_ceylon_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+				}
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+		}
+
+	}

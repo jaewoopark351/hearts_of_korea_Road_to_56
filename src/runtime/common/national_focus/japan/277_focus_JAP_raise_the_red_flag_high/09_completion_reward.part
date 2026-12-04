@@ -1,0 +1,43 @@
+
+
+		completion_reward = {
+
+			add_war_support = 0.1
+
+			every_neighbor_country = {
+				limit = {
+					NOT = {
+						has_government = communism
+					}
+				}
+				add_popularity = {
+					ideology = communism
+					popularity = 0.05
+				}	
+			}
+
+			IF = {
+				limit = {
+					JAP_giro_senoo = {
+						is_hired_as_advisor = yes
+					}
+					JAP_tsuji_jun = {
+						is_hired_as_advisor = yes
+					}
+					has_country_leader = {
+						ruling_only = yes
+						character = JAP_kanson_arahata 
+					}	
+				}
+				country_event = {
+					id = SEA_japan_popup_events.39
+				}	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_yoshio_shiga
+				
+			
+		}

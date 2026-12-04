@@ -1,0 +1,17 @@
+
+		
+		completion_reward = {
+			add_country_leader_role = {
+				character = KOR_Eun_Lee
+				country_leader={
+					ideology = despotism
+					expire="1965.3.1.1"
+					traits = {
+						inexperienced_monarch
+					}
+				}
+				promote_leader = yes
+			}
+			remove_ideas = KOR_home_of_the_free
+			country_event = { id = kor_events.43 }
+		}

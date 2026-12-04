@@ -1,0 +1,11 @@
+
+
+		available = {
+			has_tech = improved_ship_hull_carrier
+			custom_trigger_tooltip = {
+				tooltip = JAP_expand_hiratsuka_navy_arsenal_tt
+				NOT = {
+					has_idea = MTG_naval_treaty_adherent
+				}
+			}
+		}

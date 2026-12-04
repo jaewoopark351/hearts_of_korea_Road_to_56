@@ -1,0 +1,18 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_puppet_intellectual = {
+		random = no
+		sprite = 13
+		
+		war_support_factor = 0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+}

@@ -1,0 +1,15 @@
+
+	on_release_as_puppet = {
+		effect = {
+			if = {
+				limit = { 
+					AND = { 
+						TAG = KOR
+						is_subject_of = GER
+						GER = { has_government = fascism }
+					}
+				}
+				set_cosmetic_tag = KOR_reichskommissariat_fascism
+			}
+		}
+	}

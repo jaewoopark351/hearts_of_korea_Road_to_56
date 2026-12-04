@@ -1,0 +1,39 @@
+
+
+	MAN_jonjurjab = {
+		name = MAN_jonjurjab
+
+		portraits = {
+			army = {
+				large = GFX_portrait_MAN_jonjurjab
+				small = GFX_portrait_MAN_jonjurjab_small
+			}
+		}
+
+		corps_commander = {
+			traits = { cavalry_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+
+		advisor = {
+			slot = high_command
+			idea_token = MAN_jonjurjab
+			ledger = army
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				army_cavalry_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+	}

@@ -1,0 +1,28 @@
+
+	
+	MAN_ruan_zhenduo = {
+		name = "Ruan Zhenduo"
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_political_advisor_asia_2.dds"
+			}
+		}
+		country_leader={
+			ideology= fascism_ideology
+			expire="1967.7.17.1"
+			id=-1
+			traits={
+				eager_collaborator
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ruan_zhenduo
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				education_reformer
+			}
+		}
+	}

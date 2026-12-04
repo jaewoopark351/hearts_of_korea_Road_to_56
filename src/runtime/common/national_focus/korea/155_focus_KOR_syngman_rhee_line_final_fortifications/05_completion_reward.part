@@ -1,0 +1,24 @@
+
+		
+		completion_reward = {
+			custom_effect_tooltip = KOR_syngman_rhee_line_final_fortifications_tt
+			hidden_effect = {
+				1151 = {
+					add_building_construction = { type = bunker province = 11835 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 9918 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 9795 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 11828 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 6963 level = 2 instant_build = yes }
+				}
+				918 = {
+					add_building_construction = { type = bunker province = 906 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 9899 level = 2 instant_build = yes }
+				}
+				1152 = {
+					add_building_construction = { type = bunker province = 3803 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 3860 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 898 level = 2 instant_build = yes }
+					add_building_construction = { type = bunker province = 6944 level = 2 instant_build = yes }
+				}
+			}
+		}

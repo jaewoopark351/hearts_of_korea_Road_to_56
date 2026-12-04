@@ -1,0 +1,10 @@
+		id = KOR_korean_volunteer_corps
+		icon = GFX_focus_KOR_korean_volunteer_corps
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_korea_in_the_world
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		y = 4
+		cost = 5
+		available_if_capitulated = no

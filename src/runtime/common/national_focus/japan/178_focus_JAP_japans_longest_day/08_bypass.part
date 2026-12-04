@@ -1,0 +1,9 @@
+
+
+		bypass = {
+			OR = {
+				#has_war = no
+				is_subject = yes
+				has_government = democratic
+			}
+		}

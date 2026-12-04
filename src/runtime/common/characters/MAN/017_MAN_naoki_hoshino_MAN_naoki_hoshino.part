@@ -1,0 +1,55 @@
+
+	
+	MAN_naoki_hoshino = {
+		name = MAN_naoki_hoshino
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_political_advisor_asia_1.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MAN_naoki_hoshino
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+				has_completed_focus = MAN_support_hoshino_2
+				
+			}
+			traits = {
+				war_industrialist
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.3
+							localization = MAN_naoki_hoshino
+						}
+					}
+				}
+			}
+		}
+	}

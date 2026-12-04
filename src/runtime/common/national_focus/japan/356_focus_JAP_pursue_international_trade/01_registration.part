@@ -1,0 +1,6 @@
+		id = JAP_pursue_international_trade
+		icon = GFX_goal_generic_positive_trade_relations
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = 3
+		y = 1
+		relative_position_id = JAP_launch_the_income_doubling_plan

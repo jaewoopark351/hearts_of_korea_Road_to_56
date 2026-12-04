@@ -1,0 +1,10 @@
+
+
+JAP_zaibatsu_faction_is_not_subdued = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_zaibatsu_faction_is_not_subdued_tt
+		NOT = {
+			has_idea = JAP_zaibatsu_faction_tier_1
+		}
+	}
+}

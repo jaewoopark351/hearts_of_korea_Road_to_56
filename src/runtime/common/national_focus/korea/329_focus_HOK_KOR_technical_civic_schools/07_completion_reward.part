@@ -1,0 +1,26 @@
+
+		#20260921_kpopmodder: Strengthen the requested rewards while preserving other focus effects.
+		completion_reward = {
+			add_tech_bonus = { name = HOK_KOR_technical_civic_schools bonus = 0.25 uses = 1 category = electronics }
+			if = {
+				limit = {
+					525 = { is_owned_by = ROOT is_fully_controlled_by = ROOT free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+					919 = { is_owned_by = ROOT is_fully_controlled_by = ROOT free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+					1150 = { is_owned_by = ROOT is_fully_controlled_by = ROOT }
+					1145 = { is_owned_by = ROOT is_fully_controlled_by = ROOT free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+					1149 = { is_owned_by = ROOT is_fully_controlled_by = ROOT }
+				}
+				525 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+				}
+				919 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+				}
+				1145 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+				}
+			}
+		}

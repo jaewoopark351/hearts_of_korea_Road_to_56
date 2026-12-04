@@ -1,0 +1,64 @@
+
+
+#Provoke Japan - event for Japan - civilian factory sabotaged
+country_event = {
+	id = wtt_prc.22
+	title = wtt_prc.22.t
+	desc = wtt_prc.21.desc
+	picture = GFX_report_event_generic_ruins
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			FROM = {
+				country_event = { id = wtt_prc.30 days = 2 }
+			}
+		}
+	}
+	
+	option = {
+		name = wtt_prc.21.a #okay
+		country_event = { id = wtt_prc.20 days = 2 }
+		if = {
+			limit = {
+				MAN = {
+					is_subject_of = JAP
+					has_cosmetic_tag = MAN_kwantung_army
+				}
+			}
+			MAN = {
+				random_owned_state = {
+					limit = {
+						industrial_complex > 0
+					}
+					damage_building = {
+						type = industrial_complex
+						damage = 0.6
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_owned_state = {
+					NOT = { is_core_of = JAP }
+					industrial_complex > 0
+				}
+			}
+			random_owned_state = {
+				prioritize = { 525 527 1151 917 1153 918 1152 919 1150 920 1148 1144 1145 1149 1146 }
+				limit = {
+					industrial_complex > 0
+					NOT = {
+						is_core_of = JAP
+					}
+				}
+				damage_building = {
+					type = industrial_complex
+					damage = 0.4
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,18 @@
+
+
+		NOR = {
+			minor = yes
+			history = "NOR_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_europe }
+			ideas = {
+				NOR_haakon
+				NOR_policy_of_disarmament
+				NOR_aftermath_of_the_depression_3
+			}
+			focuses = {
+            	NOR_three_brothers
+          		NOR_ski_infantry
+				NOR_a_prosperous_kingdom
+			}
+		}

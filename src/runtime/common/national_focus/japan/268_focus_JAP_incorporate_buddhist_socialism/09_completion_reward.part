@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			add_ideas = JAP_buddhist_socialism_idea
+
+			IF = {
+				limit = {
+					NOT = {
+						has_country_flag = JAP_buddhist_socialist_takeover_flag
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				custom_effect_tooltip = available_political_advisor
+				show_ideas_tooltip = JAP_giro_senoo
+			}
+			
+		}

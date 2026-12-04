@@ -1,0 +1,63 @@
+
+
+		completion_reward = {
+				
+			custom_effect_tooltip = JAP_organize_the_fifth_column_tt
+
+			hidden_effect = {
+
+				delete_unit_template_and_units = {
+					division_template = "Kokumin Giyū Sentōtai"
+					disband = yes #if yes, will refund equipment/manpower.
+				}
+
+				division_template = {
+					name = "Kokumin Giyū Sentōtai"
+					division_names_group = JAP_MIL_01
+					role = garrison
+					template_counter = 113
+					override_model = JAP_militia_entity
+					is_locked = no
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+					}
+					support = {
+					}
+				}
+
+				random_owned_controlled_state = {
+					limit = { is_core_of = ROOT }
+					prioritize = { 282 530 533 }
+					create_unit = {
+						division = "name = \"1. Kokumin Giyū Sentōtai\" division_template = \"Kokumin Giyū Sentōtai\" start_experience_factor = 0.6" 
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"2. Kokumin Giyū Sentōtai\" division_template = \"Kokumin Giyū Sentōtai\" start_experience_factor = 0.6" 
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"3. Kokumin Giyū Sentōtai\" division_template = \"Kokumin Giyū Sentōtai\" start_experience_factor = 0.6" 
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"4. Kokumin Giyū Sentōtai\" division_template = \"Kokumin Giyū Sentōtai\" start_experience_factor = 0.6" 
+						owner = ROOT
+					}
+					create_unit = {
+						division = "name = \"5. Kokumin Giyū Sentōtai\" division_template = \"Kokumin Giyū Sentōtai\" start_experience_factor = 0.6" 
+						owner = ROOT
+					}
+				}
+
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_organize_the_fifth_column_2_tt
+			
+		}

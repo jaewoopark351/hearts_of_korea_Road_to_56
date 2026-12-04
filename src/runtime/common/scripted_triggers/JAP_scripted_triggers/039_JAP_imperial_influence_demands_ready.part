@@ -1,0 +1,5 @@
+
+
+JAP_imperial_influence_demands_ready = {
+	NOT = { has_country_flag = JAP_faction_demands_cooldown_flag }
+}

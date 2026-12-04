@@ -1,0 +1,18 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_imperial_way = yes
+
+			add_to_variable = { JAP_the_imperial_way_conscription_factor = 0.08 tooltip = conscription_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = kingoro_hashimoto
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_morihei_ueshiba
+			custom_effect_tooltip = available_chief_of_army
+			show_ideas_tooltip = JAP_kuniaki_koiso
+			
+		}

@@ -1,0 +1,6 @@
+		id = JAP_organize_underground_resistance
+		icon = GFX_focus_prc_infiltration
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = -2
+		y = 1
+		relative_position_id = JAP_anti_militarist_speeches_in_the_diet

@@ -1,0 +1,63 @@
+
+
+	# One People United under Shinto
+	JAP_one_people_united_under_shinto_decision  = {
+
+		priority = 14
+
+		icon = GFX_decision_generic_civil_support
+
+		ai_will_do = {
+			base = 2
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				has_completed_focus = JAP_a_new_take_on_state_shintoism
+				has_completed_focus = JAP_the_spirit_of_the_imperial_nation
+				has_completed_focus = JAP_enact_religious_organizations_law
+			}
+			#OR = {
+			#	has_government = neutrality
+			#	has_government = fascism
+			#}
+		}
+	
+		available = {
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			JAP_add_or_modify_state_shintoism = yes
+
+			add_to_variable = { JAP_state_shinotism_stability_factor = 0.1 tooltip = stability_factor_tt }
+			add_to_variable = { JAP_state_shinotism_war_support_factor = -0.1 tooltip = war_support_factor_tt }
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

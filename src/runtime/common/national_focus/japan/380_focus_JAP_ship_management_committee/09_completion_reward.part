@@ -1,0 +1,13 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_convoy_retreat_speed = 0.1 tooltip = convoy_retreat_speed_tt }
+			custom_effect_tooltip = JAP_ship_management_committee_tt
+
+			hidden_effect = {
+				add_ideas = JAP_ship_management_committee_idea
+			}
+		}

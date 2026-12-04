@@ -1,0 +1,145 @@
+
+
+# The Miyazaki Incident - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.29
+	title = SEA_japan_popup_events.29.t
+	desc = SEA_japan_popup_events.29.desc
+	picture = GFX_report_event_JAP_kodoha_coup_attempt_occupation
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# The Revolution has finally begun!
+	option = {
+		name = SEA_japan_popup_events.29.a
+		
+		# Kick off the communist civil war 
+
+		JAP_trigger_communist_civil_war = yes
+		hidden_effect = { 
+			IF = {
+				limit = {
+					any_country_with_original_tag = {
+						original_tag_to_check = JAP
+						controls_state = 524
+					}
+				}
+				524 = { transfer_state_to = CUG }
+			}
+		}
+
+	}
+
+	after = {
+
+		hidden_effect = {
+			random_country = {
+				limit = {
+					original_tag = JAP
+					has_government = democratic
+				}
+				every_other_country = {
+					limit = {
+						original_tag = JAP
+					}
+					PREV = {
+						declare_war_on = {
+						    target = PREV
+						    type = civil_war
+						}
+					}
+				}
+			}
+
+			every_core_state = {
+				limit = {
+					has_state_flag = JAP_mountain_villages_operation_units_active_here
+				}
+				create_unit = {
+					division = "division_template = \"Sanson Kōsakutai\" start_experience_factor = 0.1 start_equipment_factor = 0.7"
+					owner = ROOT
+					count = 2
+					allow_spawning_on_enemy_provs = yes
+				}
+			}	
+
+			IF = {
+				limit = {
+					any_country = {
+						original_tag = JAP
+						has_government = fascism
+						num_divisions < 20
+					}
+				}
+				random_country = {
+					limit = {
+						original_tag = JAP
+						has_government = fascism
+					}
+					random_state = {
+						limit = {
+							is_core_of = JAP
+							is_controlled_by = PREV
+						}
+						create_unit = {
+						    division = "name = \"14. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+						    owner = PREV
+						}
+						create_unit = {
+						    division = "name = \"15. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+						    owner = PREV
+						}
+						create_unit = {
+						    division = "name = \"16. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+						    owner = PREV
+						}
+						create_unit = {
+						    division = "name = \"17. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+						    owner = PREV
+						}
+					}
+				}
+				random_state = {
+					limit = {
+						is_core_of = JAP
+						is_controlled_by = PREV
+					}
+					create_unit = {
+					    division = "name = \"18. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+					    owner = PREV
+					}
+					create_unit = {
+					    division = "name = \"19. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+					    owner = PREV
+					}
+					create_unit = {
+					    division = "name = \"20. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+					    owner = PREV
+					}
+					create_unit = {
+					    division = "name = \"21. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+					    owner = PREV
+					}
+				}
+				random_state = {
+					limit = {
+						is_core_of = JAP
+						is_controlled_by = PREV
+					}
+					create_unit = {
+					    division = "name = \"22. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+					    owner = PREV
+					}
+					create_unit = {
+					    division = "name = \"23. Dai-Nippon Teikoku Rikugun Hohei Shidan\" division_template = \"Dai-Nippon Teikoku Rikugun Hohei Shidan\" start_experience_factor = 0.5 start_equipment_factor = 0.8"
+					    owner = PREV
+					}
+				}
+			}
+		}
+
+	}
+
+}

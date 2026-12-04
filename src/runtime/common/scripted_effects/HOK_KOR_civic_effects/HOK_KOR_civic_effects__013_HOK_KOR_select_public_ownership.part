@@ -1,0 +1,14 @@
+
+
+#20261011_kpopmodder: Select one new industrial policy without removing any legacy focus benefit.
+HOK_KOR_select_public_ownership = {
+	HOK_KOR_initialize_civic_system = yes
+	if = {
+		limit = { tag = KOR }
+		clr_country_flag = HOK_KOR_policy_cooperation
+		clr_country_flag = HOK_KOR_policy_civic_reform
+		clr_country_flag = HOK_KOR_policy_public_ownership
+		set_country_flag = HOK_KOR_policy_public_ownership
+		HOK_KOR_sync_civic_state = yes
+	}
+}

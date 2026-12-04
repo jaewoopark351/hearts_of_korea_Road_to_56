@@ -1,0 +1,72 @@
+
+
+# Japan Prepares for an Invasion - event for SIA
+country_event = {
+	id = SEA_japan_foreign_policy.7
+	title = SEA_japan_foreign_policy.7.t
+	desc = SEA_japan_foreign_policy.7.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# On second thought, we should just submit now
+	option = {
+		name = SEA_japan_foreign_policy.7.a
+		ai_chance = {
+			base = 90
+		}
+
+		FROM = {
+			country_event = {
+				# [FROM.GetNameDefCap] Submits to out Demands
+				id = SEA_japan_foreign_policy.8
+				hours = 5
+				random_hours = 7
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				set_autonomy = {
+					target = ROOT
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+		}
+
+	}
+
+	# Then let them come!
+	option = {
+		name = SEA_japan_foreign_policy.7.b
+		ai_chance = {
+			base = 10
+			modifier = {
+				is_historical_focus_on = yes 
+				factor = 0
+			}
+		}
+
+		FROM = {
+			country_event = {
+				# [FROM.GetLeader] Refuses to Submit
+				id = SEA_japan_foreign_policy.9
+				hours = 5
+				random_hours = 7
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = ROOT
+					expire = 0
+				}
+			}
+		}
+
+	}
+}

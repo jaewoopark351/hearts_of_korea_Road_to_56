@@ -1,0 +1,14 @@
+
+
+	shortcut = {
+		name = GER_oppose_hitler_shortcut
+		target = JAP_strengthen_civilian_government
+		scroll_wheel_factor = 0.8 #Optional parameter, if left unset will use existing zoomlevel. arning: #there's no good way for this to respect client resolution.
+		trigger = {
+			NOT = { 
+				has_dlc = "No Compromise, No Surrender"
+				has_completed_focus = JAP_support_the_kodoha_faction
+				has_completed_focus = JAP_the_unthinkable_option
+			}
+		}
+	}

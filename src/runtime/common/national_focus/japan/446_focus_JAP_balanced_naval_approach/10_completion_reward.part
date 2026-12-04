@@ -1,0 +1,59 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}	
+				mio:JAP_yokosuka_naval_arsenal_organization = {
+					add_mio_size = 1
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			navy_experience = 50
+
+			add_doctrine_cost_reduction = {
+				name = JAP_balanced_naval_approach
+				cost_reduction = 0.25
+				uses = 2
+				category = naval_doctrine
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_tech_bonus = {
+				name = JAP_balanced_naval_approach
+				bonus = 0.5
+				uses = 1
+				category = mio_cat_tech_all_carrier_and_modules
+			}
+
+			add_tech_bonus = {
+				name = JAP_balanced_naval_approach
+				bonus = 0.5
+				uses = 1
+				category = mio_cat_tech_all_capital_ship_and_modules
+			}
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			random_navy_leader = {	
+				limit = {
+					NOT = {
+						has_trait = air_controller
+					}
+				}	
+				add_trait = { trait = air_controller }
+			}
+			random_navy_leader = {	
+				limit = {
+					NOT = {
+						has_trait = ironside
+					}
+				}	
+				add_trait = { trait = ironside }
+			}
+
+		}

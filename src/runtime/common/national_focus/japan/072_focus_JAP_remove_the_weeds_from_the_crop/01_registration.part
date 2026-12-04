@@ -1,0 +1,6 @@
+		id = JAP_remove_the_weeds_from_the_crop
+		icon = GFX_focus_JAP_remove_the_weeds_from_the_crop
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 1
+		y = 1
+		relative_position_id = JAP_establish_the_gunbatsu

@@ -1,0 +1,32 @@
+
+
+###  ###  ###    ### #   # ###  ### ### #   # ###     #   #  ##  ###  
+#  # #  # #      #   ## ## #  #  #   #  #   # #       #   # #  # #  # 
+###  ###  ##  ## ##  # # # ###   #   #   # #  ##      # # # #### ###  
+#    #  # #      #   #   # #     #   #   # #  #       # # # #  # #  # 
+#    #  # ###    ### #   # #     #  ###   #   ###      # #  #  # #  # 
+
+#German notification event that Japan has gone to war with USSR despite mol-rib pact
+country_event = {
+	id = wtt_japan.115
+	title = wtt_japan.115.t
+	desc = wtt_japan.115.desc
+	picture = GFX_report_event_japanese_parade
+
+	is_triggered_only = yes
+	
+	# Join the war
+	option = {
+		name = wtt_japan.115.a
+		add_to_war = { targeted_alliance = JAP enemy = SOV hostility_reason = asked_to_join }
+		JAP = { country_event = { id = wtt_japan.116 hours = 6 } }
+	}
+
+	# Keep the NAP
+	option = {
+		name = wtt_japan.115.b
+		add_opinion_modifier = { target = JAP modifier = unilateral_war }
+		reverse_add_opinion_modifier = { target = JAP modifier = betrayed_alliance }
+		JAP = { country_event = { id = wtt_japan.117 hours = 6 } }
+	}
+}

@@ -1,0 +1,26 @@
+
+
+#Korean Civilwar(Commie)
+news_event = {
+	id = newsk.2
+	title = newsk.2.title
+	desc = newsk.2.desc
+	picture = GFX_newsk_event_001
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.2.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.2.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

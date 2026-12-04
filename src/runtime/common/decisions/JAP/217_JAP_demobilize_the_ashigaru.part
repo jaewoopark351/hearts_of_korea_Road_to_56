@@ -1,0 +1,47 @@
+
+
+	JAP_demobilize_the_ashigaru = {
+		icon = GFX_decision_SWI_dismiss_council
+	
+		allowed = {
+			original_tag = JAP
+		}
+	
+		available = {
+			has_country_flag = JAP_raise_ashigaru_active
+		}
+		
+		visible = {
+		}
+	
+		cost = 5
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				has_war = no
+			}
+		}
+		
+		fire_only_once = no
+		days_remove = 7
+		complete_effect = {
+		}
+		remove_effect = {
+			custom_effect_tooltip = JAP_send_home_ashigaru_tt
+			add_stability = 0.1
+			clr_country_flag = JAP_raise_ashigaru_active
+			set_variable = { deployed_divs = 0 }
+			delete_units = {
+				division_template = "Ashigaru Levy"
+				disband = no
+			}
+			
+		}
+	}
+
+}
+
+# The Boeitai
+JAP_boeitai_category = {

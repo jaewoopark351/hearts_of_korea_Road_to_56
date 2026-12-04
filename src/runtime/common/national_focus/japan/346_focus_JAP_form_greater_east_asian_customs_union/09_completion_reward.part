@@ -1,0 +1,37 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					NOT = {
+						any_other_country = {
+							is_ally_with = ROOT
+						}
+					}
+				}
+				custom_effect_tooltip = GER_trade_agreements_tt
+				show_ideas_tooltip = JAP_customs_union_trade_idea
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE = {
+				every_other_country = {
+					limit = { 
+						is_ally_with = ROOT 
+					}
+					set_country_flag = JAP_trade_agreement_event_flag #This flag prevents countries that receive the event below from showing up in the Decision
+					country_event = {
+						id = SEA_japan_foreign_policy.97
+						hours = 6
+						random_hours = 12
+					}
+				}
+				custom_effect_tooltip = if_they_accept_tt
+				
+				custom_effect_tooltip = they_will_gain_tt
+				show_ideas_tooltip = JAP_customs_union_trade_idea
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			custom_effect_tooltip = JAP_form_greater_east_asian_customs_union_tt
+			
+		}

@@ -1,0 +1,6 @@
+		id = JAP_the_imperial_colors
+		icon = GFX_focus_jap_pacific_guardian
+		#mutually_exclusive = { focus = JAP_empower_the_shogun }
+		x = 1
+		y = 1
+		relative_position_id = JAP_empower_the_shogun

@@ -1,0 +1,16 @@
+
+soundeffect =
+{
+    name = "KOR_infantry_neutral_combat"
+    sounds = {
+        sound = kor_Neutral_001
+		sound = kor_Neutral_002
+		sound = kor_Neutral_003
+		sound = kor_Neutral_004
+    }
+	max_audible = 1.3
+	max_audible_behaviour = fail
+	volume = 1.0
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}

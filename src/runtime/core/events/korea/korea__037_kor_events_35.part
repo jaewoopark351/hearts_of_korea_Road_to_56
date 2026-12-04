@@ -1,0 +1,28 @@
+
+
+#rise of OFN
+country_event = {
+	id = kor_events.35
+	title = kor_events.35.t
+	desc = kor_events.35.d
+	picture = GFX_report_event_K003
+	
+	is_triggered_only = yes
+	
+	option = {	#good.
+		name = kor_events.35.a
+		ai_chance = {
+			factor = 10
+		}
+		USA = {
+			add_to_faction = KOR
+		}
+		hidden_effect = {
+			news_event = { id = newsk.15 hours = 6 }
+			
+			USA = {
+				country_event = { id = kor_events.68 days = 7 }
+			}
+		}
+	}
+}

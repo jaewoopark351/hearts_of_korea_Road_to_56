@@ -1,0 +1,19 @@
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = JAP_german_rocketry
+				bonus = 1.0
+				uses = 1
+				category = rocketry	
+			}
+			add_ideas = JAP_german_rocketry
+			random_country = {
+				limit = {
+					original_tag = GER
+					has_government = fascism
+					is_faction_leader = yes
+				}
+				add_to_tech_sharing_group = JAP_german_rocketry
+				ROOT = { add_to_tech_sharing_group = JAP_german_rocketry }
+			}
+		}

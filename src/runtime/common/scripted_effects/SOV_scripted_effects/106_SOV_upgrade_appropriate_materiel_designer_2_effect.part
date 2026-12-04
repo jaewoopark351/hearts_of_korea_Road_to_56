@@ -1,0 +1,138 @@
+
+
+ #     #                                                         #####
+ ##   ##    ##    #####  ######  #####   #  ######  #           #     #
+ # # # #   #  #     #    #       #    #  #  #       #                 #
+ #  #  #  #    #    #    #####   #    #  #  #####   #            #####
+ #     #  ######    #    #       #####   #  #       #           #
+ #     #  #    #    #    #       #   #   #  #       #           #
+ #     #  #    #    #    ######  #    #  #  ######  ######      #######
+
+
+SOV_upgrade_appropriate_materiel_designer_2_effect = {
+	#GRABIN
+	if = {
+		limit = {
+			has_idea = SOV_grabin_design_bureau
+		}
+		set_country_flag = SOV_merge_materiel_grabin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_grabin_design_bureau
+			add_idea = SOV_grabin_design_bureau_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_grabin_design_bureau_1
+		}
+		set_country_flag = SOV_merge_materiel_grabin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_grabin_design_bureau_1
+			add_idea = SOV_grabin_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_grabin_design_bureau_3
+		}
+		set_country_flag = SOV_merge_materiel_grabin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_grabin_design_bureau_3
+			add_idea = SOV_grabin_design_bureau_2_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_grabin_design_bureau_1_3
+		}
+		set_country_flag = SOV_merge_materiel_grabin_2_flag
+		swap_ideas = {
+			remove_idea = SOV_grabin_design_bureau_1_3
+			add_idea = SOV_grabin_design_bureau_final
+		}
+	}
+
+	#TULA
+	else_if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant
+		}
+		set_country_flag = SOV_merge_materiel_tula_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant
+			add_idea = SOV_tula_arms_plant_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant_1
+		}
+		set_country_flag = SOV_merge_materiel_tula_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant_1
+			add_idea = SOV_tula_arms_plant_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant_3
+		}
+		set_country_flag = SOV_merge_materiel_tula_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant_3
+			add_idea = SOV_tula_arms_plant_2_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_tula_arms_plant_1_3
+		}
+		set_country_flag = SOV_merge_materiel_tula_2_flag
+		swap_ideas = {
+			remove_idea = SOV_tula_arms_plant_1_3
+			add_idea = SOV_tula_arms_plant_final
+		}
+	}
+
+	#GAZ
+	else_if = {
+		limit = {
+			has_idea = SOV_gaz
+		}
+		set_country_flag = SOV_merge_materiel_gaz_2_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz
+			add_idea = SOV_gaz_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_gaz_1
+		}
+		set_country_flag = SOV_merge_materiel_gaz_2_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz_1
+			add_idea = SOV_gaz_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_gaz_3
+		}
+		set_country_flag = SOV_merge_materiel_gaz_2_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz_3
+			add_idea = SOV_gaz_2_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_gaz_1_3
+		}
+		set_country_flag = SOV_merge_materiel_gaz_2_flag
+		swap_ideas = {
+			remove_idea = SOV_gaz_1_3
+			add_idea = SOV_gaz_final
+		}
+	}
+}

@@ -1,0 +1,154 @@
+
+
+	# Organize the Timorese Black Columns
+	JAP_organize_timorese_black_columns_decision  = {
+
+		priority = 25
+
+		icon = GFX_decision_SWE_set_army_budget
+
+		ai_will_do = {
+			base = 10
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				721 = {
+					is_controlled_by = ROOT
+				}
+				AND = {
+					has_subject = TML
+					TML = {
+						controls_state = 721
+					}
+				}
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 15
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			IF = {
+				limit = {
+					721 = {
+						is_controlled_by = ROOT
+					}
+				}
+
+				hidden_effect = {
+
+					delete_unit_template_and_units = {
+						division_template = "Colunas Negras"
+						disband = yes #if yes, will refund equipment/manpower.
+					}
+
+					division_template = {
+						name = "Colunas Negras"
+						division_names_group = POR_INF_01
+						role = garrison
+						#template_counter = 90
+						is_locked = no
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+						}
+						support = {
+						}
+					}
+
+				}
+
+				721 = {
+					create_unit = {
+					    division = "name = \"1. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+					    owner = ROOT
+					}
+					create_unit = {
+					    division = "name = \"2. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+					    owner = ROOT
+					}
+				}
+			}	
+			ELSE_IF = {
+				limit = {
+					has_subject = TML
+					TML = {
+						controls_state = 721
+					}
+				}
+
+				TML = {
+
+					hidden_effect = {
+
+						delete_unit_template_and_units = {
+							division_template = "Colunas Negras"
+							disband = yes #if yes, will refund equipment/manpower.
+						}
+
+						division_template = {
+							name = "Colunas Negras"
+							division_names_group = POR_INF_01
+							role = garrison
+							#template_counter = 90
+							is_locked = no
+							regiments = {
+								infantry = { x = 0 y = 0 }
+								infantry = { x = 0 y = 1 }
+								infantry = { x = 0 y = 2 }
+								infantry = { x = 1 y = 0 }
+							}
+							support = {
+							}
+						}
+
+					}
+
+					721 = {
+						create_unit = {
+						    division = "name = \"1. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+						    owner = ROOT
+						}
+						create_unit = {
+						    division = "name = \"2. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+						    owner = ROOT
+						}
+					}
+
+				}
+
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

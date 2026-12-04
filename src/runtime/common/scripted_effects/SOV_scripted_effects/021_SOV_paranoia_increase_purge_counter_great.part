@@ -1,0 +1,6 @@
+
+
+SOV_paranoia_increase_purge_counter_great = {
+	add_to_variable = { SOV_great_purge_counter = 1 }
+	add_to_variable = { SOV_total_purge_counter = 1 }
+}

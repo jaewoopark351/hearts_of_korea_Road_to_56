@@ -1,0 +1,43 @@
+
+
+# [FROM.GetLeader] Wants to Empower the Yi Dynasty - event for KOR
+country_event = {
+	id = SEA_japan_popup_events.35
+	title = SEA_japan_popup_events.35.t
+	desc = SEA_japan_popup_events.35.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# We will graciously accept
+	option = {
+		name = SEA_japan_popup_events.35.a
+		ai_chance = {
+			base = 100
+		}
+
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}	
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.3
+		}	
+		add_political_power = 100
+
+	}
+
+	# No, the governorship must stay!
+	option = {
+		name = SEA_japan_popup_events.35.b
+		ai_chance = {
+			base = 0
+		}
+
+		
+
+	}
+}

@@ -1,0 +1,18 @@
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+				OR = {
+					has_war_with = ENG
+					has_war_with = USA
+				}
+				NOT = {
+					controls_state = 422
+					controls_state = 629
+					controls_state = 285
+				}
+			}
+		}

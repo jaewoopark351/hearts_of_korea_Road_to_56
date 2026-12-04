@@ -1,0 +1,57 @@
+
+
+# Conclusion of the 1936 General Election - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.14
+	title = SEA_japan_popup_events.14.t
+	desc = SEA_japan_popup_events.14.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# May Machida Chūji lad the Rikken Minseitō well
+	option = {
+		name = SEA_japan_popup_events.14.a
+
+		IF = {
+			limit = {
+				has_dlc = "No Compromise, No Surrender"
+				NOT = {
+					AND = {
+						has_government = democratic
+						has_country_leader = {
+							ruling_only = yes
+							character = JAP_keisuke_okada
+						}	
+					}
+				}
+			}
+			add_country_leader_role = {
+				character = JAP_machida_chuuji
+				promote_leader = yes
+				country_leader = {
+					ideology = liberalism
+					expire = "1989.1.1.1"
+					traits = { HUN_popular_liberal } 
+				}
+			}	
+		}
+
+		set_party_name = {
+			ideology = democratic
+			long_name = JAP_minseito_party_long
+			name = JAP_minseito_party
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.025
+		}	
+
+	}
+
+}

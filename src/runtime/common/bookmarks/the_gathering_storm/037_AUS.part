@@ -1,0 +1,20 @@
+
+
+		AUS = {
+            minor = yes
+            history = "AUS_GATHERING_STORM_DESC"
+            ideology = fascism
+			version = base_game
+			label = { country_europe new_r56_content }
+            ideas = {
+                AUS_july_followed_june
+                AUS_memories_of_februarkampfe
+				AUS_president_miklas
+				AUS_reliant_on_lon_1
+            }
+            focuses = {
+                AUS_rearm_the_bundesheer
+                AUS_clock_ticks_down
+                AUS_end_the_depression
+			}
+		}

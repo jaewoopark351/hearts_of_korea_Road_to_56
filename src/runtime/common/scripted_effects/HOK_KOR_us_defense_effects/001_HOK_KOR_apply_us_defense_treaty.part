@@ -1,0 +1,17 @@
+#20261111_kpopmodder: Execute the two bilateral negotiations in Korean country scope with persistent one-time outcome guards.
+HOK_KOR_apply_us_defense_treaty = {
+	if = {
+		limit = { NOT = { has_country_flag = HOK_KOR_us_defense_treaty_accepted } }
+		set_country_flag = HOK_KOR_us_defense_treaty_accepted
+		if = {
+			limit = { NOT = { has_idea = HOK_KOR_us_defense_cost_sharing_2 } }
+			add_ideas = HOK_KOR_us_defense_cost_sharing_1
+		}
+		USA = {
+			if = {
+				limit = { NOT = { has_idea = HOK_KOR_korean_defense_contribution_2 } }
+				add_ideas = HOK_KOR_korean_defense_contribution_1
+			}
+		}
+	}
+}

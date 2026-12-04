@@ -1,0 +1,20 @@
+
+
+#WTT_communist_china answers yes. They will pay more.
+country_event = {
+	id = wtt_warlord_vs_prc.22
+	title = wtt_warlord_vs_prc.22.t
+	desc = wtt_warlord_vs_prc.22.desc
+	picture = GFX_report_event_chinese_japanese_handshake
+
+	is_triggered_only = yes
+	
+	option = {
+		effect_tooltip = {
+			FROM = {
+				PRC_soviet_tribute_level_up = yes
+			}
+		}
+		name = wtt_warlord_vs_prc.22.a
+	}
+}

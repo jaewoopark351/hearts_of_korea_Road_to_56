@@ -1,0 +1,15 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_gukgun_jobyeongchang_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_gukgun_rifle_tooling }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+		}

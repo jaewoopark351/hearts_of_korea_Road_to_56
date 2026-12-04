@@ -1,0 +1,18 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_national_integrationist = {
+		random = no
+		
+		stability_factor = 0.05
+		democratic_drift = 0.5
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+}

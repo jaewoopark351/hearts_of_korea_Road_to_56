@@ -1,0 +1,6 @@
+		id = JAP_minshu_shugi
+		icon = GFX_focus_JAP_minshu_shugi
+		#mutually_exclusive = { focus = JAP_rikken_seiyukai_victory }
+		x = -1
+		y = 1
+		relative_position_id = JAP_experimental_housing_solutions

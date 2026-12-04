@@ -1,0 +1,69 @@
+
+
+# The Military Declares a Strike - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.17
+	title = SEA_japan_popup_events.17.t
+	desc = SEA_japan_popup_events.17.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Things are ramping up...
+	option = {
+		name = SEA_japan_popup_events.17.a
+
+		add_ideas = JAP_military_strike_idea
+
+		country_lock_all_division_template = {
+			is_locked = yes
+			desc = JAP_cannot_train_due_to_military_strike
+		}
+		custom_effect_tooltip = JAP_must_take_revoke_ppl_focus_tt
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_army_leader = {
+			limit = {
+				NOT = {
+					has_trait = JAP_tohokai_sympathies
+					has_trait = JAP_government_supporter
+					has_trait = JAP_communist_sympathizer
+					has_trait = JAP_IJA_loyalist
+					has_character_flag = JAP_do_not_align_me_flag
+				}
+			}
+			add_trait = {
+				trait = JAP_IJA_loyalist
+			}	
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_navy_leader = {
+			limit = {
+				NOT = {
+					has_trait = JAP_tohokai_sympathies
+					has_trait = JAP_government_supporter
+					has_trait = JAP_communist_sympathizer
+					has_trait = JAP_IJA_loyalist
+					has_character_flag = JAP_do_not_align_me_flag
+				}
+			}
+			add_trait = {
+				trait = JAP_IJA_loyalist
+			}	
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		country_event = {
+			id = SEA_japan_popup_events.18
+			days = 5
+		}
+
+	}
+
+}

@@ -1,0 +1,6 @@
+		id = JAP_redistribute_land_and_wealth
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		#mutually_exclusive = { focus =  }
+		x = -2
+		y = 1
+		relative_position_id = JAP_overhaul_the_education_system

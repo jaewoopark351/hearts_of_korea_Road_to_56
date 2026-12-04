@@ -1,0 +1,15 @@
+
+		completion_reward = {
+			add_political_power = 200
+			if = {
+				limit = { has_idea = KOR_great_depression }
+				remove_ideas = KOR_great_depression
+			}
+			else_if = {
+				limit = { has_idea = KOR_great_depression_2 }
+				remove_ideas = KOR_great_depression_2
+			}
+			add_ideas = KOR_jaebeol
+			#20261011_kpopmodder: Reflect this inherited policy once without replacing the new mutually exclusive settlement.
+			HOK_KOR_legacy_nationalization_adjustment = yes
+		}

@@ -1,0 +1,8 @@
+
+
+		completion_reward = {
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_factory_energy_consumption = -0.1 tooltip = factory_energy_consumption_tt }
+			add_to_variable = { JAP_industry_local_resources_coal_factor = 0.05 tooltip = local_resources_coal_factor_tt }
+		}

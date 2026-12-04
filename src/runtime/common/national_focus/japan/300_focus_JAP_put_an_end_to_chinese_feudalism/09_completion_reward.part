@@ -1,0 +1,31 @@
+
+
+		completion_reward = {
+				
+			CHI = {
+				every_core_state = {
+					add_claim_by = ROOT
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_country = {
+				limit = {
+					is_literally_china = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_government = communism
+						has_war_with = ROOT
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						type = annex_everything
+						target = PREV
+						expire = 0
+					}	
+				}
+			}
+			
+		}

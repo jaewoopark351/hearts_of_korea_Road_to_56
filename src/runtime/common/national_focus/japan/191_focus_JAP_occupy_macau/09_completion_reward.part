@@ -1,0 +1,21 @@
+
+
+		completion_reward = {
+
+			729 = {
+				add_claim_by = ROOT
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			729 = {
+				OWNER = {
+					country_event = {
+						id = SEA_japan_foreign_policy.15
+						days = 1
+						random_days = 2
+					}
+				}
+			}
+
+		}

@@ -1,0 +1,95 @@
+
+	
+	KOR_liberation_of_aotearoa = {
+	
+		icon = generic_form_nation
+		
+		available = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+			controls_state = 723
+			controls_state = 284
+			#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+			controls_state = 1136
+			controls_state = 1139
+			controls_state = 1140
+		}
+		
+		cost = 0
+		
+		visible = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+		}
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = NZL
+					NOT = { NZL = { has_government = democratic } }
+				}
+				hidden_effect = {
+					NZL = {
+						set_state_controller = 723
+						set_state_controller = 284
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						set_state_controller = 1136
+						set_state_controller = 1139
+						set_state_controller = 1140
+					}
+				}
+				NZL = {
+					start_civil_war = {
+						ideology = democratic
+						size = 1
+						
+						transfer_state = 723
+						transfer_state = 284
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						transfer_state = 1136
+						transfer_state = 1139
+						transfer_state = 1140
+						
+						KOR = {
+							puppet = PREV
+							set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+						}
+						set_cosmetic_tag = NZL_aotearoa
+						create_country_leader = {
+							name = "Korokī Mahuta"
+							picture = GFX_Portrait_Africa_Generic_2
+							expire = "1965.1.1"
+							ideology = socialism
+						}
+					}
+				}
+			}
+			else = {
+				NZL = {
+					transfer_state = 723
+					transfer_state = 284
+					#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+					transfer_state = 1136
+					transfer_state = 1139
+					transfer_state = 1140
+					set_cosmetic_tag = NZL_aotearoa
+					create_country_leader = {
+						name = "Korokī Mahuta"
+						picture = GFX_Portrait_Africa_Generic_2
+						expire = "1965.1.1"
+						ideology = socialism
+					}
+				}
+				set_autonomy = { target = NZL autonomy_state = autonomy_dominion }
+			}
+		}
+	}
+}
+
+KOR_vision_1950_category = {

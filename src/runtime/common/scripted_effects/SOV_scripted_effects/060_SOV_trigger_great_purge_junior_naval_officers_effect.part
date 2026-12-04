@@ -1,0 +1,8 @@
+
+
+SOV_trigger_great_purge_junior_naval_officers_effect = {
+	country_event = NSB_soviet_paranoia_system_events.38 # TRIGGER EVENT
+
+	set_variable = { SOV_last_great_purge_area = 3 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

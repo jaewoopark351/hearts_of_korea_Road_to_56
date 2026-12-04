@@ -1,0 +1,25 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					NOT = {
+						has_country_leader = {
+							ruling_only = yes
+							character = JAP_ichiro_hatoyama
+						}	
+					}
+				}
+				add_country_leader_role = {
+					character = JAP_ichiro_hatoyama
+					promote_leader = yes
+					country_leader = {
+						ideology = liberalism
+						expire = "1989.1.1.1"
+						traits = { JAP_rikken_seiyukai_leader } 
+					}
+				}
+			}
+			
+		}

@@ -1,0 +1,10 @@
+
+
+		completion_reward = {
+				
+			JAP_add_or_modify_communist_party_modifier = yes
+
+			add_to_variable = { JAP_communist_party_offensive_war_stability_factor = 0.1 tooltip = offensive_war_stability_factor_tt }
+			add_to_variable = { JAP_communist_party_annex_cost_factor = -0.2 tooltip = annex_cost_factor_tt }
+			
+		}

@@ -1,0 +1,13 @@
+
+
+#20261108_kpopmodder: Use the same explicit state contract at start, cancellation and completion.
+HOK_KOR_cndp_hwanghaebuk_territory_trigger = {
+	#20261108_kpopmodder: Hide the internal CNDP version gate while preserving state eligibility.
+	hidden_trigger = { has_country_flag = HOK_KOR_cndp_state_projects_v1 }
+	has_capitulated = no
+	1153 = {
+		is_owned_by = ROOT
+		is_fully_controlled_by = ROOT
+		NOT = { has_state_flag = HOK_KOR_cndp_developed_v1 }
+	}
+}

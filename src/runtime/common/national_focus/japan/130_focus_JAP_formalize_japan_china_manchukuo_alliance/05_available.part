@@ -1,0 +1,15 @@
+
+
+		available = {
+			is_subject = no
+			is_in_faction = no
+			has_government = neutrality
+			CHI = {
+				is_subject = no
+				NOT = {
+					has_government = communism
+					has_war_with = ROOT
+				}
+			}
+			has_global_flag = CHI_accepted_JAP_demands_to_suppress_communism_and_more_flag
+		}

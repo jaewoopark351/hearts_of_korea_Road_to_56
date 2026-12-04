@@ -1,0 +1,66 @@
+
+
+# The Question of Morality, Bushido and Fascism - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.9
+	title = SEA_japan_popup_events.9.t
+	desc = SEA_japan_popup_events.9.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# We must stay clear of such western concepts!
+	option = {
+		name = SEA_japan_popup_events.9.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_stability = 0.05
+		add_political_power = 50
+
+	}
+
+	# Araki is right, and we should embrace those ideas
+	option = {
+		name = SEA_japan_popup_events.9.b
+		ai_chance = {
+			base = 0
+		}
+		trigger = {
+			has_government = neutrality
+			OR = {
+				has_country_leader = {
+					ruling_only = yes
+					character = JAP_emperor_yasuhito
+				}	
+				#has_country_leader = {
+				#	ruling_only = yes
+				#	character = JAP_jinzaburo_masaki
+				#}	
+				has_country_leader = {
+					ruling_only = yes
+					character = JAP_sadao_araki
+				}	
+			}
+		}
+
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+			long_name = JAP_fascism_party_kodoha_long
+			name = JAP_fascism_party_kodoha
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.35
+		}	
+
+	}
+
+}

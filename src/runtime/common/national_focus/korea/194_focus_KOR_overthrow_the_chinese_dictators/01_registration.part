@@ -1,0 +1,14 @@
+		id = KOR_overthrow_the_chinese_dictators
+		icon = GFX_focus_kor_overthrow_the_chinese_dictators
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_support_for_democracy_in_china
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 2
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		#20261119_kpopmodder: Restore this focus to a nominal 70 days for the supported Chinese government formation.
+		cost = 10
+		available_if_capitulated = no
+		#20261119_kpopmodder: Cancel formation when no protected-rule-compliant Shandong foothold remains.
+		cancel_if_invalid = yes
+		continue_if_invalid = no

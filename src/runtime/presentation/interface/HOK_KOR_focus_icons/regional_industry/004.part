@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_regional_industry_fund"
+		texturefile = "gfx/interface/goals/HOK_KOR/regional_industry_fund.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_pyeongan_machine_workshops"
+		texturefile = "gfx/interface/goals/HOK_KOR/pyeongan_machine_workshops.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_gangwon_electrical_workshops"
+		texturefile = "gfx/interface/goals/HOK_KOR/gangwon_electrical_workshops.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_chungcheong_supplier_network"
+		texturefile = "gfx/interface/goals/HOK_KOR/chungcheong_supplier_network.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_gyeongsang_export_workshops"
+		texturefile = "gfx/interface/goals/HOK_KOR/gyeongsang_export_workshops.dds"
+	}

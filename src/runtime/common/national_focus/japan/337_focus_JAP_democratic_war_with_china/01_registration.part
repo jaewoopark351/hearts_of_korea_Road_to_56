@@ -1,0 +1,6 @@
+		id = JAP_democratic_war_with_china
+		icon = GFX_focus_attack_china
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -6
+		y = 1
+		relative_position_id = JAP_crush_the_internal_factions

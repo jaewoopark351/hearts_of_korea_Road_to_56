@@ -1,0 +1,10 @@
+
+
+		completion_reward = {
+			create_wargoal = {
+				type = topple_government
+				target = PRC
+				expire = 0
+			}
+
+		}

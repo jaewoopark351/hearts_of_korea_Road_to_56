@@ -1,0 +1,42 @@
+
+
+# Chinese Give Further Concessions
+country_event = {
+	id = SEA_japan_popup_events.21
+	title = SEA_japan_popup_events.21.t
+	desc = SEA_japan_popup_events.21.desc
+	picture = GFX_report_event_chinese_soldiers_running
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = SEA_japan_popup_events.21.a
+		effect_tooltip = {
+			set_truce = { target = FROM days = 180 }
+		}
+
+		#hidden_effect = {
+		#	country_event = { days = 5 id = news.2 }
+		#}
+
+		IF = {
+			limit = {
+				613 = {
+					is_controlled_by = FROM
+				}
+			}
+			JAP = {
+				transfer_state = 613
+			}
+		}
+
+		add_state_claim = 1113	#56 - Suzhou
+		
+		add_ai_strategy = {
+			type = antagonize
+			id = FROM
+			value = 500
+		}
+		
+	}
+}

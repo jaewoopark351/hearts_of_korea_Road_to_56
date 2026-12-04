@@ -1,0 +1,17 @@
+
+	#ZAIBATSU
+	JAP_Danne_small_zaibatsu_faction_increase_debugging = {
+		priority = 999
+		icon = generic_factory
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_zaibatsu_faction_gain = yes
+		}
+	}

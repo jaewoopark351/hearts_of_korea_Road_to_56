@@ -1,0 +1,20 @@
+
+
+	KOR_Seonghak_Choi={
+		name=KOR_seonghak_choi
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Seonghak_Choi"
+				small="GFX_Portrait_KOR_Seonghak_Choi_small"
+			}
+		}
+			
+		navy_leader={
+			traits={ gunnery_expert navy_career_officer }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			maneuvering_skill=1
+			coordination_skill=1
+		}
+	}

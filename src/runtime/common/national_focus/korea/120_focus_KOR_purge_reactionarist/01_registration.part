@@ -1,0 +1,9 @@
+		id = KOR_purge_reactionarist
+		icon = GFX_focus_SOV_the_last_purge
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_road_to_world_revolution
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		cost = 5
+		available_if_capitulated = no

@@ -1,0 +1,359 @@
+
+
+#sfl - korea
+country_event = {
+    id = sfl.2
+    hidden = yes
+	
+	mean_time_to_happen = { days = 2 }
+	
+	fire_only_once = yes
+
+    trigger = {
+        NOT = {
+			AND = {
+				527 = { is_controlled_by = JAP }
+				1151 = { is_controlled_by = JAP }
+			}
+			AND = {
+				527 = { controller = { is_puppet_of = JAP } }
+				1151 = { controller = { is_puppet_of = JAP } }
+			} 
+			525 = { is_controlled_by = JAP }
+			525 = { controller = { is_puppet_of = JAP } } 
+			AND = {
+				917 = { is_controlled_by = JAP }
+				1153 = { is_controlled_by = JAP }
+			}
+			AND = {
+				917 = { controller = { is_puppet_of = JAP } }
+				1153 = { controller = { is_puppet_of = JAP } }
+			} 
+			AND = {
+				918 = { is_controlled_by = JAP }
+				1152 = { is_controlled_by = JAP }
+			}
+			AND = {
+				918 = { controller = { is_puppet_of = JAP } }
+				1152 = { controller = { is_puppet_of = JAP } }
+			} 
+			AND = {
+				919 = { is_controlled_by = JAP }
+				1150 = { is_controlled_by = JAP }
+			}
+			AND = {
+				919 = { controller = { is_puppet_of = JAP } }
+				1150 = { controller = { is_puppet_of = JAP } }
+			} 
+			AND = {
+				920 = { is_controlled_by = JAP }
+				1148 = { is_controlled_by = JAP }
+			}
+			AND = {
+				920 = { controller = { is_puppet_of = JAP } }
+				1148 = { controller = { is_puppet_of = JAP } }
+			} 
+			1144 = { is_controlled_by = JAP }
+			1144 = { controller = { is_puppet_of = JAP } } 
+			AND = {
+				1145 = { is_controlled_by = JAP }
+				1149 = { is_controlled_by = JAP }
+			}
+			AND = {
+				1145 = { controller = { is_puppet_of = JAP } }
+				1149 = { controller = { is_puppet_of = JAP } }
+			} 
+			1146 = { is_controlled_by = JAP }
+			1146 = { controller = { is_puppet_of = JAP } } 
+		}
+	}
+	
+	immediate = {
+		if = {
+			limit = {
+				525 = {
+					controller = {
+						NOT = {
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			525 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3  }
+				}
+			}
+		}
+		if = {
+			limit = {
+				527 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			527 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1151 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1151 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				917 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			917 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1153 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1153 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				918 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			918 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1152 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1152 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				919 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			919 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1150 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1150 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				920 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			920 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1148 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1148 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1144 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1144 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1145 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1145 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1149 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1149 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				1146 = {
+					controller = {
+						NOT = {
+							has_country_flag = sfl_kor_fired
+							tag = KOR
+							original_tag = KOR
+						}
+					}
+				}
+			}
+			1146 = {
+				controller = {
+					set_country_flag = sfl_kor_fired
+					country_event = { id = sfl.3 days = 3 }
+				}
+			}
+		}
+	}
+	
+	option = {}
+}

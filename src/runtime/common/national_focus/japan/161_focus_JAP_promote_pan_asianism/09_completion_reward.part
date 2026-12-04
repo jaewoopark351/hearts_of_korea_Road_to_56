@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_east_asia_co_prosperity_sphere = yes
+
+			add_to_variable = { JAP_east_asia_co_prosperity_sphere_non_core_manpower = 0.03 tooltip = non_core_manpower_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_promote_pan_asianism_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_shumei_okawa
+				
+			
+		}

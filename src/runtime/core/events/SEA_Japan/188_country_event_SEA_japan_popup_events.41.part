@@ -1,0 +1,39 @@
+
+
+# The [FROM.GetAdjective] Embargo - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.41
+	title = SEA_japan_popup_events.41.t
+	desc = SEA_japan_popup_events.41.desc
+	picture = GFX_report_event_JAP_army_occupation
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	# They are misguided
+	option = {
+		name = SEA_japan_popup_events.41.a
+		
+		effect_tooltip = {
+			IF = {
+				limit = {
+					has_dlc = "By Blood Alone"
+				}
+				FROM = {
+					send_embargo = ROOT
+				}
+			}
+			ELSE = {
+				FROM = {
+					add_opinion_modifier = {
+						target = ROOT 
+						modifier = embargo
+					}
+				}
+			}
+		}
+
+	}
+
+}

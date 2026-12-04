@@ -1,0 +1,10 @@
+
+
+		completion_reward = {
+				
+			JAP_add_or_modify_rounouha_modifier = yes
+
+			add_to_variable = { JAP_communist_party_army_core_defence_factor = 0.1 tooltip = army_core_defence_factor_tt }
+			add_to_variable = { JAP_communist_party_weekly_manpower = 500 tooltip = weekly_manpower_tt }
+			
+		}

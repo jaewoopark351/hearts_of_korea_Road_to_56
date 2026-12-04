@@ -1,0 +1,20 @@
+
+
+		completion_reward = {
+
+			SOV = { 
+				country_event = { 
+					id = wtt_japan.11 
+					days = 1
+				} 
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_soviet_japanese_neutrality_pact_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_soviet_japanese_neutrality_pact_flag # Used to temporarily block the Persimmon focuses
+			}
+
+		}

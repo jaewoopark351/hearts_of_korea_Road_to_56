@@ -1,0 +1,16 @@
+
+
+KOR_you_should_be_prepared_for_war = {
+	allowed = { 
+		original_tag = KOR
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+        type = force_build_armies
+        value = 250
+    }
+}

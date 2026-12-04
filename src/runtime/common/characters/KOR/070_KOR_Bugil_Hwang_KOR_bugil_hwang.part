@@ -1,0 +1,14 @@
+
+
+	KOR_Bugil_Hwang = {
+		name=KOR_bugil_hwang
+		portraits={
+			army={
+				large = GFX_Portrait_KOR_Bugil_Hwang
+			}
+		}
+		scientist = {
+			traits = { scientist_trait_surface_ship_specialist }
+			skills = { specialization_naval = 1 }
+		}
+	}

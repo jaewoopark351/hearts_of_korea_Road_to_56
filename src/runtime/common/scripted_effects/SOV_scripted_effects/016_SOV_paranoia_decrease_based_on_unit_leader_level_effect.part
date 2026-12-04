@@ -1,0 +1,13 @@
+
+
+SOV_paranoia_decrease_based_on_unit_leader_level_effect = {
+	if = {
+		limit = {
+			has_country_flag = SOV_paranoia_system_active_flag
+		}
+		#custom_effect_tooltip = SOV_paranoia_decrease_based_on_unit_leader_level_effect_tt
+		subtract_from_variable = { SOV_paranoia = SOV_unit_leader_level }
+		SOV_paranoia_clamp_and_update_ui_effect = yes
+		clear_variable = SOV_unit_leader_level
+	}
+}

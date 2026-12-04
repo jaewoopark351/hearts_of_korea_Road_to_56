@@ -1,0 +1,15 @@
+
+
+ #Notification event that FROM has rejected Tripartite Pact
+country_event = {
+	id = wtt_japan.112
+	title = wtt_japan.112.t
+	desc = wtt_japan.112.desc
+	picture = GFX_report_event_japan_europe_pact
+
+	is_triggered_only = yes
+	
+	option = {
+		name = unfortunate
+	}
+}

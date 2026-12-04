@@ -1,0 +1,13 @@
+
+
+KOR_decision_greater_hwan_category = {
+	icon = generic_formable_nations
+	
+	allowed = {
+		original_tag = KOR
+	}
+	
+	visible = {
+		has_completed_focus = KOR_hwan_world_order
+	}
+}

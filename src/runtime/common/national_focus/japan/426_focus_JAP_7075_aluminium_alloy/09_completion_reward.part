@@ -1,0 +1,57 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}	
+				mio:JAP_mitsubishi_organization = {
+					add_mio_size = 1
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = mitsubishi
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			custom_effect_tooltip = {
+				localization_key = available_scientist_one_line_tt
+				CHARACTER = JAP_jiro_horikoshi
+			}
+
+			IF = {
+				limit = {
+					531 = {
+						is_controlled_by = ROOT
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_resource = {
+				    type = aluminium
+				    amount = 5
+				    state = 531
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_army_and_naval_air_services = yes
+			custom_effect_tooltip = JAP_7075_aluminium_alloy_tt
+			hidden_effect = {
+				add_equipment_bonus = {
+					name = JAP_7075_aluminium_alloy
+					bonus = {
+						small_plane_airframe = {
+							air_agility = 0.1 #WARNING! If you change this value, you need to update JAP_7075_aluminium_alloy_tt
+						}
+						cv_small_plane_airframe = {
+							air_agility = 0.1 #WARNING! If you change this value, you need to update JAP_7075_aluminium_alloy_tt
+						}
+					}
+				}
+			}
+
+		}

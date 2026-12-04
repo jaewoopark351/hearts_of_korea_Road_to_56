@@ -1,0 +1,21 @@
+
+
+country_event = { #Build more Dockyards
+	id = SEA_imperial_influence_events.210
+	title = SEA_imperial_influence_events.210.t
+	desc = SEA_imperial_influence_events.210.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_naval_faction_demands_dockyards
+
+		#Basically, we want 5 more dockyards
+		set_variable = { JAP_desired_naval_factories = num_of_naval_factories }
+		add_to_variable = { JAP_desired_naval_factories = 4 }
+
+	}
+}

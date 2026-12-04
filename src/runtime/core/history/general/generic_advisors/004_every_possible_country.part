@@ -1,0 +1,49 @@
+
+
+every_possible_country = {
+	limit = {
+		has_dlc = "La Resistance"
+		# china gets a special one via focus
+		NOT = {
+			original_tag = CHI
+			original_tag = IRQ
+			original_tag = UKR
+			original_tag = LAT
+		}
+		NOT = { is_chinese_warlord = yes }
+		if = {
+			limit = {
+				has_dlc = "Battle for the Bosporus"
+			}
+			NOT = {
+				#tag = GRE
+				tag = TUR
+			}
+		}
+		NOT = {
+			has_allowed_idea_with_traits = { idea = head_of_intelligence characters = yes }
+		}
+		NOT = { original_tag = KOR } # HOK provides this adviser
+		is_dynamic_country = no
+	}
+	generate_character = {
+		token_base = generic_head_of_intelligence # token will be TAG_token_base
+		advisor = {
+			slot = political_advisor
+			traits = { head_of_intelligence }
+			available = {
+				has_intelligence_agency = yes
+			}
+			ai_will_do = {
+				factor = 1
+				modifier = {
+					has_intelligence_agency = no
+					factor = 0
+				}
+			}
+		}
+		portraits = {
+			army = { small = GFX_idea_generic_head_of_intelligence }
+		}
+	}
+}

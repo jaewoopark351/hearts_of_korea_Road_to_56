@@ -1,0 +1,9 @@
+
+
+	available = {
+		OR = {
+			is_faction_leader = yes
+			RAJ = { is_subject = yes }
+		}
+		RAJ = { NOT = { has_war_with = ROOT } }		
+	}

@@ -1,0 +1,35 @@
+
+
+		completion_reward = {
+
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_sway_disillusioned_young_officers_2_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_sway_disillusioned_young_officers_tt
+				
+			hidden_effect = {
+				set_country_flag = JAP_swayed_young_officers_flag
+				every_army_leader = {
+					limit = {
+						has_trait = trait_JAP_kodoha_sympathizer
+						NOT = {
+							is_character = JAP_sadao_araki
+							is_character = JAP_jinzaburo_masaki
+							is_character = JAP_shigeru_honjo
+						}
+					}
+					add_trait = {
+						trait = JAP_communist_sympathizer
+					}	
+				}
+			}
+			
+		}

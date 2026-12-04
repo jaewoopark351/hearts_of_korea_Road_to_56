@@ -1,0 +1,64 @@
+
+
+# Debate on the Future Direction of the State - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.30
+	title = SEA_japan_popup_events.30.t
+	desc = SEA_japan_popup_events.30.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# The Kōza-ha are in the right here
+	option = {
+		name = SEA_japan_popup_events.30.a
+		ai_chance = { 
+			base = 50 
+			modifier = {
+				factor = 0
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_COMMUNIST_2
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = COMMUNIST_2
+					}
+				}
+			}
+		}
+		
+		custom_effect_tooltip = JAP_supported_the_kozaha_idea_tt
+
+		hidden_effect = {
+			set_country_flag = JAP_supported_the_kozaha_idea_flag
+		}
+
+	}
+
+	# The Rōnō-ha's ideals shine brightest today
+	option = {
+		name = SEA_japan_popup_events.30.b
+		ai_chance = { 
+			base = 50 
+			modifier = {
+				factor = 0
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_COMMUNIST
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = COMMUNIST
+					}
+				}
+			}
+		}
+		
+		custom_effect_tooltip = JAP_supported_the_rounoha_idea_tt
+
+		hidden_effect = {
+			set_country_flag = JAP_supported_the_rounoha_idea_flag
+		}
+
+	}
+
+}

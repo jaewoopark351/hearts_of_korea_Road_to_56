@@ -1,0 +1,39 @@
+
+
+KOR_GAR_01 = 
+{
+	name = "Garrison Brigades"
+
+	for_countries = { KOR }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je %d Gyeongbi-Yeodan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je %d Gyeongbi-Yeodan" }			#All Fictional
+		2 = { "Je %d Gyeongbi-Yeodan" }
+		3 = { "Je %d Gyeongbi-Yeodan" }
+		5 = { "Je %d Gyeongbi-Yeodan" }
+		6 = { "Je %d Gyeongbi-Yeodan" }
+		7 = { "Je %d Gyeongbi-Yeodan" }
+		8 = { "Je %d Gyeongbi-Yeodan" }
+		9 = { "Je %d Gyeongbi-Yeodan" }
+		11 = { "Je %d Gyeongbi-Yeodan" }
+		12 = { "Je %d Gyeongbi-Yeodan" }
+		13 = { "Je %d Gyeongbi-Yeodan" }
+		15 = { "Je %d Gyeongbi-Yeodan" }
+		16 = { "Je %d Gyeongbi-Yeodan" }
+		17 = { "Je %d Gyeongbi-Yeodan" }
+		19 = { "Je %d Gyeongbi-Yeodan" }
+		20 = { "Je %d Gyeongbi-Yeodan" }
+	}
+}

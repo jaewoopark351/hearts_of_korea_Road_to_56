@@ -1,0 +1,45 @@
+
+
+		available = {
+			JAP_army_faction_is_at_least_influential = yes
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				OR = {
+					has_completed_focus = JAP_imperial_rule_assistance_association
+					has_completed_focus = JAP_the_imperial_colors
+				}
+			}
+			ELSE = {
+				OR = {
+					has_completed_focus = JAP_imperial_rule_assistance_association
+					has_completed_focus = JAP_support_the_kodoha_faction
+				}
+			}
+			is_subject = no
+			SOV = {
+				exists = yes
+			}
+			NOT = {
+				has_war_with = SOV
+			}
+			OR = {
+				NOT = {
+					has_completed_focus = JAP_soviet_japanese_neutrality_pact
+				}
+				AND = {
+					has_country_flag = {
+					 	flag = JAP_soviet_japanese_neutrality_pact_flag
+					 	days > 365
+					} 
+					custom_trigger_tooltip = {
+						tooltip = JAG_neutality_pact_focus_days_tt
+						has_country_flag = {
+							flag = JAP_soviet_japanese_neutrality_pact_flag
+							days > 365
+						}
+					}
+				}
+			}
+		}

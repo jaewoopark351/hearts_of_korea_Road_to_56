@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_fleet_staff_college"
+		texturefile = "gfx/interface/goals/HOK_KOR/fleet_staff_college.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_underway_replenishment"
+		texturefile = "gfx/interface/goals/HOK_KOR/underway_replenishment.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_deck_training"
+		texturefile = "gfx/interface/goals/HOK_KOR/deck_training.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_naval_air_coordination"
+		texturefile = "gfx/interface/goals/HOK_KOR/naval_air_coordination.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_amphibious_rehearsals"
+		texturefile = "gfx/interface/goals/HOK_KOR/amphibious_rehearsals.dds"
+	}

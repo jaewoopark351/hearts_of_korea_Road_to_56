@@ -1,0 +1,25 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_hyundai_heavy_industries_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_hyundai_carrier_assembly }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				set_technology = { early_ship_hull_carrier = 1 }
+			}
+			else = {
+				set_technology = { early_carrier = 1 }
+			}
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				uses = 1
+				category = cv_tech
+			}
+		}

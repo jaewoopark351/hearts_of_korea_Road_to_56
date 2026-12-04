@@ -1,0 +1,6 @@
+		id = JAP_konoes_first_cabinet
+		icon = GFX_focus_JAP_konoes_first_cabinet
+		#mutually_exclusive = { focus = JAP_reprimand_hamada_kunimatsu }
+		x = 0
+		y = 1
+		relative_position_id = JAP_the_harakiri_debate

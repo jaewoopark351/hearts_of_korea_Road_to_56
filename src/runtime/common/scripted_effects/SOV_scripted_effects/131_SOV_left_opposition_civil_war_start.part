@@ -1,0 +1,49 @@
+
+
+SOV_left_opposition_civil_war_start = {
+	# Rename the USSR
+	set_cosmetic_tag = SOV_left_opposition # tag = SOT
+
+	# Set party Popularity
+	set_popularities = {
+		communism = SOV_communist_support_before_civil_war
+		democratic = SOV_democratic_support_before_civil_war
+		fascism = SOV_fascist_support_before_civil_war
+		neutrality = SOV_neutrality_support_before_civil_war
+	}
+
+	# Modify Stability
+	IF = {
+		limit = {
+			has_completed_focus = SOV_gain_support_from_party_members
+		}
+		add_stability = 0.1
+	}
+
+	### Set up special units
+	# The Support of the NKVD
+	IF = {
+		limit = {
+			has_country_flag = SOV_nkvd_aligned_flag
+		}
+		SOV_set_up_nkvd = yes
+	}
+	# Extras from Concessions Kick in if not already
+	SOV_set_up_extras_from_concessions = yes
+
+	# Spawn Left Opposition Militia Units
+	SOV_set_up_left_opposition_militia = yes
+
+	# Initiate Wreckers
+	SOV_launch_wreckers = yes
+
+	# Check Foreign Funds
+	IF = {
+		limit = { has_completed_focus = SOV_funds_for_the_cause }
+		add_timed_idea = {
+			idea = SOV_foreign_funds_idea
+			days = 365
+		}
+	}
+
+}

@@ -1,0 +1,18 @@
+
+
+		MPL = {
+			minor = yes
+			history = "MPL_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			label = { country_asia }
+			ideas = {
+				MPL_mandate
+				MPL_aliyah_start
+			}
+			focuses = {
+				MPL_arab_revolt
+				MPL_a_forgone_conclusion
+				MPL_british_occupation
+			}
+		}

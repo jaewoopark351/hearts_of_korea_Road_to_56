@@ -1,0 +1,18 @@
+
+
+country_event = { #FROM accepts tighter federation
+	id = SEA_japan_foreign_policy.107
+	title = SEA_japan_foreign_policy.107.t
+	desc = SEA_japan_foreign_policy.107.desc
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+
+	option = { #great!
+		name = SEA_japan_foreign_policy.107.a
+
+		puppet = {
+			target = FROM
+			end_wars = no
+		}
+	}	
+}

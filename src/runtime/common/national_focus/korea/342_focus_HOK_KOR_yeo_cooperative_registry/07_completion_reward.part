@@ -1,0 +1,5 @@
+
+		#20260922_kpopmodder: Raise the requested single-use industry research bonus while retaining the existing focus contract.
+		completion_reward = {
+			add_tech_bonus = { name = HOK_KOR_yeo_cooperative_registry bonus = 1.5 uses = 1 category = industry }
+		}

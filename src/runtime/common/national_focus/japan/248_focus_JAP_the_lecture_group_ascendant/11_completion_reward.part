@@ -1,0 +1,26 @@
+
+
+		completion_reward = {
+
+			country_event = {
+				id = SEA_japan_popup_events.31
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			set_party_name = {
+				ideology = communism
+				long_name = JAP_kozaha_party_long
+				name = JAP_kozaha_party
+			}
+				
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				custom_effect_tooltip = available_political_advisor
+				show_ideas_tooltip = JAP_hotsumi_ozaki
+			}
+			
+		}

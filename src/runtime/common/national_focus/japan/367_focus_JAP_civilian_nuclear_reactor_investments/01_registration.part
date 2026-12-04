@@ -1,0 +1,6 @@
+		id = JAP_civilian_nuclear_reactor_investments
+		icon = GFX_focus_generic_nuclear_development
+		#mutually_exclusive = {  }
+		x = -1
+		y = 1
+		relative_position_id = JAP_modernize_agriculture

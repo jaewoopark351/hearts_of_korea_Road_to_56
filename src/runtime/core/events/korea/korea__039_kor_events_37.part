@@ -1,0 +1,30 @@
+
+
+#facist korea damend mengjiang 
+country_event = {
+	id = kor_events.37
+	title = kor_events.37.t
+	desc = kor_events.37.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#accept their demand
+		name = kor_events.37.a
+		ai_chance = {
+			factor = 10
+		}
+		KOR = {
+			country_event = { id = kor_events.38 days = 1 }
+		}
+	}
+	option = {	#ignore their demand
+		name = kor_events.37.b
+		ai_chance = {
+			factor = 0
+		}
+		KOR = {
+			country_event = { id = kor_events.39 days = 1 }
+		}
+	}
+}

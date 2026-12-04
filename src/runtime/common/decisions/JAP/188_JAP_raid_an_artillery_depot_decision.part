@@ -1,0 +1,69 @@
+
+
+	# Raid an Artillery Depot
+	JAP_raid_an_artillery_depot_decision = {
+		icon = GFX_decision_generic_industry
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_organize_underground_resistance
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+		}
+
+		#state_target = any_owned_state
+	    
+	    #target_trigger = {
+	    #}
+	    #on_map_mode = map_only
+
+	    ai_hint_pp_cost = 15
+	    custom_cost_trigger = {
+	    	command_power > 14
+	    	has_political_power > 14
+	    }
+	    custom_cost_text = decision_cost_CP_15_pp_15
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+				add_political_power = -15
+			}
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = JAP_raid_an_artillery_depot_decision_tt
+			hidden_effect = {
+				set_country_flag = JAP_communists_siezed_artillery_flag
+			}
+		}
+
+		cancel_trigger = {
+		}
+
+		cancel_effect = {
+		}
+
+	}

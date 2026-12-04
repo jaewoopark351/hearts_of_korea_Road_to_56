@@ -1,0 +1,19 @@
+
+
+	KOR_Gwangseon_Oh={
+		name=KOR_gwangseon_oh
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Gwangseon_Oh"
+				small="GFX_Portrait_KOR_Gwangseon_Oh_small"
+			}
+		}
+		corps_commander={
+			traits={  }
+			skill=2
+			attack_skill=2
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=2
+		}
+	}

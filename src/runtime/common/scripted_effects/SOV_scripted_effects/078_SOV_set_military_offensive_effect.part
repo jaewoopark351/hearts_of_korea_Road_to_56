@@ -1,0 +1,13 @@
+
+
+SOV_set_military_offensive_effect = {
+	set_country_flag = SOV_military_offensive_in_progress_flag
+	for_each_scope_loop = {
+		array = SOV_military_offensive_states
+		add_dynamic_modifier = {
+			modifier = SOV_soviet_military_offensive
+			days = 90
+			scope = SOV
+		}
+	}
+}

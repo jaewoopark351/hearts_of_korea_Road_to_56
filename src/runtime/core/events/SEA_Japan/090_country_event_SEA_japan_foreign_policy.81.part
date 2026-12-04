@@ -1,0 +1,28 @@
+
+
+country_event = { #FROM rejects tighter federation
+	id = SEA_japan_foreign_policy.81
+	title = SEA_japan_foreign_policy.81.t
+	desc = SEA_japan_foreign_policy.81.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+
+	option = { # We will deal with them later
+		name = SEA_japan_foreign_policy.81.a
+		ai_chance = {
+			base = 50
+		}
+
+		add_war_support = 0.01
+
+	}
+	option = { # If that is their wish..
+		name = SEA_japan_foreign_policy.81.b
+		ai_chance = {
+			base = 50
+		}
+
+		add_political_power = 15
+		
+	}
+}

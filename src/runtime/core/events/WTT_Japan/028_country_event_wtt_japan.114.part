@@ -1,0 +1,161 @@
+
+
+###  ### #   #  ##   ##  ###   ##  ### ###  ##       ##   ##  #  # ###  
+#  # #   ## ## #  # #  # #  # #  #  #   #  #  #     #  # #  # #  # #  # 
+#  # ##  # # # #  # #    ###  ####  #   #  #        #    #  # #  # ###  
+#  # #   #   # #  # #  # #  # #  #  #   #  #  #     #  # #  # #  # #    
+###  ### #   #  ##   ##  #  # #  #  #  ###  ##       ##   ##   ##  #    
+
+#Democratic Coup event
+country_event = {
+	id = wtt_japan.114
+	title = wtt_japan.114.t
+	desc = wtt_japan.114.desc
+	picture = GFX_report_event_japanese_soldiers_02
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.114.a
+		if = {
+			limit = {
+				MAN = { 
+					is_subject_of = ROOT
+					has_idea = MAN_kwantung_veto
+				}
+			}
+			MAN = { remove_ideas = MAN_kwantung_veto }
+		}
+		if = {
+			limit = {
+				controls_state = 609
+				controls_state = 745
+				MAN = {
+					is_subject_of = ROOT
+				}
+			}
+			MAN = {
+				transfer_state = 609
+				transfer_state = 745
+				hidden_effect = {	#no cores, but rather a governmental transition
+					745 = {
+						add_compliance = 35
+					}
+					609 = {
+						add_compliance = 30
+					}
+					
+				}
+				add_stability = 0.05
+			}
+		}
+		else_if = {
+			limit = {
+				controls_state = 609
+				controls_state = 745
+				CHI = {
+					exists = yes
+				}
+			}
+			CHI = {
+				transfer_state = 609
+				transfer_state = 745
+			}
+		}
+		else_if = {
+			limit = {
+				controls_state = 609
+				controls_state = 745
+				CHI = {
+					exists = no
+				}
+				PRC = {
+					exists = yes
+				}
+			}
+			PRC = {
+				transfer_state = 609
+				transfer_state = 745
+			}
+		}
+		if = {	#they will get the puppet first, then become independent
+			limit = {
+				MAN = { is_subject_of = ROOT }
+			}
+			set_autonomy = { target = MAN autonomy_state = autonomy_free }
+			if = {
+				limit = {
+					MEN = { is_subject_of = ROOT }
+				}
+				MAN = { puppet = MEN }
+			}
+			MAN = {
+				set_cosmetic_tag = MAN_kwantung_army
+				hidden_effect = {
+					set_country_flag = MAN_kwantung_army_took_control_flag
+				}
+			}
+		}
+		if = {
+			limit = {
+				MAN = { has_idea = MAN_kwantung_veto }
+			}
+			MAN = { remove_ideas = MAN_kwantung_veto }
+		}
+		if = {
+			limit = {
+				any_state = {
+					is_controlled_by = ROOT
+					is_core_of = KOR
+				}
+			}
+			release = KOR
+			KOR = {
+				transfer_state = 525
+				transfer_state = 527
+				transfer_state = 1151
+				transfer_state = 917
+				transfer_state = 1153
+				transfer_state = 918
+				transfer_state = 1152
+				transfer_state = 919
+				transfer_state = 1150
+				transfer_state = 920
+				transfer_state = 1148
+				transfer_state = 1144
+				transfer_state = 1145
+				transfer_state = 1149
+				transfer_state = 1146
+			}			
+			set_autonomy = { target = KOR autonomy_state = autonomy_free }			
+		}
+		add_popularity = { ideology = democratic popularity = 0.1 }
+		set_politics = { ruling_party = democratic elections_allowed = yes }
+		add_stability = 0.25
+		start_civil_war = {
+			ruling_party = democratic
+			ideology = fascism
+			size = 0.35
+		}
+		random_other_country = {
+			limit = {
+				original_tag = JAP
+				has_government = fascism
+			}
+			create_country_leader = {
+				name = "Hideki Tojo"
+				picture = "gfx/leaders/JAP/Portrait_Japan_Generic_land_2.dds"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+				traits = {
+					army_connections
+				}
+			}
+			add_war_support = 0.8
+			add_stability = 0.15
+			add_ideas = war_economy
+			add_ideas = extensive_conscription
+			set_cosmetic_tag = JAP2
+		}
+	}
+}

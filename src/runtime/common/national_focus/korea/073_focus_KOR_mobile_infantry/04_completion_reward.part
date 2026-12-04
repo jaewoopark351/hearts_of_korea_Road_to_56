@@ -1,0 +1,16 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_doosan_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_doosan_mobile_powertrain }
+				mio:KOR_kia_motors_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_kia_economical_drivetrain }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			add_tech_bonus = {
+				name = motorized_bonus
+				ahead_reduction = 2
+				uses = 1
+				category = motorized_equipment
+			}
+		}

@@ -1,5 +1,11 @@
 # 구조 문서와 파생물 유지 안내
 
+## 2026-12-03 원본 HOK 정렬 후속
+
+[편집 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md)와 [이관 인덱스](../data/HOK_RT56_REFACTOR_SOURCE_INDEX.json), [실제 구현·검증 기록](../implementation/2026-12-03-donor-aligned-refactoring.md)을 현재 구조의 기준으로 읽는다. 원본과 같은 조립 입구·역할별 조각, 개별 정의 파일, RT56 전용 도구와 명시된 기존 쓰기 검사를 D01/D08/D20/D22에 반영했다. `Path`나 일반 읽기를 과거 바이트로 치환하는 관계를 그리지 않는다. native 이관의 과거 바이트 재구성은 [등록된 이관 기록](../data/HOK_RT56_NATIVE_SOURCE_TRANSITIONS.json)을 검증하는 원장 내부 경로로 한정한다.
+
+해당4개 Mermaid 정본에서 항상 다크 PNG/SVG를 다시 만들고 한글·도형·연결선의 표시를 확인했다. D02/D05와 나머지 게임·State 관계는 기존 ID·동작·지리·표시가 유지되므로 나머지34개 Mermaid·이미지와 State 전용 manifest·갤러리·확대/다운로드 링크를 유지했다. 전체 갤러리와 일반 manifest만 새4개 파생물·현재 소스 지문에 맞췄다. 라이트 환경의1440px·420px에서 다크 유지,38개 이미지 로딩과 좁은 폭의 가로 넘침 부재를 확인했다. 문서 렌더와 실제 게임 검증은 별도로 기록하며, helper·임시 프로필·`rendered.json`·D20 문구 후속 렌더·`documentation-review.json`은 `C:/hoi/test/hok-rt56-aligned-refactor-20261203-01/diagrams/`에 둔다. 기존 외부 Python3.12·Mermaid12.3.0 환경을 재사용했고 새 라이브러리를 설치하지 않았다. 이전12월3일 철회된 리팩터링의 렌더·시험 결과를 이번 구현 증거로 사용하지 않는다.
+
 적용일: **2026-11-20, Asia/Seoul**. [AGENTS](../../AGENTS.md)와 [로컬 스킬](../skills/hok-rt56-architecture-diagrams/SKILL.md)을 적용한다. 현재 관계는 소스·ADR·대응표·최신 구현 기록으로 확인하고 역사 문서의 당시 상태를 자동 갱신하지 않는다.
 
 ## 원본·출력과 권한

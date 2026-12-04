@@ -1,0 +1,7 @@
+
+		
+		#mutually_exclusive = {
+		#	focus = JAP_develop_lethal_infantry_equipment
+		#}
+
+		prerequisite = { focus = JAP_adopt_new_assault_doctrine }

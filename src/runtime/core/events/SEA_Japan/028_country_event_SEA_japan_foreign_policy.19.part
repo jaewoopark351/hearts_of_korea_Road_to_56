@@ -1,0 +1,85 @@
+
+
+# FROM Accept our Offer - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.19
+	title = SEA_japan_foreign_policy.19.t
+	desc = SEA_japan_foreign_policy.19.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	# As they should
+	option = {
+		name = SEA_japan_foreign_policy.19.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_to_faction = FROM
+
+		IF = {
+			limit = {
+				FROM = {
+					original_tag = BHU
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = BHU
+				value = 100
+			}
+			FROM = {
+				add_ai_strategy = {
+					type = alliance
+					id = JAP
+					value = 200
+				}
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				FROM = {
+					original_tag = NEP
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = NEP
+				value = 100
+			}
+			FROM = {
+				add_ai_strategy = {
+					type = alliance
+					id = JAP
+					value = 200
+				}
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				FROM = {
+					original_tag = AFG
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = AFG
+				value = 100
+			}
+			FROM = {
+				add_ai_strategy = {
+					type = alliance
+					id = JAP
+					value = 200
+				}
+			}
+		}
+
+		JAP_setup_faction_wide_aoe_effects_root = yes
+
+	}
+
+}

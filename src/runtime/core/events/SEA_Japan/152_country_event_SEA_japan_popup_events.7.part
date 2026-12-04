@@ -1,0 +1,28 @@
+
+
+# Hirohito Assassinated! - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.7
+	title = SEA_japan_popup_events.7.t
+	desc = SEA_japan_popup_events.7.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Yasuhito will take his place
+	option = {
+		name = SEA_japan_popup_events.7.a
+
+		custom_effect_tooltip = JAP_yasuhito_takes_up_the_throne_tt
+
+		hidden_effect = {
+			set_country_flag = JAP_hirohito_has_been_killed_flag
+			set_country_flag = JAP_yasuhito_is_the_current_regent_or_emperor_flag
+			mark_focus_tree_layout_dirty = yes
+		}
+
+	}
+
+}

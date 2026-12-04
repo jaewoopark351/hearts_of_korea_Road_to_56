@@ -1,0 +1,78 @@
+
+
+	JAP_industrial_investment_for_chromium_decision = {
+		icon = GFX_decision_chromium
+		priority = 8
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			has_completed_focus = JAP_invest_in_foreign_industries
+		}
+
+		available = {
+			NOT = { has_country_flag = JAP_currently_investing_in_foreign_industry_flag } 
+		}
+
+		cost = 50
+
+		fire_only_once = yes
+
+		days_remove = 30
+
+		state_target = yes
+
+		target_trigger = {
+			FROM = {
+				OWNER = {
+					OR = {
+						controls_state = PREV
+						ROOT = {
+							has_country_flag = JAP_currently_investing_in_foreign_industry_flag
+						}
+					}
+				}
+				OR = {
+					state = 426 # Orissa
+					state = 635 # New Caledonia 
+					state = 411 # Isfahan
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OWNER = {
+					NOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		complete_effect = {
+			set_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		remove_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+
+			set_country_flag = JAP_requests_chromium_flag
+
+			FROM.OWNER = {
+				country_event = {
+					id = SEA_japan_foreign_policy.89
+					hours = 6
+				}
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			custom_effect_tooltip = JAP_industrial_investment_descision_tt
+		}
+	}

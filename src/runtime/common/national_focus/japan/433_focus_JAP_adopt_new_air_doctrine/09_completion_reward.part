@@ -1,0 +1,28 @@
+
+
+		completion_reward = {
+
+			air_experience = 25
+			
+			add_doctrine_cost_reduction = {
+				name = JAP_adopt_new_air_doctrine
+				cost_reduction = 0.25
+				uses = 2
+				category = air_doctrine
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_army_and_naval_air_services = yes
+			add_to_variable = { JAP_airforce_air_mission_efficiency = 0.05 tooltip = air_mission_efficiency_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ace = {
+				name = Chitoshi
+				surname = Isozaki
+				callsign = "Matsuyama Taii"
+				type = fighter_unique
+			}
+
+		}

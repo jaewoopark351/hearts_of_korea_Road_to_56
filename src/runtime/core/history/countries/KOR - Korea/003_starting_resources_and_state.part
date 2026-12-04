@@ -1,0 +1,14 @@
+
+
+##Korean start setup###
+
+set_research_slots = 2
+if = {
+	limit = { has_dlc = "Gotterdammerung" }
+	set_stability = 0.55	# Was 0.6, but korea now get +5.00% from landmark Gyeongbokgung
+	else = {
+		set_stability = 0.6
+	}
+}
+add_command_power = 20
+set_convoys = 65

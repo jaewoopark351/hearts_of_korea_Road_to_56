@@ -1,0 +1,18 @@
+
+
+		AFG = {
+            minor = yes
+            history = "r56_AFG_GATHERING_STORM_DESC"
+            ideology = neutrality
+			label = { country_asia }
+            ideas = {
+                AFG_decentralized_economy
+				AFG_illiteracy
+				r56_AFG_zahir_shah_idea
+            }
+            focuses = {
+                AFG_continute_nadir_shahs_reforms
+				AFG_waaidu
+				AFG_the_exiled_king
+            }
+        }

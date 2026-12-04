@@ -1,0 +1,14 @@
+
+
+SOV_promote_to_country_leader_bukharin = {
+	add_country_leader_role = {
+		character = "SOV_nikolay_bukharin"
+		country_leader = {
+			ideology = marxism
+			traits = { defender_of_the_peasantry }
+			expire = "1965.1.1.1"
+		}
+		promote_leader = yes
+	}
+	SOV = { set_country_flag = SOV_bukharin_country_leader_flag }
+}

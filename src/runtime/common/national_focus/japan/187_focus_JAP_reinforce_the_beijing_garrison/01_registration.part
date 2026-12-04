@@ -1,0 +1,6 @@
+		id = JAP_reinforce_the_beijing_garrison
+		icon = GFX_focus_JAP_reinforce_the_east_hebei_garrisons
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 0
+		y = 1
+		relative_position_id = JAP_revisit_the_thirteen_demands

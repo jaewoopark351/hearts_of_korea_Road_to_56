@@ -1,0 +1,182 @@
+#20261203_kpopmodder: Match the original HOK presentation responsibilities while preserving sprite IDs, assets and declaration order.
+spriteTypes = {
+	
+	
+	######## Special projecte Equipment icons for GDR owner
+	
+	#Air Equipment
+	SpriteType = {
+		name = "GFX_KOR_helicopter_equipment_medium"
+		texturefile = "gfx/interface/technologies/KOR_helicopter.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mothership_equipment_medium"
+		texturefile = "gfx/interface/technologies/KOR_mothership.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_strat_bomber_intercontinental_equipment_medium"
+		texturefile = "gfx/interface/technologies/KOR_strategic_bomber3.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_small_plane_airframe_5_medium"
+		texturefile = "gfx/interface/technologies/KOR_supersonic_jet_plane.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_supersonic_fighter1_medium"
+		texturefile = "gfx/interface/technologies/KOR_supersonic_jet_plane.dds"
+	}
+	
+	
+	#Land Equipment
+	SpriteType = {
+		name = "GFX_KOR_light_flame_tank_medium"
+		texturefile = "gfx/interface/technologies/KOR_flame_light_tank_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_medium_flame_tank_medium"
+		texturefile = "gfx/interface/technologies/KOR_flame_medium_tank_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_heavy_flame_tank_medium"
+		texturefile = "gfx/interface/technologies/KOR_flame_heavy_tank_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_armored_support_vehicle_medium" #Mine Clearance
+		texturefile = "gfx/interface/technologies/KOR_armored_support_vehicle.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_armored_support_vehicle_recovery_1_medium" #Recovery Tank
+		texturefile = "gfx/interface/technologies/KOR_armored_support_vehicle_recovery_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_armored_support_vehicle_recovery_2_medium" #Recovery Tank
+		texturefile = "gfx/interface/technologies/KOR_armored_support_vehicle_recovery_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_armored_support_vehicle_crossing_medium" #Bridge Layer
+		texturefile = "gfx/interface/technologies/KOR_armored_support_vehicle_crossing.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_armored_support_vehicle_command_medium"
+		texturefile = "gfx/interface/technologies/KOR_armored_support_vehicle_command.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_land_cruiser_armor_medium"
+		texturefile = "gfx/interface/technologies/KOR_land_cruiser_armor.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_land_cruiser_chassis_medium"
+		texturefile = "gfx/interface/technologies/KOR_land_cruiser_armor.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_super_heavy_artillery_equipment_medium"
+		texturefile = "gfx/interface/technologies/KOR_super_heavy_artillery.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_self_propelled_super_heavy_artillery_equipment_medium"
+		texturefile = "gfx/interface/technologies/KOR_self_propelled_super_heavy_artillery.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_super_heavy_railway_gun_equipment_medium"
+		texturefile = "gfx/interface/technologies/KOR_super_heavy_railway_gun.dds"
+	}
+	
+	
+	#Naval Equipment
+	# Midget Submarines
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_midget_submarine_medium" #Used for MTG Version
+		texturefile = "gfx/interface/technologies/KOR_midget_submarine.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_midget_submarine_medium" #Used for non-MTG Version
+		texturefile = "gfx/interface/technologies/KOR_midget_submarine.dds"
+	}
+	SpriteType = { #MM: Should be obsolete now
+		name = "GFX_KOR_midget_submarines_medium" #Used for tech (tech researched pop-up)
+		texturefile = "gfx/interface/technologies/KOR_midget_submarine.dds"
+	}
+
+	# Cruiser Submarine GFXs
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_cruiser_submarine_medium" #Used for MTG equipment
+		texturefile = "gfx/interface/technologies/KOR_cruiser_submarine.dds" #Was ship_hull_cruiser_submarine, with GOT we got a new icon that matches the new 3D model
+	}
+	SpriteType = {
+		name = "GFX_KOR_cruiser_submarine_medium" #Used for non-MTG equipment
+			texturefile = "gfx/interface/technologies/KOR_cruiser_submarine.dds" #Was ship_hull_cruiser_submarine, with GOT we got a new icon that matches the new 3D model
+	}
+	SpriteType = { #MM: Should be obsolete now
+		name = "GFX_KOR_cruiser_submarines_medium" #Used for tech (tech researched pop-up)
+		texturefile = "gfx/interface/technologies/KOR_cruiser_submarine.dds" #Was ship_hull_cruiser_submarine, with GOT we got a new icon that matches the new 3D model
+	}
+
+	# Fleet Submarine
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_fleet_submarine_medium" #Used for MTG Fleet Submarine (Equipment)
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_fleet_submarine.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_fleet_submarine_medium" #Used for non-MTG Fleet Submarine (Equipment)
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_fleet_submarine.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_rocket_submarine_medium" #Used for non-MTG Rocket Submarine (Equipment)
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_fleet_submarine.dds"
+	}
+
+	# Nuclear Submarine
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_nuclear_submarine_medium" #Used for MTG Nuclear Submarine
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_nuclear_powered_submarine.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_nuclear_submarine_medium" #Used for non-MTG Nuclear Submarine
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_nuclear_powered_submarine.dds"
+	}	
+	SpriteType = {
+		name = "GFX_KOR_nuclear_missile_submarine_medium" #Used for non-MTG Nuclear Missile Submarine
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_nuclear_powered_submarine.dds"
+	}
+
+	# Torpedo Cruiser
+	SpriteType = {
+		name = "GFX_KOR_torpedo_cruiser_mtg_medium" #Used for MTG Torpedo Cruiser
+		texturefile = "gfx/interface/technologies/KOR_torpedo_cruiser.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_torpedo_cruiser_medium" #Used for non-MTG Torpedo Cruiser
+		texturefile = "gfx/interface/technologies/KOR_torpedo_cruiser.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_torpedo_cruiser_medium" #Used for Tech?
+		texturefile = "gfx/interface/technologies/KOR_torpedo_cruiser.dds"
+	}
+	
+	# Panzership
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_cruiser_panzerschiff_medium"	#Used for MTG Panzership
+		texturefile = "gfx/interface/technologies/KOR_panzerschiff.dds"
+	}
+
+	# Modern Carrier
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_carrier_modern_medium" #MTG Modern Carrier
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_super_carrier.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_modern_carrier_medium" #Non-MTG Modern Carrier
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_super_carrier.dds"
+	}
+	
+	# Modern Battleship
+	SpriteType = {
+		name = "GFX_KOR_ship_hull_heavy_modern_medium" #Modern MTG Battleship
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_modern_super_battleship.dds"
+	}	
+	SpriteType = {
+		name = "GFX_KOR_modern_battleship_medium" #Modern Non-MTG Battleship
+		texturefile = "gfx/interface/technologies/KOR_ship_hull_modern_super_battleship.dds"
+	}
+		
+}

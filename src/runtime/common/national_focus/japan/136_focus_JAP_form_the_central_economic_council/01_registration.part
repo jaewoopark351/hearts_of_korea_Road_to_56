@@ -1,0 +1,6 @@
+		id = JAP_form_the_central_economic_council
+		icon = GFX_focus_generic_economic_recovery
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -3
+		y = 1
+		relative_position_id = JAP_sea_national_spiritual_mobliization_movement

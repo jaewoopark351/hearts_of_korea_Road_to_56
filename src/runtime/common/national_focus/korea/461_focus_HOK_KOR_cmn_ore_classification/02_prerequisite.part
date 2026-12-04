@@ -1,0 +1,4 @@
+
+		prerequisite = { focus = KOR_develop_unsan_gold_mine }
+		#20261010_kpopmodder: Show both mining prerequisites as required connections while preserving the completion requirement.
+		prerequisite = { focus = KOR_hamgyeong_underground_resources }

@@ -1,0 +1,10 @@
+
+JAP_army_faction_is_tier_3 = {
+	OR = {
+		has_idea = JAP_army_faction_tier_3_equal_navy
+		has_idea = JAP_army_faction_tier_3_greater_1
+		has_idea = JAP_army_faction_tier_3_greater_2
+		has_idea = JAP_army_faction_tier_3_lesser_1
+		has_idea = JAP_army_faction_tier_3
+	}
+}

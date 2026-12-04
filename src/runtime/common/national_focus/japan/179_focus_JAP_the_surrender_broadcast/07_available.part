@@ -1,0 +1,49 @@
+
+
+		available = {
+			is_subject = no
+			has_government = fascism
+			has_country_flag = JAP_kyujo_incident_rebels_lost_flag
+			has_war = yes
+			OR = {
+				any_core_state = {
+					JAP_is_home_islands_state = yes
+					NOT = {
+						is_fully_controlled_by = ROOT
+					}
+				}
+				has_global_flag = JAP_nuke_2
+				AND = { #R56
+					526 = { # Okinawa 
+						is_owned_by = ROOT
+						NOT = {
+							is_controlled_by = ROOT
+						}
+					}
+					645 = { # Iwo Jima 
+						is_owned_by = ROOT
+						NOT = {
+							is_controlled_by = ROOT
+						}
+					}
+					646 = {	# Saipan
+						is_owned_by = ROOT
+						NOT = {
+							is_controlled_by = ROOT
+						}
+					}
+					524 = { # Taiwan
+						is_owned_by = ROOT
+						NOT = {
+							is_controlled_by = ROOT
+						}
+					}
+					555 = { # Kuril Islands 
+						is_owned_by = ROOT
+						NOT = {
+							is_controlled_by = ROOT
+						}
+					}
+				}
+			}
+		}

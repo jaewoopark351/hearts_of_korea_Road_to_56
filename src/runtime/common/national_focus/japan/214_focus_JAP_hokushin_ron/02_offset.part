@@ -1,0 +1,26 @@
+
+
+		offset = {
+			x = -34
+			y = 0
+			trigger = {
+				AND = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+					has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors
+				}
+			}
+		}
+		offset = {	#56
+			x = -21
+			y = 0
+			trigger = {
+				has_game_rule = {
+					rule = obsolete_focus_branches_visibility
+					option = HIDE
+				}
+				has_completed_focus = JAP_support_the_kodoha_faction
+			}
+		}

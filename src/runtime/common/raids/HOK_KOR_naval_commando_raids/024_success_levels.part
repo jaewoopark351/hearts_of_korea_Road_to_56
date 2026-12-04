@@ -1,0 +1,145 @@
+
+
+		success_levels = {
+			failure = {
+				actor_effects = {
+					raid_damage_units = {
+						org_damage = 0.65
+						str_damage = 0.60
+						ratio = yes
+					}
+					raid_add_unit_experience = 0.1
+					add_raid_history_entry = yes
+				}
+				visual_effect = {
+					entity = "raid_failed_entity"
+					animation = "attack"
+				}
+			}
+			limited_success = {
+				victim_effects = {
+					if = {
+						limit = {
+							JAP = { has_war_with = KOR controls_province = 9950 }
+							var:target_state = {
+								is_owned_and_controlled_by = JAP
+								any_province_building_level = { province = { id = 9950 } building = naval_base level > 0 }
+							}
+						}
+						damage_units = {
+							province = var:target_province
+							limit = { has_war_with = KOR }
+							damage = 0.25
+							ratio = yes
+							army = no
+							navy = yes
+						}
+						var:target_state = {
+							damage_building = {
+								type = naval_base
+								damage = 1
+								province = var:ROOT.target_province
+							}
+						}
+					}
+				}
+				actor_effects = {
+					raid_damage_units = {
+						org_damage = 0.65
+						str_damage = 0.60
+						ratio = yes
+					}
+					raid_add_unit_experience = 0.1
+					add_raid_history_entry = yes
+				}
+				division_effects = { add_divisional_commander_xp = 50 }
+				visual_effect = {
+					entity = "land_raids_limited_success_entity"
+					animation = "attack"
+				}
+			}
+			success = {
+				victim_effects = {
+					if = {
+						limit = {
+							JAP = { has_war_with = KOR controls_province = 9950 }
+							var:target_state = {
+								is_owned_and_controlled_by = JAP
+								any_province_building_level = { province = { id = 9950 } building = naval_base level > 0 }
+							}
+						}
+						damage_units = {
+							province = var:target_province
+							limit = { has_war_with = KOR }
+							damage = 0.5
+							ratio = yes
+							army = no
+							navy = yes
+						}
+						var:target_state = {
+							damage_building = {
+								type = naval_base
+								damage = 2
+								province = var:ROOT.target_province
+							}
+						}
+					}
+				}
+				actor_effects = {
+					raid_damage_units = {
+						org_damage = 0.65
+						str_damage = 0.60
+						ratio = yes
+					}
+					raid_add_unit_experience = 0.1
+					add_raid_history_entry = yes
+				}
+				division_effects = { add_divisional_commander_xp = 50 }
+				visual_effect = {
+					entity = "land_raids_success_entity"
+					animation = "attack"
+				}
+			}
+			critical_success = {
+				victim_effects = {
+					if = {
+						limit = {
+							JAP = { has_war_with = KOR controls_province = 9950 }
+							var:target_state = {
+								is_owned_and_controlled_by = JAP
+								any_province_building_level = { province = { id = 9950 } building = naval_base level > 0 }
+							}
+						}
+						damage_units = {
+							province = var:target_province
+							limit = { has_war_with = KOR }
+							damage = 0.75
+							ratio = yes
+							army = no
+							navy = yes
+						}
+						var:target_state = {
+							damage_building = {
+								type = naval_base
+								damage = 3
+								province = var:ROOT.target_province
+							}
+						}
+					}
+				}
+				actor_effects = {
+					raid_damage_units = {
+						org_damage = 0.65
+						str_damage = 0.60
+						ratio = yes
+					}
+					raid_add_unit_experience = 0.1
+					add_raid_history_entry = yes
+				}
+				division_effects = { add_divisional_commander_xp = 50 }
+				visual_effect = {
+					entity = "land_raids_critical_success_entity"
+					animation = "attack"
+				}
+			}
+		}

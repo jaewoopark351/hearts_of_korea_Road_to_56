@@ -1,0 +1,43 @@
+
+		completion_reward = {
+			if = {
+				limit = { 
+					USA = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "USA"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+			if = {
+				limit = { 
+					ENG = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "ENG"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+			if = {
+				limit = { 
+					FRA = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "FRA"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+			if = {
+				limit = { 
+					HOL = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "HOL"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+		}

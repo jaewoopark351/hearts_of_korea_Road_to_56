@@ -1,0 +1,17 @@
+
+
+KOR_armored_production = {
+	allowed = { original_tag = KOR }
+	enable = {
+		ai_wants_divisions > 12 #Decreasing the amount of tanks the AI wants
+	}
+	abort = {
+		ai_wants_divisions < 13 #Decreasing the amount of tanks the AI wants
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 2
+	}
+}

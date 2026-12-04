@@ -1,0 +1,62 @@
+
+
+		completion_reward = {
+
+			air_experience = 25
+
+			add_doctrine_cost_reduction = {
+				name = JAP_sea_unify_the_air_forces
+				cost_reduction = 0.25
+				uses = 2
+				category = air_doctrine
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					has_dynamic_modifier = { modifier = JAP_army_and_naval_air_services_dm }
+				}
+				hidden_effect = {
+					remove_dynamic_modifier = { modifier = JAP_army_and_naval_air_services_dm }
+					add_dynamic_modifier = { modifier = JAP_japanese_airforce_dm }
+				}
+				custom_effect_tooltip = JAP_sea_unify_the_air_forces_2_tt
+				add_to_variable = { JAP_airforce_air_wing_xp_loss_when_killed_factor = -0.15 tooltip = air_wing_xp_loss_when_killed_factor_tt }
+				add_to_variable = { JAP_airforce_air_untrained_pilots_penalty_factor = -0.15 tooltip = air_untrained_pilots_penalty_factor_tt }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				remove_ideas = JAP_separate_air_services
+			}
+			ELSE = {
+				JAP_add_or_modify_army_and_naval_air_services = yes
+				add_to_variable = { JAP_airforce_air_wing_xp_loss_when_killed_factor = -0.15 tooltip = air_wing_xp_loss_when_killed_factor_tt }
+				add_to_variable = { JAP_airforce_air_untrained_pilots_penalty_factor = -0.15 tooltip = air_untrained_pilots_penalty_factor_tt }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				remove_ideas = JAP_separate_air_services
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_advanced_weapon_projects = yes
+			add_to_variable = { JAP_advanced_weapons_production_speed_air_facility_factor = 0.1 tooltip = production_speed_air_facility_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt 
+
+			add_ace = {
+				name = Hideki
+				surname = Shingo
+				callsign = Zero
+				type = fighter_genius
+			}
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				custom_effect_tooltip = JAP_sea_unify_the_air_forces_tt
+			}
+
+			custom_effect_tooltip = available_chief_of_airforce	#56
+			show_ideas_tooltip = JAP_takeo_yasuda	#56
+		}

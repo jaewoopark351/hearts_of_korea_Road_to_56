@@ -1,0 +1,178 @@
+
+
+		completion_reward = {
+			custom_effect_tooltip = JAP_invest_in_allies_tt
+			add_stability = 0.10
+			#JAPAN
+			if = {
+				limit = {
+					JAP = {
+						controls_state = 282
+						controls_state = 528
+						controls_state = 531
+						controls_state = 529
+					}
+				}
+				add_tech_bonus = {
+					name = secret_bonus
+					bonus = 1
+					uses = 1
+					category = industry
+				}
+				531 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}	
+				}
+				529 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+				#534 = {
+				#	add_extra_state_shared_building_slots = 2
+				#	add_building_construction = {
+				#		type = industrial_complex
+				#		level = 1
+				#		instant_build = yes
+				#	}
+				#}
+				#532 = {
+				#	add_extra_state_shared_building_slots = 2
+				#	add_building_construction = {
+				#		type = industrial_complex
+				#		level = 1
+				#		instant_build = yes
+				#	}
+				#}
+			}
+			###KOREA
+			if = {
+				limit = {
+					KOR = {
+						is_in_faction_with = JAP
+						AND = { controls_state = 527 controls_state = 1151 }
+						AND = { controls_state = 920 controls_state = 1148 }
+						controls_state = 525
+					}
+				}
+				add_tech_bonus = {
+					name = secret_bonus
+					bonus = 1
+					uses = 1
+					category = industry
+				}
+				#918 = {
+				#	add_extra_state_shared_building_slots = 2
+				#	add_building_construction = {
+				#		type = industrial_complex
+				#		level = 1
+				#		instant_build = yes
+				#	}	
+				#}
+				#527 = {
+				#	add_extra_state_shared_building_slots = 2
+				#	add_building_construction = {
+				#		type = industrial_complex
+				#		level = 1
+				#		instant_build = yes
+				#	}
+				#}
+				919 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			#SIAM
+			if = {
+				limit = {
+					SIA = {
+						is_in_faction_with = JAP
+						controls_state = 1134
+						controls_state = 868
+						controls_state = 869
+					}
+				}
+				add_tech_bonus = {
+					name = secret_bonus
+					bonus = 1
+					uses = 1
+					category = industry
+				}
+				868 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}	
+				}
+				869 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+				#724 = {
+				#	add_extra_state_shared_building_slots = 2
+				#	add_building_construction = {
+				#		type = industrial_complex
+				#		level = 1
+				#		instant_build = yes
+				#	}
+				#}
+			}
+			#CHINA
+			if = {
+				limit = {
+					CHI = {
+						is_in_faction_with = JAP
+						controls_state = 613
+						controls_state = 605
+						controls_state = 608
+					}
+				}
+				add_tech_bonus = {
+					name = secret_bonus
+					bonus = 1
+					uses = 1
+					category = industry
+				}
+				620 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}	
+				}
+				606 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+				#600 = {
+				#	add_extra_state_shared_building_slots = 2
+				#	add_building_construction = {
+				#		type = industrial_complex
+				#		level = 1
+				#		instant_build = yes
+				#	}
+				#}
+			}
+		}

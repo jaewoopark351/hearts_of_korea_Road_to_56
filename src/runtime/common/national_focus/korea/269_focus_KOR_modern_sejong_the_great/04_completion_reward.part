@@ -1,0 +1,16 @@
+
+		
+		completion_reward = {
+			remove_trait = {
+				character = "KOR_Eun_Lee"
+				ideology = despotism
+				trait = inexperienced_monarch
+			}
+			hidden_effect = {
+				remove_trait = {
+					character = "KOR_Eun_Lee"
+					ideology = conservatism
+					trait = inexperienced_monarch
+				}
+			}
+		}

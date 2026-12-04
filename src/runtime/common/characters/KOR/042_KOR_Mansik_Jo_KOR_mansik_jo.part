@@ -1,0 +1,23 @@
+
+
+	KOR_Mansik_Jo={
+		name=KOR_mansik_jo
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Mansik_Jo_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = mansik_jo
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { 
+				NOT = { has_government = fascism }
+			}
+			traits  = {
+				KOR_appeaser
+			}
+		}
+	}

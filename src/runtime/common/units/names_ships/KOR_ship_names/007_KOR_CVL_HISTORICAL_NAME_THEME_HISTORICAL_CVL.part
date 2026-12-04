@@ -1,0 +1,16 @@
+
+
+KOR_CVL_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CVL
+
+	for_countries = { KOR }
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	prefix = "ROKS "							
+	fallback_name = "Gyeonghangmo %d"	
+
+	unique = {
+		#island of Korea
+		"Dokdo" "Marado" "Sindo" "Nokdundo" "Hansando" "Baekryeongdo" "Ulreungdo" "Jejudo" "Geojedo" "Wihwado"
+	}
+}

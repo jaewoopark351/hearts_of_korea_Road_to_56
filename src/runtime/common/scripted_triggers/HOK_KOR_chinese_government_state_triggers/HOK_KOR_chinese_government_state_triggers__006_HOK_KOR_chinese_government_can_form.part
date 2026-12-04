@@ -1,0 +1,14 @@
+
+
+#20261119_kpopmodder: Require supervised-state support and a protected-rule-compliant Shandong foothold before creating the government.
+HOK_KOR_chinese_government_can_form = {
+	#20261119_kpopmodder: Match the vanilla dominion requirement after replacing supervised-state status.
+	has_dlc = "Together for Victory"
+	#20261119_kpopmodder: Recheck CHI democratic support before any government-formation effects.
+	HOK_KOR_chinese_government_has_chi_democracy = yes
+	NOT = { country_exists = KCH }
+	OR = {
+		597 = { HOK_KOR_chinese_government_can_bootstrap_state = yes }
+		743 = { HOK_KOR_chinese_government_can_bootstrap_state = yes }
+	}
+}

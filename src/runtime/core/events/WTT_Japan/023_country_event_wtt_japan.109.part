@@ -1,0 +1,52 @@
+
+
+### ###  ### ###   ##  ###  ### ### ### ###     ###   ##   ##  ### 
+ #  #  #  #  #  # #  # #  #  #   #   #  #       #  # #  # #  #  #  
+ #  ###   #  ###  #### ###   #   #   #  ##      ###  #### #     #  
+ #  #  #  #  #    #  # #  #  #   #   #  #       #    #  # #  #  #  
+ #  #  # ### #    #  # #  #  #  ###  #  ###     #    #  #  ##   #  
+
+ # Event for Germany to accept Tripartite Pact
+country_event = {
+	id = wtt_japan.109
+	title = wtt_japan.109.t
+	desc = wtt_japan.109.desc
+	picture = GFX_report_event_japan_europe_pact
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			FROM = { save_event_target_as = JAP_initiator }
+			save_event_target_as = GER_fascism
+			random_country = {
+				limit = {
+					original_tag = ITA
+					has_government = fascism
+				}
+				save_event_target_as = ITA_fascism
+			}
+		}
+	}
+	
+	option = {
+		name = wtt_japan.109.a #accept
+		ai_chance = {
+			base = 10
+		}
+
+		event_target:ITA_fascism = {
+			country_event = { id = wtt_japan.110 hours = 6 }
+		}
+	}
+
+	option = {
+		name = wtt_japan.109.b #refuse
+		ai_chance = {
+			base = 0
+		}
+
+		event_target:JAP_initiator = { country_event = { id = wtt_japan.112 hours = 6 } }
+		event_target:ITA_fascism = { country_event = { id = wtt_japan.112 hours = 6 } }
+	}
+}

@@ -1,0 +1,10 @@
+		id = KOR_learn_from_french_army
+		icon = GFX_focus_ITA_banda_carita 
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_join_the_allie
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 2
+		y = 2
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = no

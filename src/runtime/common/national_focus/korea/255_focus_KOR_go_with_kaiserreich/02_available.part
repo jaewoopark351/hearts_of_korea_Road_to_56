@@ -1,0 +1,27 @@
+
+		available = {
+			GER = {
+				OR = {
+					has_country_leader = {
+						character = GER_wilhelm_ii
+						ruling_only = yes
+					}
+					has_country_leader = {
+						character = GER_wilhelm_iii
+						ruling_only = yes
+					}
+					has_country_leader = {
+						character = GER_victoria
+						ruling_only = yes
+					}
+					has_idea = GER_wilhelm_iii #if constitutional monarch
+				}
+				OR = {
+					is_in_faction = no
+					is_faction_leader = yes
+				}
+			}
+			NOT = {
+				has_war_with = GER
+			}
+		}

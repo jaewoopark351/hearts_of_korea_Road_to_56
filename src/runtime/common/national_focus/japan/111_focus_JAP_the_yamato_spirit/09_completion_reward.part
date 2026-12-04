@@ -1,0 +1,44 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_imperial_way = yes
+
+			add_to_variable = { JAP_the_imperial_way_stability_factor = 0.05 tooltip = stability_factor_tt }
+			add_to_variable = { JAP_the_imperial_way_conscription_factor = 0.05 tooltip = conscription_factor_tt }
+				
+			IF = {
+				limit = {
+					NOT = {
+						has_rule = can_use_kamikaze_pilots
+					}
+				}
+				hidden_effect = {
+					set_rule = {
+						can_use_kamikaze_pilots = yes
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				custom_effect_tooltip = kamikaze_focus_tooltip
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			unlock_decision_tooltip = JAP_luxury_is_the_enemy_decision
+			unlock_decision_tooltip = JAP_form_a_labor_patriot_corps_decision
+			unlock_decision_tooltip = JAP_produce_bullet_stamps_decision
+
+			hidden_effect = {
+				IF = {
+					limit = {
+						has_country_flag = JAP_emperor_hirohito_under_house_arrest_flag
+					}
+					country_event = {
+						id = SEA_japan_popup_events.11
+						days = 14
+						random_days = 7
+					}		
+				}
+			}
+
+		}

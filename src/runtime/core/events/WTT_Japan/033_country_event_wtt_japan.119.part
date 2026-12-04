@@ -1,0 +1,95 @@
+
+
+# Event for JAP: SOV accepted
+country_event = {
+	id = wtt_japan.119
+	title = wtt_japan.119.t
+	desc = wtt_japan.119.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.119.a
+		if = {
+			limit = {
+				NOT = {
+					owns_state = 655
+				}
+			}
+			FROM = { transfer_state = 537 }
+		}
+
+		remove_resource_rights = 655
+
+		division_template = { 
+			name = "Soviet Volunteers"
+			division_names_group = SOV_INF_01
+			is_locked = yes
+			template_counter = 118
+			regiments = { 
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 3 y = 0 }
+
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 3 y = 1 }
+
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 2 }
+				infantry = { x = 3 y = 2 }
+			}
+			support = {
+				recon = { x = 0 y = 0 }
+				engineer = { x = 0 y = 1 }
+				artillery = { x = 0 y = 2 }
+			}
+		}
+
+		random_owned_controlled_state = {
+			prioritize = { 535 }
+			custom_effect_tooltip = wtt_japan.119.TT
+			hidden_effect = {
+				create_unit = { 
+					division = "name = \"1. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"2. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"3. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"4. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"5. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"6. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"7. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"8. Soviet Volunteers\" division_template = \"Soviet Volunteers\" start_experience_factor = 0.5" 
+					owner = ROOT
+				}
+			}
+
+		}
+
+	}
+
+}

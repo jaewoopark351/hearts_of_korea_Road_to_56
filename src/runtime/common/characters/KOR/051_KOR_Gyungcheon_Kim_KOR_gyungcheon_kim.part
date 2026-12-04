@@ -1,0 +1,19 @@
+
+
+	KOR_Gyungcheon_Kim={
+		name=KOR_gyungcheon_kim
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Gyungcheon_Kim"
+				small="GFX_Portrait_KOR_Gyungcheon_Kim_small"
+			}
+		}
+		corps_commander={
+			traits={ cavalry_officer brilliant_strategist trickster }
+			skill=4
+			attack_skill=4
+			defense_skill=2
+			planning_skill=4
+			logistics_skill=3
+		}
+	}

@@ -1,0 +1,14 @@
+
+
+SOV_promote_to_country_leader_zinovyev = {
+	add_country_leader_role = {
+		character = "SOV_grigory_zinovyev"
+		country_leader = {
+			ideology = marxism
+			traits = { born_agitator }
+			expire = "1965.1.1.1"
+		}
+		promote_leader = yes
+	}
+	SOV = { set_country_flag = SOV_zinovyev_country_leader_flag }
+}

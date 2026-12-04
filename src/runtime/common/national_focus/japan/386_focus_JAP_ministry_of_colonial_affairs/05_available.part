@@ -1,0 +1,17 @@
+
+
+		available = {
+			OR = {
+				has_subject = MAN
+				has_subject = KOR
+				has_subject = MEN
+#				has_subject = FOR
+				has_subject = PLU
+				524 = {
+					state_is_fully_controlled_by_ROOT_or_subject = yes
+				}
+				647 = {
+					state_is_fully_controlled_by_ROOT_or_subject = yes
+				}
+			}
+		}

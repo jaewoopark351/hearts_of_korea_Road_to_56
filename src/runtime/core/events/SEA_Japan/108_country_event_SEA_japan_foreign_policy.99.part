@@ -1,0 +1,19 @@
+
+
+# FROM refuses to get the trade spirit - event for JAP
+country_event = { 
+	id = SEA_japan_foreign_policy.99
+	title = SEA_japan_foreign_policy.99.t
+	desc = SEA_japan_foreign_policy.99.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # How deplorable!
+		name = SEA_japan_foreign_policy.99.a	
+
+		
+
+	}
+
+}

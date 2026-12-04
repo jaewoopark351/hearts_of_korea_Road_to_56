@@ -1,0 +1,84 @@
+
+
+#Neighboring warlord told to join or die
+country_event = {
+	id = wtt_warlord_vs_prc.10
+	title = wtt_warlord_vs_prc.10.t
+	desc = wtt_warlord_vs_prc.10.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+	
+	#Join the new communist
+	option = {
+		ai_chance = {
+			base = 10
+		}
+		name = wtt_warlord_vs_prc.10.a
+		if = {
+			limit = {
+				is_in_faction_with = event_target:communist_china
+				is_faction_leader = yes
+			}
+			remove_from_faction = event_target:communist_china
+		}
+		else_if = {
+			limit = {
+				is_in_faction_with = event_target:communist_china
+				event_target:communist_china = { is_faction_leader = yes }
+			}
+			event_target:communist_china = { remove_from_faction = PREV }
+		}
+		else_if = {
+			limit = {
+				is_in_faction_with = event_target:communist_china
+			}
+			random_country = {
+				limit = {
+					is_faction_leader = yes
+					is_in_faction_with = event_target:communist_china
+				}
+				remove_from_faction = PREV
+				remove_from_faction = event_target:communist_china
+			}
+		}
+		declare_war_on = {
+			target = event_target:communist_china
+		}
+	}
+
+	#Support the old communist
+	option = {
+		ai_chance = {
+			base = 0
+		}
+		name = wtt_warlord_vs_prc.10.a		
+		if = {
+			limit = {
+				event_target:WTT_communist_china = {
+					NOT = { is_in_faction_with = PREV }
+					is_in_faction = no
+				}
+			}
+			event_target:WTT_communist_china = {
+				set_rule = { can_create_factions = yes }
+				create_faction = CHI_the_peoples_front
+				add_to_faction = PREV
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = event_target:WTT_communist_china
+				value = 200
+			}
+
+		}
+		declare_war_on = {
+			target = event_target:warlord
+			type = annex_everything
+		}
+		declare_war_on = {
+			target = event_target:soviet
+			type = annex_everything
+		}
+	}
+}

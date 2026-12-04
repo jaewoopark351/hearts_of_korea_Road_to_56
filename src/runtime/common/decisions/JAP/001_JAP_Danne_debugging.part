@@ -1,0 +1,15 @@
+JAP_Danne_debugging = {
+		priority = 999
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			original_tag = JAP
+		}
+		complete_effect = {
+			remove_ideas = JAP_militarism
+			remove_ideas = MTG_naval_treaty_adherent
+		}
+	}

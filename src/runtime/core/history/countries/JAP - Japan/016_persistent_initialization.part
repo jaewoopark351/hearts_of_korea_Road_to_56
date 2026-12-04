@@ -1,0 +1,129 @@
+
+set_variable = { JAP_industry_industry_air_damage_factor = 0.25 } 
+set_variable = { JAP_industry_lack_of_resource_penalty_factor = 0.1 }
+set_variable = { JAP_industry_research_speed_factor = -0.03 }
+set_variable = { JAP_industry_consumer_goods_factor = 0.3 }
+set_variable = { JAP_industry_production_speed_industrial_complex_factor = 0 } 
+set_variable = { JAP_industry_production_speed_arms_factory_factor = 0 } 
+set_variable = { JAP_industry_production_speed_dockyard_factor = 0 }
+set_variable = { JAP_industry_production_speed_buildings_factor = 0 }
+set_variable = { JAP_industry_factory_energy_consumption = 0 }
+set_variable = { JAP_industry_industrial_capacity_dockyard = 0 }
+set_variable = { JAP_industry_industrial_capacity_factory = 0 }
+set_variable = { JAP_industry_local_resources_factor = 0 }
+set_variable = { JAP_industry_local_resources_coal_factor = 0 }
+set_variable = { JAP_industry_convoy_retreat_speed = 0 }
+set_variable = { JAP_industry_production_factory_max_efficiency_factor = 0 }
+set_variable = { JAP_industry_production_factory_efficiency_gain_factor = 0 }
+set_variable = { JAP_industry_special_project_speed_factor = 0 }
+set_variable = { JAP_industry_line_change_production_efficiency_factor = 0 }
+
+#ADVANCED WEAPON PROJECTS
+set_variable = { JAP_advanced_weapons_production_speed_land_facility_factor = 0 }
+set_variable = { JAP_advanced_weapons_production_speed_air_facility_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_tag_jet_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_tag_rocket_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_tag_tank_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_tag_artillery_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_tag_surface_ship_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_commercial_nuclear_reactor_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_nuclear_warheads_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_nuclear_bomb_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_production_speed_nuclear_reactor_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_air_intercontinental_bomber_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_air_intercontinental_bomber_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_air_mothership_aircraft_speed_factor = 0 }
+set_variable = { JAP_advanced_weapons_sp_nuclear_engines_speed_factor = 0 }
+
+# SHOWA STATISM
+set_variable = { JAP_showa_statism_stability_factor = 0 } 
+set_variable = { JAP_showa_statism_conscription_factor = 0 } 
+set_variable = { JAP_showa_statism_consumer_goods_factor = 0 } 
+set_variable = { JAP_showa_statism_political_power_factor = 0 } 
+set_variable = { JAP_showa_statism_fascism_drift = 0 } 
+#set_variable = { JAP_showa_statism_production_speed_industrial_complex_factor = 0 } 
+#set_variable = { JAP_showa_statism_production_speed_arms_factory_factor = 0 } 
+set_variable = { JAP_showa_statism_monthly_population = 0 } 
+set_variable = { JAP_showa_statism_industrial_capacity_dockyard = 0 } 
+set_variable = { JAP_showa_statism_industrial_capacity_factory = 0 } 
+set_variable = { JAP_showa_statism_weekly_casualties_war_support = 0 } 
+set_variable = { JAP_showa_statism_weekly_convoys_war_support = 0 } 
+set_variable = { JAP_showa_statism_weekly_bombing_war_support = 0 } 
+set_variable = { JAP_showa_statism_industry_repair_factor = 0 } 
+set_variable = { JAP_showa_statism_operative_slot = 0 } 
+
+# DAI TOA KYOUEIKEN
+set_variable = { JAP_east_asia_co_prosperity_sphere_autonomy_manpower_share_from_subjects = 0 } 
+set_variable = { JAP_east_asia_co_prosperity_sphere_resources_to_overlord_factor = 0 } 
+set_variable = { JAP_east_asia_co_prosperity_sphere_production_speed_rail_way_factor = 0 } 
+set_variable = { JAP_east_asia_co_prosperity_sphere_production_speed_supply_node_factor = 0 } 
+set_variable = { JAP_east_asia_co_prosperity_sphere_research_speed_factor = 0 } 
+set_variable = { JAP_east_asia_co_prosperity_sphere_non_core_manpower = 0 } 
+
+# THE IMPERIAL WAY
+set_variable = { JAP_the_imperial_way_war_support_factor = 0 } 
+set_variable = { JAP_the_imperial_way_drift_defence_factor = 0 } 
+set_variable = { JAP_the_imperial_way_conscription_factor = 0 } 
+set_variable = { JAP_the_imperial_way_political_advisor_cost_factor = 0 } 
+set_variable = { JAP_the_imperial_way_stability_factor = 0 } 
+set_variable = { JAP_the_imperial_way_army_core_defence_factor = 0 } 
+set_variable = { JAP_the_imperial_way_army_core_attack_factor = 0 } 
+set_variable = { JAP_the_imperial_way_consumer_goods_factor = 0 } 
+set_variable = { JAP_the_imperial_way_offensive_war_stability_factor = 0 } 
+
+# THE CIVILIAN CABINET
+set_variable = { JAP_civilian_cabinet_political_advisor_cost_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_high_command_cost_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_army_chief_cost_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_mobilization_laws_cost_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_consumer_goods_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_resource_trade_cost_bonus_per_factory = 0 } 
+set_variable = { JAP_civilian_cabinet_military_leader_cost_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_political_power_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_stability_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_war_support_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_military_industrial_organization_research_bonus = 0 } 
+set_variable = { JAP_civilian_cabinet_conscription = 0 } 
+set_variable = { JAP_civilian_cabinet_unit_leader_as_advisor_cp_cost_factor = 0 } 
+set_variable = { JAP_civilian_cabinet_army_leader_start_defense_level = 0 } 
+set_variable = { JAP_civilian_cabinet_justify_war_goal_time = 0 } 
+set_variable = { JAP_civilian_cabinet_democratic_drift = 0 } 
+
+# THE JAPANESE COMMUNIST PARTY
+set_variable = { JAP_communist_party_communism_drift = 0 } 
+set_variable = { JAP_communist_party_political_power_factor = 0 } 
+set_variable = { JAP_communist_party_conscription_factor = 0 } 
+set_variable = { JAP_communist_party_research_speed_factor = 0 } 
+set_variable = { JAP_communist_party_offensive_war_stability_factor = 0 } 
+set_variable = { JAP_communist_party_annex_cost_factor = 0 } 
+set_variable = { JAP_communist_party_puppet_cost_factor = 0 } 
+set_variable = { JAP_communist_party_defensive_war_stability_factor = 0 } 
+set_variable = { JAP_communist_party_operative_slot = 0 } 
+set_variable = { JAP_communist_party_enemy_operative_detection_chance_factor = 0 } 
+set_variable = { JAP_communist_party_enemy_operative_intel_extraction_rate = 0 } 
+set_variable = { JAP_communist_party_enemy_operative_capture_chance_factor = 0 } 
+set_variable = { JAP_communist_party_army_core_defence_factor = 0 } 
+set_variable = { JAP_communist_party_weekly_manpower = 0 } 
+
+# THE ROUNOUHA GOVERNMENT
+# The Same modifiers as the above plus some 
+
+
+# RESOURCES FOR INDUSTRY
+set_variable = { JAP_industrial_relocation_resources_country_resource_oil = 0 }
+set_variable = { JAP_industrial_relocation_resources_country_resource_tungsten = 0 }
+set_variable = { JAP_industrial_relocation_resources_country_resource_chromium = 0 }
+set_variable = { JAP_industrial_relocation_resources_country_resource_rubber = 0 }
+
+# EDUCATE THE PEASANTS 
+set_variable = { JAP_educating_the_peasants_modifier_research_speed_factor = 0.01 }
+set_variable = { JAP_educating_the_peasants_modifier_allies_count = 1 }
+
+## Other Variables
+set_variable = { JAP_democratic_state_flipping_cost_cost = 35 }
+set_variable = { JAP_communist_state_infiltrating_cost_cost = 20 }
+set_variable = { kwantung_army_timeout_time_var = 725 }
+set_variable = { JAP_levy_cap_max = 48 }
+set_variable = { JAP_levy_cap_min = 0 }
+set_variable = { JAP_levy_cap = 12 }
+set_variable = { JAP_levy_deployed = 0 }

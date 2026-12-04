@@ -1,0 +1,12 @@
+
+
+#20261119_kpopmodder: Protect every Korean-owned or Korean-controlled state and require eligible Chinese ownership and control.
+HOK_KOR_chinese_government_can_transfer_state = {
+	HOK_KOR_chinese_government_is_mainland = yes
+	NOT = { is_owned_by = KOR }
+	NOT = { is_controlled_by = KOR }
+	#20261119_kpopmodder: A representative state controller can hide foreign-held provinces; exclude every mixed-control state.
+	is_fully_controlled_by = CONTROLLER
+	owner = { HOK_KOR_chinese_government_is_donor = yes }
+	controller = { HOK_KOR_chinese_government_is_donor = yes }
+}

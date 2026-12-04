@@ -1,0 +1,6 @@
+	#20261011_kpopmodder: Initialize Korean saves once and register completed legacy focuses after initialization.
+	on_startup = {
+		effect = {
+			KOR = { HOK_KOR_register_legacy_civic_state = yes }
+		}
+	}

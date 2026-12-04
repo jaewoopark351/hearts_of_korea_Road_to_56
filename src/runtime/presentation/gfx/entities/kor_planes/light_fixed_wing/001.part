@@ -1,0 +1,8 @@
+
+	# Compatibility-local IDs keep HOK models without redefining RT56 KOR meshes.
+
+	pdxmesh = {
+		name = "hok_rt56_KOR_plane_light_mesh"
+		file = "gfx/models/units/planes/KOR_plane_light.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}

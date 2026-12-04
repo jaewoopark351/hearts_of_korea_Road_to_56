@@ -1,0 +1,24 @@
+
+
+KOR_TB_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_TB
+	
+	for_countries = { KOR }
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	prefix = "ROKS "
+	fallback_name = "ROKS Chamsuri-%d"	#Historical Chamsuri class Patrol Boat
+	
+	ordered = {
+		1 = {"Chamsuri-1"}
+		2 = {"Chamsuri-2"} 
+		3 = {"Chamsuri-3"} 
+		4 = {"Chamsuri-4"} 
+		5 = {"Chamsuri-5"} 
+		6 = {"Chamsuri-6"} 
+		7 = {"Chamsuri-7"} 
+		8 = {"Chamsuri-8"} 
+		9 = {"Chamsuri-9"} 
+		10 = {"Chamsuri-10"}
+	}
+}

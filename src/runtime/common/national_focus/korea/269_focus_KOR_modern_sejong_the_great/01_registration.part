@@ -1,0 +1,10 @@
+		id = KOR_modern_sejong_the_great
+		icon = GFX_focus_kor_modern_sejong_the_great
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_emperors_order
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 2
+		y = 1
+		
+		cost = 5
+		available_if_capitulated = yes

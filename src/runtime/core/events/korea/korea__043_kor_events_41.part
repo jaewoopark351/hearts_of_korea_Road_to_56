@@ -1,0 +1,34 @@
+
+
+#soviet support our levolution!
+country_event = {
+	id = kor_events.41
+	title = kor_events.41.t
+	desc = kor_events.41.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#thank you comrade!
+		name = kor_events.41.a
+		ai_chance = {
+			factor = 10
+		}
+		KOR = {
+			add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5000 producer = SOV }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 200 producer = SOV } 
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 500 producer = SOV } 
+			add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 100 producer = SOV } 
+			
+#			add_corps_commander_role = {
+#				character = KOR_Seongju_Kim
+#				traits = { militias_officer }
+#				skill = 1
+#				attack_skill = 1
+#				defense_skill = 1
+#				planning_skill = 1
+#				logistics_skill = 1
+#			}
+		}
+	}
+}

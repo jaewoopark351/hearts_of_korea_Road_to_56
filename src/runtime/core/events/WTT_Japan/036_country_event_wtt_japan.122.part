@@ -1,0 +1,33 @@
+
+
+# Event for JAP: MAN takes rest of Japan but war is over
+country_event = {
+	id = wtt_japan.122
+	title = wtt_japan.122.t
+	desc = wtt_japan.122.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+	
+	# Annex them!
+	option = {
+		name = wtt_japan.122.a
+		effect_tooltip = {
+			transfer_state = 529
+			transfer_state = 530
+			transfer_state = 528
+			transfer_state = 1147
+			transfer_state = 282
+			transfer_state = 533
+			transfer_state = 536
+			transfer_state = 555
+			#transfer_state = 1018	#56 - Shanland which is in Myanmar
+			transfer_state = 526
+			transfer_state = 1107
+			transfer_state = 1105
+			transfer_state = 531
+			transfer_state = 537
+			FROM = { annex_country = { target = event_target:jap_civ_loser transfer_troops = yes } }
+		}
+	}
+}

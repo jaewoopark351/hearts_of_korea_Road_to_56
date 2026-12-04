@@ -1,0 +1,19 @@
+
+		
+		completion_reward = {
+			custom_effect_tooltip = HOK_KOR_chinese_government_effect_tt
+			unlock_decision_tooltip = KOR_New_China_Government
+			#20261119_kpopmodder: Form one supervised Chinese government using connected defections and protected territory.
+			hidden_effect = { HOK_KOR_form_chinese_democratic_government = yes }
+			#20261119_kpopmodder: Grant the Korean focus country puppet goals against the same existing sixteen-country support set.
+			every_country = {
+				limit = { HOK_KOR_is_chinese_democratic_support_target = yes }
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+					}
+				}
+			}
+			
+		}

@@ -1,0 +1,32 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}	
+				mio:JAP_mitsubishi_heavy_industries_organization = {
+					add_mio_size = 1
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			add_tech_bonus = {
+				name = JAP_domestic_tank_modernization_program
+				bonus = 0.5
+				uses = 1
+				category = armor
+			}
+			add_breakthrough_progress = {
+				specialization = specialization_land
+				value = 0.25
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			swap_ideas = {
+				remove_idea = JAP_japanese_armor_doctrine
+				add_idea = JAP_japanese_armor_doctrine_2
+			}
+		}

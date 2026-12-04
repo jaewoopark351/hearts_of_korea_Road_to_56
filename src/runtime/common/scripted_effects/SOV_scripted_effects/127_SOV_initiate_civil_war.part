@@ -1,0 +1,30 @@
+
+
+SOV_initiate_civil_war = {
+	
+
+		# Set War Flag
+		set_global_flag = SOV_soviet_civil_war
+		IF = {
+			limit = {
+				SOV_is_exiles = yes 
+			}
+			MAN = { give_military_access = SOP }
+		}
+
+
+		# Remove Paranoia
+		SOV_remove_paranoia_effect = yes
+
+		# Get Ideology Support
+		set_variable = { SOV_communist_support_before_civil_war = party_popularity_100@communism }
+		set_variable = { SOV_democratic_support_before_civil_war = party_popularity_100@democratic }
+		set_variable = { SOV_fascist_support_before_civil_war = party_popularity_100@fascism }
+		set_variable = { SOV_neutrality_support_before_civil_war = party_popularity_100@neutrality }
+
+		# Disband the NKVD -  they will come back, no worries
+		delete_units = {
+			division_template = "NKVD Pogranichnaya Diviziya"
+			disband = no
+		}
+}

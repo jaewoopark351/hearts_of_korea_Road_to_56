@@ -1,0 +1,27 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}	
+				mio:JAP_yokosuka_naval_arsenal_organization = {
+					add_mio_funds_gain_factor = 0.15
+				}
+				mio:JAP_yokosuka_organization = {
+					add_mio_funds_gain_factor = 0.15
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			add_breakthrough_progress = {
+				specialization = specialization_air
+				value = 0.15
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			JAP_add_or_modify_army_and_naval_air_services = yes
+			add_to_variable = { JAP_airforce_sortie_efficiency = 0.05 tooltip = sortie_efficiency_tt }
+		}

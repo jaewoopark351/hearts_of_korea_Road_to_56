@@ -1,0 +1,45 @@
+
+
+		completion_reward = {
+
+			country_event = {
+				id = SEA_japan_popup_events.32
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					has_dynamic_modifier = {
+						modifier = JAP_communist_party_modifier
+					}	
+				}
+				remove_dynamic_modifier = {
+					modifier = JAP_communist_party_modifier
+				}	
+				custom_effect_tooltip = JAP_the_labor_farmer_faction_ascendant_tt
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			set_party_name = {
+				ideology = communism
+				long_name = JAP_rounouha_party_long
+				name = JAP_rounouha_party
+			}
+
+			JAP_add_or_modify_rounouha_modifier = yes
+
+			add_to_variable = { JAP_communist_party_political_power_factor = 0.05 tooltip = political_power_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_masamichi_royama
+
+			hidden_effect = {
+
+				set_cosmetic_tag = JAP_ronoha
+
+			}	
+			
+		}

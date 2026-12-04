@@ -1,0 +1,6 @@
+		id = JAP_invest_in_senbu
+		icon = GFX_focus_generic_concessions
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -2
+		y = 1
+		relative_position_id = JAP_revisit_the_thirteen_demands

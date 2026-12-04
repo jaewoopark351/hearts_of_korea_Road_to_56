@@ -1,0 +1,30 @@
+
+
+		available = {
+			328 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes
+			}
+			OR = {
+				AND = {
+					AND = {
+						527 = {
+						state_is_fully_controlled_by_ROOT_or_subject = yes
+					}
+						1151 = {
+						state_is_fully_controlled_by_ROOT_or_subject = yes
+					}
+					}
+					AND = {
+						918 = {
+						state_is_fully_controlled_by_ROOT_or_subject = yes
+					}
+						1152 = {
+						state_is_fully_controlled_by_ROOT_or_subject = yes
+					}
+					}
+				}
+				KOR = {
+					is_ally_with = ROOT
+				}
+			}
+		}

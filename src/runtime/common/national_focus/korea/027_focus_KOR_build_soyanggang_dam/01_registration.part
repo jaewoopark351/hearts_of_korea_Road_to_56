@@ -1,0 +1,11 @@
+		id = KOR_build_soyanggang_dam
+		icon = GFX_focus_generic_hydroelectric_energy
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_devalue_the_won
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20260922_kpopmodder: Use an earlier declared anchor while preserving the resolved base position.
+		x = -7
+		y = 5
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = no

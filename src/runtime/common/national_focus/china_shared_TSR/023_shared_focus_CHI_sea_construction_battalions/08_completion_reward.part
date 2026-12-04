@@ -1,0 +1,11 @@
+
+
+	completion_reward = {
+		add_ideas = CHI_construction_battalions
+		add_tech_bonus = {
+			name = CHI_construction_battalions
+			bonus = 1.0
+			uses = 1
+			category = engineers_tech
+		}
+	}

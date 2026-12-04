@@ -1,0 +1,22 @@
+
+
+		available = {
+			OR = {
+				AND = {
+					JAP_army_faction_is_at_least_influential = yes
+					JAP_army_faction_is_greater_than_navy = yes
+				}
+				AND = {
+					any_enemy_country = {
+						is_major = yes
+						custom_trigger_tooltip = {
+							tooltip = JAP_tojos_premiership_tt
+							NOT = {
+								is_literally_china = yes
+							}
+						}
+					}	
+					has_war_support > 0.9
+				}
+			}
+		}

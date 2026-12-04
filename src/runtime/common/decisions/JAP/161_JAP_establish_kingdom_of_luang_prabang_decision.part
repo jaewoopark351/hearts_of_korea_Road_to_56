@@ -1,0 +1,108 @@
+
+
+	JAP_establish_kingdom_of_luang_prabang_decision = {
+
+		icon = GFX_decision_JAP_establish_kingdom_of_luang_prabang
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 670
+			}
+		}
+
+		priority = 27
+
+		fire_only_once = yes
+
+		cost = 10
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			LAO = {
+				exists = no
+			}
+			NOT = {
+				has_country_flag = JAP_went_with_initial_sea_land_disposition_plan_flag
+			}
+		}
+
+		available = {
+			
+			670 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes	#56 - Needed because it can mess with active frontlines due to controllership = biggest vp
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = kingdom_of_luang_prabang_tt
+
+			hidden_effect = {
+
+				# Laotian States
+				670 = {
+					transfer_state_to = LAO
+					add_core_of = LAO
+				}
+				926 = {	#56 - Luang Prabang
+					if = {
+						limit = { is_controlled_by = ROOT }
+						transfer_state_to = LAO
+					}
+				}
+				924 = {	#56 - Champasak
+					if = {
+						limit = { is_controlled_by = ROOT }
+						transfer_state_to = LAO
+					}
+				}
+
+				set_autonomy = {
+					target = LAO
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				LAO = {
+					set_cosmetic_tag = LAO_kingdom_of_luang_prabang_tag
+					LAO_sisavang_vong = {
+						add_country_leader_role = {
+							promote_leader = yes
+							country_leader = {
+								ideology = emperor_fascism
+								traits = { king_of_luang_prabang }
+								expire = "1960.1.1.1"
+								id = -1
+							}
+						}
+					}
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+				}
+
+				IF = {
+					limit = {
+						NOT = {
+							has_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+						}
+					}
+					set_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+				}
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+			modifier = {
+				factor = 0
+				date < 1942.01.01 # Don't click this immediatly 
+			}
+		}
+
+	}

@@ -1,0 +1,46 @@
+
+
+		completion_reward = {
+
+			hidden_effect = {
+
+				delete_unit_template_and_units = {
+					division_template = "Ainu Giyū-tai"
+					disband = yes #if yes, will refund equipment/manpower.
+				}
+
+				division_template = {
+					name = "Ainu Giyū-tai"
+					division_names_group = JAP_INF_01
+					role = garrison
+					override_model = JAP_infantry_alt_0_entity
+					template_counter = 110
+					is_locked = no
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 2 y = 0 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+					}
+				}
+
+			}
+
+			add_ideas = JAP_utilizing_ainu_expertize
+
+			hidden_effect = {
+				set_technology = {
+					SWE_sami_support_tech = 1
+					popup = no
+				}
+			}
+
+			custom_effect_tooltip = SWE_sami_support_tech_tt
+			
+		}

@@ -1,0 +1,17 @@
+
+
+	# Lyuh Woon-hyung
+	KOR_lyuh_woon_hyung = {
+		name = KOR_lyuh_woon_hyung
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Yi_Kang
+			}
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "1965.1.1.1"
+			traits = { KOR_mongyang }
+			id = -1
+		}
+	}

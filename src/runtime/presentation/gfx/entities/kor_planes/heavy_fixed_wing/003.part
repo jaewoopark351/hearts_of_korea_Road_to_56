@@ -1,0 +1,7 @@
+
+	
+	pdxmesh = {
+		name = "hok_rt56_KOR_plane_heavy_mesh"
+		file = "gfx/models/units/planes/KOR_plane_heavy.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}

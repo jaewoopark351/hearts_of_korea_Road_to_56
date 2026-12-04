@@ -1,0 +1,19 @@
+
+
+	KOR_Junsik_Lee={
+		name=KOR_junsik_lee
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Junsik_Lee"
+				small="GFX_Portrait_KOR_Junsik_Lee_small"
+			}
+		}
+		corps_commander={
+			traits={ inflexible_strategist }
+			skill=2
+			attack_skill=3
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=1
+		}
+	}

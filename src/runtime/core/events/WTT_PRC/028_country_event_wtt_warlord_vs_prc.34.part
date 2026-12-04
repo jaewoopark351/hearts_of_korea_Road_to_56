@@ -1,0 +1,19 @@
+
+
+# Event to Soviet WTT_communist_china will not pay any longer
+country_event = {
+	id = wtt_warlord_vs_prc.34
+	title = wtt_warlord_vs_prc.34.t
+	desc = wtt_warlord_vs_prc.34.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_warlord_vs_prc.34.a
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+		}
+	}
+}

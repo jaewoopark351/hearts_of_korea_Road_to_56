@@ -1,0 +1,21 @@
+
+	
+	chungmu_mugong_hunjang = {
+		
+		available = { original_tag = KOR }
+		frame = 2
+		icon = "GFX_medal_icon_kor"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			supply_consumption_factor = -0.1
+		}
+		
+		#20261031_kpopmodder: Match the vanilla USA naval counterpart and share the existing 100 officer XP across services.
+		ship_modifiers = {
+			naval_supply_consumption_factor = -0.1
+		}
+		officer_xp = 100
+		
+	}

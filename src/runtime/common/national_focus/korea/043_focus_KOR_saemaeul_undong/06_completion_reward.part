@@ -1,0 +1,10 @@
+
+		completion_reward = {
+			if = {
+				limit = { has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat }
+				add_ideas = KOR_cheonrima_undong
+			}
+			else = {
+				add_ideas = KOR_saemaeul_undong
+			}
+		}

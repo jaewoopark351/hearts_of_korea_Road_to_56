@@ -1,0 +1,9 @@
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2
+				CHI = { has_government = democratic }
+			}
+		}

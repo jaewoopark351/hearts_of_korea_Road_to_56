@@ -1,0 +1,25 @@
+
+
+		bypass = {
+			OR = {
+				has_war = yes
+				CHI = {
+					OR = {
+						exists = no
+						is_ally_with = ROOT
+					}
+				}
+				PRC = {
+					OR = {
+						exists = no
+						is_ally_with = ROOT
+					}
+				}
+				SOV = {
+					OR = {
+						exists = no
+						is_ally_with = ROOT
+					}
+				}
+			}
+		}

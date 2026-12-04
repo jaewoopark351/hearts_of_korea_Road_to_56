@@ -1,0 +1,20 @@
+
+
+KOR_FISH = {
+	name = NAME_THEME_FISH
+
+	for_countries = { KOR }
+	type = ship
+	ship_types = { ship_hull_submarine }
+	prefix = "ROKS "							
+
+	unique = {
+		"Yeon-eo" "Gwisang-eo" "Gaoli" "Ing-eo" "Cheongsang-eo" "Sancheon-eo" "Neob-chi" "Hongsang-eo" "Galchi" "Bung-eo" 
+		"Nalchi" "Hong-eo" "Myeong-tae" "Baegsang-eo" "Chamdom" "Baemsang-eo" "Myeol-chi" "Cheong-eo" "Heug-sang-eo" "Meog-jang-eo" 
+		"Magwisang-eo" "Ung-eo" "Eunsang-eo" "Gangjunchi" "Byeolsang-eo" "Go-laesang-eo" "Bing-eo" "Eun-eo" "Baeng-eo" "Sangalchi" 
+		"Mil-eo" "Mangdung-eo" "Haema" "Go-deung-eo" "Kkongchi" "Kkochisang-eo" "Hwang-eo" "Megi" "Jachi" "Jeon-eo" 
+		"Baemjang-eo" "Gomchi" "Supsang-eo" "Gaesang-eo" "Hyungsang-eo" "Gaesjang-eo" "Hwandosang-eo" "Nong-eo" "Agsang-eo" "Nu-chi" 
+		"Gwaeng-isang-eo" "Bungjang-eo" "Byeong-eo" "Gamulchi" "Hwangsaechi" "Jagalchi" "Gajami" "Bagdae" "Chamchi" "Doldom" 
+		"Mulmegi" "Gasigogi" "Yangtae" "Neung-seong-eo" "Changkkochi" "Cheongdom" "Chilseongjang-eo" "Geumbung-eo" "Dung-eo" "Bang-eo" 
+	}
+}

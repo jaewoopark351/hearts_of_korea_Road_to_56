@@ -1,0 +1,44 @@
+
+
+		completion_reward = {
+
+			605 = {
+				add_resource = {
+					type = aluminium
+					amount = 8
+				}
+			}
+			325 = {
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+				add_resource = {
+					type = tungsten
+					amount = 8
+				}
+			}
+			597 = {
+				add_resource = {
+					type = aluminium
+					amount = 8
+				}
+			}
+			614 = {
+				add_resource = {
+					type = coal
+					amount = 12
+				}
+			}
+			602 = {
+				add_resource = {
+					type = tungsten
+					amount = 10
+				}
+			}
+			
+			unlock_decision_category_tooltip = prospect_for_resources
+			
+				
+			
+		}

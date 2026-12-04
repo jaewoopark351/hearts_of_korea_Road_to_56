@@ -1,0 +1,9 @@
+		id = KOR_british_naval_ship
+		icon = GFX_focus_SWE_italian_destroyers
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_expand_merchant_marine
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 2
+		cost = 5
+		available_if_capitulated = no

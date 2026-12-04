@@ -1,0 +1,24 @@
+
+		available = {
+			is_subject = no
+			OR = {
+				KOR = {
+					controls_state = 282
+					controls_state = 528
+					controls_state = 529
+					controls_state = 530
+					controls_state = 531
+					controls_state = 532
+					controls_state = 533
+					controls_state = 534
+					controls_state = 535
+					controls_state = 536
+					#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+					controls_state = 1105
+					controls_state = 1106
+					controls_state = 1107
+				}
+				JAP = { is_subject_of = KOR }
+				JAP = { exists = no }
+			}
+		}

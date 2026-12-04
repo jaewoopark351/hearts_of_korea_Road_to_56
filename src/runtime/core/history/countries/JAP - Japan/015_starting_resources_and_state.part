@@ -1,0 +1,8 @@
+
+#set_variable = { JAP_airforce_navy_carrier_air_attack_factor = 0 }
+#set_variable = { JAP_airforce_navy_carrier_air_targetting_factor = 0 }
+
+# THE JAPANESE INDUSTRY
+add_dynamic_modifier = {
+	modifier = JAP_early_industrialization_efforts_dm
+}

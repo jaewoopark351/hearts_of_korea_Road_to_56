@@ -1,0 +1,20 @@
+
+
+		completion_reward = {
+
+			add_war_support = 0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ideas = JAP_national_defense_brotherhood_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_nobusuke_kishi
+
+			hidden_effect = {
+				set_country_flag = JAP_national_defense_brotherhood_started_flag # Timer for collapse event
+			}	
+			
+		}

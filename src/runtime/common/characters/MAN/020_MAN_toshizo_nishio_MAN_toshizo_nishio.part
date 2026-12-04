@@ -1,0 +1,27 @@
+
+
+	MAN_toshizo_nishio={
+		name= MAN_toshizo_nishio 
+		portraits={
+			army={
+				small = "gfx/interface/ideas/idea_JAP_toshizo_nishio.dds"
+			}
+		}
+		advisor={
+			slot = theorist
+			idea_token = MAN_toshizo_nishio
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				OR = {#56
+					has_completed_focus = MAN_establish_continental_frontier_army_2
+					has_completed_focus = MAN_the_kwantung_connection_2
+					has_completed_focus = MAN_embrace_the_status_quo
+				}
+			}
+			traits = {
+				superior_firepower_expert
+			}
+		}
+	}

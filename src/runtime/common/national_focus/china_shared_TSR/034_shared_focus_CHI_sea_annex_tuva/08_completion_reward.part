@@ -1,0 +1,15 @@
+
+
+	completion_reward = {
+		329 = {
+			OWNER = {
+				ROOT = {
+					create_wargoal = {
+						type = take_state
+						target = PREV
+						generator = { 329 } 
+					}
+				}
+			}
+		}
+	}

@@ -1,0 +1,56 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_raise_support_within_the_proletarian_class_tt
+			IF = {
+				limit = {
+					529 = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = JAP_state_infiltrated_by_the_jcp
+							}	
+						}
+					}
+				}
+				529 = {
+					IF = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = JAP_state_under_army_control
+							}
+						}
+						remove_dynamic_modifier = {
+							modifier = JAP_state_under_army_control
+						}
+					}
+					IF = {
+						limit = {
+							NOT = {
+								has_dynamic_modifier = {
+									modifier = JAP_state_under_rebel_control
+								}
+							}
+						}
+						add_dynamic_modifier = {
+							modifier = JAP_state_under_rebel_control
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = JAP_state_infiltrated_by_the_jcp
+					}
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_raise_support_within_the_proletarian_class_2_tt
+			show_ideas_tooltip = JAP_strong_unions_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_komakichi_matsuoka
+				
+			
+		}

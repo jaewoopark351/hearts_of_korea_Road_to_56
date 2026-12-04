@@ -1,0 +1,10 @@
+		id = KOR_ban_extremism
+		icon = GFX_focus_BRA_end_the_state_of_emergency
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_democracy_advance_forward
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = 0
+		y = 4
+		cost = 5
+		available_if_capitulated = no

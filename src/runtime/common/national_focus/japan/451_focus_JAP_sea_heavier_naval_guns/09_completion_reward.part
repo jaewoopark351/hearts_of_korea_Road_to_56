@@ -1,0 +1,16 @@
+
+
+		completion_reward = {
+
+			add_tech_bonus = {
+				name = JAP_sea_heavier_naval_guns
+				bonus = 0.75
+				uses = 1
+				category = cat_ship_heavy_battery
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_navy = yes
+			add_to_variable = { JAP_navy_naval_heavy_gun_hit_chance_factor = 0.1 tooltip = naval_heavy_gun_hit_chance_factor_tt }
+		}

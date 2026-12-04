@@ -1,0 +1,30 @@
+
+
+	KOR_Cheongcheon_Ji={
+		name=KOR_cheongcheon_ji
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Cheongcheon_Ji"
+				small="GFX_Portrait_KOR_Cheongcheon_Ji_small"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = cheongcheon_ji
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			cost = 100
+		}
+		field_marshal={
+			traits={ offensive_doctrine trait_cautious }
+			skill= 4
+			attack_skill=4
+			defense_skill=3
+			planning_skill=4
+			logistics_skill=2
+		}
+	}

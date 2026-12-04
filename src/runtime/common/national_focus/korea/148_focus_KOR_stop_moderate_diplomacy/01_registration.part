@@ -1,0 +1,9 @@
+		id = KOR_stop_moderate_diplomacy
+		icon = GFX_goal_generic_major_war
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_the_vanguard_of_asian_democracy
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		cost = 5#20260921_kpopmodder : 온건외교 중단 중점 일수 줄임
+		available_if_capitulated = no

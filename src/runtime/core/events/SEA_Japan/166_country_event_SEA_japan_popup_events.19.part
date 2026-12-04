@@ -1,0 +1,58 @@
+
+
+
+# The Hongkou Ultimatum - event for CHI 
+country_event = {
+	id = SEA_japan_popup_events.19
+	title = SEA_japan_popup_events.19.t
+	desc = SEA_japan_popup_events.19.desc
+	picture = GFX_report_event_generic_shanghai_clash
+	
+	is_triggered_only = yes
+	
+	option = { # Breaking point!
+		name = SEA_japan_popup_events.19.a
+		ai_chance = { 
+			base = 98 
+		}
+
+		effect_tooltip = {
+			FROM = {
+				add_war_support = 0.05
+				country_event = { id = SEA_japan_popup_events.20 }
+				declare_war_on = {
+					target = ROOT
+					type = annex_everything
+				}
+			}
+		}
+
+		hidden_effect = {
+			FROM = { country_event = { id = SEA_japan_popup_events.20 } }
+		}
+
+	}
+
+	option = { # Make more concessions
+		name = SEA_japan_popup_events.19.b
+		ai_chance = { 
+			base = 2
+		}
+
+		FROM = {
+			set_truce = { target = ROOT days = 180 }
+			effect_tooltip = {
+				IF = {
+					limit = {
+						ROOT = { controls_state = 613 }
+					}
+					transfer_state = 613
+				}
+				add_state_claim = 1113	#56 - Suzhou
+			}
+			country_event = { id = SEA_japan_popup_events.21 }
+		}
+
+	}
+
+}

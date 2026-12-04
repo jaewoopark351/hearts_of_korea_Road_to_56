@@ -1,0 +1,47 @@
+
+
+745 = {
+	start_resistance = yes
+	set_compliance = 15
+	set_resistance = 1
+	set_garrison_strength = 1.0
+}
+
+524 = {
+	start_resistance = yes
+	set_compliance = 15
+	set_resistance = 1
+	set_garrison_strength = 1.0
+}
+
+647 = {
+	start_resistance = yes
+	set_compliance = 65	#was 85 but that instantly allowed a collab gov
+	set_resistance = 0
+	set_garrison_strength = 1.0
+}
+
+684 = {
+	start_resistance = yes
+	set_compliance = 45
+	set_resistance = 0
+	set_garrison_strength = 1.0
+}
+
+633 = {
+	start_resistance = yes
+	set_compliance = 15
+	set_resistance = 0
+	set_garrison_strength = 1.0
+}
+
+648 = {
+	start_resistance = yes
+	set_compliance = 15
+	set_resistance = 0
+	set_garrison_strength = 1.0
+}
+
+store_core_states_on_game_start = yes
+
+add_opinion_modifier = { target = SOV modifier = JAP_SOV_sakhalin_oil_agreement }

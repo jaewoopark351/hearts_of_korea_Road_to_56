@@ -1,0 +1,92 @@
+
+
+	# Attract Foreign Investments from FROM.GetName
+	JAP_attract_foreign_investments_decision  = {
+
+		priority = 5
+
+		icon = GFX_decision_gre_investment_decisions
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_major = yes
+	        	NOT = {
+	        		has_country_flag = JAP_has_already_attracted_inestments_from_here_flag
+	        	}
+	        	NOT = {
+	        		has_war_with = ROOT
+	        		is_subject_of = ROOT
+	        	}
+	        }
+	    }
+
+	    visible = { 
+			has_completed_focus = JAP_seek_foreign_investments
+		}
+	
+		available = {
+			
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 74
+				} 
+			}
+			
+		}
+
+		days_remove = 35
+
+		cost = 75
+
+		modifier = {
+			political_power_factor = -0.05
+		}
+
+		complete_effect = { 
+		}
+
+		remove_effect = {
+			
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}	
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+
+			hidden_effect = {
+				FROM = {
+					set_country_flag = JAP_has_already_attracted_inestments_from_here_flag
+				}
+			}
+
+		}
+
+	}
+
+
+}
+
+
+
+
+JAP_west_pacific_treaty_org_allied_trade_cat = {

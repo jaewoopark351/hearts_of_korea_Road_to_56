@@ -1,0 +1,21 @@
+
+
+
+###############
+### PHASE 1 ###
+###############
+# Check for a randomly triggered purge, and set the appropriate severity (regular purge/great purge) [RANDOM PURGE & SIZE]
+SOV_check_for_a_new_purge_effect = { #Useless now. Leaving it just in case
+	if = { # REGULAR PURGE
+		limit = {
+			SOV_paranoia_is_medium_level = yes
+		}
+		SOV_manage_a_regular_purge_effect = yes
+	}
+	else_if = { # GREAT PURGE
+		limit = {
+			SOV_paranoia_is_high_level = yes
+		}
+		SOV_manage_a_great_purge_effect = yes
+	}
+}

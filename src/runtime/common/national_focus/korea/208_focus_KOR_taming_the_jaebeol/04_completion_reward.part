@@ -1,0 +1,9 @@
+
+		
+		completion_reward = {
+			unlock_decision_tooltip = KOR_order_to_samsung
+			unlock_decision_tooltip = KOR_order_to_hyundai
+			unlock_decision_tooltip = KOR_order_to_sk
+			#20261011_kpopmodder: Reflect this inherited policy once without replacing the new mutually exclusive settlement.
+			HOK_KOR_legacy_taming_adjustment = yes
+		}

@@ -1,0 +1,12 @@
+
+
+SOV_clean_purge_targets_effect = {
+	hidden_effect = {
+		every_character = {
+			limit = {
+				has_character_flag = SOV_targeted_for_purge_flag
+			}
+			clr_character_flag = SOV_targeted_for_purge_flag
+		}
+	}
+}

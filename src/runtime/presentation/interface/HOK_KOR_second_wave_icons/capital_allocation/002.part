@@ -1,0 +1,21 @@
+
+	SpriteType = {
+        name = "GFX_HOK_KOR_focus_pak_machine_tool_allocation"
+        texturefile = "gfx/interface/goals/HOK_KOR/second_wave/pak_machine_tool_allocation.dds"
+	}
+	SpriteType = {
+        name = "GFX_HOK_KOR_focus_pak_capital_goods_board"
+        texturefile = "gfx/interface/goals/HOK_KOR/second_wave/pak_capital_goods_board.dds"
+	}
+	SpriteType = {
+        name = "GFX_HOK_KOR_focus_pak_steel_delivery_schedules"
+        texturefile = "gfx/interface/goals/HOK_KOR/second_wave/pak_steel_delivery_schedules.dds"
+	}
+	SpriteType = {
+        name = "GFX_HOK_KOR_focus_pak_industrial_reporting"
+        texturefile = "gfx/interface/goals/HOK_KOR/second_wave/pak_industrial_reporting.dds"
+	}
+	SpriteType = {
+        name = "GFX_HOK_KOR_focus_pak_heavy_industry_dispatch"
+        texturefile = "gfx/interface/goals/HOK_KOR/second_wave/pak_heavy_industry_dispatch.dds"
+	}

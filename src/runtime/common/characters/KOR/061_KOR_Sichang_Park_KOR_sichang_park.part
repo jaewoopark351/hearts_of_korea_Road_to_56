@@ -1,0 +1,31 @@
+
+
+	KOR_Sichang_Park={
+		name=KOR_sichang_park
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Sichang_Park"
+				small="GFX_Portrait_KOR_Sichang_Park_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = sichang_park
+			ledger = army
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				army_artillery_1
+			}
+			cost = 50
+		}
+		corps_commander={
+			traits={ HoK_artillery_officer }
+			skill=2
+			attack_skill=2
+			defense_skill=1
+			planning_skill=2
+			logistics_skill=2
+		}
+	}

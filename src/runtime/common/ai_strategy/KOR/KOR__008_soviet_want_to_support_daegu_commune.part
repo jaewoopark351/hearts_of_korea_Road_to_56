@@ -1,0 +1,24 @@
+
+
+soviet_want_to_support_daegu_commune = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		KOR = { has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat }
+		has_government = communism
+	}
+	abort = {
+		NOT = { country_exists = KOR }
+	}
+	ai_strategy = {
+		type = support
+		id = KOR
+		value = 100
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = KOR
+		value = 100
+	}
+}

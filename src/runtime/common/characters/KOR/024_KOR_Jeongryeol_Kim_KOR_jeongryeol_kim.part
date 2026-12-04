@@ -1,0 +1,21 @@
+
+
+	KOR_Jeongryeol_Kim={
+		name=KOR_jeongryeol_kim
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Jeongryeol_Kim_small"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = jeongryeol_kim
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				air_chief_all_weather_2
+			}
+			cost = 100
+		}
+	}

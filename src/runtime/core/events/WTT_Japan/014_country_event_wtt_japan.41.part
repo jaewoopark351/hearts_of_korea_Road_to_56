@@ -1,0 +1,28 @@
+
+
+#Event to MAN. Japan sends guns
+country_event = {
+	id = wtt_japan.41
+	title = wtt_japan.41.t
+	desc = wtt_japan.41.desc
+	picture = GFX_report_event_bul_artillery
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.41.a
+		ai_chance = {
+			base = 10
+		}
+		effect_tooltip = {
+			JAP = { 
+				send_equipment = {
+					target = MAN
+					equipment = infantry_equipment
+					amount = 2000
+					old_prioritised = yes
+				}
+			}
+		}
+	}
+}

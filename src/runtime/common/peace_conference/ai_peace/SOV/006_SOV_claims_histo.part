@@ -1,0 +1,17 @@
+
+
+    SOV_claims_histo = {
+        peace_action_type = { take_states } 
+        enable = {
+            is_historical_focus_on = yes
+            ROOT.FROM.FROM.FROM = {
+                OR = {
+                    state = 73
+                    state = 763
+                    state = 5
+                }
+            }
+            ROOT.FROM = { tag = SOV }
+        }
+        ai_desire = 400
+    }

@@ -1,0 +1,46 @@
+
+	
+	KOR_vision_1950_step_2 = {
+		
+		icon = generic_naval
+		
+		available = {
+			has_navy_size = {
+				unit = battleship
+				size > 3
+			}
+			has_navy_size = {
+				unit = battle_cruiser
+				size > 1
+			}
+			has_navy_size = {
+				unit = carrier
+				size > 3
+			}
+			has_navy_size = {
+				unit = heavy_cruiser
+				size > 9
+			}
+			has_navy_size = {
+				unit = light_cruiser
+				size > 9
+			}
+			has_navy_size = {
+				unit = destroyer
+				size > 39
+			}
+		}
+		
+		fire_only_once = yes
+		is_good = no
+		visible = {
+			has_global_flag = kor_vision_1950_step_1_complete_flag
+		}
+		complete_effect = {
+			add_war_support = 0.05
+			navy_experience = 150
+			hidden_effect = {
+				set_global_flag = kor_vision_1950_step_2_complete_flag
+			}
+		}
+	}

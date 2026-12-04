@@ -1,0 +1,15 @@
+
+
+		available = {
+			is_subject = no
+			any_country_with_original_tag = {
+				original_tag_to_check = GER
+				has_government = fascism
+				NOT = { has_war_with = ROOT }
+			}
+			any_country_with_original_tag = {
+				original_tag_to_check = ITA
+				has_government = fascism
+				NOT = { has_war_with = ROOT }
+			}
+		}

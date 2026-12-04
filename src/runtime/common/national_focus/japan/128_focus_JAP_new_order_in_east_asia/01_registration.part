@@ -1,0 +1,6 @@
+		id = JAP_new_order_in_east_asia
+		icon = GFX_focus_JAP_new_order_in_east_asia
+		#mutually_exclusive = { focus = JAP_reprimand_hamada_kunimatsu }
+		x = 1
+		y = 1
+		relative_position_id = JAP_konoes_first_cabinet

@@ -1,0 +1,26 @@
+
+KOR_jinhae_naval_air_factory_organization = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_kor_jinhae_naval_air_factory
+	allowed = {
+		tag = KOR
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_jinhae_torpedo_sights
+		name = HOK_KOR_mio_trait_jinhae_torpedo_sights
+		icon = GFX_HOK_KOR_mio_trait_jinhae_torpedo_sights
+		special_trait_background = yes
+		position = { x = 2 y = 0 }
+		relative_position_id = generic_mio_trait_navigation_equipment
+		any_parent = { generic_mio_trait_navigation_equipment }
+		available = {
+			FROM = { has_completed_focus = HOK_KOR_naval_air_coordination }
+		}
+		equipment_bonus = {
+			naval_strike_targetting = 0.1
+			naval_strike_attack = 0.05
+		}
+	}
+}

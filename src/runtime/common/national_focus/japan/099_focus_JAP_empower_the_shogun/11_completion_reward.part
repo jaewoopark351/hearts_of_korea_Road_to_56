@@ -1,0 +1,15 @@
+
+
+		completion_reward = {
+
+			add_stability = -0.15
+			add_war_support = 0.1
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			swap_ideas = {
+				remove_idea = JAP_militarism
+				add_idea = JAP_militarism_shogunate
+			}
+			
+		}

@@ -1,0 +1,8 @@
+
+		HOK_KOR_korean_defense_contribution_1 = {
+			picture = HOK_KOR_korean_defense_contribution_1
+			allowed = { original_tag = USA }
+			removal_cost = -1
+			cancel = { OR = { NOT = { country_exists = KOR } has_war_with = KOR } }
+			modifier = { consumer_goods_factor = -0.05 }
+		}

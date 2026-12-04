@@ -1,0 +1,19 @@
+
+
+	KOR_Jun_Gwon={
+		name=KOR_jun_gwan
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Jun_Gwon"
+				small="GFX_Portrait_KOR_Jun_Gwon_small"
+			}
+		}
+		corps_commander={
+			traits={  }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
+		}
+	}

@@ -1,0 +1,14 @@
+
+
+KOR_soyanggangdam_category = {
+	#20261031_kpopmodder: Use the project-owned small artwork for the completed Korean water-gate system.
+	icon = GFX_HOK_KOR_decision_category_soyang_water_gates
+	
+	allowed = {
+		original_tag = KOR
+	}
+
+	visible = {
+		has_completed_focus = KOR_build_soyanggang_dam
+	}
+}

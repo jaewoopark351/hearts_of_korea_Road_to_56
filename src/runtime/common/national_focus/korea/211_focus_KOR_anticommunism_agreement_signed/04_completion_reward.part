@@ -1,0 +1,13 @@
+
+		
+		completion_reward = {
+			add_ideas = anti_soviet_pact
+			if = {
+				limit = { GER = { has_government = fascism } }
+				GER = { country_event = { id = kor_events.8 }}
+			}
+			if = {
+				limit = { ITA = { has_government = fascism } }
+				ITA = { country_event = { id = kor_events.8 }}
+			}
+		}

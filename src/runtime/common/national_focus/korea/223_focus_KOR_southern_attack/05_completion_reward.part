@@ -1,0 +1,14 @@
+
+		
+		completion_reward = {
+			create_wargoal = {
+				target = INS
+				type = annex_everything
+				expire = 0
+			}
+			create_wargoal = {
+				target = MAL
+				type = annex_everything
+				expire = 0
+			}
+		}

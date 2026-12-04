@@ -1,0 +1,5 @@
+
+		#20260922_kpopmodder: Raise the requested single-use electronics research bonus.
+		completion_reward = {
+			add_tech_bonus = { name = HOK_KOR_pak_industrial_reporting bonus = 1.0 uses = 1 category = electronics }
+		}

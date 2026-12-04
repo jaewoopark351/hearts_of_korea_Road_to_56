@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_rapid_repairs"
+		texturefile = "gfx/interface/goals/HOK_KOR/rapid_repairs.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_archipelago_training"
+		texturefile = "gfx/interface/goals/HOK_KOR/archipelago_training.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_escort_school"
+		texturefile = "gfx/interface/goals/HOK_KOR/escort_school.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_anti_submarine_school"
+		texturefile = "gfx/interface/goals/HOK_KOR/anti_submarine_school.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_coastal_fire_control"
+		texturefile = "gfx/interface/goals/HOK_KOR/coastal_fire_control.dds"
+	}

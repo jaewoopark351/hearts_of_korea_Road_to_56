@@ -1,0 +1,50 @@
+
+
+# The General Election - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.25
+	title = SEA_japan_popup_events.25.t
+	desc = SEA_japan_popup_events.25.desc
+	picture = GFX_report_event_JAP_workers_celebrating
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# The Rikken Minseitō is victorious!
+	option = {
+		name = SEA_japan_popup_events.25.a
+		ai_chance = { 
+			base = 50 
+		}
+		
+		JAP_small_government_faction_gain = yes
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		complete_national_focus = {
+			focus = JAP_rikken_minseito_victory
+			use_side_message = yes
+		}
+
+	}
+
+	# The Rikken Seiyūkai is victorious!
+	option = {
+		name = SEA_japan_popup_events.25.b
+		ai_chance = { 
+			base = 50 
+		}
+		
+		JAP_small_government_faction_gain = yes
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		complete_national_focus = {
+			focus = JAP_rikken_seiyukai_victory
+			use_side_message = yes
+		}
+
+	}
+
+}

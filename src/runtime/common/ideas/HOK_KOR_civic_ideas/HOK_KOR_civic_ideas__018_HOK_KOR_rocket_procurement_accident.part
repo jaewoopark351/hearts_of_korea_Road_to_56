@@ -1,0 +1,11 @@
+
+
+	#20261011_kpopmodder: Keep rocket consequences confined to rocket research and the verified rocket special-project modifier.
+		HOK_KOR_rocket_procurement_accident = {
+			picture = HOK_KOR_icon_procurement_spirit_2
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = { sp_tag_rocket_speed_factor = -0.25 }
+			research_bonus = { rocketry = -0.3 }
+		}

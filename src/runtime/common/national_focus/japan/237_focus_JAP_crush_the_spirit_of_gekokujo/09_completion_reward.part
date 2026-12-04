@@ -1,0 +1,13 @@
+
+
+		completion_reward = {
+				
+			army_experience = 50
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_army = yes
+			add_to_variable = { JAP_army_planning_speed = 0.1 tooltip = planning_speed_factor_tt }
+			add_to_variable = { JAP_army_max_planning_factor = 0.1 tooltip = max_planning_factor_tt }
+			
+		}

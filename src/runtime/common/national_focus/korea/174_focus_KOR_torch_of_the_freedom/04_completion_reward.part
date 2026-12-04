@@ -1,0 +1,17 @@
+
+		
+		completion_reward = {
+			custom_effect_tooltip = KOR_torch_of_the_freedom_tt
+			every_country = {
+				limit = {
+					is_in_faction_with = KOR
+				}
+				
+				add_timed_idea = {
+					idea = KOR_torch_of_the_freedom_idea
+					days = 365
+				}
+				
+				add_political_power = 100
+			}
+		}

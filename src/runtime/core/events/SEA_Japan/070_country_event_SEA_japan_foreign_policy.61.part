@@ -1,0 +1,74 @@
+
+
+# Wang Jingwei's Betrayal - event for CHI
+country_event = {
+	id = SEA_japan_foreign_policy.61
+	title = SEA_japan_foreign_policy.61.t
+	desc = SEA_japan_foreign_policy.61.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# It was predictable
+	option = { 
+		name = SEA_japan_foreign_policy.61.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_command_power = -25
+		add_war_support = -0.01
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		CHI_wang_jingwei = {
+			set_nationality = RNG
+		}
+		hidden_effect = {
+			RNG = {
+				country_event = {
+					id = SEA_japan_foreign_policy.62
+					hours = 2
+					random_hours = 6
+				}	
+			}
+		}
+
+	}
+
+	# Perhaps he is right...
+	option = { 
+		name = SEA_japan_foreign_policy.61.b
+		ai_chance = {
+			base = 0
+		}
+
+		RNG = {
+			change_tag_from = ROOT
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_command_power = -25
+		add_war_support = -0.01
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		CHI_wang_jingwei = {
+			set_nationality = RNG
+		}
+		hidden_effect = {
+			RNG = {
+				country_event = {
+					id = SEA_japan_foreign_policy.62
+					hours = 2
+					random_hours = 6
+				}	
+			}
+		}
+
+	}
+
+}

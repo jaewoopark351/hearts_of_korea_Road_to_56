@@ -1,0 +1,16 @@
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+
+samchung_re_education_camp = {
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_civilian_labor_in_defense
+	
+	production_factory_efficiency_gain_factor = 0.1
+	state_production_speed_rail_way_factor = 0.1
+	state_production_speed_supply_node_factor = 0.1
+	state_production_speed_buildings_factor = 0.1
+}
+
+
+

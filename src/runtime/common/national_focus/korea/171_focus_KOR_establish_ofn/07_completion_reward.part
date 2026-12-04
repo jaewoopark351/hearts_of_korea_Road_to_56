@@ -1,0 +1,43 @@
+
+		
+		completion_reward = {
+			if = {
+				limit = {
+					USA = {
+						is_in_faction = no
+						not = { has_war_with = ROOT }
+					}
+				}
+				USA = {
+					country_event = kor_events.34
+				}
+			}
+			else_if = {
+				limit = {
+					USA = {
+						is_in_faction = yes
+						is_faction_leader = no
+						not = { has_war_with = ROOT }
+					}
+				}
+				random_other_country = {
+					limit = {
+						is_faction_leader = yes
+						is_in_faction_with = USA
+						not = { has_war_with = ROOT }
+					}
+					country_event = generic.2
+				}
+			}
+			else_if = {
+				limit = {
+					USA = {
+						is_faction_leader = yes
+						not = { has_war_with = ROOT }
+					}
+				}
+				USA = {
+					country_event = generic.2
+				}
+			}
+		}

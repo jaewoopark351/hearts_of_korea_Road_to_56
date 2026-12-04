@@ -1,0 +1,9 @@
+		id = KOR_gyeongbu_expressway
+		icon = GFX_focus_kor_gyeongbu_expressway
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_support_light_industry_export
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 13
+		y = 1
+		cost = 5
+		available_if_capitulated = no

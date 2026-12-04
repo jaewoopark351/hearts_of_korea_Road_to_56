@@ -1,0 +1,22 @@
+
+
+#china accept our demand
+country_event = {
+	id = kor_events.26
+	title = kor_events.26.t
+	desc = kor_events.26.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#good.
+		name = kor_events.26.a
+		ai_chance = {
+			factor = 10
+		}
+		KOR = {
+			transfer_state = 597
+			transfer_state = 743
+		}
+	}
+}

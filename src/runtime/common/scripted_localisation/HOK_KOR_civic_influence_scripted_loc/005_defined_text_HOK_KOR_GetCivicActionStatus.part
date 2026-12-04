@@ -1,0 +1,22 @@
+
+
+defined_text = {
+	name = HOK_KOR_GetCivicActionStatus
+	text = {
+		trigger = { NOT = { has_country_flag = HOK_KOR_civic_panel_unlocked } }
+		localization_key = HOK_KOR_civic_ui_actions_locked
+	}
+	text = {
+		trigger = { has_country_flag = HOK_KOR_civic_action_cooldown }
+		localization_key = HOK_KOR_civic_ui_actions_cooldown
+	}
+	text = {
+		trigger = { OR = { has_capitulated = yes has_civil_war = yes } }
+		localization_key = HOK_KOR_civic_ui_actions_blocked
+	}
+	text = {
+		trigger = { has_political_power < 50 }
+		localization_key = HOK_KOR_civic_ui_actions_no_pp
+	}
+	text = { localization_key = HOK_KOR_civic_ui_actions_ready }
+}

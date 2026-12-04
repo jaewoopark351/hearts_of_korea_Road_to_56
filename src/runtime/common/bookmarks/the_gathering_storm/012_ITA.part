@@ -1,0 +1,18 @@
+
+
+		ITA = {
+			history = "ITA_GATHERING_STORM_DESC"
+			ideology = fascism
+			version = base_game
+			ideas = {
+				ITA_excessive_regia_marina_budget
+				ITA_military_research_stretched_thin
+				vittorio_emanuele
+				MTG_naval_treaty_adherent
+			}
+			focuses = {
+				ITA_mare_nostrum_bba
+				ITA_militarize_the_rome_protocols
+				ITA_ratify_the_stresa_front
+			}
+		}

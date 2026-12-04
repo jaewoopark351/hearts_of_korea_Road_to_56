@@ -1,0 +1,9 @@
+
+		available = {
+	 		is_puppet = no
+			has_army_manpower = { size > 399999 }
+	 		has_government = fascism
+			MAN = { exists = yes }
+			NOT = { has_war_with = MAN }
+			MAN = { has_full_control_of_state = 328 }
+		}

@@ -1,0 +1,26 @@
+
+
+#stalemate
+country_event = { 
+	id = japan_border_conflict.4
+	title = japan_border_conflict.4.t
+	desc = japan_border_conflict.4.desc
+	picture = GFX_report_event_japanese_army_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = japan_border_conflict.4.a
+		trigger = {
+			original_tag = JAP
+		}
+		army_experience = 50
+	}
+	option = {
+		name = japan_border_conflict.3.b
+		trigger = {
+			original_tag = SOV
+		}
+		army_experience = 50
+	}
+}

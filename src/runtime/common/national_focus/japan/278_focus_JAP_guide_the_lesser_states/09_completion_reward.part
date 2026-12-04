@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+
+			set_rule = { can_create_factions = yes }
+			set_rule = { can_send_volunteers = yes }
+			create_faction_from_template = faction_template_JAP_pan_asian_revolutuonary_front
+			add_faction_initiative = 1
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_rounouha_modifier = yes
+
+			add_to_variable = { JAP_communist_party_defensive_war_stability_factor = 0.1 tooltip = defensive_war_stability_factor_tt }
+			add_to_variable = { JAP_communist_party_puppet_cost_factor = -0.2 tooltip = puppet_cost_factor_tt }
+			
+		}

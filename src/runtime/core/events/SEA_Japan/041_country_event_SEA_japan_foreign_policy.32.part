@@ -1,0 +1,91 @@
+
+
+# Japan Seeks Collaboration against the Communist Threat - event for CHI
+country_event = {
+	id = SEA_japan_foreign_policy.32
+	title = SEA_japan_foreign_policy.32.t
+	desc = SEA_japan_foreign_policy.32.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# We can promise them that
+	option = { 
+		name = SEA_japan_foreign_policy.32.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_timed_idea = {
+			idea = JAP_anti_communist_crackdowns_idea
+			days = 360
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_timed_idea = {
+			idea = CHI_suppression_of_anti_japanese_sentiments_idea
+			days = 360
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				XIC = {
+					exists = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = XIC
+				expire = 0
+			}	
+			custom_effect_tooltip = generic_skip_one_line_tt
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.33
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+		hidden_effect = {
+			set_global_flag = CHI_accepted_JAP_demands_to_suppress_communism_and_more_flag
+		}
+
+	}
+
+	# We will make no deals with the [JAP.GetAdjective]
+	option = { 
+		name = SEA_japan_foreign_policy.32.b
+		ai_chance = {
+			base = 0
+		}
+
+		add_popularity = {
+			ideology = communism
+			popularity = 0.05
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.34
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+
+}

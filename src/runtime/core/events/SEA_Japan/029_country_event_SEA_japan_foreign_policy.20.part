@@ -1,0 +1,24 @@
+
+
+# FROM Refuses to Join Us - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.20
+	title = SEA_japan_foreign_policy.20.t
+	desc = SEA_japan_foreign_policy.20.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+
+	# It's their loss
+	option = {
+		name = SEA_japan_foreign_policy.20.a
+		ai_chance = {
+			base = 100
+		}
+
+		
+
+	}
+}

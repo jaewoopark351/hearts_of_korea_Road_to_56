@@ -1,0 +1,8 @@
+		id = JAP_soviet_japanese_neutrality_pact
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 3
+		y = 1
+		relative_position_id = JAP_nanshin_ron
+
+		dynamic = yes

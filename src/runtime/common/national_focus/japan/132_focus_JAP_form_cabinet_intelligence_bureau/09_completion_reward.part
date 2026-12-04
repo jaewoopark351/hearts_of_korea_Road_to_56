@@ -1,0 +1,22 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				add_ideas = JAP_tokko_idea_lar
+				IF = {
+					limit = {
+						has_intelligence_agency = no
+					}
+					custom_effect_tooltip = generic_skip_one_line_tt
+					create_intelligence_agency = yes
+				}
+			}
+			ELSE = {
+				add_ideas = JAP_tokko_idea_no_lar
+			}
+
+		}

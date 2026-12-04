@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_technical_colleges"
+		texturefile = "gfx/interface/goals/HOK_KOR/technical_colleges.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_workshop_apprenticeships"
+		texturefile = "gfx/interface/goals/HOK_KOR/workshop_apprenticeships.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_workers_night_schools"
+		texturefile = "gfx/interface/goals/HOK_KOR/workers_night_schools.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_university_industry_labs"
+		texturefile = "gfx/interface/goals/HOK_KOR/university_industry_labs.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_skilled_workforce"
+		texturefile = "gfx/interface/goals/HOK_KOR/skilled_workforce.dds"
+	}

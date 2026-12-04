@@ -1,0 +1,19 @@
+
+
+# [FROM.GetNameDefCap] Denies our Request - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.114
+	title = SEA_japan_foreign_policy.114.t
+	desc = SEA_japan_foreign_policy.114.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+
+	# Arrogant westerners...
+	option = {
+		name = SEA_japan_foreign_policy.114.a
+
+		add_war_support = 0.05
+		add_political_power = -50
+
+	}
+}

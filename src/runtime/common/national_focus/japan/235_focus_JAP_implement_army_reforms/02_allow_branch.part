@@ -1,0 +1,18 @@
+
+
+		allow_branch = {
+			has_dlc = "No Compromise, No Surrender"
+			IF = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = JAP_a_red_sun_rises_for_a_new_era
+					has_completed_focus = JAP_sea_purge_the_kodoha_faction
+					has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors
+				}
+			}
+		}

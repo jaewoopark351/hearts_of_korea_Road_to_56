@@ -1,0 +1,16 @@
+
+
+		available = {
+			has_government = communism
+			is_faction_leader = yes
+			is_subject = no
+			TAN = {
+				exists = yes
+				is_subject = no
+				has_government = communism
+				OR = {
+					is_in_faction = no
+					is_in_faction_with = SOV
+				}
+			}
+		}

@@ -1,0 +1,17 @@
+
+		
+		goldstar = {
+			
+			picture = kor_goldstar
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				industry = 0.15
+				
+			}
+			
+			traits = { industrial_concern }
+		}

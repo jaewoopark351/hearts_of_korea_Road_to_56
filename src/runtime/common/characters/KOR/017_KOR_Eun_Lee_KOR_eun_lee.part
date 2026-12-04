@@ -1,0 +1,26 @@
+
+
+	KOR_Eun_Lee={ #neutrality Leader 2
+		name=KOR_eun_lee
+		portraits={
+			civilian={
+				large="GFX_Portrait_KOR_Eun_Lee"
+			}
+			army={
+				large="GFX_Portrait_KOR_Eun_Lee_general"
+				small="GFX_Portrait_KOR_Eun_Lee_general_small"
+			}
+		}
+		field_marshal={
+			traits={ politically_connected }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
+			
+			visible = { 
+				has_completed_focus = KOR_march_of_the_king 
+			}
+		}
+	}

@@ -1,0 +1,70 @@
+
+
+# Japan Invites us to Their Alliance - event for BHU, NEP or AFG
+country_event = {
+	id = SEA_japan_foreign_policy.18
+	title = SEA_japan_foreign_policy.18.t
+	desc = SEA_japan_foreign_policy.18.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# We will be stronger together 
+	option = { 
+		name = SEA_japan_foreign_policy.18.a
+		ai_chance = {
+			base = 90
+			modifier = {
+				strength_ratio = { tag = JAP ratio < 0.8 }
+				factor = 1.5
+			}
+		}
+
+		FROM = {
+			country_event = {
+				# FROM folds
+				id = SEA_japan_foreign_policy.19
+				hours = 12
+				random_hours = 24
+			}
+		}
+
+		effect_tooltip = {
+			FROM = {
+				add_to_faction = ROOT
+			}
+		}
+
+	}
+
+	# That would go against our principals of neutrality...
+	option = { 
+		name = SEA_japan_foreign_policy.18.b
+		ai_chance = {
+			base = 10
+			modifier = {
+				strength_ratio = { tag = JAP ratio > 1.5 }
+				factor = 2
+			}
+			modifier = {
+				has_opinion = {
+					target = JAP
+					value > 25
+				}	
+				factor = 2
+			}
+		}
+
+		FROM = {
+			country_event = {
+				# FROM refuses to fold
+				id = SEA_japan_foreign_policy.20
+				hours = 12
+				random_hours = 24
+			}
+		}
+
+	}
+}

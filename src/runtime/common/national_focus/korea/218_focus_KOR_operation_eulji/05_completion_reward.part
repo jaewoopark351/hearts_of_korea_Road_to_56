@@ -1,0 +1,41 @@
+
+		
+		completion_reward = {
+			KOR = {
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = CHI
+					expire = 0
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = PRC
+					expire = 0
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = SHX
+					expire = 0
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = GXC
+					expire = 0
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = YUN
+					expire = 0
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = XSM
+					expire = 0
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = SIK
+					expire = 0
+				}
+			}
+		}

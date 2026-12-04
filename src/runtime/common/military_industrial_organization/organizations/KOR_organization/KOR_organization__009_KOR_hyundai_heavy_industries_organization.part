@@ -1,0 +1,29 @@
+
+KOR_hyundai_heavy_industries_organization = {
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_kor_hyundai
+	allowed = {
+		tag = KOR
+	}
+	available = {
+		owner = { has_completed_focus = KOR_invitation_of_foreign_naval_designers }
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_hyundai_carrier_assembly
+		name = HOK_KOR_mio_trait_hyundai_carrier_assembly
+		icon = GFX_HOK_KOR_mio_trait_hyundai_carrier_assembly
+		special_trait_background = yes
+		position = { x = 2 y = 0 }
+		relative_position_id = generic_mio_trait_primary_fire_director_control
+		any_parent = { generic_mio_trait_primary_fire_director_control }
+		available = {
+			FROM = { has_completed_focus = KOR_carrier_focus }
+		}
+		limit_to_equipment_type = { mio_cat_eq_all_carrier }
+		production_bonus = {
+			production_cost_factor = -0.1
+		}
+	}
+}

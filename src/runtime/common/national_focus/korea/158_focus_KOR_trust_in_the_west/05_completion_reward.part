@@ -1,0 +1,16 @@
+
+		
+		completion_reward = {
+			ENG = {
+				add_opinion_modifier = { 
+					target = ROOT 
+					modifier =  CZE_trust_in_the_west
+				}
+			}
+			FRA = {
+				add_opinion_modifier = { 
+					target = ROOT 
+					modifier =  CZE_trust_in_the_west
+				}
+			}
+		}

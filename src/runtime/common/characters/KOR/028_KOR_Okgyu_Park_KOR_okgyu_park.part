@@ -1,0 +1,22 @@
+
+
+	KOR_Okgyu_Park={
+		name=KOR_okgyu_park
+		portraits={
+			army={
+				small="GFX_Portrait_Korea_Generic_navy_2_small"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = okgyu_park
+			ledger = navy
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				naval_theorist
+			}
+		}
+	}

@@ -1,0 +1,6 @@
+		id = JAP_agricultural_protectionism
+		icon = GFX_goal_generic_defence
+		#mutually_exclusive = { focus = JAP_rikken_seiyukai_victory }
+		x = 1
+		y = 1
+		relative_position_id = JAP_rikken_seiyukai_victory

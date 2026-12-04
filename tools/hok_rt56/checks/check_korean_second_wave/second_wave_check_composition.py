@@ -1,0 +1,26 @@
+#20261203_kpopmodder: Preserve check_korean_second_wave second wave check composition in the legacy public namespace.
+def run_checks() -> None:
+    check_civic_update()
+    current, expected = documents()
+    compare_documents(current, expected)
+    groups = collect(current)
+    added = check_inventory(groups)
+    check_layout(groups["focus"], added)
+    check_projects(groups)
+    check_regional_gates(groups)
+    check_material_cycle(groups)
+    check_focus_prerequisite_update(groups)
+    check_royal_update(groups)
+    check_prose_update()
+    check_assets(groups, added)
+    check_localisation(localisation_payloads(), groups, added)
+    check_references(groups, added)
+    print("PASS second wave plus material cycle: pinned 460 focuses (134 new), 64 ideas, 19 projects, 5 categories, 12 state modifiers; ordered source/port contracts")
+    print("PASS material cycle: focus gameplay and unrelated content preserved; closed-cycle decision notice added; +30%/+60% tiers, one PP150/90-day boost, no stacking or cooldown, temporary-only cleanup")
+    print("PASS second-wave artwork/localisation: 234 exact DDS, 368 sprites, 17 registries, 11 paired language files; vanilla shine fallback")
+    print("PASS prerequisite update: six focuses only; two separate mining AND parents, five entry gates removed; rewards, timing, layout, AI and later policy gates preserved")
+    print("PASS royal update: sixteen gates removed in fourteen focuses; supply diamond only four coordinates move; two courier lifetimes updated; rewards, tiers, AI, regional AND gates and conditional offsets preserved")
+    print("PASS prose update: 124 descriptions per channel, fourteen frozen pairs; keys, six protected descriptions, gameplay and ADR-0005 regions preserved")
+    print("STATIC ONLY: no HOI4 evaluation, geography lifecycle, layout rendering, AI, save or multiplayer proof.")
+
+

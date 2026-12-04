@@ -1,0 +1,8 @@
+
+
+		available = {
+			democratic > 0.39
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}

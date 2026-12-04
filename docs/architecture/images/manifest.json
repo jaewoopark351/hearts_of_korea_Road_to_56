@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAtKST": "2026-11-20T13:13:18.746234+09:00",
+  "generatedAtKST": "2026-12-03T23:37:46.744740+09:00",
   "renderMode": "dark-only",
-  "sourceBaseCommit": "9a01955785bcdd827c9c85522537a0bfc57ed654",
+  "sourceBaseCommit": "9eac565f9bc8b9be2a79aec4dafc014c5ca90288",
   "sourceIncludesUncommittedChanges": true,
-  "scope": "whole architecture detail expansion; documentation rendering only; no HOI4 runtime validation",
+  "scope": "2026-12-03 donor-aligned refactoring; only D01/D08/D20/D22 regenerated, other34 diagram image bytes retained. Documentation rendering is separate from runtime validation.",
   "editSource": "one Mermaid block per maintained Markdown anchor",
   "diagrams": [
     {
@@ -12,34 +12,34 @@
       "title": "네 소스와 하나의 작업 결과",
       "sourceMarkdown": "docs/architecture/overview.md",
       "sourceAnchor": "d01-source-ownership",
-      "sourceMarkdownSha256": "30C501E8F5110D0238FB00CF5E145AB40999E46F1CA28C741A99FB7AF4A78F3D",
-      "mermaidSha256": "1EB61BBFF6CB41D3ADD9C743FC8FE9A1918F5BAA98D8B36384524F79F795B210",
+      "sourceMarkdownSha256": "12092345D95CD70E28BEC312D490A72200AA4D1806E14E0D692D4CB069388DAC",
+      "mermaidSha256": "EC18617197CEADD2689A92985D08A00C0CDDC29F215FA44EE34A1773C083F1E4",
       "group": "general",
       "diagramType": "flowchart",
-      "width": 2141,
-      "height": 2111,
+      "width": 2131,
+      "height": 2416,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "2026-12-03 donor-aligned editable sources, native leaves and explicit legacy write guards",
       "svg": "images/D01.dark.svg",
-      "svgSha256": "48356C5CB24B75F0EC7C6D78816B2183E5ACB76D5C02D07450EF55DDA69AE23C",
-      "svgBytes": 65107,
+      "svgSha256": "36B2EA5D47B25622F9984F0A4DCC308F9695CACE1F1AB7650FD8C4494551F6CF",
+      "svgBytes": 93843,
       "png": "images/D01.dark.png",
-      "pngSha256": "512C727B494DB43951EA1B46C7F26B1CAD2488011C5518BD44A5DDF8124A94EB",
-      "pngBytes": 267777
+      "pngSha256": "E770886BD8A8822FD426197F19BC2D9B8FC840FD996FD50F9835FB2216D69C4D",
+      "pngBytes": 378936
     },
     {
       "id": "D02",
       "title": "게임 콘텐츠 모듈과 공용 접점",
       "sourceMarkdown": "docs/architecture/overview.md",
       "sourceAnchor": "d02-content-modules",
-      "sourceMarkdownSha256": "30C501E8F5110D0238FB00CF5E145AB40999E46F1CA28C741A99FB7AF4A78F3D",
+      "sourceMarkdownSha256": "12092345D95CD70E28BEC312D490A72200AA4D1806E14E0D692D4CB069388DAC",
       "mermaidSha256": "700492F209CEC67A2364A273C7C08E6A132B4BD4E2ECB3A30A30BAB7357D2AA9",
       "group": "general",
       "diagramType": "flowchart",
       "width": 1812,
       "height": 1990,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D02.dark.svg",
       "svgSha256": "7F61ED61C40BE7EFA63BFFF49BCB9BF69FED7C119F769F5FD1651C062CCA91B8",
       "svgBytes": 97448,
@@ -59,7 +59,7 @@
       "width": 2065,
       "height": 1256,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D03.dark.svg",
       "svgSha256": "65AFAADB85F2D86FBFCC2E0A54874843AE858B59F8AB51373E9037C412DA0233",
       "svgBytes": 94100,
@@ -79,7 +79,7 @@
       "width": 1058,
       "height": 2325,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D04.dark.svg",
       "svgSha256": "95265BF177A33EC620DFB7419D43B65A288D28D2DCB634D9B70802BCDC550915",
       "svgBytes": 60520,
@@ -99,7 +99,7 @@
       "width": 1983,
       "height": 1762,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D05.dark.svg",
       "svgSha256": "B021EB51545680B47BB17EBA436AE5419F268038BA4AEF0C23774A784619FB91",
       "svgBytes": 57425,
@@ -119,7 +119,7 @@
       "width": 2452,
       "height": 564,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D06.dark.svg",
       "svgSha256": "0C7A522ADDE1BD5226AA3D33C0A42590914519871E3927989D52276EA8AE1876",
       "svgBytes": 48533,
@@ -139,7 +139,7 @@
       "width": 2061,
       "height": 544,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D07.dark.svg",
       "svgSha256": "9503A89AB87FA4BFC3B79349AD41FF250DD6CCAE10F0DB7C2686498F339B7EC9",
       "svgBytes": 43203,
@@ -152,20 +152,20 @@
       "title": "입력에서 runtime과 원장까지",
       "sourceMarkdown": "docs/architecture/source-and-generation.md",
       "sourceAnchor": "d08-generation-pipeline",
-      "sourceMarkdownSha256": "CE11771D40F38511BAD3335EFDB9FE6F9DA2CC17FA86F7586DAF13E4F7C3EF7A",
-      "mermaidSha256": "02698BF31F04602B0B80589D2F354A395798B4EDF1074D816AC9D3BA1905F474",
+      "sourceMarkdownSha256": "F9A6FC13C2B57788FEDB0F541FAD315C7027C72D418D6CDD4213D1933ABC43E0",
+      "mermaidSha256": "E6ECB78FF0A5354EEBE492D71201DBF1B2E1481D60416D17E96739D34EAB668B",
       "group": "general",
       "diagramType": "flowchart",
-      "width": 1962,
-      "height": 2105,
+      "width": 2300,
+      "height": 2213,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "2026-12-03 donor-aligned editable sources, native leaves and explicit legacy write guards",
       "svg": "images/D08.dark.svg",
-      "svgSha256": "2ED728E865A858386EFA8139A05CAF45B926C4025B3D5D7187F748E8243161F8",
-      "svgBytes": 66730,
+      "svgSha256": "E9041FF40B68BA0BE80C23EAF6C533E885D2BE0C2E721E6387872B7B97CCBF19",
+      "svgBytes": 83364,
       "png": "images/D08.dark.png",
-      "pngSha256": "AF423DD4ACB7D4A034938225A4A985DB822F3FDDB3B991EB1FCC77DE8BE6D6DB",
-      "pngBytes": 278420
+      "pngSha256": "230B5CC636FB881AA5358975377662E8FB7990D0FBE4738646466571BF375EA2",
+      "pngBytes": 368755
     },
     {
       "id": "D09",
@@ -179,7 +179,7 @@
       "width": 2310,
       "height": 1957,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D09.dark.svg",
       "svgSha256": "5A1E0E151F4D4A79B3254A1E9B09E87C09789F56488B850A943D3028003F1856",
       "svgBytes": 76046,
@@ -199,7 +199,7 @@
       "width": 1836,
       "height": 1548,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D10.dark.svg",
       "svgSha256": "08395F5086967EE064C3B07A532A18982AD891967DF7D680CAA895C01EF995F4",
       "svgBytes": 65577,
@@ -219,7 +219,7 @@
       "width": 1940,
       "height": 1203,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D11.dark.svg",
       "svgSha256": "F84C0A8152736EF7F1863F099F0E693E683321D1B97980664088479FCB49DF12",
       "svgBytes": 57236,
@@ -239,7 +239,7 @@
       "width": 1170,
       "height": 1973,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D12.dark.svg",
       "svgSha256": "7FE54931A31BA9F977A8E1DA0AC793C543CCEB62AF7EE7E013806FAE070C7B5E",
       "svgBytes": 63669,
@@ -259,7 +259,7 @@
       "width": 1232,
       "height": 1334,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D13.dark.svg",
       "svgSha256": "BE70CD95800C0FC9E070FA5F2B961D323B59E2B514B7D3568969D7387AFF2E18",
       "svgBytes": 46529,
@@ -279,7 +279,7 @@
       "width": 1622,
       "height": 1291,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D14.dark.svg",
       "svgSha256": "00224595A6F37483AC1978D478394363A63CD69D9E5C81295DE69A926F2315F5",
       "svgBytes": 55880,
@@ -299,7 +299,7 @@
       "width": 1907,
       "height": 1336,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D15.dark.svg",
       "svgSha256": "D1D160F3A8826BF2505C4DF0AF4239492954846C78C0578A0EA18D491FA1AF32",
       "svgBytes": 61596,
@@ -319,7 +319,7 @@
       "width": 1450,
       "height": 2572,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D16.dark.svg",
       "svgSha256": "6FB2DC3B8D023E6FF79C603D68982B2E149370C95C1371667D0BF57B79999FCF",
       "svgBytes": 53809,
@@ -339,7 +339,7 @@
       "width": 856,
       "height": 3608,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D17.dark.svg",
       "svgSha256": "E65FBB63BEB05E96769DE14FA7AE7E6D4E34023F64A6028CF3F7538063ABB49C",
       "svgBytes": 74692,
@@ -359,7 +359,7 @@
       "width": 1739,
       "height": 712,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D18.dark.svg",
       "svgSha256": "FE5D8344E7A4195BCA682C6269BAB241BA5C6F1B731138831ACFF2A67426D120",
       "svgBytes": 44381,
@@ -379,7 +379,7 @@
       "width": 1788,
       "height": 1768,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D19.dark.svg",
       "svgSha256": "1581A9199CD0E96A50919E2CB87E663A3E6FCC76DEDD8387ED4F08E376998747",
       "svgBytes": 61804,
@@ -392,20 +392,20 @@
       "title": "최종 바이트 검사와 과거 계약의 역투영",
       "sourceMarkdown": "docs/architecture/source-and-generation.md",
       "sourceAnchor": "d20-raw-and-historical",
-      "sourceMarkdownSha256": "CE11771D40F38511BAD3335EFDB9FE6F9DA2CC17FA86F7586DAF13E4F7C3EF7A",
-      "mermaidSha256": "14A919F5A2C8B21982EC72313181B8A183F3EAD844CC985ECDFC926E50AE2C47",
+      "sourceMarkdownSha256": "F9A6FC13C2B57788FEDB0F541FAD315C7027C72D418D6CDD4213D1933ABC43E0",
+      "mermaidSha256": "29DD3C81330B935DCA340C51A28D7EB375B573804C398D008546354E9C2DE60D",
       "group": "general",
       "diagramType": "flowchart",
-      "width": 975,
-      "height": 1816,
+      "width": 1861,
+      "height": 2071,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "2026-12-03 donor-aligned editable sources, native leaves and explicit legacy write guards",
       "svg": "images/D20.dark.svg",
-      "svgSha256": "1CECD7568F37973016CBA7F260C1C060FDBEED6F08EEE835E7975936EC65E690",
-      "svgBytes": 44912,
+      "svgSha256": "B44D5EBA957E5AF0C57ECFFAB8896633C4B10D69346D296F7751DB15202BDBFA",
+      "svgBytes": 72992,
       "png": "images/D20.dark.png",
-      "pngSha256": "C1356322F953568C9EC0B4FE0773ACC69A6C758EDC664E07FB5C7646DDF00A02",
-      "pngBytes": 183048
+      "pngSha256": "304C6B51C50FEA1F84EAEFC83F447EB0B2D8821AA772500AD5D6CF36F8362927",
+      "pngBytes": 308926
     },
     {
       "id": "D21",
@@ -419,7 +419,7 @@
       "width": 2093,
       "height": 1654,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D21.dark.svg",
       "svgSha256": "E0A220153F2D4A0FA9059472783DC245F54E6E1E3267C95F5043EF547E6B1AA9",
       "svgBytes": 50184,
@@ -432,20 +432,20 @@
       "title": "개발 생성·거부·문서 갱신의 시퀀스",
       "sourceMarkdown": "docs/architecture/source-and-generation.md",
       "sourceAnchor": "d22-development-sequence",
-      "sourceMarkdownSha256": "CE11771D40F38511BAD3335EFDB9FE6F9DA2CC17FA86F7586DAF13E4F7C3EF7A",
-      "mermaidSha256": "6737EDB87662952FF63FB37154BB723108574F7EC5ADB9CABDC11011D2FFAD6E",
+      "sourceMarkdownSha256": "F9A6FC13C2B57788FEDB0F541FAD315C7027C72D418D6CDD4213D1933ABC43E0",
+      "mermaidSha256": "E8F44C09237465D90B272C5BA5D8CFDF983911FF7BE536D31FF55ACC4207DCD4",
       "group": "general",
       "diagramType": "sequenceDiagram",
-      "width": 1670,
-      "height": 1400,
+      "width": 2153,
+      "height": 1724,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "2026-12-03 donor-aligned editable sources, native leaves and explicit legacy write guards",
       "svg": "images/D22.dark.svg",
-      "svgSha256": "543A0C41A6E7C4593227EB9E6B8A11B8728BC7233D84839C8C93272C20C2C5B7",
-      "svgBytes": 44704,
+      "svgSha256": "0E2E66B508D6C53769D6063EE42AB95B265104CB34B964D11FB33EF8403369FC",
+      "svgBytes": 49063,
       "png": "images/D22.dark.png",
-      "pngSha256": "729160941980F5618159BEC27D189A06C76E65D0337FD981A9CBB107E88914AD",
-      "pngBytes": 194815
+      "pngSha256": "575148231BF1599E6F3D71F22A47EDEBAA289D0C1BFF3CBB8ED818DA63DC9BC1",
+      "pngBytes": 262413
     },
     {
       "id": "D23",
@@ -459,7 +459,7 @@
       "width": 1139,
       "height": 1185,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D23.dark.svg",
       "svgSha256": "0F4697129C32927FB0523BD80AA9C574440E04DDC55ED4D39D31FA75499651BE",
       "svgBytes": 36881,
@@ -479,7 +479,7 @@
       "width": 1073,
       "height": 1019,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D24.dark.svg",
       "svgSha256": "54A38C82569B5B42BAE1B14B83A61523102B8EC954074E55D94931CE0331E72A",
       "svgBytes": 35112,
@@ -499,7 +499,7 @@
       "width": 1111,
       "height": 1527,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D25.dark.svg",
       "svgSha256": "0249C804E60DB9633E932AA319D0F3F4EB09F6721CE721999A362F472F93AE83",
       "svgBytes": 40509,
@@ -519,7 +519,7 @@
       "width": 1950,
       "height": 1192,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "images/D26.dark.svg",
       "svgSha256": "D0376FC35137C69D313EB86B741C9E80C6E6C882BA69B36C02389D8BD60D00A1",
       "svgBytes": 38871,
@@ -539,7 +539,7 @@
       "width": 1455,
       "height": 1883,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S01.dark.svg",
       "svgSha256": "BF4BA1C742B66380A8143EFA5F49D3782EFFDF66A33FDAF26127132DEA3D775C",
       "svgBytes": 69905,
@@ -559,7 +559,7 @@
       "width": 1842,
       "height": 1486,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S02.dark.svg",
       "svgSha256": "A4F50955128A65628698F7A31DC5AAE0610708197D5ADD28AEE78F2BBF2A74EB",
       "svgBytes": 60891,
@@ -579,7 +579,7 @@
       "width": 1173,
       "height": 1944,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S03.dark.svg",
       "svgSha256": "116E16CAA85272EFEEA658CBD501EBD87F8E9618E7DB4F9B6B9C0BAB0F7EF58B",
       "svgBytes": 64187,
@@ -599,7 +599,7 @@
       "width": 2218,
       "height": 1003,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S04.dark.svg",
       "svgSha256": "50A54D42F086C5B5689C21B226FCA2BF6ADF98AB4347077DB1DBD98B8CE10A19",
       "svgBytes": 54969,
@@ -619,7 +619,7 @@
       "width": 546,
       "height": 1585,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S05.dark.svg",
       "svgSha256": "3CC15C780C2A307279CD62A20A4352A523BD35B54C59C10575519B0644454874",
       "svgBytes": 46094,
@@ -639,7 +639,7 @@
       "width": 2535,
       "height": 1628,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S06.dark.svg",
       "svgSha256": "AD89B1B46E419275788869E8D17D93CC52903DBA9D0C296B2A03CEC41D02D213",
       "svgBytes": 56763,
@@ -659,7 +659,7 @@
       "width": 1390,
       "height": 970,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S07.dark.svg",
       "svgSha256": "68DA1889D9ED5E057D0BDD59C10E399FC12601F59463451E695560B07811E807",
       "svgBytes": 61338,
@@ -679,7 +679,7 @@
       "width": 1539,
       "height": 5573,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S08.dark.svg",
       "svgSha256": "4D5B1CD1BD65E5F282F5C4069F75DBD6B5EDC4502D99B1C207122BC5E0CA152A",
       "svgBytes": 86684,
@@ -699,7 +699,7 @@
       "width": 1959,
       "height": 2196,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S09.dark.svg",
       "svgSha256": "63D6E76EEDE9093DA4B912313E4267203B5CEFB6B4CAEBEDF956CE03626204B8",
       "svgBytes": 51783,
@@ -719,7 +719,7 @@
       "width": 2427,
       "height": 888,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S10.dark.svg",
       "svgSha256": "6279C924E6C6FCCE94959192C941BF566770F1BDDBC4CE623C13793DC0F47D01",
       "svgBytes": 48810,
@@ -739,7 +739,7 @@
       "width": 950,
       "height": 2849,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S11.dark.svg",
       "svgSha256": "CBB1936139424D5897BD0A78EF193389F4BB629CFAF70847499DA71629F3E8B4",
       "svgBytes": 57337,
@@ -759,7 +759,7 @@
       "width": 1918,
       "height": 1576,
       "foreignObjects": 0,
-      "renderAction": "retained exact same Mermaid output",
+      "renderAction": "Retained unchanged Mermaid and exact image bytes; game relationships unchanged by donor-aligned source refactor.",
       "svg": "states/images/S12.dark.svg",
       "svgSha256": "0E56D7A7D0F72DA9227A7FE5F96C9E3759E61D310DB0BC1F20E01E21AF022953",
       "svgBytes": 56241,
@@ -770,8 +770,8 @@
   ],
   "sourceEvidence": {
     "common/ai_strategy_plans/KOR_alternate_strategy_plan.txt": {
-      "sha256": "C93F9F367B3B986025503E74A7D8E3D57FA3CC02074508755EAFC9377060CBBB",
-      "bytes": 3086
+      "sha256": "F8F2995B9CE8B186641DA38CF129129E7DB8B1A11AA6080735C0F7D79AC22259",
+      "bytes": 107
     },
     "common/ai_strategy_plans/KOR_historical_strategy_plan.txt": {
       "sha256": "DCDB00CBA8FBF552AA1E86DB40CD226FF31D5BD48D11829A8FA8AAF5766135A8",
@@ -888,6 +888,14 @@
     "docs/data/HOK_KOREAN_STATE_SPLIT_PORT_MAPPING.json": {
       "sha256": "767B422AAD8C3C6D099AC415A1F31AB64B827A0ECC0FC71D8A6B3C38C2408E29",
       "bytes": 38923
+    },
+    "docs/data/HOK_RT56_NATIVE_SOURCE_TRANSITIONS.json": {
+      "sha256": "AEB43573AD247594C41A940E4B7ED5B351287D1775BF1081C89846121EAF12FF",
+      "bytes": 32299
+    },
+    "docs/data/HOK_RT56_REFACTOR_SOURCE_INDEX.json": {
+      "sha256": "A5F1E5049FDF2BBAD7A7A2808154CD25E6FE2053B2A171DE885BC5A009FA044D",
+      "bytes": 6072810
     },
     "events/HOK_KOR_civic_events.txt": {
       "sha256": "E0FC4A82884BB1E3969E649C469E93DAC39130DB2D94BA2AA937292B74B08B78",
@@ -1065,33 +1073,41 @@
       "sha256": "49D0C69AECCD813536A81828AD5FE3D739A91399663740A80A6D654862982282",
       "bytes": 4551
     },
+    "src/runtime_manifest.json": {
+      "sha256": "7B6B8D1AA8C0262BE229F289A9F8B5E2B420D9016175BAA8919E1703E7BA35C4",
+      "bytes": 1912496
+    },
     "tools/build_east_asia_overrides.py": {
-      "sha256": "BE4551F3E9E10068C94FD8ADA4C366B0163CA822C8E40124A44E56C3D5C28275",
-      "bytes": 33428
+      "sha256": "F6160F300465F485CA39B23C8AF7127E6E68C0567DAE862036B78054661A3165",
+      "bytes": 1494
     },
     "tools/build_integration_manifest.py": {
-      "sha256": "9D21FAB3131E6E93FF172F7DFB6DDAD7530A15835D461B0C64B746785ECAE0A4",
-      "bytes": 93887
+      "sha256": "5BA241EC779838AA614D1090E1E208538E97C577997CF1CB18D508CD39A5584E",
+      "bytes": 1134
     },
     "tools/build_korean_assets.py": {
-      "sha256": "4881E2A61E2D03F0521A702B5C7793CC7AAC5F35E7F7965126F3346EDE66F6C3",
-      "bytes": 23805
+      "sha256": "CE54245D8A168B98E639CA19A3AB3741188C407DB273258730A769627A4CA3F2",
+      "bytes": 984
     },
     "tools/build_korean_focus_update.py": {
-      "sha256": "215D3F310BEB69318F56240A453331F4CAE8FF6C4686A3AAEBC0DC764ED1192B",
-      "bytes": 35588
+      "sha256": "D5A8FF56E8E8000C98A2B1FC618C5CCE48246F4D2B58DD69A1852FB6C484B863",
+      "bytes": 931
     },
     "tools/build_rt56_map.py": {
-      "sha256": "271E8B5BE0CEE8857EF354AEC071B42D45BC433829A1BA7755404BA4CFD0A99C",
-      "bytes": 55371
+      "sha256": "896BDD4C057738674E3000BA772E39B80D55BF44B89129DAA0F282DF4805B7CE",
+      "bytes": 1170
+    },
+    "tools/build_runtime.py": {
+      "sha256": "0F83E1182DCF5E67BA05BA8F0BA26F0DDB471ED6413C34F0B988DB30BD9BBB3B",
+      "bytes": 1924
     },
     "tools/build_shared_overrides.py": {
-      "sha256": "529D492FD575DF575A2D9EF1C6D0F44E8E5C7DF22E0EAE9DC9E52D6C30A11278",
-      "bytes": 24385
+      "sha256": "64E058E8073F82DB5D0AB5F5F8DAA5342DC96402C24E17F60CEED64ADE15E52A",
+      "bytes": 1217
     },
     "tools/english_terminology.py": {
-      "sha256": "DCFCF0123EC4713990E7096FC89F0D058D2D169333F1B2CC8CA19D81F6E03489",
-      "bytes": 10883
+      "sha256": "3A44BEA5160B3CEA8F6896102B504693EC7B6702F2961F01308B65A64B98AC95",
+      "bytes": 836
     },
     "tools/hok_commander_unlock_lock.json": {
       "sha256": "F8EFB1C28AE3A583BEE4B4BCA2418E6DA0B2D18AA51C853B5109AEF6119A52FF",
@@ -1101,41 +1117,57 @@
       "sha256": "FBEFD48163C16E46F3CF4BCFD4BE123C0887A7E8BE64EE626AFDBADAE61CEF84",
       "bytes": 41461
     },
+    "tools/hok_rt56/refactor_ledger.py": {
+      "sha256": "63DD1A40CCC80B5277F4FE12ABBC39A5F47A3B2EBBBF79174193A3756449E07F",
+      "bytes": 6956
+    },
+    "tools/hok_rt56/runtime_guard.py": {
+      "sha256": "2BD6A0103624A26A0704CB69B4F6F141E7A3879A69102002DAF61C7144FE6345",
+      "bytes": 5595
+    },
     "tools/korean_state_split.py": {
-      "sha256": "2AF8F9AADED4D30DD749FC2DE0F7BE5D51CDBC65E044F22D953E1BC3CFE5A72B",
-      "bytes": 22161
+      "sha256": "FC146F0B21AE5FB7F074020764AB07DFAF11C118E5E9B48E654DAA290CB6896E",
+      "bytes": 737
     },
     "tools/korean_state_split_content.py": {
-      "sha256": "61E3610062DE8F981B1A947333BED8DAF890E854E183356900B3C193330B6075",
-      "bytes": 13414
+      "sha256": "CCC904577EF9162C063F97C5B7B19B1EFC3980FBEBC7CAEBFF810340F0D28CB1",
+      "bytes": 812
     },
     "tools/korean_state_split_shared.py": {
-      "sha256": "91A9A912C9BF6B651288F2C724DB4B4AACFE34B3B55D2AE308D1C13D692DC419",
-      "bytes": 25097
+      "sha256": "48E164992668046743C13A742133845CD29C9BDB322D9A2A527BA476FACBEBF9",
+      "bytes": 912
     },
     "tools/migrate_hok_ids.py": {
-      "sha256": "061C7B3290DB49636D6D52D0ABAB0267C622849671BD3ADC6C8B1A2F863EE9DF",
-      "bytes": 45398
+      "sha256": "72B0DB9A357D46BBA87F8B47F861860E4EECE6D704317897E0317CA13620404B",
+      "bytes": 997
     },
     "tools/review_followup.py": {
-      "sha256": "52F6F6CF1A72EEB175DB2B0A1CE60854F4DB0064784715CFFA690D42181FB8AA",
-      "bytes": 12651
+      "sha256": "0340D2ACA74AFD5291A57925964C8EB9A6EA7173E864F425F2B44947EB81A5D4",
+      "bytes": 814
+    },
+    "tools/runtime_sources/assembler.py": {
+      "sha256": "6CA3967CF18F4B43F535C7D6DFEA33E2FD8CE88FDD7C9FC5BDA93A9C3C4F2BD1",
+      "bytes": 472
+    },
+    "tools/runtime_sources/manifest.py": {
+      "sha256": "9826032804F0C04323A01036E0D0FB19317B77B13E7454268CBCB684CE7F261D",
+      "bytes": 3606
     },
     "tools/source_snapshot.py": {
-      "sha256": "1C125156D80F0F50ED193D6306116EFA9CD32B5FCEBE615338D1DBDA871F54D2",
-      "bytes": 118495
+      "sha256": "E45B17B42FE88007EF328745F0DB3C1C6737E5F4B1E562CA64B2FD984878C8B4",
+      "bytes": 1412
     },
     "tools/upstream_commanders.py": {
-      "sha256": "BF762DA66D64D667C22E11E3E3B964F4EFD6EF7E44209502F98985D30EF662CB",
-      "bytes": 18685
+      "sha256": "5B3C95728E5296C3D62AD24305E45D23C1D0DDCE5DB1069CEE45DB67CC0CDAD8",
+      "bytes": 996
     },
     "tools/upstream_democratic_support.py": {
-      "sha256": "CA050059BBD34CE2BE142B3A0CB088D96D979DF9199B325179B27B87254FBCAB",
-      "bytes": 23562
+      "sha256": "E4B196D4746E2A608CACF1F1AFA21ABF0FA40CA5A2F878BA5A1C04609E9594EF",
+      "bytes": 1151
     },
     "tools/upstream_us_defense.py": {
-      "sha256": "DF362396F95D35CF1AF82908130A905CCD27E1B959F85D096F37024A590EE415",
-      "bytes": 19379
+      "sha256": "510FCD53C7F141FA21C183F15E98A4846C8C352F32DB16AAD72FCBD8BADEA02F",
+      "bytes": 991
     }
   },
   "renderer": {
@@ -1211,11 +1243,13 @@
         "actorFontSize": 18
       }
     },
-    "helperLocation": "C:\\hoi\\test\\hok-rt56-architecture-detail-20261120-01\\render_architecture.py",
-    "helperSha256": "8522DAE68362A98E6CCB6311EFE91F3FF566C9B537AA2B59642990917B5DB33E",
-    "temporaryOutputRoot": "C:\\hoi\\test\\hok-rt56-architecture-detail-20261120-01\\output",
+    "helperLocation": "C:\\hoi\\test\\hok-rt56-aligned-refactor-20261203-01\\diagrams\\render_selected.py",
+    "helperSha256": "612E07BB6B53F221E64C5DD0CE46D9B80F72BCDCE4A7C306BE356DA66D86E4D9",
+    "temporaryOutputRoot": "C:\\hoi\\test\\hok-rt56-aligned-refactor-20261203-01\\diagrams",
     "deviceScaleFactor": 1.5,
-    "chromiumVersion": "158.0.8127.37"
+    "chromiumVersion": "158.0.8127.108",
+    "retainedRenderer": "C:\\hoi\\test\\hok-rt56-architecture-detail-20261120-01\\render_architecture.py",
+    "retainedRendererSha256": "8522DAE68362A98E6CCB6311EFE91F3FF566C9B537AA2B59642990917B5DB33E"
   },
   "provenance": {
     "donorCommit": "f180bc8089e2a17f310b1fafa091d3f152063df3",

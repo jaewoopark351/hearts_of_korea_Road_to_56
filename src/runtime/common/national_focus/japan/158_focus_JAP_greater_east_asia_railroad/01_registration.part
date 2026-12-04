@@ -1,0 +1,6 @@
+		id = JAP_greater_east_asia_railroad
+		icon = GFX_focus_SOV_south_manchuria_railway
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 0
+		y = 1
+		relative_position_id = JAP_the_flying_geese

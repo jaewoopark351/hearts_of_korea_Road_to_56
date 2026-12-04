@@ -1,0 +1,39 @@
+
+
+#korea want to send them macarthur (USA)
+country_event = {
+	id = kor_events.52
+	title = kor_events.52.t
+	desc = kor_events.52.d
+	picture = GFX_report_event_usa_election_roosevelt_macarthur
+	
+	is_triggered_only = yes
+	
+	option = {	#sure why not?
+		name = kor_events.52.a
+		ai_chance = {
+			base = 5
+		}
+		
+		USA_douglas_macarthur = {
+			set_nationality = KOR
+			save_event_target_as = KOR_USA_general
+		}
+		
+		KOR = {
+			country_event = { id = kor_events.53 days = 1 }
+			set_global_flag = KOR_macarthur_send_to_korea
+		}
+	}
+	
+	option = {	#nope.
+		name = kor_events.52.b
+		ai_chance = {
+			base = 5
+		}
+		
+		KOR = {
+			country_event = { id = kor_events.54 days = 1 }
+		}
+	}
+}

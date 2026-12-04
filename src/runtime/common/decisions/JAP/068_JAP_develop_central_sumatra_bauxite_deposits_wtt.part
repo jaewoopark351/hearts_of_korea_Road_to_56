@@ -1,0 +1,76 @@
+
+	
+	JAP_develop_central_sumatra_bauxite_deposits_wtt = { #Krasna: Too much at Bintan Islands lolololol
+		
+		icon = aluminium
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 909
+			} 
+		}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			909 = { is_controlled_by_ROOT_or_subject = yes }
+			has_tech = excavation3
+			num_of_civilian_factories_available_for_projects > 3
+		}
+
+		visible = {
+			has_completed_focus = JAP_sea_exploit_southern_resource_area
+			909 = {
+				NOT = {
+					has_state_flag = {
+						flag = central_sumatran_bauxite_developed
+						value = 3
+					}
+				}
+			}
+		}
+
+		cost = 50
+		days_remove = 60
+
+		modifier = {
+			civilian_factory_use = 4
+		}
+
+		complete_effect = {
+		}
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		remove_effect = {
+			909 = {
+				if = {
+					limit = {
+						NOT = {
+							has_state_flag = central_sumatran_bauxite_developed
+						}
+					}
+					set_state_flag = {
+						flag = central_sumatran_bauxite_developed
+						value = 1
+					}
+				}
+				else = {
+					modify_state_flag = {
+						flag = central_sumatran_bauxite_developed
+						value = 1
+					}
+				}
+			} 
+			909 = {
+				add_resource = {
+					type = aluminium
+					amount = 8
+				}
+			}
+		}
+	}

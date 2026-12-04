@@ -1,0 +1,8 @@
+
+		available = {
+			and = {
+				KOR = { is_subject = no }
+				not = { has_war_with = event_target:WTT_current_china_leader }
+				event_target:WTT_current_china_leader = { is_subject = no }
+			}
+		}

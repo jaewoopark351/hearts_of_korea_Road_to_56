@@ -1,0 +1,20 @@
+
+	JAP_put_hirohito_in_house_arrest_debugging = {
+		priority = 999
+		icon = generic_political_address
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_country_flag = JAP_emperor_hirohito_under_house_arrest_flag
+		}
+	}
+}
+
+
+#Category allowed for JAP
+JAP_intervene_in_china = {

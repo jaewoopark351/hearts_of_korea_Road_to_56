@@ -1,0 +1,7 @@
+
+
+#20261119_kpopmodder: Keep the first land donor alive until proportionate unit and stockpile transfers finish.
+HOK_KOR_chinese_government_can_bootstrap_state = {
+	HOK_KOR_chinese_government_can_transfer_state = yes
+	owner = { check_variable = { num_owned_states > 1 } }
+}

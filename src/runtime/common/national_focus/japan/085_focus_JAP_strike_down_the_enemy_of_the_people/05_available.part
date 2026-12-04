@@ -1,0 +1,12 @@
+
+
+		available = {
+			is_subject = no
+			any_country = {
+				any_state = {
+					is_owned_by = PREV
+					is_on_continent = asia
+				}
+				has_government = communism
+			}
+		}

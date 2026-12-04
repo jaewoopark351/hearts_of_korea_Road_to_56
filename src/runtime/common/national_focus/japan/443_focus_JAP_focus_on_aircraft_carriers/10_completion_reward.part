@@ -1,0 +1,45 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}	
+				mio:JAP_kawasaki_dockyards_organization = {
+					add_mio_size = 1
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			navy_experience = 50
+
+			add_mastery_bonus = {
+				bonus = 0.25
+				days = 240
+				track = carriers 
+				name = JAP_focus_on_aircraft_carriers
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_tech_bonus = {
+				name = JAP_focus_on_aircraft_carriers
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = mio_cat_tech_all_carrier_and_modules
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			random_navy_leader = {	
+				limit = {
+					NOT = {
+						has_trait = air_controller
+					}
+				}	
+				add_trait = { trait = air_controller }
+			}
+			
+		}

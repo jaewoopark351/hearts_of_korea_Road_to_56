@@ -1,0 +1,18 @@
+
+
+		completion_reward = {
+
+			add_research_slot = 1
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				JAP_add_or_modify_civilian_cabinet = yes
+
+				add_to_variable = { JAP_civilian_cabinet_military_industrial_organization_research_bonus = 0.1 tooltip = military_industrial_organization_research_bonus_tt }
+			}
+			
+		}

@@ -1,0 +1,48 @@
+
+
+# Operation Vengeance - Yamamoto dies
+country_event = {
+	id = SEA_japan_air_accidents_events.01
+	title = SEA_japan_air_accidents_events.01.t
+	desc = SEA_japan_air_accidents_events.01.desc
+	picture = GFX_report_event_ITA_air_crash
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = JAP_yamamoto_shot_down_flag
+		}
+	}
+
+	trigger = {
+		has_character = JAP_isoroku_yamamoto
+		NOT = { has_completed_focus = JAP_yamamotos_premiership }
+	}
+
+	# Sayonara Yamamoto 
+	option = { 
+		name = SEA_japan_air_accidents_events.01.a
+
+		add_stability = -0.05
+		add_war_support = -0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		effect_tooltip = {
+			retire_character = JAP_isoroku_yamamoto
+		}
+		
+		hidden_effect = {
+			JAP_isoroku_yamamoto = {
+				remove_advisor_role = {
+					character = isoroku_yamamoto
+					slot = theorist 
+				}	
+			}
+		}
+		
+	}
+}

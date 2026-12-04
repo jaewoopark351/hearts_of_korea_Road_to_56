@@ -1,0 +1,5 @@
+
+
+	#20260921_kpopmodder: Add Korean branch shortcuts with an explicit vanilla zoom factor for consistent camera positioning.
+	#20260921_kpopmodder: Navigate all wide layout sectors with one consistent camera scale.
+	shortcut = { name = HOK_KOR_industry_expansion_shortcut target = KOR_devalue_the_won scroll_wheel_factor = 0.65 }

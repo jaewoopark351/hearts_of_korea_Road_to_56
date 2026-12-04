@@ -1,0 +1,59 @@
+
+
+KOR_ARM_01 = 
+{
+	name = "Armored Divisions"
+
+	for_countries = { KOR }
+
+	can_use = { always = yes }
+
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je %d Gigap-Sadan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je %d Gigap-Sadan 'Jeon-gyeok'" }				#1~5 Historical ROKA Armored Brigades
+		2 = { "Je %d Gigap-Sadan 'Chung-seong'" }
+		3 = { "Je %d Gigap-Sadan 'Beon-gae'" }
+		5 = { "Je %d Gigap-Sadan 'Cheol-pung'" }
+		4 = { "Sudo-Gigap-Sadan 'Cheon-seung'" }				#Fictional division starts here
+		6 = { "Je %d Gigap-Sadan 'Pok-pung'" }
+		7 = { "Je %d Gigap-Sadan 'Dol-pa'" }
+		8 = { "Je %d Gigap-Sadan 'Gwang-gae-to'" }
+		9 = { "Je %d Gigap-Sadan 'Dol-jin'" }
+		11 = { "Je %d Gigap-Sadan 'Mu-jeok'" }
+		12 = { "Je %d Gigap-Sadan 'Hwang-so'" }
+		15 = { "Je %d Gigap-Sadan 'Jeok-to-ma'" }
+		16 = { "Je %d Gigap-Sadan 'Chiu'" }
+		17 = { "Je %d Gigap-Sadan 'Gae-ma'" }
+		19 = { "Je %d Gigap-Sadan 'Pyo-beom'" }
+		20 = { "Je %d Gigap-Sadan 'Gang-pung'" }
+		21 = { "Je %d Gigap-Sadan 'Geum-gang-san'" }
+		22 = { "Je %d Gigap-Sadan 'Ssang-ryong'" }
+		23 = { "Je %d Gigap-Sadan 'Seung-jin'" }
+		25 = { "Je %d Gigap-Sadan 'Go-gu-ryeo'" }
+		26 = { "Je %d Gigap-Sadan 'Jin-gun'" }
+		27 = { "Je %d Gigap-Sadan 'Do-kkae-bi'" }
+		28 = { "Je %d Gigap-Sadan 'Pung-ho'" }
+		29 = { "Je %d Gigap-Sadan 'Tu-gyeon'" }
+		30 = { "Je %d Gigap-Sadan 'Chung-ma'" }
+		31 = { "Je %d Gigap-Sadan 'Dong-gyeong'" }
+		32 = { "Je %d Gigap-Sadan 'Poong-san'" }
+		33 = { "Je %d Gigap-Sadan 'Ha-na'" }
+		35 = { "Je %d Gigap-Sadan 'Eom-han'" }
+		36 = { "Je %d Gigap-Sadan 'Geuk-han'" }
+		37 = { "Je %d Gigap-Sadan 'Jeok-gol'" }
+		38 = { "Je %d Gigap-Sadan 'Chung-gyeok'" }
+		39 = { "Je %d Gigap-Sadan 'Gang-po'" }
+		50 = { "Je %d Gigap-Sadan 'Baek-gom'" }
+		51 = { "Je %d Gigap-Sadan 'Sa-ja'" }
+		52 = { "Je %d Gigap-Sadan 'Un-gi'" }
+	}
+}

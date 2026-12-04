@@ -1,0 +1,22 @@
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0 
+				OR = {
+					1115 = { #Wuhan
+						is_controlled_by_ROOT_or_subject = yes
+					}
+					1116 = { #Chonqing
+						is_controlled_by_ROOT_or_subject = yes
+					}
+					327 = { #Manila
+						is_controlled_by_ROOT_or_subject = yes
+					}
+					285 = { #New South Wales
+						is_controlled_by_ROOT_or_subject = yes
+					}
+				}
+			}
+		}

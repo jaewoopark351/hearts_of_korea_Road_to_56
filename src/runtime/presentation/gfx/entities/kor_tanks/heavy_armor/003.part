@@ -1,0 +1,11 @@
+
+	
+	pdxmesh = {
+		name = "KOR_heavy_armor_mesh"
+		file = "gfx/models/units/tanks/KOR_heavy_armor.mesh"
+
+		animation = { id = "attack"			type = "KOR_heavy_armor_attack_animation" }
+		animation = { id = "idle"			type = "KOR_heavy_armor_idle_animation" }
+		animation = { id = "move"			type = "KOR_heavy_armor_moving_animation" }
+		scale = 0.65
+	}

@@ -1,0 +1,16 @@
+
+		
+		gukgun_jobyeongchang = {
+			
+			picture = kor_afab
+
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				infantry_weapons = 0.15
+			}
+			
+			traits = { infantry_equipment_manufacturer }
+		}

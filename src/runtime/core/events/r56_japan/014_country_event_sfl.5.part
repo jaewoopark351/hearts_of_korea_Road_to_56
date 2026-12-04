@@ -1,0 +1,30 @@
+
+
+#aftermath new jap win (sov)
+country_event = {
+	id = sfl.5
+	title = sfl.5.t
+	desc = sfl.5.d
+	picture = GFX_report_event_japanese_reply
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sfl.5.a
+		transfer_state = 537
+		537 = {
+			remove_core_of = JAP
+			add_core_of = SOV
+		}
+		#Add Kuril Islands???
+		JAP = { #remove claims on north Sakhalin
+			remove_state_claim = 655
+		}
+		SOV = {
+			diplomatic_relation = { country = JAP relation = non_aggression_pact }
+		}
+		JAP = {
+			diplomatic_relation = { country = SOV relation = non_aggression_pact }
+		}
+	}
+}

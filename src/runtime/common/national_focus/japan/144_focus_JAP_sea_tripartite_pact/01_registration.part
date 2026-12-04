@@ -1,0 +1,6 @@
+		id = JAP_sea_tripartite_pact
+		icon = GFX_focus_JAP_sea_tripartite_pact
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -3
+		y = 1
+		relative_position_id = JAP_new_order_movement

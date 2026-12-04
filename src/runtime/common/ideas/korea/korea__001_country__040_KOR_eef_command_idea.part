@@ -1,0 +1,14 @@
+
+		
+		KOR_eef_command_idea = {
+			picture = generic_fortify_the_borders
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				command_power_gain_mult = 0.1
+			}
+		}

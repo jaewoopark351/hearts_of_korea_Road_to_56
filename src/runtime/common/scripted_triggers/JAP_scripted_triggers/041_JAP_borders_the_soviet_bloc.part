@@ -1,0 +1,18 @@
+
+
+JAP_borders_the_soviet_bloc = {
+	OR = {
+		any_owned_state = {
+			any_neighbor_state = {
+				JAP_state_is_soviet_bloc_controlled = yes
+			}
+		}
+		any_subject_country = {
+			any_owned_state = {
+				any_neighbor_state = {
+					JAP_state_is_soviet_bloc_controlled = yes
+				}
+			}
+		}
+	}
+}

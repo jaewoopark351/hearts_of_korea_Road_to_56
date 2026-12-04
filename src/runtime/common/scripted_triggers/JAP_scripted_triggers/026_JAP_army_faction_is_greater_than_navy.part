@@ -1,0 +1,17 @@
+
+
+JAP_army_faction_is_greater_than_navy = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_army_faction_is_greater_than_naval_tt
+		OR = {
+			has_idea = JAP_army_faction_tier_2_greater_1
+			has_idea = JAP_army_faction_tier_3_greater_1
+			has_idea = JAP_army_faction_tier_3_greater_2
+			has_idea = JAP_army_faction_tier_3
+			has_idea = JAP_army_faction_tier_4_greater_1
+			has_idea = JAP_army_faction_tier_4_greater_2
+			has_idea = JAP_army_faction_tier_4_greater_3
+			has_idea = JAP_army_faction_tier_4
+		}
+	}
+}

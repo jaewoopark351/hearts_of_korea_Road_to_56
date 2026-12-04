@@ -1,0 +1,25 @@
+
+KOR_kia_motors_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_kor_kia_motors
+	allowed = {
+		tag = KOR
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_kia_economical_drivetrain
+		name = HOK_KOR_mio_trait_kia_economical_drivetrain
+		icon = GFX_HOK_KOR_mio_trait_kia_economical_drivetrain
+		special_trait_background = yes
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_mio_trait_medium_machinegun_mounts
+		any_parent = { generic_mio_trait_medium_machinegun_mounts }
+		available = {
+			FROM = { has_completed_focus = KOR_mobile_infantry }
+		}
+		equipment_bonus = {
+			fuel_consumption = -0.1
+		}
+	}
+}

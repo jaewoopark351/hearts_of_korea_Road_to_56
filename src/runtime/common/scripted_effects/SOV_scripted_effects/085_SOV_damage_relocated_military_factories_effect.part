@@ -1,0 +1,15 @@
+
+
+SOV_damage_relocated_military_factories_effect = {
+	if = {
+		limit = {
+			FROM = {
+				NOT = { is_fully_controlled_by = ROOT }
+			}
+		}
+		damage_building = { type = arms_factory damage = 0.9 }
+	}
+	else = {
+		damage_building = { type = arms_factory damage = 0.5 }
+	}
+}

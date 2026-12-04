@@ -1,0 +1,26 @@
+
+
+#Seoul Commune Victory in korean civilwar
+news_event = {
+	id = newsk.9
+	title = newsk.9.title
+	desc = newsk.9.desc
+	picture = GFX_newsk_event_007
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.9.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.9.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

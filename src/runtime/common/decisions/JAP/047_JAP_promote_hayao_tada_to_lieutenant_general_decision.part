@@ -1,0 +1,58 @@
+
+
+	# Promote Hayao Tada to Lieutenant General
+	JAP_promote_hayao_tada_to_lieutenant_general_decision  = {
+
+		priority = 50
+
+		icon = GFX_decision_generic_army_support
+
+		ai_will_do = {
+			base = 250
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			NOT = { has_country_flag = JAP_promoted_hayao_tada_flag }
+		} 
+
+		available = {
+			has_civil_war = no
+			NOT = {
+				has_idea = JAP_military_strike_idea
+			}
+		}
+
+		days_remove = 35 
+
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = ETH_build_local_resistance_force_cost
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25 
+			}
+		}
+
+		modifier = {
+		}
+
+		remove_effect = {
+
+			custom_effect_tooltip = JAP_promote_hayao_tada_to_lieutenant_general_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_promoted_hayao_tada_flag 
+			}
+		}
+
+	}
+
+}
+
+operations = {

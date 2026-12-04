@@ -1,0 +1,12 @@
+
+
+		available = {
+			is_subject = no
+			has_civil_war = no
+			custom_trigger_tooltip = {
+				tooltip = JAP_revoke_the_peace_preservation_law_requirements_tt
+				set_temp_variable = { JAP_lw_support = party_popularity@democratic }
+				add_to_temp_variable = { JAP_lw_support = party_popularity@communism }
+				check_variable = { JAP_lw_support > 0.5 }
+			}
+		}

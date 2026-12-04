@@ -1,0 +1,21 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_likes_america = {
+		random = no
+		
+		ai_strategy = {
+			type = alliance
+			id = "USA"
+			value = 300
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+}

@@ -1,0 +1,8 @@
+
+	
+	#20261011_kpopmodder: Keep the Korean influence panel in the fixed industrial gap, clear of focuses and the continuous panel.
+	inlay_window = {
+		id = HOK_KOR_civic_influence_inlay_window
+		#20261012_kpopmodder: Lower the complete civic panel to clear the synthetic-rubber nameplate.
+		position = { x = 1050 y = 1400 }
+	}

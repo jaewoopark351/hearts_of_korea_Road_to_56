@@ -1,0 +1,29 @@
+	
+	KOR_admission_vladivostok_to_the_federation = {
+		icon = generic_form_nation
+		allowed = { original_tag = KOR }
+		available = { controls_state = 408 } 	#SOV - Vladivostok
+		visible = { has_completed_focus = KOR_proclaim_federation_of_balhae }
+		fire_only_once = yes
+		cost = 100
+		highlight_states = { highlight_state_targets = { state = 408 } }
+		complete_effect = {
+			408 = { 
+				add_core_of = ROOT
+				set_state_name = STATE_KR_408
+			}
+			set_province_name = { id = 957 name = VICTORY_POINTS_KR_957 }
+			set_province_name = { id = 6989 name = VICTORY_POINTS_KR_6989 }
+			set_province_name = { id = 6961 name = VICTORY_POINTS_KR_6961 }
+			
+			hidden_effect = {
+				transfer_state = 408
+				
+				#MORE VP SCORE
+				add_victory_points = { province = 957 value = 2 }
+				add_victory_points = { province = 6989 value = 2 }
+				add_victory_points = { province = 6961 value = 2 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}

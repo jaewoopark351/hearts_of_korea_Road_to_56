@@ -1,0 +1,13 @@
+
+
+SOV_add_random_character_to_purge_targets_effect = {
+	if = {
+		limit = {
+			check_variable = { SOV_specific_random_purge_targets_override = 0 compare = less_than }
+		}
+		add_to_variable = { SOV_specific_random_purge_targets_override = 2 } #Var starts at -1 so it's necessary to take it into account
+	}
+	else = {
+		add_to_variable = { SOV_specific_random_purge_targets_override = 1 }
+	}
+}

@@ -1,0 +1,19 @@
+
+		completion_reward = {
+			#20260921_kpopmodder: Preview both policy improvements before the player owns either prerequisite spirit.
+			custom_effect_tooltip = HOK_KOR_integrated_production_planning_tt
+			if = {
+				limit = { has_completed_focus = HOK_KOR_standardized_mass_production }
+				swap_ideas = {
+					remove_idea = HOK_KOR_mass_production_1
+					add_idea = HOK_KOR_mass_production_2
+				}
+			}
+			else_if = {
+				limit = { has_completed_focus = HOK_KOR_flexible_production_lines }
+				swap_ideas = {
+					remove_idea = HOK_KOR_flexible_production_1
+					add_idea = HOK_KOR_flexible_production_2
+				}
+			}
+		}

@@ -1,0 +1,53 @@
+
+	
+	MAN_megata_toshiro = {
+		name = MAN_megata_toshiro
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/idea_generic_political_advisor_asia_2.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MAN_megata_toshiro
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+			}
+			traits = {
+				armaments_organizer
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.1
+							localization = MAN_megata_toshiro
+						}
+					}
+				}
+			}
+		}
+	}

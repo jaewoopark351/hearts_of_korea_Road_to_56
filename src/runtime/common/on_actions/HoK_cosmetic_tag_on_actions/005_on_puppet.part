@@ -1,0 +1,15 @@
+
+	#Communist China Korea
+	on_puppet = {
+		effect = {
+			if = {
+				limit = { 
+					AND = { 
+						TAG = KOR
+						is_subject_of = PRC
+					}
+				}
+				set_cosmetic_tag = KOR_PRC
+			}
+		}
+	}

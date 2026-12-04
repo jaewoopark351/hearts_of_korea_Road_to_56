@@ -1,0 +1,9 @@
+
+
+	bypass = {
+		OR = {
+			NOT = { country_exists = TIB }	
+			has_war_with = TIB
+			has_wargoal_against = TIB
+		}
+	}

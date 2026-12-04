@@ -1,0 +1,10 @@
+
+
+	available = {
+		capital_scope = { is_fully_controlled_by = ROOT }
+		has_tech = motorised_infantry
+		OR = {
+			GER_will_support = yes
+			SOV_will_support = yes
+		}
+	}

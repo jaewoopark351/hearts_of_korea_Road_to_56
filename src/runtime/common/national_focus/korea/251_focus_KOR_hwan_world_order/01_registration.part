@@ -1,0 +1,11 @@
+		id = KOR_hwan_world_order
+		icon = GFX_focus_kor_hwan_world_order
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_empire_of_hwan
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 4
+		
+		#20260921_kpopmodder: Shorten this existing focus from 70 to 35 days.
+		cost = 5
+		available_if_capitulated = yes

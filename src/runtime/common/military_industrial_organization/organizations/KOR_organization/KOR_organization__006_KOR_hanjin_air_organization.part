@@ -1,0 +1,35 @@
+
+KOR_hanjin_air_organization = {
+	include = generic_general_aircraft_organization
+	icon = GFX_idea_kor_hanjin
+	allowed = {
+		owner = {
+			OR = {
+				original_tag = KOR
+				original_tag = NKR
+			}
+		}
+	}
+	available = {
+		owner = {
+			controls_state = 525
+		}
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_hanjin_long_range_navigation
+		name = HOK_KOR_mio_trait_hanjin_long_range_navigation
+		icon = GFX_HOK_KOR_mio_trait_hanjin_long_range_navigation
+		special_trait_background = yes
+		position = { x = 2 y = 0 }
+		relative_position_id = generic_mio_trait_conservative_designs
+		any_parent = { generic_mio_trait_conservative_designs }
+		available = {
+			FROM = { has_completed_focus = KOR_daehanminguk_gonggun }
+		}
+		equipment_bonus = {
+			air_range = 0.1
+		}
+	}
+}

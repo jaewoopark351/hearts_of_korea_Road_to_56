@@ -1,0 +1,19 @@
+
+
+		###---> Minors <><> <><> <><>
+
+		IRE = {
+		 	minor = yes
+		 	history = "IRE_GATHERING_STORM_DESC"
+		 	ideology = democratic
+			label = { country_europe }
+		 	ideas = {
+		 		IRE_ira
+		 		IRE_trade_war
+		 	}
+		 	focuses = {
+		 		IRE_finna_fail
+		 		IRE_fine_gael
+		 		IRE_treet
+		 	}
+		}

@@ -1,0 +1,10 @@
+
+		#20260921_kpopmodder: Require all three Korean recipients and room for two factories before granting the full reward.
+		available = {
+			has_government = democratic
+			525 = { is_owned_by = ROOT is_fully_controlled_by = ROOT free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+			919 = { is_owned_by = ROOT is_fully_controlled_by = ROOT free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+			1150 = { is_owned_by = ROOT is_fully_controlled_by = ROOT }
+			1145 = { is_owned_by = ROOT is_fully_controlled_by = ROOT free_building_slots = { building = industrial_complex size > 1 include_locked = yes } }
+			1149 = { is_owned_by = ROOT is_fully_controlled_by = ROOT }
+		}

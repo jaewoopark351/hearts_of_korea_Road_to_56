@@ -1,0 +1,24 @@
+
+
+	KOR_Urihwangsilsaranghoe_idea={
+		name=KOR_urihwangsilsaranghoe_idea
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Urihwangsilsaranghoe_idea_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = urihwangsilsaranghoe
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { 
+				has_completed_focus = KOR_urihwangsilsaranghoe 
+				NOT = { has_completed_focus = KOR_oppose_gyeyeonsu }
+			}
+			traits  = {
+				staunch_monarchist  
+			}
+		}
+	}

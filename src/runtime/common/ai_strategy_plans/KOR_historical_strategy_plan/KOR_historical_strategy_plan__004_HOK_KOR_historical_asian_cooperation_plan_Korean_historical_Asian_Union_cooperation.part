@@ -1,0 +1,69 @@
+
+
+#20260921_kpopmodder: Prefer invitations and the five expansion focuses while Korea leads its founded Asian Union.
+HOK_KOR_historical_asian_cooperation_plan = {
+	name = "Korean historical Asian Union cooperation"
+	desc = "Conditional focus priorities supporting the existing Korean historical plan"
+	allowed = { original_tag = KOR }
+	enable = {
+		OR = {
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEFAULT }
+			}
+			has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEMOCRATIC }
+		}
+		has_completed_focus = KOR_president_kim_gu
+		has_government = democratic
+		is_subject = no
+		is_faction_leader = yes
+		has_completed_focus = KOR_founding_of_the_asian_union
+		NOT = {
+			AND = {
+				has_completed_focus = KOR_invitation_to_independent_asian_countries
+				has_completed_focus = HOK_KOR_asian_trade_secretariat
+				has_completed_focus = HOK_KOR_asian_customs_convention
+				has_completed_focus = HOK_KOR_asian_development_fund
+				has_completed_focus = HOK_KOR_asian_armaments_commission
+				has_completed_focus = HOK_KOR_asian_license_agreement
+			}
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				OR = {
+					AND = {
+						is_historical_focus_on = yes
+						has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEFAULT }
+					}
+					has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEMOCRATIC }
+				}
+				has_completed_focus = KOR_president_kim_gu
+				has_government = democratic
+				is_subject = no
+				is_faction_leader = yes
+				has_completed_focus = KOR_founding_of_the_asian_union
+				NOT = {
+					AND = {
+						has_completed_focus = KOR_invitation_to_independent_asian_countries
+						has_completed_focus = HOK_KOR_asian_trade_secretariat
+						has_completed_focus = HOK_KOR_asian_customs_convention
+						has_completed_focus = HOK_KOR_asian_development_fund
+						has_completed_focus = HOK_KOR_asian_armaments_commission
+						has_completed_focus = HOK_KOR_asian_license_agreement
+					}
+				}
+			}
+		}
+	}
+	focus_factors = {
+		KOR_invitation_to_independent_asian_countries = 20
+		HOK_KOR_asian_trade_secretariat = 20
+		HOK_KOR_asian_customs_convention = 20
+		HOK_KOR_asian_development_fund = 20
+		HOK_KOR_asian_armaments_commission = 20
+		HOK_KOR_asian_license_agreement = 20
+	}
+	weight = { factor = 1.0 }
+}

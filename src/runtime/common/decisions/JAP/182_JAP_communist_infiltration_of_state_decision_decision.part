@@ -1,0 +1,97 @@
+
+
+	# Communist Infiltration of STATE 
+	JAP_communist_infiltration_of_state_decision_decision = {
+		icon = GFX_decisions_generic_infiltration
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_secretly_rebuild_the_party
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+			any_owned_state = {
+				has_dynamic_modifier = {
+					modifier = JAP_state_under_rebel_control
+				}	
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = JAP_state_infiltrated_by_the_jcp
+					}	
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 85
+		}
+		
+		available = {
+		}
+
+		state_target = any_owned_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	has_dynamic_modifier = {
+	        		modifier = JAP_state_under_rebel_control
+	        	}	
+	        	NOT = {
+	        		has_dynamic_modifier = {
+	        			modifier = JAP_state_infiltrated_by_the_jcp
+	        		}	
+	        	}
+	        	NOT = {
+	        		state = 282 # The communists can't infiltrate Tokyo
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+	    cost = JAP_communist_state_infiltrating_cost_cost	
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = JAP_communist_state_infiltrating_cost_cost_increase_tt
+			add_to_variable = {
+				var = JAP_communist_state_infiltrating_cost_cost
+				value = 10
+			}	
+		}
+
+		remove_effect = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = JAP_state_infiltrated_by_the_jcp
+				}	
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { 
+					is_controlled_by = ROOT 
+					has_dynamic_modifier = {
+						modifier = JAP_state_under_army_control
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}

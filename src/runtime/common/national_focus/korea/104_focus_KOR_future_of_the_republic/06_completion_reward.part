@@ -1,0 +1,17 @@
+
+		completion_reward = {
+			add_political_power = 25
+			country_event = { id = kor_events.0 }
+			
+			hidden_effect = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+		}

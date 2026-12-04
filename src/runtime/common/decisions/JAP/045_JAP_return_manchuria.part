@@ -1,0 +1,268 @@
+
+	JAP_return_manchuria = {
+
+		icon = generic_independence
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = JAP_liberate_manchuria
+				has_completed_focus = JAP_democratic_war_with_manchukuo
+			}
+			609 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			610 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			716 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			715 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			328 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			717 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			714 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			761 = {
+				owner = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+		}
+
+		available = {
+			is_faction_leader = yes
+			609 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			610 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			716 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			715 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			328 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			717 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			714 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+			761 = {
+				is_fully_controlled_by = controller
+				CONTROLLER = {
+					OR = {
+						is_puppet_of = JAP
+						original_tag = JAP
+					}
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+
+		modifier = {
+
+		}
+
+		days_remove = 0
+		days_re_enable = 0
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			IF = {
+				limit = {
+					country_exists = event_target:WTT_current_china_leader
+				}
+				event_target:WTT_current_china_leader = { 
+					transfer_state = 609
+					transfer_state = 610
+					transfer_state = 716
+					transfer_state = 715
+					transfer_state = 328
+					transfer_state = 717
+					transfer_state = 714
+					transfer_state = 761
+					transfer_state = 745
+					transfer_state = 946	#56 - West Xing'An
+					transfer_state = 947	#56 - Jingzhou
+					transfer_state = 945	#56 - Heihe
+					transfer_state = 944	#56 - Longjiang
+					transfer_state = 943	#56 - Binjiang
+					transfer_state = 941	#56 - Andong
+					transfer_state = 942	#56 - Jiangdao
+					country_event = { id = wtt_japan.101 days = 1 }
+					custom_effect_tooltip = JAP_liberate_manchuria_alliance_tt
+				}
+			}
+			IF = {
+				limit = {
+					country_exists = event_target:WTT_communist_china
+					NOT = { country_exists = event_target:WTT_current_china_leader }
+				}
+				event_target:WTT_communist_china = { 
+					transfer_state = 609
+					transfer_state = 610
+					transfer_state = 716
+					transfer_state = 715
+					transfer_state = 328
+					transfer_state = 717
+					transfer_state = 714
+					transfer_state = 761
+					transfer_state = 745
+					transfer_state = 946	#56 - West Xing'An
+					transfer_state = 947	#56 - Jingzhou
+					transfer_state = 945	#56 - Heihe
+					transfer_state = 944	#56 - Longjiang
+					transfer_state = 943	#56 - Binjiang
+					transfer_state = 941	#56 - Andong
+					transfer_state = 942	#56 - Jiangdao
+					country_event = { id = wtt_japan.101 days = 1 }
+				}
+			}
+			IF = {
+				limit = {
+					NOT = { country_exists = event_target:WTT_communist_china }
+					NOT = { country_exists = event_target:WTT_current_china_leader }
+				}
+				random_other_country = {
+					limit = {
+						OR = {
+							original_tag = GXC
+							original_tag = YUN
+							original_tag = XSM
+							original_tag = SIK
+							original_tag = SHX
+							original_tag = MEN
+						}
+						NOT = {
+							has_government = communism
+							has_government = fascism
+						}
+					}
+					transfer_state = 609
+					transfer_state = 610
+					transfer_state = 716
+					transfer_state = 715
+					transfer_state = 328
+					transfer_state = 717
+					transfer_state = 714
+					transfer_state = 761
+					transfer_state = 745
+					transfer_state = 946	#56 - West Xing'An
+					transfer_state = 947	#56 - Jingzhou
+					transfer_state = 945	#56 - Heihe
+					transfer_state = 944	#56 - Longjiang
+					transfer_state = 943	#56 - Binjiang
+					transfer_state = 941	#56 - Andong
+					transfer_state = 942	#56 - Jiangdao
+					country_event = { id = wtt_japan.101 days = 1 }
+					custom_effect_tooltip = JAP_liberate_manchuria_alliance_tt
+				}
+			}
+		}
+	}
+}
+
+political_actions = {

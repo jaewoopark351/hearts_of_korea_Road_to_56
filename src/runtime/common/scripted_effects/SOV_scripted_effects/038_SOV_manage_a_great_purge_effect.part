@@ -1,0 +1,143 @@
+
+
+# GREAT PURGE
+SOV_manage_a_great_purge_effect = {
+	# Randomly choose an area to purge
+	random_list = {
+		25 = { # ADMINISTRATION
+			modifier = { #Don't repeat last purge please
+				factor = 0
+				check_variable = { SOV_last_great_purge_area = 1 }
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					is_character_slot = political_advisor
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			modifier = { #There are no purges available
+				factor = 0
+				NOT = {
+					any_character = {
+						is_character_slot = political_advisor
+						NOT = { #NKVDs have their own purge
+							is_character = SOV_genrikh_yagoda
+							is_character = SOV_nikolay_yezhov
+							is_character = SOV_lavrenty_beriya
+						}
+						SOV_character_can_be_purged = yes
+					}
+				}
+			}
+			SOV_pick_great_purge_administration_type_effect = yes
+		}
+		25 = { # ARMY
+			modifier = { #Don't repeat last purge please
+				factor = 0
+				check_variable = { SOV_last_great_purge_area = 2 }
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					has_character_flag = SOV_potential_target_flag
+					OR = {
+						is_army_leader = yes
+						has_army_ledger	= yes
+					}
+				}
+			}
+			modifier = { #There are no purges available
+				factor = 0
+				has_idea = SOV_purged_junior_army_officers_3
+				NOT = {
+					any_character = {
+						OR = {
+							is_army_leader = yes
+							has_army_ledger = yes
+						}
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+			}
+			SOV_pick_great_purge_army_type_effect = yes
+		}
+		25 = { # NAVY
+			modifier = { #Don't repeat last purge please
+				factor = 0
+				check_variable = { SOV_last_great_purge_area = 3 }
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_character = {
+					OR = {
+						is_navy_leader = yes
+						has_navy_ledger = yes
+					}
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			modifier = { #There are no purges available
+				factor = 0
+				has_idea = SOV_purged_junior_navy_officers_3
+				NOT = {
+					any_navy_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+			}
+			SOV_pick_great_purge_navy_type_effect = yes
+		}
+		25 = { # AIRFORCE
+			modifier = { #Don't repeat last purge please
+				factor = 0
+				check_variable = { SOV_last_great_purge_area = 4 }
+			}
+			modifier = { #Someone is a potential targets
+				factor = 2
+				OR = {
+					NOT = { has_country_flag = SOV_purged_airforce_chiefs_flag } #This purge can only happen "randomly" once, unless some air advisors are forcefully targeted in a focus or something
+					any_character = {
+						has_air_ledger = yes
+						has_character_flag = SOV_potential_target_flag
+					}
+				}
+			}
+			modifier = { #We have closed a lot of designers man
+				factor = 0.5
+				has_country_flag = SOV_purged_airforce_chiefs_flag  #This purge can only happen "randomly" once, unless some air advisors are forcefully targeted in a focus or something
+				NOT = {
+					any_character = {
+						has_air_ledger = yes
+						has_character_flag = SOV_potential_target_flag
+					}
+				}
+				count_triggers = {
+					amount = 2
+					has_country_flag = SOV_mig_design_bureau_dissolved_flag
+					has_country_flag = SOV_ilyushin_design_bureau_dissolved_flag
+					has_country_flag = SOV_tupolev_design_bureau_dissolved_flag
+					has_country_flag = SOV_yakovlev_design_bureau_dissolved_flag
+				}
+			}
+
+			modifier = { #There are no purges available
+				factor = 0
+				has_country_flag = SOV_purged_airforce_chiefs_flag  #This purge can only happen "randomly" once, unless some air advisors are forcefully targeted in a focus or something
+				NOT = {
+					any_character = {
+						has_air_ledger = yes
+						has_character_flag = SOV_potential_target_flag
+					}
+				}
+				has_country_flag = SOV_mig_design_bureau_dissolved_flag
+				has_country_flag = SOV_ilyushin_design_bureau_dissolved_flag
+				has_country_flag = SOV_tupolev_design_bureau_dissolved_flag
+				has_country_flag = SOV_yakovlev_design_bureau_dissolved_flag
+			}
+			SOV_pick_great_purge_airforce_type_effect = yes
+		}
+	}
+}

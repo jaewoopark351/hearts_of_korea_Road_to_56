@@ -1,0 +1,18 @@
+
+
+#MAN Answers Japan yes
+country_event = {
+	id = wtt_japan.22
+	title = wtt_japan.22.t
+	desc = wtt_japan.22.desc
+	picture = GFX_report_event_japanese_officers
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.22.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

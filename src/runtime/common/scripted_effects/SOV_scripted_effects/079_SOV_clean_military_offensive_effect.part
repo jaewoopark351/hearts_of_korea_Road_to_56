@@ -1,0 +1,11 @@
+
+
+SOV_clean_military_offensive_effect = {
+	clr_country_flag = SOV_military_offensive_in_progress_flag
+	for_each_scope_loop = {
+		array = SOV_military_offensive_states
+		remove_dynamic_modifier = { modifier = SOV_soviet_military_offensive }
+	}
+	clear_array = SOV_military_offensive_states
+	clear_variable = SOV_offensive_main_objective
+}

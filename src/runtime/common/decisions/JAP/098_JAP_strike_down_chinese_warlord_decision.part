@@ -1,0 +1,115 @@
+
+
+	### DECISIONS ###
+
+	# Strike Down [FROM.GetNameDef]
+	JAP_strike_down_chinese_warlord_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_border_war
+
+		target_root_trigger = { original_tag = JAP }
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				#is_literally_china = yes r56 disabled for the sake of our white peaces 
+				OR = {
+					original_tag = GDC
+					original_tag = HBC 
+					original_tag = SND
+				}
+				NOT = {
+					is_ally_with = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 50
+			modifier = {
+				factor = 0
+				FROM = {
+					any_allied_country = {
+						is_major = yes
+						NOT = {
+							has_war_with = ROOT
+						}
+					}
+				}
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			can_declare_war_on = FROM
+			OR = {
+				has_subject = RNG
+				has_subject = CHI
+				AND = {
+					has_completed_focus = JAP_subdue_the_kwantung_army
+					owns_state = 613 # Shanghai
+				}
+			}
+			has_completed_focus = JAP_reorganized_national_government
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			
+		}
+
+		days_remove = 35
+
+		#days_re_enable = 70
+
+		cost = 30
+
+		#war_with_on_remove = FROM
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+			IF = {
+				limit = {
+					has_subject = RNG
+				}
+				FROM = {
+					every_core_state = {
+						add_claim_by = RNG
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+
+		}
+
+	}

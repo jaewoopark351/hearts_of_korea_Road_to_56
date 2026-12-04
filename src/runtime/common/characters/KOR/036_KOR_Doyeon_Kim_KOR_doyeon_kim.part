@@ -1,0 +1,20 @@
+
+
+	KOR_Doyeon_Kim={
+		name=KOR_doyeon_kim
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Doyeon_Kim_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = doyeon_kim
+			allowed  = {
+				original_tag = KOR
+			}
+			traits  = {
+				captain_of_industry
+			}
+		}
+	}

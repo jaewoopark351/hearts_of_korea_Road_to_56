@@ -1,0 +1,38 @@
+
+
+#coronation of the emperor
+country_event = {
+	id = kor_events.43
+	title = kor_events.43.t
+	desc = kor_events.43.d
+	picture = GFX_report_event_japanese_reply
+	
+	is_triggered_only = yes
+	
+	option = {	#coronation in gyeongbok palace
+		name = kor_events.43.a
+		ai_chance = {
+			base = 0
+		}
+		KOR = { set_global_flag = kor_coronation_in_gyeongbok_palace }
+		hidden_effect = {
+			news_event = {
+				id = newsk.16
+				days = 1
+			}
+		}
+	}
+	option = {	#coronation in myongdong cathedral
+		name = kor_events.43.b
+		ai_chance = {
+			base = 10
+		}
+		KOR = { set_global_flag = kor_coronation_in_myongdong_cathedral }
+		hidden_effect = {
+			news_event = {
+				id = newsk.17
+				days = 1
+			}
+		}
+	}
+}

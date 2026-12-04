@@ -1,0 +1,43 @@
+
+
+#GIM Teuleo arrived facist korea
+country_event = {
+	id = kor_events.21
+	title = kor_events.21.t
+	desc = kor_events.21.d
+	picture = GFX_report_event_kor_kimttler
+	
+	trigger = {
+		original_tag = KOR
+		KOR = { has_completed_focus = KOR_korea_reigns_above_the_world }
+		has_global_flag = MTG_flag_955
+	}
+	is_triggered_only = yes
+	
+	option = {	#fxxk him
+		name = kor_events.21.a
+		ai_chance = {
+			factor = 99
+		}
+	}
+	option = {	#welcome to Korea Mr.Gim!
+		name = kor_events.21.b
+		ai_chance = {
+			factor = 1
+		}
+		retire_country_leader = yes
+		create_country_leader = {
+			name = "Gim Teuleo"
+			picture = "gfx/leaders/KOR/Portrait_KOR_Teul_Eo_Kim.dds"
+			expire = "1965.1.1"
+			ideology = nazism
+			traits = {
+				dictator
+				dislikes_germany
+			}
+		}
+		hidden_effect = {
+			set_global_flag = KOR_kimttler_become_leader_of_korea
+		}
+	}
+}

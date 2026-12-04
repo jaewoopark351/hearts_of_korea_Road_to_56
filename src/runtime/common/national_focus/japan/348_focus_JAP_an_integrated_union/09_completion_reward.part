@@ -1,0 +1,46 @@
+
+
+		completion_reward = {
+				
+			swap_ideas = {
+				remove_idea = JAP_pacific_customs_union_member
+				add_idea = JAP_pacific_customs_union_member_upgraded
+			}	
+
+			IF = {
+				limit = {
+					NOT = {
+						any_other_country = {
+							is_in_faction_with = ROOT
+						}
+					}
+				}
+				custom_effect_tooltip = JAP_an_integrated_union_tt
+				custom_effect_tooltip = if_they_accept_tt
+				custom_effect_tooltip = they_will_gain_tt
+				show_ideas_tooltip = JAP_pacific_integrated_customs_union_member
+				custom_effect_tooltip = generic_skip_one_line_tt
+			} 
+			ELSE = {
+				every_other_country = {
+					limit = { 
+						is_in_faction_with = ROOT 
+						has_idea = JAP_pacific_customs_union_member
+					}
+					set_country_flag = JAP_has_sent_invitation_for_integration_once_already_flag #So that this/these countries don't show up in the Integrated Economies Decisions aswell
+					country_event = {
+						id = SEA_japan_foreign_policy.103
+						hours = 6
+						random_hours = 12
+					}	
+				}
+				custom_effect_tooltip = if_they_accept_tt
+				
+				custom_effect_tooltip = they_will_gain_tt
+				show_ideas_tooltip = JAP_pacific_integrated_customs_union_member
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			
+			custom_effect_tooltip = JAP_an_integrated_union_2_tt
+
+		}

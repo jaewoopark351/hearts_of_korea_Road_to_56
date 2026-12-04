@@ -1,0 +1,94 @@
+
+
+# Proclamation of the Second Philippine Republic - event for PHI
+country_event = { 
+	id = SEA_japan_foreign_policy.68
+	title = SEA_japan_foreign_policy.68.t
+	desc = SEA_japan_foreign_policy.68.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	# Prosperity is within sight!
+	option = { 
+		name = SEA_japan_foreign_policy.68.a	
+
+		add_political_power = 50
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		JAP_setup_faction_wide_aoe_effects_JAP = yes	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		hidden_effect = {
+
+			delete_unit_template_and_units = {
+				division_template = "Makapili Brigade"
+				disband = yes #if yes, will refund equipment/manpower.
+			}
+
+			division_template = {
+				name = "Makapili Brigade"
+				division_names_group = JAP_INF_01
+				template_counter = 109
+				is_locked = no
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+
+		}
+
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			create_unit = {
+			    division = "name = \"First Makapili Brigade\" division_template = \"Makapili Brigade\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"Second Makapili Brigade\" division_template = \"Makapili Brigade\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"Third Makapili Brigade\" division_template = \"Makapili Brigade\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+			create_unit = {
+			    division = "name = \"Fourth Makapili Brigade\" division_template = \"Makapili Brigade\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+			    owner = ROOT
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_core_state = {
+			limit = {
+				is_controlled_by = JAP
+			}
+			set_state_controller_to = ROOT
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		set_cosmetic_tag = PHI_second_republic_tag
+
+		#IF = {
+		#	limit = {
+		#		has_cosmetic_tag = BRM_british
+		#	}
+		#	drop_cosmetic_tag = yes
+		#}
+
+	}
+}

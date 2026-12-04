@@ -1,0 +1,18 @@
+
+		
+		VEN = {
+			minor = yes
+			history = "VEN_GATHERING_STORM_DESC"
+			ideology = neutrality
+			label = { country_america }
+			ideas = {
+				VEN_oil
+				VEN_corruption
+				VEN_military_disloyalty
+			}
+			focuses = {
+				VEN_join_allies
+           	VEN_intergrate_caribbean
+           		VEN_venezuelan_way_of_communism
+			}
+		}

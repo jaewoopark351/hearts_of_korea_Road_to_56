@@ -1,0 +1,6 @@
+		id = JAP_organize_the_student_movements
+		icon = GFX_focus_JAP_organize_the_student_movements
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 2
+		y = 1
+		relative_position_id = JAP_anti_militarist_speeches_in_the_diet

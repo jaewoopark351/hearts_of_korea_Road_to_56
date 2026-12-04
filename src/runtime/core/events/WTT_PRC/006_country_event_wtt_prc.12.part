@@ -1,0 +1,21 @@
+
+
+#Warlord refuses
+country_event = {
+	id = wtt_prc.12
+	title = wtt_prc.12.t
+	desc = wtt_prc.12.desc
+	picture = GFX_report_event_chinese_army_training
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_prc.12.a #approve
+		effect_tooltip = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = FROM
+			}
+		}
+	}
+}

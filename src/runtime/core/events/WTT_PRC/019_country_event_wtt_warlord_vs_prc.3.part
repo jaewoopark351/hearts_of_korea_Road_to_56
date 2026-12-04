@@ -1,0 +1,16 @@
+
+
+
+#Soviet tells Warlord no support
+country_event = {
+	id = wtt_warlord_vs_prc.3
+	title = wtt_warlord_vs_prc.3.t
+	desc = wtt_warlord_vs_prc.3.desc
+	picture = GFX_report_event_soviet_purge_officers_01
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_warlord_vs_prc.3.a
+	}
+}

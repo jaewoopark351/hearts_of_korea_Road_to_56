@@ -1,0 +1,173 @@
+
+
+SOV_failed_anglo_soviet_invasion_ai_strategies_effect = {
+	if = { #IF ENG is not involved, seek British aid
+		limit = {
+			NOT = { has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag }
+		}
+		if = {
+			limit = {
+				country_exists = ENG
+				NOT = { has_war_with = ENG }
+				ENG = {
+					is_faction_leader = yes
+					NOT = {	is_in_faction_with = SOV }
+				}
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = ENG		
+				value = 200
+			}
+			ENG = {
+				add_ai_strategy = {
+					type = alliance
+					id = PER		
+					value = 25
+				}
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				country_exists = GER
+				NOT = { has_war_with = GER }
+				GER = {
+					is_faction_leader = yes
+					NOT = {
+						is_in_faction_with = SOV
+						AND = {
+							has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
+							is_in_faction_with = ENG
+						}
+					}
+				}
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = GER		
+				value = 200
+			}
+			GER = {
+				add_ai_strategy = {
+					type = alliance
+					id = PER		
+					value = 25
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				country_exists = ITA
+				NOT = { has_war_with = ITA }
+				ITA = {
+					is_faction_leader = yes
+					NOT = {
+						is_in_faction_with = SOV
+						AND = {
+							has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
+							is_in_faction_with = ENG
+						}
+					}
+				}
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = ITA		
+				value = 200
+			}
+			ITA = {
+				add_ai_strategy = {
+					type = alliance
+					id = PER		
+					value = 25
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				country_exists = JAP
+				NOT = { has_war_with = JAP }
+				JAP = {
+					is_faction_leader = yes
+					NOT = {
+						is_in_faction_with = SOV
+						AND = {
+							has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
+							is_in_faction_with = ENG
+						}
+					}
+				}
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = JAP		
+				value = 200
+			}
+			JAP = {
+				add_ai_strategy = {
+					type = alliance
+					id = PER		
+					value = 25
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				country_exists = FRA
+				NOT = { has_war_with = FRA }
+				FRA = {
+					is_faction_leader = yes
+					NOT = {
+						is_in_faction_with = SOV
+						AND = {
+							has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
+							is_in_faction_with = ENG
+						}
+					}
+				}
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = FRA		
+				value = 200
+			}
+			FRA = {
+				add_ai_strategy = {
+					type = alliance
+					id = PER		
+					value = 25
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				country_exists = USA
+				NOT = { has_war_with = USA }
+				USA = {
+					is_faction_leader = yes
+					NOT = {
+						is_in_faction_with = SOV
+						AND = {
+							has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
+							is_in_faction_with = ENG
+						}
+					}
+				}
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = USA		
+				value = 200
+			}
+			USA = {
+				add_ai_strategy = {
+					type = alliance
+					id = PER		
+					value = 25
+				}
+			}
+		}
+	}
+}

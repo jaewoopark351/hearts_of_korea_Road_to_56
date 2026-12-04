@@ -1,0 +1,100 @@
+
+
+# The Kyōsakusha Incident - event for JAP
+country_event = {
+	id = SEA_japan_tokko_arrest_events.3
+	title = SEA_japan_tokko_arrest_events.3.t
+	desc = SEA_japan_tokko_arrest_events.3.desc
+	picture = GFX_report_event_JAP_communists_arrested
+
+	trigger = {
+
+		original_tag = JAP
+
+		date > 1941.12.01
+
+		date < 1944.01.01
+		
+		has_completed_focus = JAP_crackdown_on_foreign_agents
+
+		NOT = {
+			has_country_flag = JAP_tokko_arrests_cooldown_flag
+		}
+
+		has_civil_war = no
+
+		is_subject = no
+
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
+
+		MAN = {
+			exists = yes
+			is_ally_with = ROOT
+		}
+
+	}
+
+	mean_time_to_happen = { days = 30 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	# Let the Kwantung Army Deal with it
+	option = {
+		name = SEA_japan_tokko_arrest_events.3.a
+		ai_chance = {
+			base = 100
+		}
+
+		MAN = {
+			country_event = {
+				id = SEA_japan_tokko_arrest_events.8
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+
+	# We must make mass arrest immediately!
+	option = {
+		name = SEA_japan_tokko_arrest_events.3.b
+		ai_chance = {
+			base = 0
+		}
+
+		add_political_power = 25
+		add_war_support = 0.02
+		add_stability = -0.02
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+
+	# They pose no threat to us, ignore them
+	option = {
+		name = SEA_japan_tokko_arrest_events.3.c
+		ai_chance = {
+			base = 0
+		}
+
+		MAN = {
+			add_stability = -0.02
+		}
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+}

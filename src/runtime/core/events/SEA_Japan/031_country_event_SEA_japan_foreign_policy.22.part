@@ -1,0 +1,41 @@
+
+
+# Suspected [FROM.GetAdjective] Agents Spotted - event for TIB
+country_event = {
+	id = SEA_japan_foreign_policy.22
+	title = SEA_japan_foreign_policy.22.t
+	desc = SEA_japan_foreign_policy.22.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# They won't cause us any harm, let them be
+	option = { 
+		name = SEA_japan_foreign_policy.22.a
+		ai_chance = {
+			base = 100
+		}
+		
+		add_timed_idea = {
+			idea = JAP_japanese_influence_growing_tibet
+			days = 180
+		}	
+
+	}
+
+	# It is imperative that we increase our national security!
+	option = { 
+		name = SEA_japan_foreign_policy.22.b
+		ai_chance = {
+			base = 0
+		}
+		
+		add_timed_idea = {
+			idea = JAP_smaller_japanese_influence_growing_tibet
+			days = 180
+		}	
+
+	}
+}

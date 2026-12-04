@@ -1,0 +1,38 @@
+
+
+		completion_reward = {	
+				
+			custom_effect_tooltip = JAP_bribe_generals_tt
+			hidden_effect = {
+				every_army_leader = {
+					limit = {
+						has_trait = JAP_IJA_loyalist
+						NOT = {
+							is_character = JAP_tadaichi_wakamatsu
+						}
+						NOT = { has_character_flag = JAP_do_not_align_me_flag }
+					}
+					random_select_amount = 4
+					remove_trait = {
+						trait = JAP_IJA_loyalist
+					}	
+					add_trait = {
+						trait = JAP_government_supporter
+					}	
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			unlock_decision_tooltip = {
+			    decision = JAP_sway_general_loyalty_decision
+			    show_effect_tooltip = yes
+			    show_modifiers = no
+			}
+			unlock_decision_tooltip = {
+			    decision = JAP_sway_admiral_loyalty_decision
+			    show_effect_tooltip = yes
+			    show_modifiers = no
+			}
+			
+		}

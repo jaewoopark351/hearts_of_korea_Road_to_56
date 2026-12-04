@@ -1,0 +1,9 @@
+
+JAP_any_faction_is_tier_3_at_least = {
+	OR = {
+		JAP_army_faction_is_tier_3_at_least = yes
+		JAP_naval_faction_is_tier_3_at_least = yes
+		JAP_zaibatsu_faction_is_tier_3_at_least = yes
+		JAP_government_faction_is_tier_3_at_least = yes
+	}
+}

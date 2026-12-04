@@ -1,0 +1,6 @@
+		id = JAP_strategic_offensives
+		icon = GFX_goal_generic_position_armies
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -1
+		y = 1
+		relative_position_id = JAP_reinforce_the_beijing_garrison

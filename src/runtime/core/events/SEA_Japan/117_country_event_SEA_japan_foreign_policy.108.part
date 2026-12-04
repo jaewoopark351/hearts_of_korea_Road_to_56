@@ -1,0 +1,34 @@
+
+
+country_event = { #FROM rejects tighter federation
+	id = SEA_japan_foreign_policy.108
+	title = SEA_japan_foreign_policy.108.t
+	desc = SEA_japan_foreign_policy.108.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+
+	option = { #it was not a question!
+		name = SEA_japan_foreign_policy.108.a
+		ai_chance = {
+			base = 90
+		}
+
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM 
+			expire = 0
+		}
+
+		remove_from_faction = FROM
+
+	}
+	option = { #was worth asking
+		name = SEA_japan_foreign_policy.108.b
+		ai_chance = {
+			base = 10
+		}
+
+		add_political_power = 50
+
+	}
+}

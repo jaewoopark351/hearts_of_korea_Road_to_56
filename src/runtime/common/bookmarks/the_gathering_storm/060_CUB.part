@@ -1,0 +1,18 @@
+
+
+		CUB = {
+			minor = yes
+			history = "CUB_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_america }
+			ideas = {
+				CUB_batistas_influence
+				CUB_recovering_sugar_industry
+				CUB_american_influence
+			}
+			focuses = {
+				CUB_victory_for_gomez
+				CUB_one_caribbean_policy
+				CUB_the_caribbean_guard
+			}
+		}

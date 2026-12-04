@@ -1,0 +1,53 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_kai_company_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_kai_agile_airframes }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			air_experience = 50
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = KOR_kai_company_organization
+				mio:KOR_kai_company_organization = { add_mio_size = 2 }
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = kai_company
+			}
+		}

@@ -1,0 +1,9 @@
+
+
+		bypass = {
+			NOT = {
+				MAN = {
+					is_ally_with = ROOT
+				}
+			}
+		}

@@ -1,0 +1,36 @@
+
+
+
+KOR_dumangang_and_aprokgang_subi = {
+	allowed = {
+		original_tag = KOR
+	}
+
+	enable = {
+		has_government = democratic
+	}
+
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = MAN
+		
+		ratio = 0.5
+		
+		priority = 100
+		ordertype = front
+		execution_type = careful
+	}
+	ai_strategy = {
+		type = front_control
+		
+		tag = JAP
+		
+		ratio = 0.5
+		
+		priority = 100
+		ordertype = front
+		execution_type = careful
+	}
+}

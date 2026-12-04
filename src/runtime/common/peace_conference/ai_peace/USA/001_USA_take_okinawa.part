@@ -1,0 +1,14 @@
+
+    # We want a base in this region
+    USA_take_okinawa = {
+        peace_action_type = { take_states }
+        enable = {
+            FROM.FROM.FROM = {
+                state = 526 # Okinawa
+            }
+            ROOT = {
+                original_tag = USA
+            }
+        }
+        ai_desire = 1500
+    }

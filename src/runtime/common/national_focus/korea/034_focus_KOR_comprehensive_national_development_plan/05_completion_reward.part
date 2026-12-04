@@ -1,0 +1,30 @@
+
+		completion_reward = {
+			#20261108_kpopmodder: Show state-project unlocks for new games and preserve the original regional notices for legacy saves.
+			if = {
+				#20261108_kpopmodder: Keep the saved CNDP generation check internal while preserving its unlock branch.
+				limit = { hidden_trigger = { has_country_flag = HOK_KOR_cndp_state_projects_v1 } }
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_jeollabuk
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_jeollanam
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_gyeongsangbuk
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_gyeongsangnam
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_chungcheongnam
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_chungcheongbuk
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_hwanghaenam
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_hwanghaebuk
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_pyeongannam
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_pyeonganbuk
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_hamgyeongnam
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_hamgyeongbuk
+				unlock_decision_tooltip = HOK_KOR_cndp_develop_gangwon
+			}
+			else = {
+				unlock_decision_tooltip = KOR_develop_jeolla
+				unlock_decision_tooltip = KOR_develop_gyeongsang
+				unlock_decision_tooltip = KOR_develop_chungcheong
+				unlock_decision_tooltip = KOR_develop_hwanghae
+				unlock_decision_tooltip = KOR_develop_pyeongan
+				unlock_decision_tooltip = KOR_develop_gangwon
+				unlock_decision_tooltip = KOR_develop_hamgyeong
+			}
+		}

@@ -1,0 +1,16 @@
+
+		
+		KOR_the_hwan_empire_idea = {
+			picture = kor_the_hwan_empire_idea
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+		
+			modifier = {
+				justify_war_goal_time = -0.8
+				required_garrison_factor = -0.5
+				operative_slot = 2
+			}
+		}

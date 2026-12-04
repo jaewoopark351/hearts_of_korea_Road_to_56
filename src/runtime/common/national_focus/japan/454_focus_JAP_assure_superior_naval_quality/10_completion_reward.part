@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+
+			add_tech_bonus = {
+				name = JAP_assure_superior_naval_quality
+				bonus = 0.33
+				uses = 2
+				category = naval_armor
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_navy = yes
+			add_to_variable = { JAP_navy_navy_org_factor = 0.05 tooltip = navy_org_factor_tt }
+			add_to_variable = { JAP_navy_experience_gain_navy_unit_factor = 0.05 tooltip = experience_gain_navy_unit_factor_tt }
+		}

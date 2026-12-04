@@ -1,0 +1,32 @@
+
+
+KOR_buffer_in_mainland = {
+	allowed = {
+		original_tag = KOR
+	}
+	enable = {
+		NOT = { has_global_flag = kor_triumph_for_the_manchuria_flag }
+	}
+	
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = put_unit_buffers
+		#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+		#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+		states = {
+			919 1150
+			918 1152
+			525
+			1144
+			1145 1149
+			920 1148
+			527 1151
+			917 1153
+		}
+		ratio = 0.8
+		area = korea_and_manchuria
+		subtract_invasions_from_need = no
+		subtract_fronts_from_need = yes
+	}
+}

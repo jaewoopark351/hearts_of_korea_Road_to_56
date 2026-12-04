@@ -1,0 +1,8 @@
+
+		bypass = {
+			OR = {
+				NOT = { 597 = { is_controlled_by = CHI } }
+				NOT = { 743 = { is_controlled_by = CHI } }
+				KOR = { has_war_with = CHI }
+			}
+		}

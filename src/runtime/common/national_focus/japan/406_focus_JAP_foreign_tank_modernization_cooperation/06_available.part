@@ -1,0 +1,46 @@
+
+
+		available = {
+			JAP_army_faction_is_at_least_influential = yes
+			custom_trigger_tooltip = {
+				tooltip = JAP_foreign_tank_modernization_cooperation_tt
+				OR = {
+					GER = {
+						OR = {
+							is_in_faction_with = ROOT
+							has_guaranteed = ROOT
+						}
+					}
+					FRA = {
+						OR = {
+							is_in_faction_with = ROOT
+							has_guaranteed = ROOT
+						}
+					}
+					ENG = {
+						OR = {
+							is_in_faction_with = ROOT
+							has_guaranteed = ROOT
+						}
+					}
+					ITA = {
+						OR = {
+							is_in_faction_with = ROOT
+							has_guaranteed = ROOT
+						}
+					}
+					USA = {
+						OR = {
+							is_in_faction_with = ROOT
+							has_guaranteed = ROOT
+						}
+					}
+					SOV = {
+						OR = {
+							is_in_faction_with = ROOT
+							has_guaranteed = ROOT
+						}
+					}
+				}
+			}
+		}

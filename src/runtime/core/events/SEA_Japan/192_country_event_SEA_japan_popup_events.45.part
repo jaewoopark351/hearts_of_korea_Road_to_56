@@ -1,0 +1,48 @@
+
+
+# Occupying the East Hebei Autonomous Government - event for MAN  
+country_event = {
+	id = SEA_japan_popup_events.45
+	title = SEA_japan_popup_events.45.t
+	desc = SEA_japan_popup_events.45.desc
+	picture = GFX_report_event_JAP_kodoha_coup_attempt_preparation
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Our consolidation continues
+	option = {
+		name = SEA_japan_popup_events.45.a
+		
+		609 = {
+			transfer_state_to = ROOT
+			add_core_of = ROOT
+		}
+		IF = {
+			limit = {
+				745 = {
+					controller = {
+						original_tag = JAP
+					}
+				}
+			}
+			745 = {
+				transfer_state_to = ROOT
+				add_core_of = ROOT
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		JAP = {
+			country_event = {
+				id = SEA_japan_popup_events.46
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+
+}

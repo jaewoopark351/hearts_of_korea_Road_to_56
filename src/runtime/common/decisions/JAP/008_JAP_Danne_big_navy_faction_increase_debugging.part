@@ -1,0 +1,16 @@
+
+	JAP_Danne_big_navy_faction_increase_debugging = {
+		priority = 999
+		icon = generic_naval
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_naval_faction_gain = yes
+		}
+	}

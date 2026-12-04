@@ -1,0 +1,15 @@
+
+
+KOR_decision_expend_federation_of_balhae_category = {
+	icon = generic_formable_nations
+	
+	picture = GFX_decision_cat_kor_decision_expend_federation_of_balhae
+	
+	allowed = {
+		original_tag = KOR
+	}
+	
+	visible = {
+		has_completed_focus = KOR_proclaim_federation_of_balhae
+	}
+}

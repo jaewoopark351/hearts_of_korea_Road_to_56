@@ -1,0 +1,28 @@
+
+
+#move capital to Guknaeseong?
+country_event = {
+	id = kor_events.19
+	title = kor_events.19.t
+	desc = kor_events.19.d
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+	
+	option = {	#nope.
+		name = kor_events.19.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = { #guknaeseong is our new capital!
+		name = kor_events.19.b
+		ai_chance = {
+			factor = 50
+		}
+		set_capital = {
+			state = 328 # Guknaeseong province 9803 is in target state 328
+			remember_old_capital = no
+		}
+	}
+}

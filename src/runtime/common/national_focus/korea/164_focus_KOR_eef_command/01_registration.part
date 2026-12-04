@@ -1,0 +1,10 @@
+		id = KOR_eef_command
+		icon = GFX_focus_usa_focus_on_europe
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_join_the_allie
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = 1
+		y = 8
+		cost = 5
+		available_if_capitulated = no

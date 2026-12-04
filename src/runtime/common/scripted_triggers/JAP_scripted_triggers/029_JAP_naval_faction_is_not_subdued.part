@@ -1,0 +1,14 @@
+
+
+JAP_naval_faction_is_not_subdued = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_naval_faction_is_not_subdued_tt
+		NOT = {
+			has_idea = JAP_naval_faction_tier_1_equal_army
+			has_idea = JAP_naval_faction_tier_1_lesser_1
+			has_idea = JAP_naval_faction_tier_1_lesser_2
+			has_idea = JAP_naval_faction_tier_1_lesser_3 
+			has_idea = JAP_naval_faction_tier_1
+		}
+	}
+}

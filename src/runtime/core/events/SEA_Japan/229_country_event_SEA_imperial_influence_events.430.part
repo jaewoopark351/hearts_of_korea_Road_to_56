@@ -1,0 +1,37 @@
+
+
+country_event = { #Change Trade Laws
+	id = SEA_imperial_influence_events.430
+	title = SEA_imperial_influence_events.430.t
+	desc = SEA_imperial_influence_events.430.desc
+	picture = GFX_report_event_JAP_imperial_influence
+	
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_government_faction_demands_trade_law_change
+
+		hidden_effect = {
+			IF = {
+				limit = {
+					has_idea = closed_economy
+				}
+				set_country_flag = JAP_is_on_closed_economy_flag 
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = limited_exports
+				}
+				set_country_flag = JAP_is_on_limited_exports_flag 
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = export_focus
+				}
+				set_country_flag = JAP_is_on_export_focus_flag 
+			}
+		}
+	}
+}

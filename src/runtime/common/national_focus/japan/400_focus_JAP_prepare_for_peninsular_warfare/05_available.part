@@ -1,0 +1,17 @@
+
+
+		available = {
+			OR = {
+				AND = { controls_state = 527 controls_state = 1151 }
+				AND = { controls_state = 918 controls_state = 1152 }
+				AND = {
+					has_subject = KOR
+					KOR = {
+						OR = {
+							AND = { controls_state = 527 controls_state = 1151 }
+							AND = { controls_state = 918 controls_state = 1152 }
+						}
+					}
+				}
+			}
+		}

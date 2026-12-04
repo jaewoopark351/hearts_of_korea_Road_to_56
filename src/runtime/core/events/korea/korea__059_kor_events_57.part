@@ -1,0 +1,29 @@
+
+
+#second event : Britain joins OFN, move them and all their subjects, fire event to independent nations in their faction
+country_event = {
+	id = kor_events.57
+	title = kor_events.57.t
+	desc = kor_events.57.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+
+	option = { #accept
+		name = kor_events.57.a
+		ai_chance = {
+			factor = 100
+		}
+		every_other_country = {
+			limit = {
+				is_in_faction_with = FROM
+				NOT = { tag = FROM } #countries are in a faction with themselves
+				is_subject = no
+			}
+			country_event = kor_events.59
+		}
+		
+		USA = { add_to_faction = FROM }
+	}
+}

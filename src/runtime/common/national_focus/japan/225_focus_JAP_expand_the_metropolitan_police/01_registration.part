@@ -1,0 +1,6 @@
+		id = JAP_expand_the_metropolitan_police
+		icon = GFX_focus_JAP_the_national_police_reserve
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = 7
+		y = 1
+		relative_position_id = JAP_okadas_military_purge_speech

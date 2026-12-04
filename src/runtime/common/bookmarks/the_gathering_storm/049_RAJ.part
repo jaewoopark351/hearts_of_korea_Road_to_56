@@ -1,0 +1,19 @@
+
+
+		RAJ = {
+			minor = yes
+			history = "RAJ_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			label = { country_asia new_r56_content }
+			ideas = {
+				RAJ_agrarian_economy
+				RAJ_Caste_Debuff_3
+				RAJ_Princely_States
+			}
+			focuses = {
+				RAJ_Linlithgows_Reign
+				RAJ_Connect_the_Remote_Provinces
+				RAJ_prepare_an_autonomous_defense_r56
+			}
+		}

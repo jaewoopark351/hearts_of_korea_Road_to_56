@@ -1,0 +1,65 @@
+
+
+#Answer from SEA_japan_foreign_policy.115 - FROM refuses
+country_event = {
+	id = SEA_japan_foreign_policy.117
+	title = SEA_japan_foreign_policy.117.t
+	desc = SEA_japan_foreign_policy.117.desc
+	picture = GFX_report_event_japanese_transport_soldiers
+
+	is_triggered_only = yes
+	
+	fire_only_once = no
+	
+	option = {
+		name = SEA_japan_foreign_policy.117.a
+		ai_chance = {
+			base = 50
+		}
+
+		hidden_effect = {
+			FROM = {
+				every_subject_country = {
+					limit = {
+						has_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+					}
+					clr_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+				}
+			}
+		}
+
+	}
+
+	option = {
+		name = SEA_japan_foreign_policy.117.b
+		ai_chance = {
+			base = 50
+		}
+
+		FROM = {
+			every_subject_country = {
+				limit = {
+					has_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+				}
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+						expire = 0
+					}	
+				}
+			}
+		}
+
+		hidden_effect = {
+			every_country = {
+				limit = {
+					has_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+				}
+				clr_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+			}
+		}
+
+	}
+
+}

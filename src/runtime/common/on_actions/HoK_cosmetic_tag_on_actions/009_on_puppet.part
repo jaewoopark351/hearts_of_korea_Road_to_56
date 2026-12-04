@@ -1,0 +1,16 @@
+
+	#Communist Soviet Korea
+	on_puppet = {
+		effect = {
+			if = {
+				limit = { 
+					AND = { 
+						TAG = KOR
+						is_subject_of = SOV
+						SOV = { has_government = communism }
+					}
+				}
+				set_cosmetic_tag = KOR_SOV_communism
+			}
+		}
+	}

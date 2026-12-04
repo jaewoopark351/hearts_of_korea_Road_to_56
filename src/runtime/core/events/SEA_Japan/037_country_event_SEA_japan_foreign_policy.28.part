@@ -1,0 +1,49 @@
+
+
+# [FROM.GetNameDefCap] Supports Pan-Mongol Claims - event for MEN
+country_event = {
+	id = SEA_japan_foreign_policy.28
+	title = SEA_japan_foreign_policy.28.t
+	desc = SEA_japan_foreign_policy.28.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no 
+	
+	# Splendid
+	option = { 
+		name = SEA_japan_foreign_policy.28.a
+
+		FROM = {
+			every_controlled_state = {
+				limit = {
+					OR = {
+						state = 818
+						state = 817
+						state = 330
+						state = 820
+						state = 819
+						state = 564
+						state = 329
+						state = 654
+						state = 760
+						state = 756
+						state = 621
+						state = 746
+						state = 612
+						state = 611
+						state = 761
+						state = 563
+						state = 566
+						state = 616
+						state = 1122	#56 - Pailingmiao
+						state = 1119	#56 - Alxa
+					}
+				}
+				transfer_state_to = ROOT
+			}
+		}
+
+	}
+}

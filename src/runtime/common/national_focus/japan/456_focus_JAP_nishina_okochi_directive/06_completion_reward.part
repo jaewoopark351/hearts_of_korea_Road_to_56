@@ -1,0 +1,23 @@
+
+		completion_reward = {
+			add_breakthrough_progress = {
+				specialization = specialization_nuclear
+				value = 0.5
+			}
+			if = {
+				limit = { 
+					ROOT = {
+						has_character = JAP_yoshio_nishina
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				ROOT = { 
+					JAP_yoshio_nishina = {
+						add_scientist_xp = {
+							experience = 300
+							specialization = specialization_nuclear
+						}
+					}
+				}
+			}
+		}

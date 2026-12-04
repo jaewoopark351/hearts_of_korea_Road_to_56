@@ -1,0 +1,5 @@
+
+		available = {
+			NOT = { is_in_faction_with = JAP }
+			NOT = { JAP = { has_government = communism } }
+		}

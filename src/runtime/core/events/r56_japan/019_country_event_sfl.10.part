@@ -1,0 +1,51 @@
+
+
+#jap demo cabinet discuss give usa islands
+country_event = {
+	id = sfl.10
+	title = sfl.10.t
+	desc = sfl.10.d
+	picture = GFX_report_event_china_politicians_captured
+	
+	trigger = {
+		original_tag = JAP
+		has_government = democratic
+		has_global_flag = jap_civil_war_sf
+		has_civil_war = no
+		USA = {
+			is_puppet = no
+		}
+		country_exists = USA
+		NOT = { has_war_with = USA }
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 11 }
+	
+	option = {
+		set_global_flag = jap_friend_usa
+		ai_chance = { base = 95 }
+		name = sfl.10.a
+		USA = {
+			country_event = { id = sfl.6 hours = 7 }
+		}
+		effect_tooltip = {
+			USA = {
+				add_opinion_modifier = {
+					modifier = jap_friendship_trade
+					target = JAP
+				}
+				add_opinion_modifier = {
+					modifier = jap_friendship
+					target = JAP
+				}
+			}
+		}
+	}
+	
+	option = {
+		ai_chance = { base = 5 }
+		name = sfl.10.b
+	}
+}

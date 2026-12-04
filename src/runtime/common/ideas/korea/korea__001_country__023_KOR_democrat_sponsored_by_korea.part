@@ -1,0 +1,12 @@
+
+		
+		KOR_democrat_sponsored_by_korea = {
+			picture = generic_democratic_drift_bonus
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				democratic_drift = 0.1
+			}
+		}

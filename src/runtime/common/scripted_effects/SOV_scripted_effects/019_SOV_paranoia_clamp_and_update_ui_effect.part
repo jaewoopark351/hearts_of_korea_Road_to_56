@@ -1,0 +1,10 @@
+
+
+SOV_paranoia_clamp_and_update_ui_effect = {
+	clamp_variable = {
+		var = SOV_paranoia
+		min = 0
+		max = 100
+	}
+	SOV_update_ui_effect = yes
+}

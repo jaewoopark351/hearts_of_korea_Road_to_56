@@ -1,0 +1,11 @@
+
+
+		available = {
+			has_war = yes
+			any_core_state = {
+				JAP_is_home_islands_state = yes
+				NOT = {
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}

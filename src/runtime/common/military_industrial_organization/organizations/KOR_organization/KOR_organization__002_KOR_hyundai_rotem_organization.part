@@ -1,0 +1,28 @@
+
+KOR_hyundai_rotem_organization = {
+	include = generic_heavy_tank_organization
+	icon = GFX_idea_kor_hyundai
+	allowed = {
+		tag = KOR
+	}
+	available = {
+		owner = { has_completed_focus = KOR_armored_focus }
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_rotem_reinforced_armor
+		name = HOK_KOR_mio_trait_rotem_reinforced_armor
+		icon = GFX_HOK_KOR_mio_trait_rotem_reinforced_armor
+		special_trait_background = yes
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_mio_trait_wide_tracks
+		any_parent = { generic_mio_trait_wide_tracks }
+		available = {
+			FROM = { has_completed_focus = KOR_armored_focus }
+		}
+		equipment_bonus = {
+			armor_value = 0.1
+		}
+	}
+}

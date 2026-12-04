@@ -1,0 +1,9 @@
+		id = KOR_large_surface_fleet
+		icon = GFX_goal_generic_navy_cruiser
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_invitation_of_foreign_naval_designers
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -3
+		y = 1
+		cost = 5
+		available_if_capitulated = no

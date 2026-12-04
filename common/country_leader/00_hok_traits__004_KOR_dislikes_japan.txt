@@ -1,0 +1,22 @@
+leader_traits = {
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+
+	
+	KOR_dislikes_japan = {
+		random = no
+		
+		ai_focus_defense_factor = 0.5
+		ai_strategy = {
+			type = antagonize
+			id = "JAP"
+			value = 200
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+}

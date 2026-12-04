@@ -1,0 +1,65 @@
+
+
+	MAN_pujie = {
+		name = MAN_pujie
+
+		portraits = {
+			army = {
+				large = GFX_portrait_MAN_pujie
+				small = GFX_portrait_MAN_pujie_military_small
+			}
+			civilian = {
+				small = GFX_portrait_MAN_pujie_civilian_small
+			}
+		}
+
+		#corps_commander = {
+		#	traits = { politically_connected infantry_leader }
+		#	skill = 3
+		#	attack_skill = 2
+		#	defense_skill = 2
+		#	planning_skill = 2
+		#	logistics_skill = 4
+		#	legacy_id = -1
+		#}
+
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = MAN_pujie_theorist
+			ledger = army
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				not_already_hired_except_as = theorist
+			}
+			traits = {
+				military_theorist
+			}
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = MAN_pujie
+
+			allowed = {
+				original_tag = MAN
+			}
+
+			visible = {
+			}
+
+			available = {
+				not_already_hired_except_as = political_advisor
+			}
+
+			traits = {
+				JAP_militarist
+			}
+			ai_will_do = {
+				base = 1
+			}
+		}
+
+	}

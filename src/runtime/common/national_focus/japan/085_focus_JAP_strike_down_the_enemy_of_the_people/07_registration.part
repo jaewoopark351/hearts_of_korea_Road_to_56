@@ -1,0 +1,10 @@
+
+
+		will_lead_to_war_with = SIK
+		will_lead_to_war_with = PRC
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = TAN
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no

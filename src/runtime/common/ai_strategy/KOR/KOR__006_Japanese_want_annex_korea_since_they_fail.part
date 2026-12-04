@@ -1,0 +1,38 @@
+
+
+Japanese_want_annex_korea_since_they_fail = {
+	allowed = {
+		original_tag = JAP
+	}
+	enable = {
+		date > 1936.1.1
+		date < 2023.10.10
+	}
+	abort = {
+		OR = {
+			NOT = {
+				country_exists = KOR
+			}
+			JAP = { has_completed_focus = JAP_strengthen_civilian_government }
+			KOR = {
+				OR = {
+					is_in_faction_with = JAP
+					is_puppet_of = JAP
+					has_completed_focus = KOR_friendship_with_japan
+				}
+			}
+		}
+	}
+
+	ai_strategy = {
+		type = antagonize
+		id = KOR
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = KOR
+		value = 100
+	}
+}

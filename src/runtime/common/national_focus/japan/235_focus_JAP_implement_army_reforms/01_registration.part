@@ -1,0 +1,6 @@
+		id = JAP_implement_army_reforms
+		icon = GFX_focus_JAP_implement_army_reforms
+		#mutually_exclusive = { focus = }
+		x = 1
+		y = 1
+		relative_position_id = JAP_bribe_generals

@@ -1,0 +1,22 @@
+
+
+	KOR_Taeyeong_Shin={
+		name=KOR_taeyeong_shin
+		portraits={
+			army={
+				small="GFX_Portrait_Korea_Generic_land_5_small"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = taeyeong_shin
+			ledger = army
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				military_theorist
+			}
+		}
+	}

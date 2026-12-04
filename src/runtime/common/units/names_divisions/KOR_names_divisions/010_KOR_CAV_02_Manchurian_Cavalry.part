@@ -1,0 +1,35 @@
+
+
+KOR_CAV_02 = 
+{
+	name = "Manchurian Cavalry"
+
+	for_countries = { KOR }
+
+	can_use = { has_completed_focus = KOR_proclaim_federation_of_balhae }
+
+	division_types = { "cavalry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je %d Manju-Gibyeong-Sadan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je %d Manju-Gibyeong-Sadan 'Sok-mal'" }			#All Fictional
+		2 = { "Je %d Manju-Gibyeong-Sadan 'Baek-san'" }
+		3 = { "Je %d Manju-Gibyeong-Sadan 'Heuk-su'" }
+		4 = { "Je %d Manju-Gibyeong-Sadan 'Cheol-ri'" }
+		5 = { "Je %d Manju-Gibyeong-Sadan 'Wol-hui'" }
+		6 = { "Je %d Manju-Gibyeong-Sadan 'Wu-ru'" }
+		7 = { "Je %d Manju-Gibyeong-Sadan 'Bul-yeol'" }
+		8 = { "Je %d Manju-Gibyeong-Sadan 'Baek-dol'" }
+		9 = { "Je %d Manju-Gibyeong-Sadan 'Geon-ju'" }
+		10 = { "Je %d Manju-Gibyeong-Sadan 'Hae-seo'" }
+		11 = { "Je %d Manju-Gibyeong-Sadan 'Ya-in'" }
+		12 = { "Je %d Manju-Gibyeong-Sadan 'Suk-sin'" }
+	}
+}

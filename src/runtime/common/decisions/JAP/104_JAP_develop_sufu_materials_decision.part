@@ -1,0 +1,60 @@
+
+
+	# Develop Sufu Materials
+	JAP_develop_sufu_materials_decision  = {
+
+		priority = 6
+
+		icon = GFX_decision_generic_confiscation
+
+		ai_will_do = {
+			base = 5
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_the_metal_collection_order
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			add_timed_idea = {
+				idea = JAP_sufu_materials
+				days = 360
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

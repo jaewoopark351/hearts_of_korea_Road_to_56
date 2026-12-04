@@ -1,0 +1,44 @@
+
+
+# The [FROM.GetAdjective] Annexation - event for MAN
+country_event = {
+	id = SEA_japan_foreign_policy.87
+	title = SEA_japan_foreign_policy.87.t
+	desc = SEA_japan_foreign_policy.87.desc
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+
+	# It is what we signed off on
+	option = { 
+		name = SEA_japan_foreign_policy.87.a
+
+		custom_effect_tooltip = GAME_OVER_TT
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.88
+				hours = 6
+				random_hours = 6
+			}	
+		}
+
+		effect_tooltip = {
+			FROM = {
+				annex_country = {
+					target = FROM
+					transfer_troops = yes
+				}	
+				every_state = {
+					limit = {
+						is_core_of = ROOT
+					}
+					add_compliance = 25
+					add_extra_state_shared_building_slots = 1
+				}
+			}
+		}
+		
+	}
+}

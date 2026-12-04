@@ -1,0 +1,23 @@
+
+
+country_event = { # [FROM.GetNameDefCap] Accepts our offer - event for JAP
+	id = SEA_japan_foreign_policy.46
+	title = SEA_japan_foreign_policy.46.t
+	desc = SEA_japan_foreign_policy.46.desc
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = { # We are grateful for their naiveté
+		name = SEA_japan_foreign_policy.46.a  
+
+		puppet = {
+			target = FROM
+			end_wars = no
+			end_civil_wars = no
+		}	
+
+		JAP_setup_faction_wide_aoe_effects_root = yes
+
+	}
+}

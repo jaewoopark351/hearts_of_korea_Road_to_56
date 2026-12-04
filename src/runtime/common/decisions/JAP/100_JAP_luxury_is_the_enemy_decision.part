@@ -1,0 +1,71 @@
+
+	# Luxury is the Enemy!
+	JAP_luxury_is_the_enemy_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_generic_consumer_goods
+
+		ai_will_do = {
+			base = 30
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				has_completed_focus = JAP_sea_national_spiritual_mobliization_movement
+				has_completed_focus = JAP_the_yamato_spirit
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 75
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			IF = {
+				limit = {
+					has_completed_focus = JAP_sea_purge_the_kodoha_faction
+				}
+				JAP_add_or_modify_showa_statism = yes
+
+				add_to_variable = { JAP_showa_statism_consumer_goods_factor = -0.05 tooltip = consumer_goods_factor_tt }
+			}
+			ELSE = {
+				JAP_add_or_modify_imperial_way = yes
+
+				add_to_variable = { JAP_the_imperial_way_consumer_goods_factor = -0.05 tooltip = consumer_goods_factor_tt }
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

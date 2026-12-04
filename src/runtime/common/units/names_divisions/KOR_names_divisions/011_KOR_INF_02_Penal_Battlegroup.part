@@ -1,0 +1,35 @@
+
+
+KOR_INF_02 = 
+{
+	name = "Penal Battlegroup"
+
+	for_countries = { KOR }
+
+	can_use = { has_completed_focus = KOR_aeguk_gongchae }
+
+	division_types = { "infantry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je 4%d Jiphangyuyae-Jeontudan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je 4%d Jiphangyuyae-Jeontudan" }			#All Fictional
+		2 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		3 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		4 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		5 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		6 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		7 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		8 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		9 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		10 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		11 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+		12 = { "Je 4%d Jiphangyuyae-Jeontudan" }
+	}
+}

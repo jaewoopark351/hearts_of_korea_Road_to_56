@@ -1,0 +1,48 @@
+
+
+# The Military Entrenches Themselves - event for JAP (This event enables the securing of states etc)
+country_event = {
+	id = SEA_japan_popup_events.18
+	title = SEA_japan_popup_events.18.t
+	desc = SEA_japan_popup_events.18.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Deploy the Metropolitcan Police to Tokyo Immediatly!
+	option = {
+		name = SEA_japan_popup_events.18.a
+		ai_chance = {
+			base = 70
+		}
+		
+		every_core_state = {
+			limit = {
+				NOT = {
+					state = 282 # Kanto
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = JAP_state_under_army_control
+			}	
+		}
+
+		282 = {
+			add_dynamic_modifier = {
+				modifier = JAP_state_under_rebel_control
+			}	
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		custom_effect_tooltip = enables_the_civil_war_decisions_tt
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		activate_mission = JAP_securing_control_over_osaka_mission
+
+	}
+
+}

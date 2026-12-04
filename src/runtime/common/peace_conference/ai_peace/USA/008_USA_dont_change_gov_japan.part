@@ -1,0 +1,17 @@
+
+
+    # MacArthur
+    USA_dont_change_gov_japan = {
+        peace_action_type = { force_government }
+        enable = {
+            FROM = {
+                original_tag = JAP
+            }
+            ROOT = {
+                original_tag = USA
+                has_government = democratic
+                pc_total_score > 800 # Only attempt if we can puppet most of Japan (with cost modifier now)
+            }
+        }
+        ai_desire = -100
+    }

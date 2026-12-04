@@ -1,0 +1,30 @@
+
+
+		completion_reward = {
+			
+			add_tech_bonus = {
+				name = JAP_foreign_tank_modernization_cooperation
+				bonus = 0.75
+				uses = 2
+				category = armor
+			}
+			add_breakthrough_progress = {
+				specialization = specialization_land
+				value = 0.5
+			}
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				custom_effect_tooltip = JAP_foreign_tank_modernization_cooperation_2_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			swap_ideas = {
+				remove_idea = JAP_japanese_armor_doctrine
+				add_idea = JAP_japanese_armor_doctrine_2
+			}
+		}

@@ -1,0 +1,75 @@
+
+
+country_event = { #The Civil War broke out
+	id = SEA_japan_popup_events.38
+	title = SEA_japan_popup_events.38.t
+	desc = SEA_japan_popup_events.38.desc
+	picture = GFX_report_event_generic_communist_militia
+
+	is_triggered_only = yes
+
+	option = { #we are communist now!
+		name = SEA_japan_popup_events.38.a
+		ai_chance = {
+			base = 10
+		}
+
+		hidden_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				set_variable = { ROOT.temp_capital = THIS.id }
+			}
+		}
+
+		start_civil_war = {
+			ideology = ROOT
+			ruling_party = communism
+			size = 0.5 #since this triggers when the country goes over 50% communism
+			capital = var:ROOT.temp_capital
+		}
+
+		every_country = {
+			limit = {
+				original_tag = ROOT
+				has_government = communism
+			}
+
+			set_country_flag = JAP_spurred_communist_cw_flag
+		}
+
+	}
+
+	option = { #Fight back the red menace!
+		name = SEA_japan_popup_events.38.b
+		ai_chance = {
+			base = 2
+		}
+
+		hidden_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				set_variable = { ROOT.temp_capital = THIS.id }
+			}
+		}
+
+		start_civil_war = {
+			ideology = communism
+			ruling_party = ROOT
+			size = 0.5 #since this triggers when the country goes over 50% communism
+			capital = var:ROOT.temp_capital
+		}
+
+		every_country = {
+			limit = {
+				original_tag = ROOT
+				has_government = communism
+			}
+
+			set_country_flag = JAP_spurred_communist_cw_flag
+		}
+	}
+}

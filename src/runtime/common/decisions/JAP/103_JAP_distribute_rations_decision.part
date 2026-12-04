@@ -1,0 +1,60 @@
+
+
+	# Distribute Rations
+	JAP_distribute_rations_decision  = {
+
+		priority = 7
+
+		icon = GFX_decision_SWI_support_humanitarian_efforts
+
+		ai_will_do = {
+			base = 25
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_formalize_the_tonarigumi
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			add_timed_idea = {
+				idea = JAP_distributing_rations
+				days = 180
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

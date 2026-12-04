@@ -1,0 +1,17 @@
+
+
+		NIC = {
+			minor = yes
+			history = "NIC_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_america }
+			ideas = {
+				NIC_banana_republic
+				NIC_guardia_nacional_assassinations
+			}
+			focuses = {
+				NIC_president_Somoza_Garcia
+				NIC_marine_national_guard_cooperation
+				NIC_the_somoza_family_fortune
+			}
+		}

@@ -1,0 +1,18 @@
+
+
+		FRI = {
+			minor = yes
+			history = "FRI_GATHERING_STORM_DESC"
+			ideology = neutrality
+			label = { country_asia }
+			ideas = {
+				FRI_unequal_economic_developement
+				FRI_surete_generale_indochinoise
+				FRI_growing_vietnamese_nationalism
+			}
+			focuses = {
+            	FRI_tirailleurs_indochinois
+          		FRI_the_second_yen_bai_mutiny
+				FRI_the_war_arrives_to_indochina
+			}
+		}

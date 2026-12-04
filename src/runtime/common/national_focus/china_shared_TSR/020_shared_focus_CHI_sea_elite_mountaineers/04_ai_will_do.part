@@ -1,0 +1,15 @@
+
+
+	ai_will_do = {
+		factor = 2
+		modifier = {
+			factor = 0.1
+			NOT = {
+				has_tech = tech_mountaineers # Wait for the full benefit
+			}
+		}
+		modifier = {
+			factor = 4
+			tag = PRC
+		}
+	}

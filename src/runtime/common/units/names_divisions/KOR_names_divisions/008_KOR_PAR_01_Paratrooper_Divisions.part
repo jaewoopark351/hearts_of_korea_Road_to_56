@@ -1,0 +1,48 @@
+
+
+KOR_PAR_01 = 
+{
+	name = "Paratrooper Divisions"
+
+	for_countries = { KOR }
+
+	can_use = { always = yes }
+
+	division_types = { "paratrooper" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je %d Gongsu-Sadan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je %d Gongsu-Sadan 'Doksuri'" }								#1~13 Historical ROKASF Brigades
+		3 = { "Je %d Gongsu-Sadan 'Bi-ho'" }
+		5 = { "Je %d Gongsu-Sadan 'Heuk-ryong'" }
+		7 = { "Je %d Gongsu-Sadan 'Cheon-ma'" }
+		9 = { "Je %d Gongsu-Sadan 'Gwi-seong'" }
+		11 = { "Je %d Gongsu-Sadan 'Hwang-geum-bak-jwi'" }
+		13 = { "Je %d Gongsu-Sadan 'Heuk-pyo'" }
+		15 = { "Je %d Gongsu-Sadan 'Tae-ho'" }								#fictional divisions start here
+		17 = { "Je %d Gongsu-Sadan 'Cheon-ryong'" }
+		19 = { "Je %d Gongsu-Sadan 'Bulsajo'" }
+		21 = { "Je %d Gongsu-Sadan 'Cheon-byeong'" }
+		23 = { "Je %d Gongsu-Sadan 'Eun-seong'" }
+		25 = { "Je %d Gongsu-Sadan 'Do-Cheol'" }
+		27 = { "Je %d Gongsu-Sadan 'Gye-ryong'" }
+		29 = { "Je %d Gongsu-Sadan 'Baek-beom'" }
+		31 = { "Je %d Gongsu-Sadan 'Sae-mae'" }
+		33 = { "Je %d Gongsu-Sadan 'Cheon-geom'" }
+		35 = { "Je %d Gongsu-Sadan 'Jeon-han'" }
+		37 = { "Je %d Gongsu-Sadan 'Heuk-gom'" }
+		39 = { "Je %d Gongsu-Sadan 'Baek-jang-mi'" }
+		51 = { "Je %d Gongsu-Sadan 'Wi-gun'" }
+		53 = { "Je %d Gongsu-Sadan 'Jeon-sin'" }
+		55 = { "Je %d Gongsu-Sadan 'Hyeol-ho'" }
+		57 = { "Je %d Gongsu-Sadan 'Cheon-myo'" }
+		59 = { "Je %d Gongsu-Sadan 'Beol-mae'" }
+	}
+}

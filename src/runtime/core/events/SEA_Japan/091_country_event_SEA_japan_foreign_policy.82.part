@@ -1,0 +1,56 @@
+
+
+# [FROM.GetNameDefCap] Seeks Anti-Soviet Cooperation - event for POL
+country_event = { 
+	id = SEA_japan_foreign_policy.82
+	title = SEA_japan_foreign_policy.82.t
+	desc = SEA_japan_foreign_policy.82.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	# Anything for our [FROM.GetAdjective] friends!
+	option = { 
+		name = SEA_japan_foreign_policy.82.a
+		ai_chance = {
+			base = 95
+		}
+
+		add_war_support = 0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_ideas = JAP_POL_anti_soviet_pact
+		custom_effect_tooltip = POL_JAP_pact_tt
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.83
+				hours = 12
+			}
+		}
+		effect_tooltip = {
+			FROM = {
+				add_ideas = JAP_POL_anti_soviet_pact
+			}
+		}
+
+	}
+
+	# This puts us in too much danger
+	option = { 
+		name = SEA_japan_foreign_policy.82.b
+		ai_chance = {
+			base = 5
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.84
+				hours = 12
+			}
+		}
+
+	}
+}

@@ -1,0 +1,50 @@
+
+
+		completion_reward = {
+
+			random_country = {
+				limit = {
+					original_tag = GER
+					has_government = fascism
+				}
+				country_event = { id = wtt_japan.109 days = 1 }
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				
+				give_guarantee = ITA
+				give_guarantee = GER
+				diplomatic_relation = {
+				    country = ITA
+				    relation = non_aggression_pact
+				    active = yes
+				}
+				diplomatic_relation = {
+				    country = GER
+				    relation = non_aggression_pact
+				    active = yes
+				}
+				
+				GER = {
+					give_guarantee = ITA
+					give_guarantee = ROOT
+					diplomatic_relation = {
+					    country = ITA
+					    relation = non_aggression_pact
+					    active = yes
+					}
+				}
+				ITA = {
+					give_guarantee = ROOT
+					give_guarantee = GER
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_hiroshi_oshima
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_harukichi_shimoi
+			
+		}

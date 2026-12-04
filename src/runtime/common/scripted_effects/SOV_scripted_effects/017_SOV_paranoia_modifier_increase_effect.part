@@ -1,0 +1,9 @@
+
+
+SOV_paranoia_modifier_increase_effect = { #Called on_weekly to apply the modifier
+	custom_effect_tooltip = SOV_paranoia_modifier_increase_effect_tt
+	set_temp_variable = { SOV_paranoia_total_weekly_modifier_increase = SOV_paranoia_modifier_increase } #Get default weekly modifier increase value
+	multiply_temp_variable = { SOV_paranoia_total_weekly_modifier_increase = SOV_paranoia_weekly_modifiers_amount } #Multiply default weekly modifier increase by the number of active weekly modifiers
+	add_to_variable = { SOV_paranoia = SOV_paranoia_total_weekly_modifier_increase } #Apply the result and add to Paranoia
+	SOV_paranoia_clamp_and_update_ui_effect = yes
+}

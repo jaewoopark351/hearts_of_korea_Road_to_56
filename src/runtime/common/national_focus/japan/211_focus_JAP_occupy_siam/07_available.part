@@ -1,0 +1,11 @@
+
+
+		available = {
+			SIA = {
+				exists = yes
+				NOT = {
+					has_war_with = ROOT
+					is_ally_with = ROOT
+				}
+			}
+		}

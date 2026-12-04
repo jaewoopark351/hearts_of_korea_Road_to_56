@@ -1,0 +1,21 @@
+
+
+KOR_BC_MONARCHY = {
+	name = "Imperial ship names"
+
+	for_countries = { KOR }
+
+	can_use = {
+		has_government = neutrality
+	}
+
+	type = ship
+	ship_types = { ship_hull_heavy battle_cruiser }
+
+	prefix = "KES "
+	fallback_name = "Battlecruiser %d"
+
+	unique = {
+		"Dumangang" "Amnokgang" "Daedonggang" "Nakdonggang" "Imjingang"
+	}
+}

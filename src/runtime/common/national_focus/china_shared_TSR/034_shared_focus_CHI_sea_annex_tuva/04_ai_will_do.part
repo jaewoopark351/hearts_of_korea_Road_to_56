@@ -1,0 +1,12 @@
+
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			any_country = {
+				is_major = yes
+				is_in_faction_with = TAN
+			}
+			factor = 0
+		}
+	}

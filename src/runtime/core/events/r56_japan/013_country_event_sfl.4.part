@@ -1,0 +1,30 @@
+
+
+#aftermath new jap win (china)
+country_event = {
+	id = sfl.4
+	title = sfl.4.t
+	desc = sfl.4.d
+	picture = GFX_report_event_japanese_chinese_surrender
+	
+	is_triggered_only = yes 
+	
+	option = {
+		name = sfl.4.a
+		custom_effect_tooltip = sfl_aftermath_chi_tt
+		hidden_effect = {
+			every_state = {
+				limit = {
+					is_core_of = ROOT
+					OR = {
+						owner = {
+							original_tag = JAP
+						}
+						is_owned_by = MEN
+					}
+				}
+				ROOT = { transfer_state = PREV }
+			}
+		}
+	}
+}

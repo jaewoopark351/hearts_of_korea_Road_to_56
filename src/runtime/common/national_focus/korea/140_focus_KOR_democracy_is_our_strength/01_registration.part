@@ -1,0 +1,10 @@
+		id = KOR_democracy_is_our_strength
+		icon = GFX_goal_continuous_increase_nu
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_democracy_advance_forward
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = -4
+		y = 4
+		cost = 5
+		available_if_capitulated = no

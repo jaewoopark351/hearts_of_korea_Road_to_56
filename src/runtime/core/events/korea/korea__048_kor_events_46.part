@@ -1,0 +1,28 @@
+
+
+#us agree to rok-us alliance(KOR)
+country_event = {
+	id = kor_events.46
+	title = kor_events.46.t
+	desc = kor_events.46.d
+	#20261111_kpopmodder: Use the project-owned AI illustration for Korean-American treaty notifications.
+	picture = GFX_HOK_KOR_us_defense_talks
+	
+	is_triggered_only = yes
+	
+	option = {	#good!
+		name = kor_events.46.a
+		ai_chance = {
+			base = 10
+		}
+		
+		USA = {
+			give_guarantee = KOR
+			give_military_access = KOR
+		}
+		KOR = {
+			give_guarantee = USA
+			give_military_access = USA
+		}
+	}
+}

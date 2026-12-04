@@ -1,0 +1,45 @@
+
+
+		completion_reward = {
+			
+			add_tech_bonus = {
+				name = JAP_german_rocketry
+				bonus = 0.5
+				uses = 1
+				category = rocketry	
+			}
+			add_tech_bonus = {
+				name = JAP_sea_mil_tech_coop_with_germany
+				bonus = 0.5
+				uses = 1
+				category = armor	
+			}
+			add_tech_bonus = {
+				name = JAP_sea_mil_tech_coop_with_germany
+				bonus = 0.5
+				uses = 1
+				category = cat_mechanized_equipment	
+			}
+			add_tech_bonus = {
+				name = JAP_sea_mil_tech_coop_with_germany
+				bonus = 0.25
+				uses = 1
+				category = air_equipment	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ideas = JAP_german_tech_exchange
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_country_with_original_tag = {
+				original_tag_to_check = GER
+				limit = {
+					has_government = fascism
+				}
+				add_to_tech_sharing_group = JAP_german_rocketry
+				ROOT = { add_to_tech_sharing_group = JAP_german_rocketry }
+			}
+			
+		}

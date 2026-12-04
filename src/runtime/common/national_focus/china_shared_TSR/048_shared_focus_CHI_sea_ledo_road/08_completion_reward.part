@@ -1,0 +1,15 @@
+
+
+	completion_reward = {
+		432 = { #Assam
+			set_state_flag = CHI_needed_for_ledo_road
+		}
+		325 = { #Yunnan
+			set_state_flag = CHI_needed_for_ledo_road
+		}
+		640 = { #Mandalay
+			set_state_flag = CHI_needed_for_ledo_road
+		}
+		set_variable = { CHI_ledo_road_current_level = 1 }
+		add_offsite_building = { type = arms_factory level = 1 }
+	}

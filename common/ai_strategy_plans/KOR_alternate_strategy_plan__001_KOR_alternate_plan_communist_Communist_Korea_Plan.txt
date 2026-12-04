@@ -1,0 +1,44 @@
+#20261203_kpopmodder: Match HOK definition files while preserving current compatibility IDs and payloads.
+KOR_alternate_plan_communist = {
+	name = "Communist Korea Plan"
+	desc = ""
+
+	allowed = {
+		original_tag = KOR
+	}
+	enable = {
+		has_game_rule = {
+			rule = KOR_AI_BEHAVIOR
+			option = COMMUNIST
+		}
+	}
+	abort = {
+
+	}
+
+	ai_national_focuses = {
+		KOR_future_of_the_republic
+		KOR_long_live_the_dictatorship_of_the_proletariat
+		KOR_agitate_the_union
+		KOR_formation_of_the_provisional_peoples_committee
+		KOR_begin_rearmament
+		KOR_daehanminguk_yuggun
+		KOR_army_augmentation
+		KOR_organization_rokasf
+		KOR_infantry_focus
+		KOR_new_model_rifle
+		KOR_expansion_of_non_combat_support_units
+		KOR_proclaim_peoples_republic_of_korea
+	}
+
+	
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

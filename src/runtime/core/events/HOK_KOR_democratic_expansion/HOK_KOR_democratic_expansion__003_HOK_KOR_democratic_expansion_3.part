@@ -1,0 +1,10 @@
+
+
+country_event = {
+	id = HOK_KOR_democratic_expansion.3
+	title = HOK_KOR_democratic_expansion.3.t
+	desc = HOK_KOR_democratic_expansion.3.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = HOK_KOR_democratic_expansion.3.a }
+}

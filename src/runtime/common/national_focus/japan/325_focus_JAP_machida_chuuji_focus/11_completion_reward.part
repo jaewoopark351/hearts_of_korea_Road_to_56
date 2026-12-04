@@ -1,0 +1,58 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					NOT = {
+						has_country_leader = {
+							ruling_only = yes
+							character = JAP_machida_chuuji
+						}	
+					}
+					can_be_country_leader = JAP_machida_chuuji
+				}
+				promote_character = {
+				    character = JAP_machida_chuuji
+				    ideology = liberalism
+				}
+				JAP_machida_chuuji = {
+					swap_country_leader_traits = {
+					    remove = HUN_popular_liberal
+					    add = JAP_minseito_leader
+					    ideology = liberalism
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					NOT = {
+						has_country_leader = {
+							ruling_only = yes
+							character = JAP_machida_chuuji
+						}	
+					}
+				}
+				add_country_leader_role = {
+					character = JAP_machida_chuuji
+					promote_leader = yes
+					country_leader = {
+						ideology = liberalism
+						expire = "1989.1.1.1"
+						traits = { JAP_minseito_leader } 
+					}
+				}
+			}
+			ELSE = {
+				add_political_power = 50
+				custom_effect_tooltip = generic_skip_one_line_tt
+				JAP_machida_chuuji = {
+					swap_country_leader_traits = {
+					    remove = HUN_popular_liberal
+					    add = JAP_minseito_leader
+					    ideology = liberalism
+					}
+				}
+			}
+			
+		}

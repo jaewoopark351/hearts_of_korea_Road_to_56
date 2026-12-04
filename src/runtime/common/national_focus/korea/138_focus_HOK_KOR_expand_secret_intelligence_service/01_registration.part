@@ -1,0 +1,8 @@
+		id = HOK_KOR_expand_secret_intelligence_service
+		icon = GFX_HOK_KOR_focus_secret_intelligence_service
+		#20261119_kpopmodder: Move the intelligence service beneath the shared rearmament entry with room between navy and air branches.
+		relative_position_id = KOR_begin_rearmament
+		x = 8
+		y = 1
+		cost = 5
+		available_if_capitulated = no

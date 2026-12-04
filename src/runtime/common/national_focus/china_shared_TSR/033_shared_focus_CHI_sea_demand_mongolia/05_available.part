@@ -1,0 +1,19 @@
+
+
+	available = {
+		not = {
+			is_in_faction_with = MON
+		}
+		is_subject = no
+		OR = {
+			controls_state = 761
+			controls_state = 714
+			controls_state = 612
+			controls_state = 1043
+			controls_state = 621
+			controls_state = 1040
+			controls_state = 756
+			controls_state = 760
+			controls_state = 618
+		}
+	}

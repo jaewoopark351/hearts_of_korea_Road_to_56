@@ -1,0 +1,41 @@
+
+		completion_reward = {
+			525 = {
+				add_manpower = 2000000
+				set_state_category = metropolis
+			}
+			919 = {
+				add_manpower = -320000
+			}
+			1150 = {
+				add_manpower = -480000
+			}
+			1145 = {
+				add_manpower = -195000
+			}
+			1149 = {
+				add_manpower = -105000
+			}
+			920 = {
+				add_manpower = -234000
+			}
+			1148 = {
+				add_manpower = -216000
+			}
+			918 = {
+				add_manpower = -247500
+			}
+			1152 = {
+				add_manpower = -202500
+			}
+			525 = {
+				add_victory_points = {
+					province = 13542
+					value = 3
+				}
+				add_victory_points = {
+					province = 13537
+					value = 3
+				}
+			}
+		}

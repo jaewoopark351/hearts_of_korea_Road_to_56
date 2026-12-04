@@ -1,0 +1,10 @@
+
+
+		completion_reward = {
+
+			set_rule = { can_create_factions = yes }
+			set_rule = { can_send_volunteers = yes }
+			create_faction_from_template = faction_template_JAP_alternative_communist_international
+			add_faction_initiative = 1
+			
+		}

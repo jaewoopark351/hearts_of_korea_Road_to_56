@@ -1,0 +1,54 @@
+
+
+	# Hold a Speech in the Imperial Diet
+	JAP_hold_speech_in_the_imperial_diet_decision = {
+
+		icon = GFX_decision_generic_speech
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 50
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+			modifier = {
+				add = -100
+				has_completed_focus = JAP_secretly_rebuild_the_party
+			}
+		}
+
+		days_remove = 70
+
+		modifier = {
+			democratic_drift = 0.1
+		}
+
+		visible = {
+			has_completed_focus = JAP_build_an_anti_army_coalition
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			
+
+			
+		}
+
+	}

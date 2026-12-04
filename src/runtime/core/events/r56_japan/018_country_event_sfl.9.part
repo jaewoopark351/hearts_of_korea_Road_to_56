@@ -1,0 +1,54 @@
+
+
+#jap demo cabinet discuss give sov territory
+country_event = {
+	id = sfl.9
+	title = sfl.9.t
+	desc = sfl.9.d
+	picture = GFX_report_event_china_politicians_captured
+	
+	trigger = {
+		original_tag = JAP
+		has_government = democratic
+		has_global_flag = jap_civil_war_sf
+		has_civil_war = no
+		SOV = {
+			is_puppet = no
+		}
+		country_exists = SOV
+		NOT = { has_war_with = SOV }
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 9 }
+	
+	option = {
+		ai_chance = { base = 95 }
+		name = sfl.9.a
+		SOV = {
+			country_event = { id = sfl.5 hours = 6 }
+		}
+		effect_tooltip = {
+			SOV = {
+				diplomatic_relation = { country = JAP relation = non_aggression_pact }
+			}
+			JAP = {
+				diplomatic_relation = { country = SOV relation = non_aggression_pact }
+			}
+		}
+	}
+	
+	option = {
+		ai_chance = { base = 5 }
+		name = sfl.9.b
+		effect_tooltip = {
+			SOV = {
+				add_opinion_modifier = {
+					modifier = still_border_dispute
+					target = JAP
+				}
+			}
+		}
+	}
+}

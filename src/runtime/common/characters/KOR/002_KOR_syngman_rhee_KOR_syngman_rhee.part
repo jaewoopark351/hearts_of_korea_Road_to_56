@@ -1,0 +1,17 @@
+
+
+	# Syngman Rhee
+	KOR_syngman_rhee={ #Democratic Leader 1
+		name=KOR_syngman_rhee
+		portraits={
+			civilian={
+				large="GFX_Portrait_KOR_Syngman_Rhee"
+			}
+		}
+		country_leader={
+			ideology=liberalism
+			traits={ KOR_likes_america }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}

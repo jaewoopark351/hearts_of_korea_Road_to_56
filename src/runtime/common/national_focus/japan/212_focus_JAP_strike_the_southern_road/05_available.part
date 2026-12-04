@@ -1,0 +1,18 @@
+
+
+		available = {
+			is_subject = no
+			IF = {
+				limit = {
+					is_ai = no
+				}
+				JAP_naval_faction_is_at_least_influential = yes
+			}
+			OR = {
+				has_government = fascism
+				AND = {
+					has_war_support > 0.95
+					has_army_manpower = { size > 999999 }
+				}
+			}
+		}

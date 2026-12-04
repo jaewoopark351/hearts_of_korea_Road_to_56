@@ -1,0 +1,60 @@
+
+
+country_event = { #Field more men
+	id = SEA_imperial_influence_events.140
+	title = SEA_imperial_influence_events.140.t
+	desc = SEA_imperial_influence_events.140.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_army_faction_demands_larger_army
+
+		hidden_effect = {
+			IF = {
+				limit = {
+					has_army_manpower = {
+						size < 550000
+					}	
+				}
+				set_country_flag = JAP_has_less_than_600k_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_army_manpower = {
+						size < 650000
+					}	
+				}
+				set_country_flag = JAP_has_less_than_750k_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_army_manpower = {
+						size < 900000
+					}	
+				}
+				set_country_flag = JAP_has_less_than_1mil_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_army_manpower = {
+						size < 1300000
+					}	
+				}
+				set_country_flag = JAP_has_less_than_1_and_a_half_mil_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_army_manpower = {
+						size < 1900000
+					}	
+				}
+				set_country_flag = JAP_has_less_than_2mil_flag
+			}
+		}
+
+	}
+}

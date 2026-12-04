@@ -1,0 +1,23 @@
+
+
+	KOR_Giok_Gwon={
+		name=KOR_giok_gwon
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Giok_Gwon"
+				small="GFX_Portrait_KOR_Giok_Gwon_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = giok_gwon
+			ledger = air
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				air_air_combat_training_2
+			}
+			cost = 100
+		}
+	}

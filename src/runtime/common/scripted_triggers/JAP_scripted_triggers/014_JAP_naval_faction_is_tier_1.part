@@ -1,0 +1,11 @@
+
+#Naval Faction Influence Level
+JAP_naval_faction_is_tier_1 = {
+	OR = {
+		has_idea = JAP_naval_faction_tier_1_equal_army
+		has_idea = JAP_naval_faction_tier_1_lesser_1
+		has_idea = JAP_naval_faction_tier_1_lesser_2
+		has_idea = JAP_naval_faction_tier_1_lesser_3 
+		has_idea = JAP_naval_faction_tier_1
+	}
+}

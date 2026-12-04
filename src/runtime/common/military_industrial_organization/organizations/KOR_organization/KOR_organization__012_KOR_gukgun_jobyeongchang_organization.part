@@ -1,0 +1,29 @@
+
+
+
+#MATERIEL
+
+KOR_gukgun_jobyeongchang_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_kor_afab
+	allowed = {
+		tag = KOR
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_gukgun_rifle_tooling
+		name = HOK_KOR_mio_trait_gukgun_rifle_tooling
+		icon = GFX_HOK_KOR_mio_trait_gukgun_rifle_tooling
+		special_trait_background = yes
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_mio_trait_drum_pattern_sights
+		any_parent = { generic_mio_trait_drum_pattern_sights }
+		available = {
+			FROM = { has_completed_focus = KOR_new_model_rifle }
+		}
+		equipment_bonus = {
+			soft_attack = 0.1
+		}
+	}
+}

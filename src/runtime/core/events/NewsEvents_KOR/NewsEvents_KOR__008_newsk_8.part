@@ -1,0 +1,26 @@
+
+
+#SCNR Victory in korean civilwar
+news_event = {
+	id = newsk.8
+	title = newsk.8.title
+	desc = newsk.8.desc
+	picture = GFX_newsk_event_005
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.8.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.8.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

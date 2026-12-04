@@ -1,0 +1,6 @@
+
+	#20260922_kpopmodder: Use dedicated small textures that fit decision category headers and rows.
+	SpriteType = {
+        name = "GFX_HOK_KOR_decision_category_communist_policy"
+        texturefile = "gfx/interface/decisions/HOK_KOR/communist_policy/category.dds"
+	}

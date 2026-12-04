@@ -1,0 +1,46 @@
+
+
+# The Question of East Asian Co-Prosperity - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.40
+	title = SEA_japan_foreign_policy.40.t
+	desc = SEA_japan_foreign_policy.40.desc
+	picture = GFX_report_event_JAP_greater_east_asia_conference
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# The Emperors supreme authority must always come first!
+	option = { 
+		name = SEA_japan_foreign_policy.40.a
+		ai_chance = {
+			base = 95
+		}
+
+		set_country_flag = JAP_chose_to_exploit_east_asia_flag
+
+		custom_effect_tooltip = JAP_unlock_east_asia_occupation_law_tt
+		show_ideas_tooltip = GEACPS_exploitation_occupation_law_fake_idea
+
+		ROOT = { set_occupation_law_where_available = GEACPS_exploitation_occupation_law } # Set law in all countries/states where it's available.
+
+	}
+
+	# We must pursue prosperity for all Asian states!
+	option = { 
+		name = SEA_japan_foreign_policy.40.b
+		ai_chance = {
+			base = 5
+		}
+
+		set_country_flag = JAP_chose_to_support_east_asia_flag
+
+		custom_effect_tooltip = JAP_unlock_east_asia_occupation_law_tt
+		show_ideas_tooltip = GEACPS_prosperity_occupation_law_fake_idea
+
+		ROOT = { set_occupation_law_where_available = GEACPS_prosperity_occupation_law } # Set law in all countries/states where it's available.
+
+	}
+
+}

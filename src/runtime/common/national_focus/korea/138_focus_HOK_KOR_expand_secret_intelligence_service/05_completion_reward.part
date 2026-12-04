@@ -1,0 +1,8 @@
+
+		completion_reward = {
+			if = {
+				limit = { has_intelligence_agency = no }
+				create_intelligence_agency = yes
+			}
+			add_ideas = HOK_KOR_secret_intelligence_service_idea
+		}

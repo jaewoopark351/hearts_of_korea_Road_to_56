@@ -1,0 +1,6 @@
+
+		available = {
+			NOT = { has_war_with = HOL }
+			NOT = { has_war_with = INS }
+			INS = { is_subject_of = HOL }
+		}

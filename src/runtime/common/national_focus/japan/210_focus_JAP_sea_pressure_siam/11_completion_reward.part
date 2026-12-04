@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			SIA = {
+				country_event = {
+					id = SEA_japan_foreign_policy.4
+					hours = 6
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				ROOT = {
+					add_to_faction = SIA
+				}
+			}
+			
+		}

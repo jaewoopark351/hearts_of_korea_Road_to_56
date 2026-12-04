@@ -1,0 +1,6 @@
+		id = JAP_democratic_war_with_manchukuo
+		icon = GFX_focus_generic_attack_manchukuo
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -3
+		y = 1
+		relative_position_id = JAP_crush_the_internal_factions

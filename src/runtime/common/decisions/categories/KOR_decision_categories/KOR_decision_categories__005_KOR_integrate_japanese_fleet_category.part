@@ -1,0 +1,11 @@
+
+
+KOR_integrate_japanese_fleet_category = {
+	icon = military_operation
+
+	picture = GFX_decision_cat_picture_ger_case_anton
+
+	allowed = {
+		tag = KOR
+	}
+}

@@ -1,0 +1,26 @@
+
+		
+		completion_reward = {
+			KOR = {
+				create_wargoal = {
+					type = annex_everything
+					target = PER
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = IRQ
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = SAU
+					expire = 0
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = AFG
+					expire = 0
+				}
+			}
+		}

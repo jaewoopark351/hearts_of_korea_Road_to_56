@@ -1,0 +1,83 @@
+
+
+	# Empower the Yi Dynasty
+	JAP_empower_the_yi_dynasty_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_generic_monarchy
+
+		ai_will_do = {
+			base = 10
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			has_subject = KOR
+			KOR = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 25
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			KOR = {
+				country_event = {
+					id = SEA_japan_popup_events.35
+					hours = 6
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				KOR = {
+					set_politics = {
+						ruling_party = fascism
+						elections_allowed = no
+					}	
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.3
+					}	
+					add_political_power = 100
+				}
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+}
+
+# PROPAGANDA EFFORTS
+propaganda_efforts = {

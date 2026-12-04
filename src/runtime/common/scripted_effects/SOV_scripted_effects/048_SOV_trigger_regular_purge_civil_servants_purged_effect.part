@@ -1,0 +1,9 @@
+
+
+### CIVIL SERVANTS PURGED
+SOV_trigger_regular_purge_civil_servants_purged_effect = {
+	country_event = NSB_soviet_paranoia_system_events.12 # TRIGGER EVENT
+
+	set_variable = { SOV_last_regular_purge_area = 1 } #Set area purged to prevent same area from being purged twice in a row
+	set_country_flag = SOV_last_purge_flag
+}

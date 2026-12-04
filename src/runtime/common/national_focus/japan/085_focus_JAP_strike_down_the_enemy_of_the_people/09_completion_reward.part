@@ -1,0 +1,80 @@
+
+
+		completion_reward = {
+				
+			custom_effect_tooltip = JAP_strike_down_the_enemy_of_the_people_tt
+			every_other_country = {
+				limit = {
+					OR = {
+						is_in_faction_with = ROOT
+						is_guaranteed_by = ROOT
+						has_non_aggression_pact_with = ROOT
+					}
+					has_government = communism
+				}
+				IF = {
+					limit = {
+						ROOT = { is_faction_leader = yes }
+					}
+					ROOT = { remove_from_faction = PREV }
+				}
+				ELSE_IF = {
+					limit = {
+						is_faction_leader = yes
+					}
+					ROOT = { leave_faction = yes }
+				}
+				IF = {
+					limit = {
+						ROOT = {
+							has_guaranteed = PREV
+						}
+					}
+					ROOT = {
+						diplomatic_relation = {
+						    country = PREV
+						    relation = guarantee
+						    active = no
+						}
+					}
+				}
+				IF = {
+					limit = {
+						has_non_aggression_pact_with = ROOT
+					}
+					ROOT = {
+						diplomatic_relation = {
+						    country = PREV
+						    relation = non_aggression_pact
+						    active = no
+						}
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+						expire = 0
+					}
+				}
+			}
+			every_other_country = {
+				limit = {
+					capital_scope = {
+						is_on_continent = asia
+					}
+					has_government = communism
+					NOT = { is_in_faction_with = ROOT }
+					NOT = { is_guaranteed_by = ROOT }
+					NOT = { has_non_aggression_pact_with = ROOT }	
+				}
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+						expire = 0
+					}
+				}
+			}
+
+		}

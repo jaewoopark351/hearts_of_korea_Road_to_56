@@ -1,0 +1,102 @@
+
+
+# [FROM.GetNameDefCap] Surrenders the East - event for JAP
+country_event = { 
+	id = SEA_japan_foreign_policy.72
+	title = SEA_japan_foreign_policy.72.t
+	desc = SEA_japan_foreign_policy.72.desc
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes
+
+	option = { # We have won this day!
+		name = SEA_japan_foreign_policy.72.a
+
+		every_state = {
+			limit = {
+				OR = {
+					state = 408
+					state = 409
+					state = 655
+					state = 657
+					state = 560
+					state = 561
+					state = 563
+					state = 564
+					state = 566
+					state = 565
+					state = 574
+					state = 876
+					state = 877
+					state = 644
+					state = 562
+					state = 874
+					state = 637
+					state = 822
+					state = 875
+					state = 575
+					state = 576
+					state = 567
+					state = 568
+					state = 569
+					state = 654
+					state = 878
+					state = 516
+				}
+				OR = {
+					is_owned_by = FROM
+					any_country = {
+						is_subject_of = FROM
+						owns_state = PREV
+					}
+				}
+			}
+			transfer_state_to = ROOT
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		every_other_country = {
+			limit = {
+				has_war_with = ROOT
+				OR = {
+					original_tag = FROM
+					is_ally_with = FROM
+				}
+			}
+			white_peace = ROOT
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				FROM = {
+					is_faction_leader = yes
+				}
+			}
+			every_other_country = {
+				limit = {
+					is_in_faction_with = FROM
+					is_subject = no
+					capital_scope = {
+						is_on_continent = asia
+					}
+				}
+				country_event = {
+					id = SEA_japan_foreign_policy.73
+					hours = 2
+				}	
+			}
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_timed_idea = {
+			idea = SOV_full_focus_on_the_west
+			days = 365
+		}	
+
+
+	}
+}

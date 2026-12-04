@@ -1,0 +1,6 @@
+		id = JAP_experimental_housing_solutions
+		icon = GFX_focus_generic_low_cost_housing
+		#mutually_exclusive = { focus = JAP_rikken_seiyukai_victory }
+		x = 1
+		y = 1
+		relative_position_id = JAP_rikken_minseito_victory

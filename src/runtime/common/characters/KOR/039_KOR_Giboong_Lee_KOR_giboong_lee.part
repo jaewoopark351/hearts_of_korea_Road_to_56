@@ -1,0 +1,23 @@
+
+
+	KOR_Giboong_Lee={
+		name=KOR_giboong_lee
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Giboong_Lee_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = giboong_lee
+			allowed = {
+				original_tag = KOR
+			}
+			ai_will_do = {
+				factor = 30.000
+			}
+			traits = {
+				silent_workhorse 
+			}
+		}		
+	}

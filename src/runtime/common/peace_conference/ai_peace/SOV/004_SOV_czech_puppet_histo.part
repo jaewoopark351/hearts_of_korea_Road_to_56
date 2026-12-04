@@ -1,0 +1,12 @@
+
+
+    SOV_czech_puppet_histo = {
+        peace_action_type = { puppet }
+        enable = {
+            is_historical_focus_on = yes
+            ROOT.FROM = { tag = CZE }
+            ROOT.FROM.FROM.FROM = { is_core_of = CZE }
+            tag = SOV
+        }
+        ai_desire = 150
+    }

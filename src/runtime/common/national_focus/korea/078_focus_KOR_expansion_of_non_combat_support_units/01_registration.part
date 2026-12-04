@@ -1,0 +1,9 @@
+		id = KOR_expansion_of_non_combat_support_units
+		icon = GFX_goal_generic_small_arms
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_infantry_focus
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 2
+		cost = 5
+		available_if_capitulated = no

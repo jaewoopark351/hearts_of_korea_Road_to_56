@@ -1,0 +1,101 @@
+
+
+# The People Lose Trust in [ROOT.GetLeader] - event for JAP when the late-game war starts going badly
+country_event = {
+	id = SEA_japan_popup_events.42
+	title = SEA_japan_popup_events.42.t
+	desc = SEA_japan_popup_events.42.desc
+	picture = GFX_report_event_JAP_national_defense_brotherhood
+
+	trigger = {
+
+		ROOT = {
+			tag = JAP
+			exists = yes
+			has_capitulated = no
+			has_civil_war = no
+			is_subject = no
+			has_offensive_war = yes
+			OR = {
+				has_country_leader = {
+					ruling_only = yes
+					character = JAP_hideki_tojo
+				}	
+				has_country_leader = {
+					ruling_only = yes
+					character = JAP_isoroku_yamamoto
+				}	
+				has_country_leader = {
+					ruling_only = yes
+					character = JAP_seigo_nakano
+				}	
+			}
+		}
+
+		# They have lost either of the "Ring Islands" protecting the Home Islands, or have been nuked at least once  
+		OR = {
+			# Okinawa 
+			526 = {
+				is_owned_by = ROOT
+				NOT = {
+					is_controlled_by = ROOT
+				}
+			}
+			# Iwo Jima 
+			645 = {
+				is_owned_by = ROOT
+				NOT = {
+					is_controlled_by = ROOT
+				}
+			}
+			# Saipan
+			646 = {
+				is_owned_by = ROOT
+				NOT = {
+					is_controlled_by = ROOT
+				}
+			}
+			# Taiwan
+			524 = {
+				is_owned_by = ROOT
+				NOT = {
+					is_controlled_by = ROOT
+				}
+			}
+			# Kuril Islands 
+			555 = {
+				is_owned_by = ROOT
+				NOT = {
+					is_controlled_by = ROOT
+				}
+			}
+			has_global_flag = JAP_nuke_1
+		}
+
+	}
+
+	mean_time_to_happen = { days = 70 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	immediate = {
+	}
+
+	# We must put an end to this quagmire!
+	option = {
+		name = SEA_japan_popup_events.42.a
+
+		set_country_flag = JAP_tojo_or_yamamoto_resigned_flag
+		mark_focus_tree_layout_dirty = yes
+		
+		add_ideas = JAP_crumbling_military_cabinet_idea 
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		custom_effect_tooltip = JAP_unlock_the_surrender_subbranch_tt
+
+	}
+
+}

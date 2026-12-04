@@ -1,0 +1,20 @@
+
+
+country_event = { #Build Civilian Factories
+	id = SEA_imperial_influence_events.310
+	title = SEA_imperial_influence_events.310.t
+	desc = SEA_imperial_influence_events.310.desc
+	picture = GFX_report_event_JAP_imperial_influence
+	
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_zaibatsu_faction_demands_factories
+
+		#Basically, we want 5 more dockyards
+		set_variable = { JAP_desired_civilian_factories = num_of_civilian_factories }
+		add_to_variable = { JAP_desired_naval_factories = 2 }
+	}
+}

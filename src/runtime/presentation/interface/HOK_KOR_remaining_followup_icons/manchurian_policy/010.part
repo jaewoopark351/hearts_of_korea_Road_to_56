@@ -1,0 +1,65 @@
+
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_local_services_1"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_local_services_1.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_local_services_2"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_local_services_2.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_local_services_concentrated"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_local_services_concentrated.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_community_services_1"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_community_services_1.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_community_services_2"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_community_services_2.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_community_services_concentrated"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_community_services_concentrated.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_material_recovery_1"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_material_recovery_1.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_material_recovery_2"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_material_recovery_2.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_material_recovery_concentrated"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_material_recovery_concentrated.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_municipal_routine_1"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_municipal_routine_1.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_municipal_routine_2"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_municipal_routine_2.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_HOK_KOR_icon_mc_municipal_routine_concentrated"
+        texturefile = "gfx/interface/ideas/HOK_KOR/remaining_followup/mc_municipal_routine_concentrated.dds"
+    }
+    SpriteType = {
+        name = "GFX_HOK_KOR_decision_mc_local_services_project"
+        texturefile = "gfx/interface/decisions/HOK_KOR/remaining_followup/mc_local_services_project.dds"
+    }
+    SpriteType = {
+        name = "GFX_HOK_KOR_decision_mc_community_services_project"
+        texturefile = "gfx/interface/decisions/HOK_KOR/remaining_followup/mc_community_services_project.dds"
+    }
+    SpriteType = {
+        name = "GFX_HOK_KOR_decision_mc_material_recovery_project"
+        texturefile = "gfx/interface/decisions/HOK_KOR/remaining_followup/mc_material_recovery_project.dds"
+    }
+    SpriteType = {
+        name = "GFX_HOK_KOR_decision_mc_municipal_routine_project"
+        texturefile = "gfx/interface/decisions/HOK_KOR/remaining_followup/mc_municipal_routine_project.dds"
+    }

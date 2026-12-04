@@ -1,0 +1,74 @@
+
+
+	JAP_develop_west_java_coal_mines = { #Krasna: The infamous Bayah Coal Mines
+
+		icon = coal
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 335
+			}
+		}
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			672 = { is_controlled_by_ROOT_or_subject = yes }
+			has_tech = excavation4
+			num_of_civilian_factories_available_for_projects > 4
+		}
+
+		visible = {
+			has_completed_focus = JAP_sea_exploit_southern_resource_area
+			335 = {
+				NOT = {
+					has_state_flag = {
+						flag = bayah_coal_developed
+						value = 2
+					}
+				}
+			}
+		}
+
+		cost = 50
+		days_remove = javan_coal_duration?30
+
+		modifier = {
+			civilian_factory_use = 5
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+		remove_effect = {
+			custom_effect_tooltip = repeatable_decision_tt
+			add_to_variable = { var = javan_coal_duration value = 30 }
+			335 = {
+				if = {
+					limit = {
+						NOT = {
+							has_state_flag = bayah_coal_developed
+						}
+					}
+					set_state_flag = {
+						flag = bayah_coal_developed
+						value = 1
+					}
+				}
+				else = {
+					modify_state_flag = {
+						flag = bayah_coal_developed
+						value = 1
+					}
+				}
+			}
+			335 = {
+				add_resource = {
+					type = coal
+					amount = 4
+				}
+			}
+		}
+	}

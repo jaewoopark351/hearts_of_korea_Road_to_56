@@ -1,0 +1,17 @@
+
+
+#japan escalates
+country_event = {
+	id = japan_border_conflict.5
+	title = japan_border_conflict.5.t
+	desc = japan_border_conflict.5.desc
+	picture = GFX_report_event_japanese_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = japan_border_conflict.5.a
+		
+	}
+	
+}

@@ -1,0 +1,12 @@
+
+
+		available = {
+			is_subject = no
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			1114 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes
+			}
+		}

@@ -1,0 +1,37 @@
+
+
+# [FROM.GetLeader] Refuses to Sign the Pact
+country_event = {
+	id = SEA_japan_foreign_policy.44
+	title = SEA_japan_foreign_policy.44.t
+	desc = SEA_japan_foreign_policy.44.desc
+	picture = GFX_report_event_molotov_ribbentrop_stalin_pact
+
+	is_triggered_only = yes
+
+	option = {
+		# Nothing can be done about it
+		name = SEA_japan_foreign_policy.44.a
+		
+		IF = {
+			limit = {
+				has_active_mission = JAP_kwantung_army_impatience
+			}
+
+			add_days_mission_timeout = {
+			    mission = JAP_kwantung_army_impatience
+			    days = -360 
+			}
+
+			hidden_effect = {
+				CHI = {
+					add_days_mission_timeout = {
+					    mission = CHI_kwantung_army_impatience_dummy
+					    days = -360 
+					}
+				}
+			}
+		}
+
+	}
+}

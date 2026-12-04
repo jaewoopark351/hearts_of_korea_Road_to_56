@@ -1,0 +1,77 @@
+
+
+# The Fall of Rangoon
+news_event = {
+	id = SEA_japan_news_events.03
+	title = SEA_japan_news_events.03.t
+	desc = SEA_japan_news_events.03.d
+	picture = GFX_news_event_JAP_rangoon_occupation
+	
+	major = yes
+	
+	trigger = {
+		1020 = {	#56 - Bago
+			controller = {
+				OR = {
+					original_tag = JAP
+					is_ally_with = JAP
+				}
+			}
+		}
+		OR = {
+			1020 = {	#56 - Bago
+				is_owned_by = ENG
+			}
+			BRM = {
+				is_subject_of = ENG
+				owns_state = 1020	#56 - Bago
+			}
+		}
+		JAP = { has_war_with = ENG }
+		NOT = { has_global_flag = fall_of_rangoon }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_rangoon
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = {
+		name = news.145.a
+		trigger = {
+			NOT = {
+				TAG = JAP
+				TAG = ENG
+				TAG = BRM
+			}
+		}
+	}
+	option = {
+		name = news.117.b
+		trigger = { 
+			TAG = JAP 
+			NOT = {
+				has_government = communism
+			}
+		}
+	}
+	option = {
+		name = SEA_japan_news_events.03.a
+		trigger = { 
+			TAG = JAP 
+			has_government = communism
+		}
+	}
+	option = {
+		name = news.100.c
+		trigger = { 
+			OR = {
+				TAG = ENG 
+				TAG = BRM 
+			}
+		}
+	}
+}

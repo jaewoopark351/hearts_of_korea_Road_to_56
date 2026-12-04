@@ -1,0 +1,8 @@
+
+		
+		completion_reward = {
+			add_country_leader_trait = KOR_conservative_nationalist
+			hidden_effect = { 
+				news_event = { id = newsk.7 hours = 6 }
+			}
+		}

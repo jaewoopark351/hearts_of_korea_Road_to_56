@@ -1,0 +1,19 @@
+
+
+		available = {
+			has_government = democratic
+			is_subject = no
+			ENG = {
+				is_in_faction_with = ROOT
+				OR = {
+					has_subject = MAL
+					has_subject = BRM
+					has_subject = SAR
+					has_subject = SAB
+					has_subject = BRN
+					has_subject = INS
+					has_subject = SIA
+					has_subject = PHI
+				}
+			}
+		}

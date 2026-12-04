@@ -1,0 +1,10 @@
+		id = KOR_nomination_prime_minister
+		icon = GFX_focus_kor_nomination_prime_minister
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_constitutional_monarchy
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		
+		cost = 5
+		available_if_capitulated = yes

@@ -1,0 +1,31 @@
+
+
+
+#AIRCRAFT
+KOR_kai_company_organization = {
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_kor_kai
+	allowed = {
+		tag = KOR
+	}
+	available = {
+		owner = { has_completed_focus = KOR_korea_aerospace_industry }
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_kai_agile_airframes
+		name = HOK_KOR_mio_trait_kai_agile_airframes
+		icon = GFX_HOK_KOR_mio_trait_kai_agile_airframes
+		special_trait_background = yes
+		position = { x = 2 y = 0 }
+		relative_position_id = generic_mio_trait_advanced_aerodynamics
+		any_parent = { generic_mio_trait_advanced_aerodynamics }
+		available = {
+			FROM = { has_completed_focus = KOR_korea_aerospace_industry }
+		}
+		equipment_bonus = {
+			air_agility = 0.1
+		}
+	}
+}

@@ -1,0 +1,11 @@
+
+
+		available = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			NOT = {
+				has_country_flag = banned_communism_flag
+			}
+		}

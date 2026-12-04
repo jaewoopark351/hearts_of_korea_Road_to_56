@@ -1,0 +1,101 @@
+
+
+	# Develop §Y[FROM.GetAdjective]§! Industries
+	JAP_PARF_develop_member_industry_decision = {
+		priority = 1
+		icon = GFX_decision_hol_attract_foreign_investors 
+
+		ai_will_do = {
+			base = 10
+		}
+
+		target_array = ROOT.allies
+
+		target_trigger = {
+			FROM = {
+				NOT = {
+					original_tag = JAP
+				}
+				capital_scope = { 
+					OR = {
+						is_on_continent = asia 
+						is_on_continent = australia
+						is_on_continent = middle_east
+					}
+				}
+				NOT = {
+					has_country_flag = JAP_has_developed_froms_industry_once_already_flag
+				}
+			}
+		}
+
+		available = {
+			
+		}
+
+		visible = {	
+			has_completed_focus = JAP_development_for_the_undeveloped
+			FROM = {
+				is_in_faction_with = ROOT
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 50
+
+		complete_effect = {
+			FROM = {
+				country_event = { id = SEA_japan_foreign_policy.48 days = 1 } 
+				set_country_flag = JAP_has_developed_froms_industry_once_already_flag
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			FROM = {
+				effect_tooltip = {
+					add_tech_bonus = {
+						bonus = 0.5
+						uses = 2
+						category = industry
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_owned_and_controlled_by = FROM
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+					}
+					set_state_flag = JAP_state_development_target
+					effect_tooltip = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = industrial_complex
+							level = 2
+							instant_build = yes
+						}	
+						IF = {
+							limit = {
+								infrastructure < 5
+							}
+							add_building_construction = {
+								type = infrastructure
+								level = 1
+								instant_build = yes
+							}	
+						}
+					}
+				}
+			}
+		}
+	}
+
+
+}
+
+
+
+
+JAP_colonial_independence = {

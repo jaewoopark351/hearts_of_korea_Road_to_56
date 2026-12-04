@@ -1,0 +1,32 @@
+
+
+
+    # The 38th parallell
+    USA_dont_puppet_n_korea = {
+        peace_action_type = { puppet }
+        enable = {
+            is_historical_focus_on = yes
+            FROM.FROM.FROM = {
+                OR = {
+                    OR = { state = 527 state = 1151 }
+                    OR = { state = 918 state = 1152 }
+					OR = { state = 917 state = 1153 } # HoK: Hwanghae
+                }
+            }
+            FROM = {
+                original_tag = KOR
+            }
+            ROOT = {
+                original_tag = USA
+                has_government = democratic
+            }
+            SOV = {
+                OR = {
+                    has_war_with = JAP
+                    has_war_with = KOR
+                }
+                NOT = { has_war_with = ROOT }
+            }
+        }
+        ai_desire = -50
+    }

@@ -1,0 +1,396 @@
+
+
+SOV_exiles_civil_war_start = {
+	set_popularities = {
+		communism = SOV_communist_support_before_civil_war
+		democratic = SOV_democratic_support_before_civil_war
+		fascism = SOV_fascist_support_before_civil_war
+		neutrality = SOV_neutrality_support_before_civil_war
+	}
+
+	# Modify Stability
+	add_stability = -0.15
+	set_cosmetic_tag = SOV_PROVISIONAL
+
+	### Set up special units
+	# From The Eyes Fear Fokus
+	IF = {
+		limit = {
+			has_country_flag = Sov_the_eyes_fear_flag
+		}
+		country_event = {
+			id = NSB_Soviet_fascist_civil_war.002
+			hours = 24
+			random_hours = 24
+		}
+	}
+
+	# From Fascist Youth Focus
+	if = {
+		limit = {
+			has_country_flag = SOV_fascist_youth_union_flag
+		}
+		division_template = {
+			name = "Rebyata"			#
+			division_names_group = SOV_MEC_01
+			regiments = {
+				motorized = { x = 0 y = 0 }
+				motorized = { x = 0 y = 1 }
+				motorized = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"2 Rebyata\"division_template = \"Rebyata\" start_experience_factor = 0.2"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"1 Rebyata\"division_template = \"Rebyata\" start_experience_factor = 0.2"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"3 Rebyata\"division_template = \"Rebyata\" start_experience_factor = 0.2"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"4 Rebyata\"division_template = \"Rebyata\" start_experience_factor = 0.2"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"5 Rebyata\"division_template = \"Rebyata\" start_experience_factor = 0.2"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+	}
+
+	# Stariki
+	IF = {
+		limit = {
+			has_country_flag = SOV_muster_the_old_guard_flag
+		}
+		division_template = {
+			name = "Stariki"			#
+			division_names_group = SOV_CAV_01
+
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"3 Stariki\"division_template = \"Stariki\" start_experience_factor = 0.8"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"2 Stariki\"division_template = \"Stariki\" start_experience_factor = 0.8"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+		random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"1 Stariki\"division_template = \"Stariki\" start_experience_factor = 0.8"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+		}
+	}
+
+	# Cavalry
+	IF = {
+		limit = {
+			has_completed_focus = SOV_approach_semyonov
+		}
+		MAN = {
+			country_event = {
+				id = NSB_Soviet_fascist_civil_war.004 # transfer Semyonov from MAN to SOV
+				days = 0
+			}
+		}
+	}
+	IF = {
+		limit = {
+			any_state = { has_state_flag = SOV_exiles_cavalry_flag }
+		}
+		division_template = {
+			name = "Kavalerijskie Raskolniki"
+			division_names_group = SOV_CAV_01
+
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 1 y = 0 }
+			}
+		}
+		every_state = {
+			limit = { has_state_flag = SOV_exiles_cavalry_flag }
+			create_unit = {
+				division = "name = \"Kavalerijskie Raskolniki\"division_template = \"Kavalerijskie Raskolniki\" 	start_experience_factor = 0.02"
+				owner = SOV
+				allow_spawning_on_enemy_provs = yes
+				count = 1
+			}
+
+
+
+		}
+		IF = {
+			limit = { check_variable = { SOV_exiles_manchurian_cavalry > 0 } }
+			division_template = {
+				name = "Manchurian Cavalry"
+				priority = 1
+			    template_counter = 21
+				regiments = {
+					cavalry = { x = 0 y = 0 }
+					cavalry = { x = 0 y = 1 }
+					cavalry = { x = 1 y = 0 }
+					cavalry = { x = 1 y = 1 }
+				}
+				is_locked = no
+			}
+			var:SOV_civil_war_start_state = {
+				create_unit = {
+					division = "name = \"Manchurian Cavalry Brigade\"division_template = 	\"Manchurian Cavalry\" 	start_experience_factor = 0.25"
+					owner = SOV
+					allow_spawning_on_enemy_provs = yes
+					count = var:SOV.SOV_exiles_manchurian_cavalry
+				}
+			}
+		}
+	}
+
+	# National Unification
+	if = {
+		limit = { has_country_flag = SOV_national_unification_flag }
+
+		random_owned_controlled_state = {
+			limit = { is_capital = yes }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			set_state_flag = SOV_national_unificaton_factory_bonus_flag
+		}
+		random_owned_controlled_state = {
+			limit = { is_capital = yes }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	# The Women's Fascist Movement
+	if = {
+		limit = { has_country_flag = SOV_fascist_womens_movement_flag }
+		add_ideas = SOV_fascist_womens_movement_idea
+	}
+
+	# The True Tsars
+	if = {
+		limit = { has_country_flag = SOV_the_true_tsars_flag }
+		add_ideas = SOV_the_true_tsars_idea
+	}
+
+	if = {
+		limit = { has_country_flag = SOV_dismissed_the_counter_revolution_flag }
+
+		add_ideas = SOV_uncertain_counter_revolution_idea
+	}
+
+	#R56
+	# Siberian Forest Soldiers
+	if = {
+		limit = { has_country_flag = SOV_siberian_forest_soldiers_flag }
+		add_ideas = SOV_siberian_forest_soldiers_idea
+	}
+
+	# Tolkachi
+	IF = {
+		limit = { has_country_flag = SOV_tolkachi_flag }
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+			producer = SOV
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 500
+			producer = SOV
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 500
+			producer = SOV
+		}
+
+	}
+
+	# Extras from Concessions Kick in if not already
+	SOV_set_up_extras_from_concessions = yes
+
+	# Initiate Wreckers
+	SOV_launch_wreckers = yes
+
+	# Vasily Flug and Boris Shtefion
+	IF = {
+		limit = {
+			NOT = {
+				OR = {
+					has_global_flag = SOV_flug_and_shteifon_went_to_germany_flag
+					has_global_flag = SOV_flug_and_shteifon_went_to_russia_flag
+					has_global_flag = SOV_flug_and_shteifon_decided_to_fight_for_yugoslavia_flag
+				}
+			}
+		}
+
+		set_country_flag = SOV_flug_and_shteifon_are_ready_to_serve_flag
+		set_global_flag = SOV_flug_and_shteifon_went_to_russia_flag
+
+		YUG = {
+			SOV_vasily_flug = {
+				set_nationality = SOV
+			}
+			SOV_boris_shteifon = {
+				set_nationality = SOV
+			}
+		}
+
+	}
+
+	# Fyodor Konovalov
+	IF = {
+		limit = {
+			ETH = {
+				OR = {
+					exists = no
+					has_capitulated = yes
+					has_country_flag = ETH_selassie_left_flag
+				}
+			}
+		}
+
+		set_country_flag = ETH_feodor_konovalov_went_to_rejoin_the_russian_whites_flag
+
+		ETH = {
+			ETH_feodor_konovalov = {
+				set_nationality = SOV
+			}
+		}
+
+	}
+
+	# Vladimir Sidorin
+	IF = {
+		limit = {
+			DON = {
+				exists = no
+			}
+		}
+
+		set_country_flag = DON_vladimir_sidorin_went_to_rejoin_the_russian_whites_flag
+
+		DON = {
+			DON_vladimir_sidorin = {
+				demote_leader = yes
+				remove_country_leader_role = {
+				    ideology = fascism_ideology
+				}
+				remove_country_leader_role = {
+				    ideology = military_junta #R56
+				}
+				remove_country_leader_role = { #R56
+				    ideology = conservatism
+				}
+				set_nationality = SOV
+			}
+		}
+
+	}
+
+	# Ivanis Vasily Nikolaevich
+	IF = {
+		limit = {
+			KUB = {
+				exists = no
+			}
+		}
+
+		set_country_flag = KUB_ivanis_vasily_nikolaevich_went_to_rejoin_the_russian_whites_flag
+
+		KUB = {
+			KUB_ivanis_vasily_nikolaevich = {
+				demote_leader = yes
+				remove_country_leader_role = {
+				    ideology = fascism_ideology
+				}
+				remove_country_leader_role = {
+				    ideology = despotism
+				}
+				set_nationality = SOV
+			}
+		}
+
+	}
+
+	# Ivan Belyaev
+	IF = {
+		limit = {
+			PAR = {
+				OR = {
+					exists = no
+					has_capitulated = yes
+					NOT = {
+						has_idea = PAR_ivan_belyaev
+					}
+				}
+			}
+		}
+
+		set_country_flag = PAR_ivan_belyaev_went_to_rejoin_the_russian_whites_flag
+
+		PAR = {
+			PAR_ivan_belyaev = {
+				set_nationality = SOV
+			}
+		}
+
+	}
+	
+}

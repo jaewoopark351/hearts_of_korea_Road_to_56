@@ -1,0 +1,27 @@
+
+
+	KOR_disband_the_reserve_forces = {
+		icon = GFX_decision_eng_blackshirt_march
+		priority = 100
+		allowed = { original_tag = KOR }
+		available = {
+			any_country_division = {
+				division_has_majority_template = militia
+			}
+		}
+		visible = { has_completed_focus = KOR_call_up_the_rokrf }
+		cost = 5
+		complete_effect = {
+			custom_effect_tooltip = KOR_disband_the_reserve_forces_tt
+
+			hidden_effect = {
+				delete_units = {
+					division_template = "Yugyeok-Yeodan"
+					disband = no #MP or weapons are not ours to take
+				}
+			}
+		}
+		ai_will_do = {
+			base = 0 # NEVER do this!
+		}
+	}

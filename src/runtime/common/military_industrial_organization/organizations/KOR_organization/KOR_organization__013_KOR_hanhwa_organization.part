@@ -1,0 +1,25 @@
+
+KOR_hanhwa_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_kor_hanhwa
+	allowed = {
+		tag = KOR
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_hanhwa_artillery_ammunition
+		name = HOK_KOR_mio_trait_hanhwa_artillery_ammunition
+		icon = GFX_HOK_KOR_mio_trait_hanhwa_artillery_ammunition
+		special_trait_background = yes
+		position = { x = -1 y = 1 }
+		relative_position_id = generic_mio_trait_advanced_barrel_forging
+		any_parent = { generic_mio_trait_advanced_barrel_forging }
+		available = {
+			FROM = { has_completed_focus = KOR_improved_artillery }
+		}
+		equipment_bonus = {
+			soft_attack = 0.1
+		}
+	}
+}

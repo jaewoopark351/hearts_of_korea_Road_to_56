@@ -1,0 +1,12 @@
+
+		
+		KOR_jaebeol = {
+			picture = man_five_year_plan_industry
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				industrial_capacity_factory = 0.20
+			}
+		}

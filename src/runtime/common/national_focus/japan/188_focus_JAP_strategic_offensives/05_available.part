@@ -1,0 +1,10 @@
+
+
+		available = {
+			any_enemy_country = {
+				is_literally_china = yes
+			}
+			NOT = {
+				has_idea = JAP_surprise_invasion_idea
+			}
+		}

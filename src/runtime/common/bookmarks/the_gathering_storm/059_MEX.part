@@ -1,0 +1,18 @@
+
+
+		MEX = {
+			minor = yes
+			history = "MEX_GATHERING_STORM_DESC"
+			ideology = neutrality
+			label = { country_america }
+			ideas = {
+				MEX_callistas
+				MEX_jenkins_blockade
+				MEX_church_power_2
+			}
+			focuses = {
+				MEX_focus_international_struggle
+				MEX_focus_compensation
+				MEX_introduce_political_inquisition
+			}
+		}

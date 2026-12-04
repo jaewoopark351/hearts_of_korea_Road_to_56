@@ -1,0 +1,69 @@
+
+		completion_reward = {
+		custom_effect_tooltip = KOR_armored_vanguard_tt
+			hidden_effect = {
+				division_template = {
+					name = "Gigap-Sadan" 	
+					division_names_group = KOR_ARM_01
+	
+					regiments = {
+						medium_armor = { x = 0 y = 0 }		
+						medium_armor = { x = 0 y = 1 }		
+						medium_armor = { x = 1 y = 0 }		
+						medium_armor = { x = 1 y = 1 }		
+						motorized = { x = 2 y = 0 }			
+						motorized = { x = 2 y = 1 }
+						motorized = { x = 2 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+					}
+				}
+				if = {
+					limit = {
+						has_dlc = "No Step Back"
+					}
+					create_equipment_variant = {
+						name = "K-1 Baekgom"
+						type = medium_tank_chassis_1
+						parent_version = 0
+						modules = {
+							main_armament_slot = tank_high_velocity_cannon
+							turret_type_slot = tank_medium_three_man_tank_turret
+							suspension_type_slot = tank_bogie_suspension
+							armor_type_slot = tank_welded_armor
+							engine_type_slot = tank_gasoline_engine
+							special_type_slot_1 = tank_radio_1
+							special_type_slot_2 = smoke_launchers
+						}
+						upgrades = {
+							tank_nsb_engine_upgrade = 6
+							tank_nsb_armor_upgrade = 3
+						}
+					}
+					capital_scope = {
+						create_unit = {
+							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7 force_equipment_variants = { medium_tank_chassis_1 = { creator = \"KOR\" version_name = \"K-1 Baekgom\"} }" 
+							owner = ROOT
+						}
+						create_unit = {
+							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7 force_equipment_variants = { medium_tank_chassis_1 = { creator = \"KOR\" version_name = \"K-1 Baekgom\"} }" 
+							owner = ROOT
+						}
+					}
+				}
+				else = {
+					capital_scope = {
+						create_unit = {
+							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7"
+							owner = ROOT
+						}
+						create_unit = {
+							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7"
+							owner = ROOT
+						}
+					}
+				}
+			}
+		}

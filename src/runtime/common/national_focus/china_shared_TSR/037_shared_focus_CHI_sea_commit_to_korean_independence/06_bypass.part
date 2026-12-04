@@ -1,0 +1,114 @@
+
+
+	bypass = {
+		OR = {
+			AND = {
+				KOR = {
+					exists = yes
+					is_subject = no
+				}
+			}
+			AND = {
+				527 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }				#r56: we have a Korea-releasing event
+					is_in_faction_with = ROOT
+				}
+			}
+				1151 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }				#r56: we have a Korea-releasing event
+					is_in_faction_with = ROOT
+				}
+			}
+			}
+			AND = {
+				917 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }				#r56: we have a Korea-releasing event
+					is_in_faction_with = ROOT
+				}
+			}
+				1153 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }				#r56: we have a Korea-releasing event
+					is_in_faction_with = ROOT
+				}
+			}
+			}
+			525 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+			AND = {
+				918 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+				1152 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+			}
+			1144 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+			AND = {
+				920 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+				1148 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+			}
+			AND = {
+				1145 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+				1149 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+			}
+			AND = {
+				919 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+				1150 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+			}
+			1146 = {
+				CONTROLLER = {
+					#NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+		}
+	}

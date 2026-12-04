@@ -1,0 +1,35 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_hyundai_rotem_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_rotem_reinforced_armor }
+				mio:KOR_rygyeong_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_rygyeong_infantry_breakthrough }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
+			
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = KOR_rygyeong_organization
+				show_mio_tooltip = KOR_hyundai_rotem_organization
+				show_mio_tooltip = KOR_doosan_organization
+				mio:KOR_rygyeong_organization = { add_mio_size = 1 }
+				mio:KOR_hyundai_rotem_organization = { add_mio_size = 1 }
+				mio:KOR_doosan_organization = { add_mio_size = 1 }
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = rygyeong
+				show_ideas_tooltip = hyundai_rotem
+				show_ideas_tooltip = doosan
+			}
+		}

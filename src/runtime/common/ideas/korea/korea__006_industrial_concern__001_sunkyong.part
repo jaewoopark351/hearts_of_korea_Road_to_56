@@ -1,0 +1,16 @@
+		
+		sunkyong = {
+			
+			picture = kor_sunkyong
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				industry = 0.05
+				synth_resources = 0.15
+			}
+			
+			traits = { refinery_concern }
+		}

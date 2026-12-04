@@ -1,0 +1,20 @@
+
+
+	scripted_images = {
+		HOK_KOR_civic_leader_portrait = {
+			GFX_Portrait_KOR_Syngman_Rhee = { has_country_leader = { character = KOR_syngman_rhee ruling_only = yes } }
+			GFX_Portrait_KOR_Gu_Kim = { has_country_leader = { character = KOR_Gu_Kim ruling_only = yes } }
+			GFX_Portrait_KOR_Boseon_Yoon = { has_country_leader = { character = KOR_Boseon_Yoon ruling_only = yes } }
+			GFX_Portrait_KOR_Gang_Lee = { has_country_leader = { character = KOR_Gang_Lee ruling_only = yes } }
+			GFX_Portrait_KOR_provisional_peoples_committee = { has_country_leader = { character = KOR_provisional_peoples_committee ruling_only = yes } }
+			GFX_Portrait_KOR_Woonhyung_Yeo = { has_country_leader = { character = KOR_Woonhyung_Yeo ruling_only = yes } }
+			GFX_Portrait_KOR_Heonyoung_Park = { has_country_leader = { character = KOR_Heonyoung_Park ruling_only = yes } }
+			GFX_Portrait_KOR_Beomseok_Lee = { has_country_leader = { character = KOR_Beomseok_Lee ruling_only = yes } }
+			GFX_Portrait_KOR_Yeonsu_Gye = { has_country_leader = { character = KOR_Yeonsu_Gye ruling_only = yes } }
+			GFX_Portrait_KOR_Eun_Lee = { has_country_leader = { character = KOR_Eun_Lee ruling_only = yes } }
+			GFX_Portrait_KOR_Changho_Ahn = { has_country_leader = { character = KOR_Changho_Ahn ruling_only = yes } }
+			GFX_HOK_KOR_civic_leader_council = { has_country_leader = { name = "Deoksugung Pyeonguihoe" ruling_only = yes } }
+			GFX_HOK_KOR_civic_leader_gim_teuleo = { has_country_leader = { name = "Gim Teuleo" ruling_only = yes } }
+			GFX_HOK_KOR_civic_leader_unmapped = yes
+		}
+	}

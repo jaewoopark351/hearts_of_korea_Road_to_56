@@ -1,0 +1,23 @@
+
+
+	completion_reward = {
+		create_corps_commander = {
+			name = "Aleksandr Cherepanov"
+			gfx = GFX_portrait_sov_aleksandr_cherepanov 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			id = 600
+		}
+		IF = {
+			limit = {
+				NOT = {
+					has_idea = CHI_soviet_military_cooperation_idea
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = CHI_soviet_military_cooperation_idea
+		}
+	}

@@ -1,0 +1,13 @@
+
+
+	available = {
+		NOT = {
+			is_in_faction_with = TAN
+		}
+		329 = {
+			NOT = {
+				is_owned_by = ROOT
+			}
+		}
+		is_subject = no
+	}

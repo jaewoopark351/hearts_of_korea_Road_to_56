@@ -1,0 +1,21 @@
+
+set_variable = { JAP_navy_naval_torpedo_hit_chance_factor = 0.15 }
+#set_variable = { JAP_navy_naval_torpedo_screen_penetration_factor = 0.1 }
+set_variable = { JAP_navy_ships_at_battle_start = 0.1 }
+set_variable = { JAP_navy_navy_max_range_factor = 0.1 }
+set_variable = { JAP_navy_spotting_chance = -0.1 }
+set_variable = { JAP_navy_naval_detection = -0.1 }
+set_variable = { JAP_navy_naval_accidents_chance = 0.1 }
+set_variable = { JAP_navy_convoy_escort_efficiency = -0.15 }
+set_variable = { JAP_navy_naval_coordination = 0 }
+set_variable = { JAP_navy_naval_invasion_prep_speed = 0 }
+set_variable = { JAP_navy_amphibious_invasion = 0 }
+set_variable = { JAP_navy_naval_heavy_gun_hit_chance_factor = 0 }
+set_variable = { JAP_navy_navy_anti_air_attack_factor = 0 }
+set_variable = { JAP_navy_naval_mine_hit_chance = 0 }
+set_variable = { JAP_navy_naval_mines_damage_factor = 0 }
+set_variable = { JAP_navy_navy_org_factor = 0 }
+set_variable = { JAP_navy_experience_gain_navy_unit_factor = 0 }
+set_variable = { JAP_navy_repair_speed_factor = 0}
+set_variable = { JAP_navy_refit_speed = 0}
+set_variable = { JAP_navy_naval_ship_recovery_chance = 0}

@@ -1,0 +1,43 @@
+
+
+# [FROM.GetLeader] Accepts our Demands - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.33
+	title = SEA_japan_foreign_policy.33.t
+	desc = SEA_japan_foreign_policy.33.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# The first step has been taken
+	option = { 
+		name = SEA_japan_foreign_policy.33.a
+
+		add_political_power = 50
+
+		IF = {
+			limit = {
+				has_active_mission = JAP_kwantung_army_impatience
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_days_mission_timeout = {
+			    mission = JAP_kwantung_army_impatience
+			    days = 360 
+			}
+			hidden_effect = {
+				CHI = {
+					add_days_mission_timeout = {
+					    mission = CHI_kwantung_army_impatience_dummy
+					    days = 360 
+					}
+				}
+			}
+		}
+
+	}
+
+}

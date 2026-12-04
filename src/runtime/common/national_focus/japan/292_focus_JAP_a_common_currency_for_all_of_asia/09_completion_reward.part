@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			every_other_country = {
+				limit = {
+					is_ally_with = ROOT
+					NOT = {
+						has_idea = JAP_yen_bloc_idea
+					}
+				}
+				add_ideas = JAP_yen_bloc_idea
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = JAP_develop_the_yen_bloc_tt
+			
+		}

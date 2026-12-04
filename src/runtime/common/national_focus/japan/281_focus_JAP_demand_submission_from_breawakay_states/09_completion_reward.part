@@ -1,0 +1,68 @@
+
+
+		completion_reward = {
+				
+#			IF = {
+#				limit = {
+#					FOR = {
+#						exists = yes
+#						NOT = {
+#							is_ally_with = ROOT
+#							has_war_with = ROOT
+#						}
+#					}
+#				}
+#				FOR = {
+#					country_event = {
+#						id = SEA_japan_foreign_policy.128
+#						hours = 6
+#					}	
+#				} 
+#			}
+
+			IF = {
+				limit = {
+					PLU = {
+						exists = yes
+						NOT = {
+							is_ally_with = ROOT
+							has_war_with = ROOT
+						}
+					}
+				}
+				PLU = {
+					country_event = {
+						id = SEA_japan_foreign_policy.128
+						hours = 6
+					}	
+				} 
+			}
+
+			IF = {
+				limit = {
+#					AND = {
+#						FOR = {
+#							exists = no
+#						}
+						PLU = {
+							exists = no
+						}
+#					}
+				}
+				effect_tooltip = {
+#					FOR = {
+#						country_event = {
+#							id = SEA_japan_foreign_policy.128
+#							hours = 6
+#						}	
+#					} 
+					PLU = {
+						country_event = {
+							id = SEA_japan_foreign_policy.128
+							hours = 6
+						}	
+					} 
+				}
+			}
+			
+		}

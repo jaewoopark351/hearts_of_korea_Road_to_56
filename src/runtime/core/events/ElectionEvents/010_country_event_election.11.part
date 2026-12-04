@@ -1,0 +1,74 @@
+
+
+# Fascist Majority
+country_event = {
+	id = election.11
+	title = election.11.t
+	desc = election.11.d
+	picture = GFX_report_event_fascist_gathering
+	
+	is_triggered_only = yes
+
+	trigger = {
+		# HOK owns Korea's post-focus election flow.
+		NOT = {
+			AND = {
+				tag = KOR
+				has_completed_focus = KOR_democracy_advance_forward
+			}
+		}
+		has_government = democratic
+		fascism > 0.5
+		is_puppet = no
+		DEN_aat = no #Denmark has custom election events
+		NOR_AAT = no 
+		NOT = {
+			AND = {
+				original_tag = SPR
+				has_dlc = "La Resistance"
+			}
+			AND = {
+				original_tag = GRE
+				has_dlc = "Battle for the Bosporus"
+			}
+			AND = {
+				original_tag = TUR
+				has_dlc = "Battle for the Bosporus"
+			}
+			AND = {
+				original_tag = SWI
+				has_dlc = "By Blood Alone"
+			}
+			AND = {
+				has_dlc = "Trial of Allegiance"
+				tag = BRA
+			}
+			AND = {
+				tag = GER
+				has_completed_focus = GER_hold_new_elections
+			}
+		}
+	}
+	
+	option = {	
+		name = election.11.a
+		ai_chance = {
+			base = 75			
+		}
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+	}
+
+	option = {
+		name = election.11.b
+		ai_chance = {
+			base = 35
+		}
+		start_civil_war = {
+			ideology = fascism
+			size = 0.5
+		}
+	}
+}

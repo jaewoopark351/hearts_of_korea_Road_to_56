@@ -1,0 +1,12 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_daehanjoseongongsa_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_daehan_escort_sonar }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			country_event = { id = kor_events.5 }
+			navy_experience = 30
+			add_offsite_building = { type = dockyard level = 3 }	
+		}

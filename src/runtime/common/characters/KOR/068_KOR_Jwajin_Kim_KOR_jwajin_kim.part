@@ -1,0 +1,30 @@
+
+
+	KOR_Jwajin_Kim = {
+		name=KOR_jwajin_kim
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Jwajin_Kim"
+				small="GFX_Portrait_KOR_Jwajin_Kim_small"
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer ranger commando jaeger }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			
+			#20261114_kpopmodder: Gate new-game military unlocks by the focus and preserve legacy gook commanders.
+			visible = { 
+				OR = {
+					has_completed_focus = KOR_prepare_for_the_next_war
+					AND = {
+						has_global_flag = kor_hok_gookppong_enabled_flag
+						NOT = { has_country_flag = HOK_KOR_commander_focus_unlock_v1 }
+					}
+				}
+			}
+		}
+	}

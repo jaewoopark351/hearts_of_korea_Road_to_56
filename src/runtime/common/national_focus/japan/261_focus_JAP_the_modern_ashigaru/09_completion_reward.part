@@ -1,0 +1,37 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_the_modern_ashigaru_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			add_ideas = JAP_modern_ashigaru_idea
+
+			hidden_effect = {
+				delete_unit_template_and_units = {
+					division_template = "Ashigaru Levy"
+					disband = yes #if yes, will refund equipment/manpower.
+				}
+				set_country_flag = JAP_ashigaru_system_is_active
+				division_template = {
+					name = "Ashigaru Levy"		
+				    division_names_group = JAP_MIL_02
+				    template_counter = 113
+					role = infantry
+				    priority = 0
+					is_locked = yes
+					force_allow_recruiting = no
+					override_model = JAP_militia_entity
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 2 y = 0 }
+						militia = { x = 2 y = 1 }
+					}
+				}
+			}
+			
+		}

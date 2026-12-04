@@ -1,0 +1,18 @@
+
+		
+		KOR_gyeryongdae = {
+			picture = kor_gyeryongdae
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				max_command_power = 30	
+				planning_speed = 0.1
+			}
+		}

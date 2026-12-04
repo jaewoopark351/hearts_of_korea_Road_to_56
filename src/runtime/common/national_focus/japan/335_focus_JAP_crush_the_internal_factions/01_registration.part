@@ -1,0 +1,6 @@
+		id = JAP_crush_the_internal_factions
+		icon = GFX_focus_JAP_crush_the_internal_factions
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -1
+		y = 1
+		relative_position_id = JAP_ensure_civil_liberties

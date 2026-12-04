@@ -1,0 +1,17 @@
+
+		
+		#20261111_kpopmodder: Request the American stationing decision before granting divisions or changing defense costs.
+		completion_reward = {
+			custom_effect_tooltip = HOK_KOR_us_defense_station_request_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_country_flag = HOK_KOR_us_defense_station_requested } }
+					set_country_flag = HOK_KOR_us_defense_station_requested
+					if = {
+						limit = { country_exists = USA }
+						USA = { country_event = { id = HOK_KOR_us_defense.1 } }
+					}
+					else = { HOK_KOR_refuse_us_defense_stationing = yes }
+				}
+			}
+		}

@@ -1,0 +1,35 @@
+
+
+#	focus = {	#56 CUT FOCUS
+#		id = JAP_communist_volunteers
+#		icon = GFX_goal_generic_demand_territory
+#		prerequisite = { focus = JAP_red_brigades }
+#		x = 0
+#		y = 2
+#		relative_position_id = JAP_red_brigades
+#
+#		cost = 10
+#
+#		ai_will_do = {
+#			factor = 1
+#		}
+#
+#		available = {
+#			has_government = communism
+#		}
+#
+#		bypass = {
+#
+#		}
+#
+#		cancel_if_invalid = yes
+#		continue_if_invalid = no
+#		available_if_capitulated = no
+#
+#		search_filters = { FOCUS_FILTER_MANPOWER }
+#		completion_reward = {
+#			add_ideas = JAP_communist_volunteers
+#		}
+#	}
+
+	focus = {

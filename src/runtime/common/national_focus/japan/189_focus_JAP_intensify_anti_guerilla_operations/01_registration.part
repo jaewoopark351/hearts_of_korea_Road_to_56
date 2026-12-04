@@ -1,0 +1,6 @@
+		id = JAP_intensify_anti_guerilla_operations
+		icon = GFX_focus_generic_attack_chinese_soviets
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -1
+		y = 2
+		relative_position_id = JAP_strategic_offensives

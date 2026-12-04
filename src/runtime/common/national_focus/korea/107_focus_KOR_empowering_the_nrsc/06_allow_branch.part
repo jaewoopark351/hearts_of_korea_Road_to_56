@@ -1,0 +1,18 @@
+
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					OR = {
+						has_completed_focus = KOR_urihwangsilsaranghoe
+						has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat
+						has_completed_focus = KOR_democracy_advance_forward
+					}
+				}
+			}
+		}

@@ -1,0 +1,12 @@
+
+
+#20261011_kpopmodder: Charge GUI actions exactly once; decisions pay their visible engine cost before calling the shared helper.
+HOK_KOR_support_civic = {
+	custom_effect_tooltip = HOK_KOR_support_civic_tt
+	HOK_KOR_initialize_civic_system = yes
+	if = {
+		limit = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_civic_influence < 100 } }
+		add_political_power = -50
+		hidden_effect = { HOK_KOR_apply_support_civic = yes }
+	}
+}

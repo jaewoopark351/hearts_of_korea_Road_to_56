@@ -1,0 +1,383 @@
+	
+	on_startup = {
+		effect = {
+			CHI = {
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = CHI
+							is_claimed_by = CHI
+						}
+						NOT = {
+							is_in_array = {
+								array = CHI.core_and_claimed_states
+								value = THIS
+							}
+						}
+					}
+
+					add_to_array = { CHI.core_and_claimed_states = THIS }	
+				}
+			}
+		}
+
+		effect = {
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = MON
+						original_tag = TIB
+						original_tag = TAN
+					}
+				}
+
+				every_core_state = {
+					add_to_array = { CHI.mtac_core_states = THIS }
+				}
+			}
+		}
+	
+
+		effect = {
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = BEL
+						original_tag = FRA
+						original_tag = ENG
+						original_tag = ITA
+						original_tag = JAP
+						original_tag = HOL
+						original_tag = POR
+						original_tag = USA 
+					}
+				}
+
+				add_to_array = { CHI.nine_power_treaty_signatories = THIS}
+			}
+		}
+
+ 
+		# Soviet North Sakhalin - Resource Concessions to Japan
+		effect = { 
+			SOV = {
+				give_resource_rights = { 
+					receiver = JAP 
+					state = 655 
+				}
+			}
+		}
+
+		effect = {
+			every_country = {
+				limit = {
+					is_chinese_warlord = yes
+				}
+				
+				add_to_array = { global.is_chinese_warlord = THIS } 
+				set_variable = { press_warlord_to_become_puppet_political_power_cost = CHI.press_warlord_to_become_puppet_political_power_cost }
+				set_variable = { press_warlord_to_become_puppet_influence_points_cost = CHI.press_warlord_to_become_puppet_influence_points_cost }
+				set_variable = { press_warlord_to_become_puppet_influence_points_trigger = CHI.press_warlord_to_become_puppet_influence_points_trigger }
+
+				#This is used for IntegrationDecisions
+				set_variable = { CHI_warlord_integration_pp_cost = 50 }
+			}
+
+			YUN = {
+				set_variable = { political_power_warlord_integration_cost = 100 }
+			}
+		}
+
+		#JAPAN - Add Chinese States to an array for Strategic Offensives Decision purposes
+		effect = {
+			
+			every_state = {
+				limit = {
+					owner = {
+						is_literally_china = yes
+						controls_state = PREV
+					}
+				}
+				add_to_array = { 
+					array = JAP.JAP_strategic_offensives_targets_array 
+					value = THIS
+				}
+			}
+			
+		}
+
+		#JAPAN - Launch event that notifies about Kodoha coup and advisor protection if 1936 start date, as well as the 1936 election
+		effect = {
+			
+			IF = {
+				limit = {
+					date < "1936.2.2"
+				}
+				JAP = {
+					# The Kodoha warning
+					country_event = {
+						id = SEA_japan_popup_events.10
+						days = 2
+					}	
+					# The 1936 General Election
+					country_event = {
+						id = SEA_japan_popup_events.14
+						days = 42
+					}	
+				}
+			}
+			
+		}
+
+		#KOREA/JAPAN - Set up the resistance DMs 
+		effect = {
+			IF = {
+				limit = {
+					NOT = {
+						has_game_rule = {
+							rule = asia_colonization_status
+							option = ASIA_DECOLONIZED
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						OR = {
+							OR = { state = 918 state = 1152 }
+							OR = { state = 917 state = 1153 }
+							OR = { state = 919 state = 1150 }
+							OR = { state = 920 state = 1148 }
+							OR = { state = 527 state = 1151 }
+							state = 1144
+							OR = { state = 1145 state = 1149 }
+							state = 1146
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = KOR_resistance_against_colonial_rule_dm
+					}
+				}
+			}
+		}
+
+		# Adding in the Great Wall province effect
+		effect = {
+			IF = {
+				limit = { has_dlc = "No Compromise, No Surrender" }
+				941 = { # Andong
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 9848
+							id = 6910
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				716 = { # Liaoning
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 6804
+							id = 3849
+							id = 11808
+							id = 916
+							id = 846
+							id = 6951 #
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				609 = { # East Hebei
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 3900
+							id = 3830
+							id = 900
+							id = 9905
+							id = 11822
+							id = 6969
+							id = 3955
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				610 = { # Jehol
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 11855
+							id = 6898
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				947 = { # Jinzhou
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 3934
+							id = 11815
+							id = 11886
+							id = 6852
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				1118 = { # Hebei-Chahar
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 9776
+							id = 6904
+							id = 1590
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				621 = { # Suiyuan
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 7158
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				615 = { # Shanxi
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 12432
+							id = 10507
+							id = 4074
+							id = 1203
+							id = 4469
+							id = 12300
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				1125 = { # Yulin
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 7659
+							id = 7314
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				608 = { # Beijing
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 4140 
+							id = 1134
+							id = 9843
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				614 = { # Hebei
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 10022
+							id = 7109
+							id = 7000 #
+							id = 10053 #
+							id = 4093
+							id = 12062
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				607 = { # Henan
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 4058
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				622 = { # Shaanbei
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 10880
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				616 = { # Ningxia
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 8081
+							id = 10724
+							id = 8127
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				1123 = { # Wuwei
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 12776
+							id = 12327
+							id = 5100
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+				756 = { # Jiuquan
+					add_province_modifier = {
+						static_modifiers = { the_great_wall }
+						province = {
+							id = 2028
+							id = 7971
+						}
+					}
+					add_to_array = { global.great_wall_state = THIS }
+					set_state_flag = CHI_great_wall_raidable
+				}
+			}
+		}
+
+		effect = {
+			PRC = {
+				every_core_state = {
+					add_to_array = { global.PRC_starting_PRC_core_states = THIS }
+				}
+			}
+		}
+		effect = {
+			SPR = {
+				every_core_state = {
+					limit = {
+						is_on_continent = europe
+					}
+					add_to_array = { global.starting_SPR_european_core_states = THIS }
+				}
+			}
+		}
+	}

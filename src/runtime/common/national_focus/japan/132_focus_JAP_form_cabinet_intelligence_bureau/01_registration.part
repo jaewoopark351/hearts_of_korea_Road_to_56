@@ -1,0 +1,6 @@
+		id = JAP_form_cabinet_intelligence_bureau
+		icon = GFX_focus_generic_secret_service_agency
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 3
+		y = 1
+		relative_position_id = JAP_sea_national_spiritual_mobliization_movement

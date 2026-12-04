@@ -1,0 +1,22 @@
+
+
+SOV_launch_stalinist_counter_measure = {
+	IF = {
+		limit = {
+			NOT = { has_global_flag = SOV_soviet_civil_war_over } # Sanity check, in order not to activate more missions once the war has started
+		}
+		country_event = {
+			id = NSB_soviet_civil_war_common.004
+			days = 45 # simulating a cooldown
+			random_days = 10
+		}
+	}
+	IF = {
+		limit = { NOT = { has_country_flag = SOV_stalinist_focuses_started } } # Only first time
+		set_country_flag = SOV_stalinist_focuses_started
+		country_event = {
+			id = NSB_soviet_civil_war_common.005
+			days = 70
+		}
+	}
+}

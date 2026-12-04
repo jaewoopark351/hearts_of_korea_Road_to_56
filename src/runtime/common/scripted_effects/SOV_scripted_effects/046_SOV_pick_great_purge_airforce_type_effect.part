@@ -1,0 +1,39 @@
+
+
+SOV_pick_great_purge_airforce_type_effect = {
+	random_list = {
+		50 = { # DISSOLVE DESIGN BUREAU
+			modifier = { #Nothing left to dissolve
+				factor = 0
+				has_country_flag = SOV_mig_design_bureau_dissolved_flag
+				has_country_flag = SOV_ilyushin_design_bureau_dissolved_flag
+				has_country_flag = SOV_tupolev_design_bureau_dissolved_flag
+				has_country_flag = SOV_yakovlev_design_bureau_dissolved_flag
+			}
+			SOV_trigger_great_purge_design_bureau_dissolved_effect = yes
+		}
+		50 = { # PURGE ARIFORCE CHIEFS
+			modifier = { #No pastia no comiercio
+				factor = 0
+				has_country_flag = SOV_purged_airforce_chiefs_flag  #This purge can only happen "randomly" once, unless some air advisors are forcefully targeted in a focus or something
+				NOT = {
+					any_character = {
+						has_air_ledger = yes
+						has_character_flag = SOV_potential_target_flag
+					}
+				}
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				OR = {
+					NOT = { has_country_flag = SOV_purged_airforce_chiefs_flag } #This purge can only happen "randomly" once, unless some air advisors are forcefully targeted in a focus or something
+					any_character = {
+						has_air_ledger = yes
+						has_character_flag = SOV_potential_target_flag
+					}
+				}
+			}
+			SOV_trigger_great_purge_airforce_chiefs_effect = yes
+		}
+	}
+}

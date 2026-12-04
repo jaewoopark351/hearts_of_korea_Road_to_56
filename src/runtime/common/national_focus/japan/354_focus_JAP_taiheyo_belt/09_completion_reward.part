@@ -1,0 +1,140 @@
+
+
+		completion_reward = {
+
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = construction_tech
+				name = JAP_taiheyo_belt
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			#Kanto (Tokyo)
+			IF = {
+				limit = {
+					282 = { 
+						infrastructure < 5
+					}
+				}
+				282 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+			ELSE = {
+				282 = {
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+
+			#Tokai
+			IF = {
+				limit = {
+					532 = { 
+						infrastructure < 5
+					}
+				}
+				532 = { 
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+			ELSE = {
+				532 = { 
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+
+			#Kansai (Kyoto)
+			IF = {
+				limit = {
+					531 = { 
+						infrastructure < 5
+					}
+				}
+				531 = { 
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+			ELSE = {
+				531 = { 
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+
+			#Sanyo (Hiroshima)
+			IF = {
+				limit = {
+					529 = { 
+						infrastructure < 5
+					}
+				}
+				529 = { 
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+			ELSE = {
+				529 = { 
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+
+			#Hokubu Kyushu (Fukuoka)
+			IF = {
+				limit = {
+					528 = { 
+						infrastructure < 5
+					}
+				}
+				528 = { 
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+			ELSE = {
+				528 = { 
+					add_extra_state_shared_building_slots = 1
+					add_dynamic_modifier = { modifier = JAP_taiheyo_belt_modifier }
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_uzo_nishiyama
+				
+			
+		}

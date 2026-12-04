@@ -1,0 +1,7 @@
+
+
+
+SOV_purge_character_effect = { #Expected to be called in the character scope
+	set_character_flag = SOV_character_purged_flag
+	PREV = { retire_character = PREV }
+}

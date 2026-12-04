@@ -1,0 +1,22 @@
+
+
+# Define state as controlled for Civil War
+SOV_set_civil_war_state = {
+	custom_effect_tooltip = SOV_set_civil_war_state_tt
+
+	IF = {
+		limit = { SOV_is_left_opposition = yes }
+		FROM = { set_state_flag = SOV_left_opposition_state }
+		FROM = { clr_state_flag = SOV_is_aligning_left }
+	}
+	ELSE_IF = {
+		limit = { SOV_is_right_opposition = yes }
+		FROM = { set_state_flag = SOV_right_opposition_state }
+		FROM = { clr_state_flag = SOV_is_aligning_right }
+	}
+	ELSE_IF = {
+		limit = { SOV_is_exiles = yes }
+		FROM = { set_state_flag = SOV_exiles_state }
+		FROM = { clr_state_flag = SOV_is_aligning_exiles }
+	}
+}

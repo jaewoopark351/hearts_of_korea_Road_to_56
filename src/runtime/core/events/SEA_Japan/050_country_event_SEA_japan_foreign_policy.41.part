@@ -1,0 +1,33 @@
+
+
+# Senbu occupation law available, Wanna apply it everywhere possible? - Event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.41
+	title = SEA_japan_foreign_policy.41.t
+	desc = SEA_japan_foreign_policy.41.desc
+	picture = GFX_report_event_JAP_army_occupation
+	
+	is_triggered_only = yes
+
+	# APPLY IT EVERYWHERE TACK!
+	option = { 
+		name = SEA_japan_foreign_policy.41.a
+
+		ai_chance = {
+			base = 10
+		}
+		JAP = { set_occupation_law_where_available = senbu_occupation_law } # Set law in all countries/states where it's available.
+		custom_effect_tooltip = apply_senbu_law_tt
+	}
+
+	# NOT INTERESTED
+	option = { 
+		name = SEA_japan_foreign_policy.41.b
+
+		ai_chance = {
+			base = 0
+		}
+
+		
+	}
+}

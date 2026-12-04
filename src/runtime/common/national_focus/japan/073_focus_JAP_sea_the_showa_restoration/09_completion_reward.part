@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+
+			add_stability = 0.1
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}	
+				
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_way = yes
+
+			add_to_variable = { JAP_the_imperial_way_political_advisor_cost_factor = -0.15 tooltip = political_advisor_cost_factor_tt }
+			
+		}

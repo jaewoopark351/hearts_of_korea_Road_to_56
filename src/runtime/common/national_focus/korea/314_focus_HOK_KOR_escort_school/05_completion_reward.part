@@ -1,0 +1,11 @@
+
+		#20260921_kpopmodder: Strengthen the requested rewards while preserving other focus effects.
+		completion_reward = {
+			add_tech_bonus = {
+				name = HOK_KOR_escort_school
+				bonus = 1.0
+				uses = 2
+				category = dd_tech
+			}
+			add_ideas = HOK_KOR_escort_spirit
+		}

@@ -1,0 +1,18 @@
+
+
+##european defuse to free colonies
+country_event = {
+	id = kor_events.67
+	title = kor_events.67.t
+	desc = kor_events.67.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.67.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}

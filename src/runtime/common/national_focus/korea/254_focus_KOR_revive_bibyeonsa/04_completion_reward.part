@@ -1,0 +1,10 @@
+
+		
+		completion_reward = {
+			set_rule = { can_create_factions = yes }
+			add_trait = {
+				character = "KOR_Eun_Lee"
+				ideology = despotism
+				trait = inexperienced_imperialist
+			}
+		}

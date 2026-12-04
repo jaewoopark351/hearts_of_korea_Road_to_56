@@ -1,0 +1,17 @@
+
+		
+		completion_reward = {
+			if = {
+				limit = {
+					MAN = { is_subject_of = JAP }
+				}
+				JAP = {
+					country_event = { id = kor_events.13 days = 1 }
+				}
+			}
+			else = {
+				MAN = {
+					country_event = { id = kor_events.13 days = 1 }
+				}
+			}
+		}

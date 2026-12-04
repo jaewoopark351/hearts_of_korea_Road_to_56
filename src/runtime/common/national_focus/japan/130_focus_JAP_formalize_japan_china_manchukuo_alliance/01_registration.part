@@ -1,0 +1,6 @@
+		id = JAP_formalize_japan_china_manchukuo_alliance
+		icon = GFX_focus_GER_ally_chiang_kai_shek
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = -1
+		y = 1
+		relative_position_id = JAP_reiterate_the_three_principles_of_hirota

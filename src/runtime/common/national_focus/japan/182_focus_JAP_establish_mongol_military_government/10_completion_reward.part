@@ -1,0 +1,33 @@
+
+
+		completion_reward = {
+
+			MEN = {
+				country_event = {
+					id = SEA_japan_foreign_policy.1
+					hours = 6
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				add_political_power = 25
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				set_autonomy = {
+					target = MEN
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				MEN = {
+					drop_cosmetic_tag = yes
+					set_cosmetic_tag = MEN_mongol_military_government_tag
+				}
+			}
+			
+		}

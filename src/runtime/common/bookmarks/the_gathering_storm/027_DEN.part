@@ -1,0 +1,18 @@
+
+
+	    DEN = { # was oldest before shifting to Afghanistan
+			minor = yes
+			history = "DEN_GATHERING_STORM_DESC"
+			ideology = democratic
+			label = { country_europe }
+			ideas = {
+				DEN_King_Christian_X
+				DEN_stagnant_economy
+				DEN_Disarmed_Military
+			}
+			focuses = {
+				DEN_King_Christian_Coup
+				DEN_Scandinavian_Plan
+				DEN_Invite_the_Wehrwirtschaftsfuhrer
+			}
+		}

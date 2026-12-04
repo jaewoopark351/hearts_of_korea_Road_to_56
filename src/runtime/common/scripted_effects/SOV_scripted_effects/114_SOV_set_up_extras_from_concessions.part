@@ -1,0 +1,115 @@
+
+
+SOV_set_up_extras_from_concessions = {
+	# Extra Troops from Japan?
+	IF = {
+		limit = {
+			has_country_flag = SOV_CSW_transfer_vladivostok_flag
+			any_country_with_original_tag = {
+				original_tag_to_check = SOV
+				owns_state = 408
+			}
+		}
+		SOV_set_up_japanese_troops = yes
+	}
+	# Equipment from Japan in return for North Sakhalin
+	IF = {
+		limit = {
+			has_country_flag = SOV_CSW_transfer_sakhalin_flag
+			any_country_with_original_tag = {
+				original_tag_to_check = SOV
+				owns_state = 655
+			}
+		}
+		IF = {
+			limit = { check_variable = { SOV.SOV_japanese_rifles > 0 } }
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+				amount = SOV.SOV_japanese_rifles
+				producer = JAP
+			}
+		}
+		IF = {
+			limit = { check_variable = { SOV.SOV_japanese_guns > 0 } }
+			add_equipment_to_stockpile = {
+			    type = artillery_equipment
+				amount = SOV.SOV_japanese_guns
+				producer = JAP
+			}
+		}
+		IF = {
+			limit = { check_variable = { SOV.SOV_japanese_fighters > 0 } }
+			add_equipment_to_stockpile = {
+			    type = small_plane_airframe
+				amount = SOV.SOV_japanese_fighters
+				producer = JAP
+			}
+		}
+	}
+
+	# Advisors from Germany
+	IF = {
+		limit = {
+			has_country_flag = SOV_CSW_german_advisors_flag
+		}
+		GER = {
+			country_event = {
+				id = NSB_soviet_civil_war_common.109
+				hours = 1
+			}
+		}
+	}
+
+	# Equipment from Germany
+	IF = { 
+		limit = { 
+			has_country_flag = SOV_CSW_baku_oil_flag 
+		}
+		IF = {
+			limit = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			add_equipment_to_stockpile = { type = light_tank_equipment_2 amount = 100 producer = GER }
+		}
+		ELSE = { 
+			add_equipment_to_stockpile = { type = light_tank_chassis_2 amount = 100 producer = GER variant_name = "Panzer II Ausf. a" } 
+		}
+		add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 200 producer = GER }
+	}
+
+
+
+
+	# German Ukrainian Insurrection
+	IF = {
+		limit = {
+			has_country_flag = SOV_CSW_ukraine_germany_ready_flag
+		}
+		country_event = {
+			id = NSB_soviet_civil_war_common.114
+			hours = 1
+		}
+	}
+
+	# Adding weapons for trotsky
+	for_each_loop = {
+		array = SOV.many_weapons_array
+		value = weapons_country
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 200
+			producer = var:weapons_country
+		}
+	}
+	for_each_loop = {
+		array = SOV.some_weapons_array
+		value = weapons_country
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 50
+			producer = var:weapons_country
+		}
+	}
+}

@@ -1,0 +1,20 @@
+
+
+		COG = {
+			minor = yes
+			history = "COG_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = gotterdammerung
+			required_dlc = { "Gotterdammerung" }
+			label = { country_africa }
+			ideas = {
+				COG_the_invisible_roof
+				COG_vast_decentralized_state_idea
+				COG_force_publique_fake_idea
+			}
+			focuses = {
+				CONGO_the_heart_of_africa
+				COG_cooperate_with_the_comite_special_du_katanga
+				COG_the_african_union
+			}
+		}

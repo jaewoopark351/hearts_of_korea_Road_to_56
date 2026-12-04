@@ -1,0 +1,26 @@
+
+
+#Kims presidency
+news_event = {
+	id = newsk.6
+	title = newsk.6.title
+	desc = newsk.6.desc
+	picture = GFX_newsk_event_003
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.6.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.6.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

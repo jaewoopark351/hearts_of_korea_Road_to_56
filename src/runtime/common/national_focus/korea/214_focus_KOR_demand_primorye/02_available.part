@@ -1,0 +1,7 @@
+
+		available = {
+			is_subject = no
+			has_army_manpower = { size > 699999 }
+			not = { has_war_with = SOV }
+			has_global_flag = kor_triumph_for_the_manchuria_flag
+		}

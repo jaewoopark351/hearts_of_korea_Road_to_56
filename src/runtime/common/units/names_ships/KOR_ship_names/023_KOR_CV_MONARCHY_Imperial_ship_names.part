@@ -1,0 +1,21 @@
+
+
+KOR_CV_MONARCHY = {
+	name = "Imperial ship names"
+
+	for_countries = { KOR }
+
+	can_use = {
+		has_government = neutrality
+	}
+
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+
+	prefix = "KES "
+	fallback_name = "Carrier %d"
+
+	unique = {
+		"Solgae" "Chamsuri" "Dokdo" "Marado"
+	}
+}

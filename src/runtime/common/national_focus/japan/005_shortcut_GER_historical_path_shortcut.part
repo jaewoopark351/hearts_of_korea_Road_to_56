@@ -1,0 +1,11 @@
+
+
+	shortcut = {
+		name = GER_historical_path_shortcut
+		target = JAP_sea_purge_the_kodoha_faction
+		scroll_wheel_factor = 0.6 #Optional parameter, if left unset will use existing zoomlevel. arning: #there's no good way for this to respect client resolution.
+		trigger = {
+			always = yes
+			# If FALSE, this will not display. If true, it will not supercede allow conditions of target ocus.
+		}
+	}

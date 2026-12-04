@@ -1,0 +1,40 @@
+
+
+		bypass = {
+			OR = {
+				AND = {
+					608 = {
+						NOT = {
+							is_controlled_by = CHI
+							is_controlled_by = PRC
+							is_controlled_by = SHX
+							is_controlled_by = SND
+							is_controlled_by = HBC
+							is_controlled_by = XIC
+						}
+					}
+					597 = {
+						NOT = {
+							is_controlled_by = CHI
+							is_controlled_by = PRC
+							is_controlled_by = SHX
+							is_controlled_by = SND
+							is_controlled_by = HBC
+							is_controlled_by = XIC
+						}
+					}
+					614 = {
+						NOT = {
+							is_controlled_by = CHI
+							is_controlled_by = PRC
+							is_controlled_by = SHX
+							is_controlled_by = SND
+							is_controlled_by = HBC
+							is_controlled_by = XIC
+						}
+					}
+				}
+				has_war_with = CHI
+				has_subject = CHI
+			}
+		}

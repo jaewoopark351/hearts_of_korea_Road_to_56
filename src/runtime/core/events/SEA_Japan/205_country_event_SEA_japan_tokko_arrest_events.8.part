@@ -1,0 +1,44 @@
+
+
+# The Kyōsakusha Incident - event for JAP
+country_event = {
+	id = SEA_japan_tokko_arrest_events.8
+	title = SEA_japan_tokko_arrest_events.8.t
+	desc = SEA_japan_tokko_arrest_events.8.desc
+	picture = GFX_report_event_JAP_communists_arrested
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Follow the directe and begin mass arrests!
+	option = {
+		name = SEA_japan_tokko_arrest_events.8.a
+		ai_chance = {
+			base = 50
+		}
+
+		add_popularity = {
+			ideology = ROOT
+			popularity = 0.1
+		}	
+		add_political_power = 50
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_stability = -0.1
+
+	}
+
+	# Sweep it under the rug, it benefits us anyway
+	option = {
+		name = SEA_japan_tokko_arrest_events.8.b
+		ai_chance = {
+			base = 50
+		}
+
+		add_ideas = MAN_kyousakusha_uplifted
+
+	}
+
+}

@@ -1,0 +1,10 @@
+
+		launchable = {
+			FROM = { tag = JAP controls_province = 9950 }
+			has_war_with = FROM
+			var:target_state = {
+				is_owned_and_controlled_by = JAP
+				naval_base > 0
+				any_province_building_level = { province = { id = 9950 } building = naval_base level > 0 }
+			}
+		}

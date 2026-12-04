@@ -1,0 +1,9 @@
+
+		available = {
+			NOT = {
+				is_in_faction_with = KOR
+				is_in_faction_with = NKR
+			}
+			KOR = { NOT = { has_government = communism } }
+			NKR = { NOT = { has_government = communism } }
+		}

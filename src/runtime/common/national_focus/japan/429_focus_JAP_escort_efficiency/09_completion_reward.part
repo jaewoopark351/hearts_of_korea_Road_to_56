@@ -1,0 +1,21 @@
+
+
+		completion_reward = {
+
+			air_experience = 15
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ace = {
+				name = Tateo
+				surname = Kato
+				callsign = "God of War"
+				type = fighter_genius
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_army_and_naval_air_services = yes
+			add_to_variable = { JAP_airforce_air_escort_efficiency = 0.05 tooltip = air_escort_efficiency_tt }
+
+		}

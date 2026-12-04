@@ -1,0 +1,61 @@
+
+	
+	war_propaganda_film_industry_2 = { 
+
+		icon = generic_prepare_civil_war
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			original_tag = JAP
+			has_country_flag = has_taken_the_war_propaganda_film_industry_decision
+			has_completed_focus = JAP_fund_propaganda_films
+		}
+
+		available = { 
+			has_war_with_non_exiled_country = yes
+			OR = {
+				is_major = yes
+				any_allied_country = {
+					is_major = yes
+				}
+			}
+			IF = {
+				limit = {
+					NOT = { has_government = fascism }
+				}
+				threat > 0.5
+			}
+			ELSE = {
+				threat > 0.30
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 100 
+
+		complete_effect = {
+			effect_tooltip = {
+				add_war_support = 0.10
+			}
+			hidden_effect = {
+				country_event = political.33
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 201
+				has_war_support < 0.6
+			}
+		}
+	}
+
+}
+
+# State Shinto
+JAP_state_shintoism_decisions = {

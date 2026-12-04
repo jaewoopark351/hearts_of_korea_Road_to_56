@@ -1,0 +1,53 @@
+
+
+		completion_reward = {
+				
+			custom_effect_tooltip = JAP_guide_the_chinese_tt
+			every_country = {
+				limit = {
+					is_literally_china = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT
+						has_government = communism
+					}
+				}
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+						expire = 0
+					}	
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_ideas = JAP_senbu_idea
+
+			IF = {
+				limit = {
+					is_faction_leader = yes
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				custom_effect_tooltip = JAP_guide_the_chinese_2_tt
+				every_country = {
+					limit = {
+						is_literally_china = yes
+						has_government = communism
+						is_subject = no
+						NOT = {
+							is_ally_with = ROOT
+							has_war_with = ROOT
+						}
+					}
+					country_event = {
+						id = SEA_japan_foreign_policy.118
+						hours = 6
+						random_hours = 12
+					}	
+				}
+			}
+			
+		}

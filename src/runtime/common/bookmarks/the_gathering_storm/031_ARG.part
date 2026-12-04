@@ -1,0 +1,20 @@
+
+
+		ARG = {
+			minor = yes
+			history = ARG_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			label = { country_america }
+			ideas = {
+				ARG_infamous_decade_idea
+				ARG_roca_runciman_treaty_idea
+				ARG_towards_a_greater_argentina_idea
+			}
+			focuses = {
+				ARG_islas_del_atlantico_sur
+				ARG_a_red_south_america
+				ARG_south_american_unity
+			}
+		}

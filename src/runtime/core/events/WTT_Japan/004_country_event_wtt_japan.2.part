@@ -1,0 +1,152 @@
+
+
+#Answer from wtt_japan.1 - FROM accepts
+country_event = {
+	id = wtt_japan.2
+	title = wtt_japan.2.t
+	desc = wtt_japan.2.desc
+	picture = GFX_report_event_generic_sign_treaty3
+
+	is_triggered_only = yes
+	
+	#Accept transfer puppet
+	#Checking for puppet in decision that fires event.
+	option = {
+		name = wtt_japan.2.a
+		ai_chance = {
+			base = 10
+		}
+		effect_tooltip = {
+			if = {
+				limit = { FROM = { tag = HOL }
+				}
+				puppet = INS
+			}
+
+			if = {
+				limit = { FROM = { tag = ENG }
+				}
+				puppet = MAL
+			}
+
+			if = {
+				limit = { FROM = { tag = FRA } }
+				if = {
+					limit = { 670 = { is_fully_controlled_by = ROOT } }
+					transfer_state = 670
+				}
+				if = {
+					limit = { 671 = { is_fully_controlled_by = ROOT } }
+					transfer_state = 671
+				}
+				if = {
+					limit = { 286 = { is_fully_controlled_by = ROOT } }
+					transfer_state = 286
+				}
+				if = {
+					limit = { 741 = { is_fully_controlled_by = ROOT }
+					}
+					transfer_state = 741
+				}
+				if = {
+					limit = { 924 = { is_fully_controlled_by = ROOT }
+					}
+					transfer_state = 924
+				}
+				if = {
+					limit = { 925 = { is_fully_controlled_by = ROOT }
+					}
+					transfer_state = 925
+				}
+				if = {
+					limit = { 926 = { is_fully_controlled_by = ROOT }
+					}
+					transfer_state = 926
+				}
+				if = {
+					limit = { 927 = { is_fully_controlled_by = ROOT }
+					}
+					transfer_state = 927
+				}
+				if = {
+					limit = { 928 = { is_fully_controlled_by = ROOT }
+					}
+					transfer_state = 928
+				}
+			}
+
+			if = {
+				limit = {
+					FRI = {
+						OR = {
+							is_puppet_of = FROM
+							is_subject_of = FROM
+						}
+						controls_state = 671
+						controls_state = 286
+						controls_state = 927
+						controls_state = 928
+						VIN = {
+							exists = no
+						}												
+					}
+				}
+				VIN = {
+					transfer_state = 671
+					transfer_state = 286
+					transfer_state = 927
+					transfer_state = 928
+				}
+				ROOT = {
+					puppet = VIN
+				}
+			}
+			if = {
+				limit = {
+					FRI = {
+						OR = {
+							is_puppet_of = FROM
+							is_subject_of = FROM
+						}
+						OR = {
+							controls_state = 670
+							controls_state = 924
+							controls_state = 926
+						}
+						LAO = {
+							exists = no
+						}
+					}
+				}
+				release = LAO
+				ROOT = {
+					puppet = LAO
+				}
+			}			
+			if = {
+				limit = {
+					FRI = {
+						OR = {
+							is_puppet_of = FROM
+							is_subject_of = FROM
+						}
+						OR = {
+							controls_state = 741
+							controls_state = 925
+						}
+						CAM = {
+							exists = no
+						}
+					}
+				}
+				release = CAM
+				ROOT = {
+					puppet = CAM
+				}
+			}
+			hidden_effect = {
+				news_event = { id = wtt_news.25 hours = 6 }
+			}		
+		}		
+	}
+}

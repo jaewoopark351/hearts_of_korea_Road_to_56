@@ -1,0 +1,44 @@
+
+		completion_reward = {
+			if = {
+				limit = {
+					controls_state = 525
+				}
+				
+				525 = { # Gyeonggi
+					add_building_construction = {
+						type = anti_air_building
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			
+			if = {
+				limit = {
+					controls_state = 527
+					controls_state = 1151
+				}
+				527 = { # Pyeongan
+					add_building_construction = {
+						type = anti_air_building
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			
+			if = {
+				limit = {
+					controls_state = 920
+					controls_state = 1148
+				}
+				1148 = { # Gyeongsang
+					add_building_construction = {
+						type = anti_air_building
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+		}

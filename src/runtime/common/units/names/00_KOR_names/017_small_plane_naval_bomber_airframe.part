@@ -1,0 +1,17 @@
+
+
+	#jet_tac_bomber_equipment = {
+	#	prefix = ""
+	#	generic = { "Pokgyeok-Bihaengdan" }
+	#	generic_pattern = AIR_WING_NAME_KOR_GENERIC
+	#	unique = {
+	#	}	
+	#}
+
+	small_plane_naval_bomber_airframe = {
+		prefix = ""
+		generic = { "Haegun-Hanggongdae" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}

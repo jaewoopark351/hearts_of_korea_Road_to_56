@@ -1,0 +1,49 @@
+
+	
+
+#japan civil war
+news_event = {
+	id = kns.1
+	title = kns.1.t
+	desc = kns.1.d
+	picture = GFX_news_event_jap_japanese_civil_war
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	fire_for_sender = no
+	
+	option = {
+		name = kns.1.a
+		trigger = {
+			ROOT = {
+				has_war_with = JAP
+			}
+		}
+	}
+	
+	option = {
+		name = kns.1.b
+		trigger = {
+			ROOT = {
+				NOT = {
+					has_war_with = JAP
+					is_in_faction_with = JAP
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = kns.1.c
+		trigger = {
+			ROOT = {
+				NOT = {
+					has_war_with = JAP
+				}
+				is_in_faction_with = JAP
+			}
+		}
+	}
+}

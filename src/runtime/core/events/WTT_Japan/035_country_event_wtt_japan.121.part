@@ -1,0 +1,75 @@
+
+
+# Event for MAN: Commie JAP took Tokyo
+country_event = {
+	id = wtt_japan.121
+	title = wtt_japan.121.t
+	desc = wtt_japan.121.desc
+	picture = GFX_report_event_japanese_army_parade
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	# Annex them!
+	option = {
+		name = wtt_japan.121.a
+		ai_chance = {
+			base = 10
+		}
+		event_target:jap_civ_loser = { delete_unit_template_and_units = { division_template = "Japanese Loyalist Regiment" } }
+		FROM = {
+			delete_unit_template_and_units = { division_template = "Japanese People's Regiment" }
+			delete_unit_template_and_units = { division_template = "Soviet Volunteers" }
+			transfer_state = 529
+			transfer_state = 530
+			transfer_state = 528
+			transfer_state = 1147
+			transfer_state = 282
+			transfer_state = 531
+			transfer_state = 533
+			transfer_state = 536
+			transfer_state = 555
+			#transfer_state = 1018	#56 - Shanland which is in Myanmar
+			transfer_state = 526
+			transfer_state = 1107
+			transfer_state = 1105
+			transfer_state = 537
+			country_event = { id = wtt_japan.122 }
+		}
+		if = {
+			limit = {
+				SOV = { has_country_flag = sent_volunteers_to_JAP }
+			}
+			effect_tooltip = {
+				SOV = { add_manpower = 105000 }
+			}
+			country_event = { id = wtt_japan.124 }
+		}
+		annex_country = { target = event_target:jap_civ_loser transfer_troops = yes }
+		set_cosmetic_tag = MAN_kwantung_army
+		hidden_effect = {
+			set_country_flag = MAN_kwantung_army_took_control_flag
+		}
+	}
+
+	# This is not our fight.
+	option = {
+		name = wtt_japan.121.b
+		ai_chance = {
+			base = 0
+		}
+		FROM = {
+			annex_country = { target = event_target:jap_civ_loser }
+			country_event = { id = wtt_japan.123 }
+		}
+		if = {
+			limit = {
+				SOV = { has_country_flag = sent_volunteers_to_JAP }
+			}
+			effect_tooltip = {
+				SOV = { add_manpower = 105000 }
+			}
+			country_event = { id = wtt_japan.124 }
+		}
+	}
+}

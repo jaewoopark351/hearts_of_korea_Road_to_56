@@ -1,0 +1,72 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_cosmetic_tag = JAP_army_dominant
+				}
+				set_cosmetic_tag = JAP_greater_army_dominant_fascism
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE_IF = {
+				limit = {
+					has_cosmetic_tag = JAP_navy_dominant
+				}
+				set_cosmetic_tag = JAP_greater_navy_dominant_fascism
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE_IF = {
+				limit = {
+					has_cosmetic_tag = JAP_emperor_dominant
+				}
+				set_cosmetic_tag = JAP_greater_emperor_dominant_fascism
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE_IF = {
+				limit = {
+					has_cosmetic_tag = JAP_tohokai_rule
+				}
+				set_cosmetic_tag = JAP_greater_tohokai_rule
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE = {
+				# For tooltip pruposes before heading down the tree 
+				effect_tooltip = {
+					set_cosmetic_tag = JAP_greater_army_dominant_fascism
+					custom_effect_tooltip = generic_skip_one_line_tt
+				}
+			}
+			
+			add_ideas = JAP_the_eternal_kingdom_idea
+			custom_effect_tooltip = JAP_the_eternal_kingdom_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_country_leader_trait = JAP_protector_of_the_eternal_kingdom
+
+			#custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_state = {
+				limit = {
+					NOT = {
+						is_core_of = ROOT
+					}
+					OR = {
+						state = 655
+						state = 648
+						state = 647
+						state = 684
+						state = 633
+						state = 638
+						state = 629
+						state = 631
+						state = 632
+						state = 630
+						state = 646
+					}
+				}
+				add_core_of = ROOT
+			}
+			
+		}

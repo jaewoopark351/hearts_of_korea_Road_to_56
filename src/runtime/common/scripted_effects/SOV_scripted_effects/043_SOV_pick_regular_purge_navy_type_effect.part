@@ -1,0 +1,48 @@
+
+
+SOV_pick_regular_purge_navy_type_effect = {
+	set_temp_variable = { SOV_random_purge_test = 0 } #Testing purposes (to see if/when all those conditions fail)
+	random_list = {
+		33 = { # ADMIRAL ACCUSED
+			modifier = { #No pastia no comiercio
+				factor = 0
+				NOT = {
+					any_navy_leader = {
+						SOV_character_can_be_purged = yes
+						NOT = { has_trait = trait_SOV_stalinist }
+					}
+				}
+			}
+			modifier = { #Someone is a potential target
+				factor = 2
+				any_navy_leader = {
+					has_character_flag = SOV_potential_target_flag
+				}
+			}
+			SOV_trigger_regular_purge_admiral_accused_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		33 = { # CONSPIRACY IN THE ACADEMY - NAVY
+			modifier = {
+				factor = 0
+				has_idea = SOV_anti_soviet_military_thinking_banned_navy
+			}
+			SOV_trigger_regular_purge_naval_conspiracy_in_the_academy_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+		33 = { # ANTI-SABOTEUR CAMPAIGN - NAVY
+			modifier = {
+				factor = 0
+				has_idea = SOV_shipyard_staff_purged
+			}
+			SOV_trigger_regular_purge_naval_anti_saboteur_campaign_effect = yes
+			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
+		}
+	}
+	if = { #TEST
+		limit = {
+			check_variable = { SOV_random_purge_test = 0 }
+		}
+		#log = "RANDOM PURGE FAILED. NO VALID PURGE AVAILABLE"
+	}
+}

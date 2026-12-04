@@ -1,0 +1,295 @@
+
+
+
+#NAVAL AIRCRAFT MANUFACTURER - Based on Junkers / Ilyushin
+generic_naval_aircraft_organization = {
+	icon = GFX_idea_generic_air_manufacturer_1
+
+	allowed = {
+		always = no # Archetype only - countries using it have their own verisons
+	}
+
+	equipment_type = {
+		small_plane_naval_bomber_airframe
+		cv_small_plane_airframe
+		cv_small_plane_cas_airframe
+		cv_small_plane_naval_bomber_airframe
+	}
+
+	research_categories = { mio_cat_all_naval_bomber_and_modules }
+
+	tree_header_text = {
+		text = mio_header_operational_department
+		x = 1
+	}
+	
+	tree_header_text = {
+		text = mio_header_design_department
+		x = 4
+	}
+
+	tree_header_text = {
+		text = mio_header_engines_department
+		x = 7
+	}
+
+	initial_trait = {
+		name = generic_mio_initial_trait_naval_aircraft_designer
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_navigation_equipment
+		name = generic_mio_trait_navigation_equipment
+		icon = GFX_generic_mio_trait_icon_reliability
+
+		position = { x=4 y=0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_patrol_fuel_tanks
+		name = generic_mio_trait_patrol_fuel_tanks
+		icon = GFX_generic_mio_trait_icon_naval_range
+
+		position = { x=-4 y=1 }
+		relative_position_id = generic_mio_trait_navigation_equipment
+
+		all_parents = { generic_mio_trait_navigation_equipment }
+
+		mutually_exclusive = { generic_mio_trait_internal_torpedo_mountings }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe cv_small_plane_naval_bomber_airframe }
+
+		equipment_bonus = {
+			air_range = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_internal_torpedo_mountings
+		name = generic_mio_trait_internal_torpedo_mountings
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_patrol_fuel_tanks
+
+		all_parents = { generic_mio_trait_navigation_equipment }
+
+		mutually_exclusive = { generic_mio_trait_patrol_fuel_tanks }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe cv_small_plane_naval_bomber_airframe }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_high_speed_torpedo_release # could be evasion against ships too
+		name = generic_mio_trait_high_speed_torpedo_release
+		icon = GFX_generic_mio_trait_icon_torpedo_attack
+
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_patrol_fuel_tanks
+
+		any_parent = { generic_mio_trait_patrol_fuel_tanks generic_mio_trait_internal_torpedo_mountings }
+
+		mutually_exclusive = { generic_mio_trait_radio_navigation_patrolling }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe mio_cat_eq_all_cv_aircraft large_plane_maritime_patrol_plane_airframe }
+
+		equipment_bonus = {
+			naval_strike_targetting = 0.05
+		}
+	}	
+
+	trait = {
+		token = generic_mio_trait_radio_navigation_patrolling
+		name = generic_mio_trait_radio_navigation_patrolling
+		icon = GFX_generic_mio_trait_icon_surface_detection
+
+		position = { x=2 y=1 }
+		relative_position_id = generic_mio_trait_patrol_fuel_tanks
+
+		any_parent = { generic_mio_trait_patrol_fuel_tanks generic_mio_trait_internal_torpedo_mountings }
+
+		limit_to_equipment_type = { small_plane_naval_bomber_airframe cv_small_plane_naval_bomber_airframe }
+
+		mutually_exclusive = { generic_mio_trait_high_speed_torpedo_release }
+
+		equipment_bonus = {
+			surface_detection = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_reinforced_fuselage
+		name = generic_mio_trait_reinforced_fuselage
+		icon = GFX_generic_mio_trait_icon_reliability
+
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_navigation_equipment
+
+		all_parents = { generic_mio_trait_navigation_equipment }
+
+		equipment_bonus = {
+			reliability = 0.05
+			air_defence = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_agility_wing_design
+		name = generic_mio_agility_wing_design
+		icon = GFX_generic_mio_trait_icon_air_agility
+
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_reinforced_fuselage
+
+		all_parents = { generic_mio_trait_reinforced_fuselage }
+
+		mutually_exclusive = { generic_mio_strength_wing_design }
+
+		equipment_bonus = {
+			air_range = 0.05
+			air_agility = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_strength_wing_design
+		name = generic_mio_strength_wing_design
+		icon = GFX_generic_mio_trait_icon_defense
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_reinforced_fuselage
+
+		all_parents = { generic_mio_trait_reinforced_fuselage }
+
+		mutually_exclusive = { generic_mio_agility_wing_design }
+
+		equipment_bonus = {
+			air_range = 0.05
+			air_defence = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_high_capacity_ammunition_stores
+		name = generic_mio_high_capacity_ammunition_stores
+		icon = GFX_generic_mio_trait_icon_anti_air_attack
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_agility_wing_design
+
+		all_parents = { generic_mio_agility_wing_design }
+
+		equipment_bonus = {
+			air_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_larger_bomb_loads
+		name = generic_mio_larger_bomb_loads
+		icon = GFX_generic_mio_trait_icon_air_ground_attack
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_strength_wing_design
+
+		all_parents = { generic_mio_strength_wing_design }
+
+		equipment_bonus = {
+			air_ground_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_air_cooled_engines
+		name = generic_mio_air_cooled_engines
+		icon = GFX_generic_mio_department_icon_plane_cv_naval_bomber_engine
+
+		position = { x=3 y=1 }
+		relative_position_id = generic_mio_trait_navigation_equipment
+
+		all_parents = { generic_mio_trait_navigation_equipment }
+
+		limit_to_equipment_type = {
+			cv_small_plane_airframe
+			cv_small_plane_cas_airframe
+			cv_small_plane_naval_bomber_airframe
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			air_defence = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_multi_stage_super_charger
+		name = generic_mio_multi_stage_super_charger
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_air_cooled_engines
+
+		all_parents = { generic_mio_air_cooled_engines }
+
+		limit_to_equipment_type = {
+			cv_small_plane_airframe
+		}
+
+		equipment_bonus = {
+			air_agility = 0.05
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_water_injection
+		name = generic_mio_water_injection
+		icon = GFX_generic_mio_trait_icon_fuel_consumption
+
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_multi_stage_super_charger
+
+		all_parents = { generic_mio_multi_stage_super_charger }
+
+		limit_to_equipment_type = {
+			cv_small_plane_airframe
+		}
+
+		equipment_bonus = {
+			fuel_consumption = -0.05
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_advanced_materials
+		name = generic_mio_advanced_materials
+		icon = GFX_generic_mio_department_icon_plane_cv_naval_bomber_production
+
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_water_injection
+
+		all_parents = { generic_mio_water_injection }
+
+		production_bonus = {
+			production_cost_factor = -0.1
+			production_resource_need_factor = 0.1
+		}
+	}
+}

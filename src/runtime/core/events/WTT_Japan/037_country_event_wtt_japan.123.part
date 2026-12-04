@@ -1,0 +1,19 @@
+
+
+# Event for JAP: MAN does not take rest of Japan but war is over
+country_event = {
+	id = wtt_japan.123
+	title = wtt_japan.123.t
+	desc = wtt_japan.123.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# Annex them!
+	option = {
+		name = wtt_japan.123.a
+		effect_tooltip = {
+			annex_country = { target = event_target:jap_civ_loser }
+		}
+	}
+}

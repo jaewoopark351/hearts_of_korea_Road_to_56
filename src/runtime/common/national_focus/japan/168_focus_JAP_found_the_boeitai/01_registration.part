@@ -1,0 +1,6 @@
+		id = JAP_found_the_boeitai
+		icon = GFX_focus_generic_manpower
+		#mutually_exclusive = { focus = JAP_yamamotos_premiership focus = JAP_the_crysanthemum_throne }
+		x = 0
+		y = 2
+		relative_position_id = JAP_tojos_premiership

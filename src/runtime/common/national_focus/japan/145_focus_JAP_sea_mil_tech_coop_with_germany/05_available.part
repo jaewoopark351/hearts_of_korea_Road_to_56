@@ -1,0 +1,9 @@
+
+
+		available = {
+			is_subject = no
+			GER = {
+				has_government = ROOT
+			}
+			NOT = { has_war_with = GER }
+		}

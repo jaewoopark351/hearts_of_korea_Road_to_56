@@ -1,0 +1,6 @@
+
+		#20260921_kpopmodder: Strengthen the requested rewards while preserving other focus effects.
+		completion_reward = {
+			add_political_power = 150
+			custom_effect_tooltip = HOK_KOR_regional_industry_fund_tt
+		}

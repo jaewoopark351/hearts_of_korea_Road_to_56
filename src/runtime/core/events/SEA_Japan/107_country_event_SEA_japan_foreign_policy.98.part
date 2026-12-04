@@ -1,0 +1,27 @@
+
+
+# FROM agrees to get the trade spirit - event for JAP
+country_event = { 
+	id = SEA_japan_foreign_policy.98
+	title = SEA_japan_foreign_policy.98.t
+	desc = SEA_japan_foreign_policy.98.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Naisu
+		name = SEA_japan_foreign_policy.98.a	
+
+		effect_tooltip = {
+			FROM = {
+				add_ideas = JAP_customs_union_trade_idea
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = JAP_trading_partners
+				}
+			}
+		}
+
+	}
+
+}

@@ -1,0 +1,79 @@
+
+
+# The Rise of Khorloogiin Choibalsan - event for MON 
+country_event = {
+	id = SEA_japan_popup_events.44
+	title = SEA_japan_popup_events.44.t
+	desc = SEA_japan_popup_events.44.desc
+	picture = GFX_report_event_SOV_mongolia_cavalry
+
+	trigger = {
+
+		NOT = {
+			has_global_flag = MON_choibalsan_ascended_flag
+		}
+
+		tag = MON
+		
+		date > 1939.1.1
+
+		has_dlc = "No Compromise, No Surrender"
+
+		has_government = communism
+		
+		NOT = {
+			has_country_leader = {
+				ruling_only = yes
+				character = MON_khorloogiin_choibalsan
+			}	
+		}
+		
+	}
+
+	mean_time_to_happen = { days = 35 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = MON_choibalsan_ascended_flag 
+		}
+	}
+
+	option = {
+		name = SEA_japan_popup_events.44.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_country_leader_role = {
+			character = MON_khorloogiin_choibalsan
+			promote_leader = yes
+			country_leader = {
+				ideology = stalinism
+				expire = "1948.1.1.12"
+				traits = { MON_pan_mongolian_stalinist } 
+			}
+		}	
+
+	}
+
+	option = {
+		name = SEA_japan_popup_events.44.b
+		ai_chance = {
+			base = 0
+			
+			modifier = {
+				add = 50
+				is_historical_focus_on = no
+			}
+			
+		}
+
+		add_political_power = 150 
+
+	}
+
+}

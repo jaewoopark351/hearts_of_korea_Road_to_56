@@ -1,0 +1,47 @@
+
+		
+		completion_reward = {
+			set_technology = { penal_infantry = 1 popup = yes }
+				
+			division_template = {
+				name = "Hyeongbeol-Budae"
+				division_names_group = KOR_INF_02
+				
+				regiments = {
+					penal_battalion = { x = 0 y = 0 }
+					penal_battalion = { x = 0 y = 1 }
+					penal_battalion = { x = 0 y = 2 }
+					penal_battalion = { x = 1 y = 0 }
+					penal_battalion = { x = 1 y = 1 }
+					penal_battalion = { x = 1 y = 2 }
+					penal_battalion = { x = 2 y = 0 }
+					penal_battalion = { x = 2 y = 1 }
+					penal_battalion = { x = 2 y = 2 }
+				}
+			}
+			
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 525 } #Gyeonggi
+				create_unit = {
+					division = "name = \"Je 41 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 42 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 43 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 44 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 45 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
+					owner = KOR
+				}
+			}
+		}

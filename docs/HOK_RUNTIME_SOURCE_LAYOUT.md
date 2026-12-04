@@ -1,0 +1,82 @@
+# 런타임 소스와 편집 원본 안내
+
+2026-12-03, Asia/Seoul. 원본 HOK와 편집 구조를 맞춘 뒤의 안내다. **런타임 텍스트·조각·도구·생성 담당을 수정하기 전에** 이 문서와 [구현·실제 검증 기록](implementation/2026-12-03-donor-aligned-refactoring.md)을 읽는다. [계획](plans/2026-12-03-project-refactoring-plan.md)의 원복 직후 상태와 후속 구현을 구분하며, 현재 요청의 작업 모드는 [AGENTS.md](../AGENTS.md)를 따른다.
+
+## 편집할 위치 찾기
+
+기능의 기존 ID 또는 게임 파일 경로를 찾고 [원본·호환판 대응 인덱스](data/HOK_RT56_REFACTOR_SOURCE_INDEX.json)를 확인한다. 중점·결정·scripted effect/trigger·사건은 `feature_correspondence.features[].id`에서 현재 `compat_editable`과 원본 `donor_candidates[].editable`을 직접 대조한다. 이 표는5개 DB의2,133개 실제 정의 위치를 다루며, 같은 ID의 반복 정의는 위치를 따로 기록한다. 원본 대응이 없는 항목은 이유를 따른다.
+
+파일 단위로는 `files[].original_path`, `runtime_outputs`, `editable_source`를 확인한다. `original_path`는 리팩터링 이전 호환판 경로이며, 실제 게임 파일과 편집 위치는 해당 행의 현재 관계를 따른다. 생성 출력의 맨 위 헤더 필드나 shortcut을 기능 ID로 세지 않는다.
+
+| 구분 | 실제 편집 위치 | 게임에 전달할 위치 |
+|---|---|---|
+| `generated` | [runtime manifest](../src/runtime_manifest.json)의 해당 `path`에 연결된 `parts` | 같은 항목의 기존 엔진 출력 경로 |
+| `native_definition_sources` | 인덱스의 `editable_source.paths`에 있는 개별 정의 파일 | 같은 파일. 예전 파일에는 등록 껍데기·첫 정의가 남을 수 있음 |
+| 단일 책임으로 유지한 항목 중 생성 담당이 있는 파일 | `prior_writer`의 담당 도구·고정 입력과 해당 기능의 구현 기록 | 기존 생성 출력. 작은 파일도 직접 편집 대상으로 가정하지 않음 |
+| 직접 정의·자산·전역 테이블로 유지한 항목 | 인덱스에 기록한 직접 파일 또는 해당 입력·담당 도구 | 기존 엔진 경로와 참조 계약 |
+
+조립 대상의 편집 원본은 `src/runtime/common/`, `core/`, `presentation/`에 둔다. 생성 출력을 직접 수정하면 원본과 출력이 달라진다. 새 조각을 수정한 뒤에는 공통 조립 도구로 출력에 반영한다. 검색 결과의 원본과 출력은 서로 다른 역할이다.
+
+## 원본과 맞춘 부분과 필요한 차이
+
+공통 HOK의 폴더 깊이·파일 이름·역할명·분할 방식은 실제 원본을 우선 따른다. 중점은 트리 경로 바로 아래의 `<번호>_focus_<ID>/`에서 `registration`, `prerequisite`, `available`, `completion_reward`, `ai_will_do` 등을 찾는다. 원본에 없는 중간 트리 폴더나 별도 AI 역할 이름을 추가하지 않는다. 번호는 현재 선언 순서에 따라 달라질 수 있으며 기능 ID가 대응의 기준이다.
+
+독립적으로 등록할 수 있고 기존 생성 담당이 없는 정의는 원본의 개별 파일 이름에 맞췄다. 기존 RT56 writer·후속 처리·고정 출력 계약이 있는 정의는 같은 의미의 원본 역할·이름을 편집 조각에 사용하고 엔진 출력을 보존했다. 각 예외는 인덱스의 `prior_writer`, `reason`, 원본 편집 위치에서 확인한다.
+
+한 정책의 종속 조건·표식이나 한 명령의 대상·매개변수는 함께 관리한다. 원본의 새 콘텐츠·helper ID를 가져와 현재 동작을 바꾸지 않으며, 기존 inline 처리는 대응 위치와 함께 유지한다.
+
+영어·한국어는 호환판의 기존 실제 본문을 각각 보존한다. 원본의 두 채널 한국어 공통 본문 정책을 이식하지 않는다. `sound/r56_vo_Korean.asset`의 RT56 category/schema와 HOK 음성 병합도 단일 출력 계약을 유지한다. 지도·그림·모델·음원 바이너리는 기존 위치와 바이트를 유지한다.
+
+## 조립 도구
+
+공통 도구의 경로와 주요 API는 원본 HOK를 따른다.
+
+| 경로 | 역할 |
+|---|---|
+| [build_runtime.py](../tools/build_runtime.py) | 기본 읽기 전용 확인과 명시적인 출력 갱신 CLI |
+| [paths.py](../tools/runtime_sources/paths.py) | 허용 상대 경로·확장자·저장소 이탈·symlink/junction 검사 |
+| [manifest.py](../tools/runtime_sources/manifest.py) | 선언 형식·중복·누락·미등록 조각과 순서 검증 |
+| [assembler.py](../tools/runtime_sources/assembler.py) | `assemble(root, manifest_path)`로 모든 입력을 읽고 순서대로 바이트 결합 |
+
+저장소 루트에서 사용하는 명령은 다음과 같다. 실행은 해당 요청의 모드와 범위에서 허용됐을 때만 수행한다.
+
+```powershell
+python -B tools/build_runtime.py --check
+python -B tools/build_runtime.py --write
+```
+
+기본 모드는 `--check`이며 파일을 쓰지 않는다. `--write`는 입력·경로와 현재 출력의 비교를 마친 뒤 달라진 등록 출력만 쓴다. 여러 파일 쓰기 중 OS 실패까지 일괄 롤백하는 기능은 아니다. 게임 실행에 필요한 파일은 저장소에 남아 있으므로 게임 시작 자체에 Python이 필요하지 않다.
+
+`.part`는 부분 문법을 포함할 수 있다. 조립은 manifest의 순서대로 **원래 바이트를 연결**하며 파싱·정렬·재직렬화·중복 키 제거를 하지 않는다. 필요한 개행·BOM·locale header·주석·반복 명령은 편집 원본이 가진다. 파일명 정렬로 manifest 순서를 대체하지 않는다. `.gitattributes`의 조각·출력 줄끝 규칙도 함께 유지한다.
+
+## RT56 생성 도구와 과거 계약
+
+기존 `tools/*.py`는 명령·import 입구로 유지한다. 내부 코드 위치는 [도구 소스 인덱스](../tools/hok_rt56/module_index.json)의 원래 경로·심볼·책임을 따라 찾는다. `tools/hok_rt56/`의 책임별 Python 소스는 기존 입구의 같은 namespace에 순서대로 구성하며 각 파일을 독립 import API로 취급하지 않는다.
+
+기존 writer의 읽기·source pin·lock·preflight·raw 출력 검사는 유지한다. 새 원본이 기존 출력 계약과 달라진 상태에서 과거 생성 명령이 편집 내용을 무시하거나 덮어쓰지 않도록, [명시된 쓰기 경계](../tools/hok_rt56/runtime_guard.py)는 등록된 원본과 출력의 기준을 확인하고 명확하게 거부한다. 표준 `Path`를 바꾸거나 현재 읽기를 과거 바이트로 전역 투영하지 않는다.
+
+조각을 편집했다면 `build_runtime.py --write`와 `--check`로 반영한다. 이후 기존 게임 내용 자체를 바꾸는 작업은 해당 기능의 과거 출력 계약 전환과 별도 검증을 함께 다룬다. 조립 일치가 기존 source pin·게임 의미·UI·효과·저장 검증을 대신하지 않는다.
+
+## 개별 정의 이관과 원장
+
+[개별 정의 이관 기록](data/HOK_RT56_NATIVE_SOURCE_TRANSITIONS.json)은 기존8개 파일의 정의를51개 실제 엔진 파일로 나눈 구조 변경과 원래 바이트를 재구성하는 위치를 기록한다. 기존 ID·정의 본문·순서를 보존하고 RT56·바닐라의 새 정확 경로 충돌을 확인했다. 이는 새 기능 추가나 기존 저장 호환의 증거가 아니다.
+
+이관 후 통합 원장은 기존 HOK source 행과 출처를 유지하면서 여러 출력 경로·해시를 연결한다. 현재 이관 범위의 원장을 명시적으로 확인·갱신하는 명령은 다음과 같다.
+
+```powershell
+python -B tools/build_integration_manifest.py --check --refactor-only
+python -B tools/build_integration_manifest.py --refactor-only --apply
+```
+
+이 경로의 재구성은 등록된 개별 정의 이관을 원장에서 추적하기 위한 제한된 처리다. 원본의 source hash를 바꾸거나 다른 생성기·검사의 읽기를 대신하지 않는다. 개별 정의의 게임 내용을 이후 변경한다면 그 변경의 소유권·원장·기존 보존 기준 전환도 해당 작업에서 명시적으로 다룬다.
+
+## 수정 후 기록할 것
+
+기능 ID → 원본 편집 위치 → 호환판 편집 위치 → 생성 담당 → 게임 출력의 대응을 갱신한다. 경로·역할·분리 방식이 다르면 필요한 이유를 기록한다. 조각 이동·도구 이동과 실제 엔진 등록 파일 분리의 검증을 구분하고, 화면·효과·정상 진행·저장 확인은 각각 실제 관측 범위만 보고한다.
+
+- 현지화·표식/변수 표시 경로를 검토·변경할 때는 [현지화 스킬](skills/hok-rt56-localisation-review/SKILL.md)과 [변경 영향 절차](HOK_CHANGE_COVERAGE_REVIEW.md)를 읽는다.
+- 실제 지리 참조를 검토·변경할 때는 [주 참조 스킬](skills/hok-rt56-state-reference-review/SKILL.md)과 기존 ID·분할 대응 계약을 읽는다.
+- 생성 담당·호출 관계를 바꿀 때는 [구조 목차](architecture/README.md)와 [생성 설명](architecture/source-and-generation.md)을 읽는다.
+- 외부 입력·과거 자료를 다시 사용할 때는 [개발 자료 안내](HOK_DEVELOPMENT_ARTIFACT_ARCHIVE.md)를 읽는다. 활성 source cache는 고정 입력이며 시험 출력이 아니다.
+
+이번 기준 사본·검사·보고서는 `C:\hoi\test\hok-rt56-aligned-refactor-20261203-01\`에 있다. 원복 전 자료와 이번 소스·실행 결과를 구분한다. 기존 저장소 캐시는 미결 정리로 보존하며 릴리스가 별도로 승인되면 개발 원본·도구·시험 자료를 제외한 명시적 런타임 목록으로 패키지를 준비한다. manifest는 조립 목록이며 전체 공개 패키지 목록이 아니다.

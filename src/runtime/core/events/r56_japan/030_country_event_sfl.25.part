@@ -1,0 +1,84 @@
+
+
+#jap demo cabinet discuss indochina
+country_event = {
+	id = sfl.25
+	title = sfl.25.t
+	desc = sfl.25.d
+	picture = GFX_report_event_china_politicians_captured
+	
+	trigger = {
+		original_tag = JAP
+		has_government = democratic
+		has_global_flag = jap_civil_war_sf
+		has_civil_war = no
+		670 = {
+			owner = { original_tag = JAP }
+		}
+		671 = {
+			owner = { original_tag = JAP }
+		}
+		286 = {
+			owner = { original_tag = JAP }
+		}
+		741 = {
+			owner = { original_tag = JAP }
+		}
+	}
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = { days = 11 }
+	
+	option = {
+		ai_chance = { base = 50 }
+		name = sfl.25.a
+		FRA = {
+			country_event = { id = sfl.26 hours = 7 }
+		}
+	}
+	
+	option = {
+		ai_chance = { 
+			base = 50
+			modifier = {
+				CHI = {
+					strength_ratio = {
+						tag = JAP
+						ratio > 0.5
+					}
+				}
+				add = 20
+			}
+			modifier = {
+				CHI = {
+					ic_ratio = { 
+						tag = JAP 
+						ratio > 0.5
+					}
+				}
+				add = 20
+			}
+		}
+		name = sfl.25.b
+		trigger = {
+			always = no
+		}
+		CHI = {
+			country_event = { id = sfl.26 hours = 7 }
+		}
+		effect_tooltip = {
+			FRA = {
+				country_event = { id = sfl.27 hours = 7 }
+			}
+		}
+	}
+	
+	option = {
+		ai_chance = { base = 0 }
+		name = sfl.25.c
+		FRA = {
+			country_event = { id = sfl.27 hours = 10 }
+		}
+	}
+}

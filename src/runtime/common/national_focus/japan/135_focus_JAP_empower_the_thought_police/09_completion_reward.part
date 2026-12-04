@@ -1,0 +1,27 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				swap_ideas = {
+					remove_idea = JAP_tokko_idea_lar
+					add_idea = JAP_tokko_idea_lar_2
+				}	
+				#custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE = {
+				swap_ideas = {
+					remove_idea = JAP_tokko_idea_no_lar
+					add_idea = JAP_tokko_idea_no_lar_2
+				}
+				#custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_genki_abe
+				
+			
+		}

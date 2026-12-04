@@ -1,0 +1,10 @@
+		id = KOR_agitate_nationalist
+		icon = GFX_goal_generic_military_deal
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_revive_bibyeonsa
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -2
+		y = 1
+		
+		cost = 5
+		available_if_capitulated = yes

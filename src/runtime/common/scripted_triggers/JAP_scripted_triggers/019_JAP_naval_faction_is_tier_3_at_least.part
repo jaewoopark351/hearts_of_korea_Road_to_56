@@ -1,0 +1,7 @@
+
+JAP_naval_faction_is_tier_3_at_least = {
+	OR = {
+		JAP_naval_faction_is_tier_3 = yes
+		JAP_naval_faction_is_tier_4 = yes
+	}
+}

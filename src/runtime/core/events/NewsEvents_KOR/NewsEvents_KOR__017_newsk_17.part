@@ -1,0 +1,26 @@
+
+
+#coronation of lee eun(eok)
+news_event = {
+	id = newsk.17
+	title = newsk.17.title
+	desc = newsk.17.desc
+	picture = GFX_newsk_event_015
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.17.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.17.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

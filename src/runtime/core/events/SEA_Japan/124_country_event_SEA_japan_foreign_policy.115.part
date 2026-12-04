@@ -1,0 +1,99 @@
+
+
+# Japans asks to take overlordship over our colonial subject - event for Overlord of a subject in Asia
+country_event = {
+	id = SEA_japan_foreign_policy.115
+	title = SEA_japan_foreign_policy.115.t
+	desc = SEA_japan_foreign_policy.115.desc
+	picture = GFX_report_event_japanese_transport_soldiers
+
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# Accept transfer of puppet
+	# Checking for the puppet in decision that fires event
+	option = {
+		name = SEA_japan_foreign_policy.115.a
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = 5
+				has_opinion = {
+					target = FROM
+					value > 74
+				}	
+			}
+		}
+
+		FROM = { 
+			country_event = { 
+				id = SEA_japan_foreign_policy.116 
+				days = 1 
+			} 
+		}
+		effect_tooltip = {
+			random_country = {
+				limit = {
+					is_subject_of = ROOT
+					has_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+				}
+				FROM = {
+					puppet = PREV
+				}
+			}
+		}
+
+	}
+
+	#Refuse
+	option = {
+		name = SEA_japan_foreign_policy.115.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 5
+				has_opinion = {
+					target = FROM
+					value < 50
+				}	
+			}
+			modifier = {
+				add = 5
+				has_opinion = {
+					target = FROM
+					value < 25
+				}	
+			}
+			modifier = {
+				add = 10
+				has_opinion = {
+					target = FROM
+					value < 0
+				}	
+			}
+		}
+
+		FROM = { 
+			country_event = { 
+				id = SEA_japan_foreign_policy.117 
+				days = 1 
+			} 
+		}
+		effect_tooltip = {
+			every_subject_country = {
+				limit = {
+					has_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+				}
+				FROM = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+						expire = 0
+					}	
+				}
+			}
+		}
+
+	}
+}

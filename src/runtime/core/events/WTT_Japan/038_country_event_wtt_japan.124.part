@@ -1,0 +1,16 @@
+
+
+# Event for SOV: war is over, volunteers return home.
+country_event = {
+	id = wtt_japan.124
+	title = wtt_japan.124.t
+	desc = wtt_japan.124.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+	
+	option = {
+		name = excellent
+		SOV = { add_manpower = 90143 }
+	}
+}

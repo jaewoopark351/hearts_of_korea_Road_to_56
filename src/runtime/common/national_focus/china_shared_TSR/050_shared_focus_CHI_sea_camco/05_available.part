@@ -1,0 +1,15 @@
+
+
+	available = {
+		OR = {
+			AND = {
+				has_completed_focus = CHI_sea_british_cooperation
+				ENG_will_support = yes
+			}
+			AND = {
+				has_completed_focus = CHI_sea_mission_to_the_us
+				USA_will_support = yes
+			}
+		}
+		is_subject = no
+	}

@@ -1,0 +1,36 @@
+
+
+		available = {
+			OR = {
+				AND = {
+					has_country_flag = JAP_MAN_accepted_our_proposal_for_integration
+					MAN = {
+						exists = yes
+						is_subject_of = ROOT
+						hidden_trigger = {
+							NOT = {
+								OR = {
+									has_completed_focus = MAN_the_qing_restoration	#56 - Hopefully an okay equivalent to MAN_assertiveness? Ideally it'd be nice if there was a flag of sorts we could use to check if Manchu is engaged with the conspiracy.
+									has_completed_focus = MAN_tsr_assertiveness
+								}
+							}
+						}
+						custom_trigger_tooltip = {
+							tooltip = MAN_not_assertiveness_tt
+							NOT = {
+								OR = {
+									has_completed_focus = MAN_the_qing_restoration	#56 - Hopefully an okay equivalent to MAN_assertiveness? Ideally it'd be nice if there was a flag of sorts we could use to check if Manchu is engaged with the conspiracy.
+									has_completed_focus = MAN_tsr_assertiveness
+								}
+							}
+						}
+
+					}
+				}
+				MAN = {
+					all_core_state = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}

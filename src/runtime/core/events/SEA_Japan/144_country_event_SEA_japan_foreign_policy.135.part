@@ -1,0 +1,101 @@
+
+
+country_event = { # Proclamation of the Second Philippine Republic - event for PSR
+	id = SEA_japan_foreign_policy.135
+	title = SEA_japan_foreign_policy.135.t
+	desc = SEA_japan_foreign_policy.135.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Prosperity is within sight!
+		name = SEA_japan_foreign_policy.135.a	
+		    
+    	IF = {
+    		limit = {
+    			ROOT = {
+    				NOT = {
+    					has_country_leader = {
+    						ruling_only = yes
+    						character = PHI_jose_laurel
+    					}
+    				}
+    				has_character = PHI_jose_laurel
+    			}
+    		}
+    		PREV.PREV = {
+    			add_country_leader_role = {
+    				character = PHI_jose_laurel
+    				promote_leader = yes
+    				country_leader = {
+    					ideology = japan_militarism_ideology
+    					expire = "1952.1.1.1"
+    					traits = { PHI_puppet_president } 
+    				}
+    			}
+    			promote_character = {
+    				character = PHI_jose_laurel 
+    				ideology = japan_militarism_ideology 
+    			}
+    			add_country_leader_role = {
+    				character = PHI_jose_laurel
+    				promote_leader = yes
+    				country_leader = {
+    					ideology = falangism
+    					expire = "1952.1.1.1"
+    					traits = { PHI_puppet_president } 
+    				}
+    			}
+    			promote_character = {
+    				character = PHI_jose_laurel 
+    				ideology = falangism 
+    			}
+    		}
+    	}
+    	ELSE_IF = {
+    		limit = {
+    			ROOT = {
+    				NOT = {
+    					has_country_leader = {
+    						ruling_only = yes
+    						character = PHI_artemio_ricarte
+    					}
+    				}
+    				has_character = PHI_artemio_ricarte
+    			}
+    		}
+    		add_country_leader_role = {
+    			character = PHI_artemio_ricarte
+    			promote_leader = yes
+    			country_leader = {
+    				ideology = japan_militarism_ideology
+    				expire = "1952.1.1.1"
+    				traits = { PHI_philippine_nationalist_leader } 
+    			}
+    		}
+    		promote_character = {
+    			character = PHI_artemio_ricarte 
+    			ideology = japan_militarism_ideology 
+    		}
+    		add_country_leader_role = {
+    			character = PHI_artemio_ricarte
+    			promote_leader = yes
+    			country_leader = {
+    				ideology = fascism_ideology
+    				expire = "1952.1.1.1"
+    				traits = { PHI_philippine_nationalist_leader } 
+    			}
+    		}
+    		promote_character = {
+    			character = PHI_artemio_ricarte 
+    			ideology = fascism_ideology 
+    		}
+    	}
+		
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		JAP_setup_faction_wide_aoe_effects_from = yes	
+
+	}
+}

@@ -1,0 +1,11 @@
+
+
+### Kyushu and the Inland Sea, reached across the East China Sea.
+JAP_western_approach_breached = {
+	OR = {
+		528 = { NOT = { is_fully_controlled_by = JAP } }
+		1018 = { NOT = { is_fully_controlled_by = JAP } }
+		529 = { NOT = { is_fully_controlled_by = JAP } }
+		531 = { NOT = { is_fully_controlled_by = JAP } }
+	}
+}

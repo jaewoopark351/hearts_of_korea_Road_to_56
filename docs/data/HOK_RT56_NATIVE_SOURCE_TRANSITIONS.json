@@ -1,0 +1,831 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "purpose": "Audited structural native-definition transitions; original HOK source identities and legacy input pins remain unchanged.",
+  "transitions": [
+    {
+      "original_path": "common/ai_strategy_plans/KOR_alternate_strategy_plan.txt",
+      "baseline_sha256": "c93f9f367b3b986025503e74a7d8e3d57fa3cc02074508755eafc9377060cbbb",
+      "baseline_size": 3086,
+      "outputs": [
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan.txt",
+          "sha256": "f8f2995b9ce8b186641da38cf129129e7db8b1a11aa6080735c0f7d79ac22259",
+          "size": 107
+        },
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan__001_KOR_alternate_plan_communist_Communist_Korea_Plan.txt",
+          "sha256": "03c1526bfeae35cc03006cf675638356b3e91e54ef9f5cc14e528e251d4bfd3a",
+          "size": 991
+        },
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan__002_KOR_alternate_plan_fascist_Fascist_Korea_Plan.txt",
+          "sha256": "c163c5a2f497a934b100005165077384df835db2354e681a8e6641e7338146b3",
+          "size": 1145
+        },
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan__003_KOR_alternate_plan_neutrality_Neutrality_Korea_Plan.txt",
+          "sha256": "d77bdd0595a73897159babea3fd3226529ba34556366c14fd95f433f916b7e8a",
+          "size": 1271
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan.txt",
+          "start": 0,
+          "end": 0
+        },
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan__001_KOR_alternate_plan_communist_Communist_Korea_Plan.txt",
+          "start": 107,
+          "end": 991
+        },
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan__002_KOR_alternate_plan_fascist_Fascist_Korea_Plan.txt",
+          "start": 107,
+          "end": 1145
+        },
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan__003_KOR_alternate_plan_neutrality_Neutrality_Korea_Plan.txt",
+          "start": 107,
+          "end": 1271
+        },
+        {
+          "path": "common/ai_strategy_plans/KOR_alternate_strategy_plan.txt",
+          "start": 107,
+          "end": 107
+        }
+      ],
+      "definitions": [
+        "Communist Korea Plan",
+        "Fascist Korea Plan",
+        "Neutrality Korea Plan"
+      ],
+      "reason": "Unowned HOK-only independent definitions; donor native leaf names, exact existing definition payloads and declaration order retained.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false,
+        "evidence": {
+          "exact_path_collisions": [],
+          "logical_id_collisions": [],
+          "installed_db_file_examples": [
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\ai_strategy_plans\\ADR_alternate_strategy_plan.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\ai_strategy_plans\\ADR_historical_strategy_plan.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\ai_strategy_plans\\AFG_alternate_strategy_plan.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\ai_strategy_plans\\AFG_historical_strategy_plan.txt"
+          ],
+          "schema_scope": "Existing sibling-file accumulation and same wrapper/namespace syntax; runtime UI/load remains separate verification."
+        }
+      }
+    },
+    {
+      "original_path": "common/country_leader/00_hok_traits.txt",
+      "baseline_sha256": "a7cbfa4c1bda8639ddd66ce92fa9e1b3c41a196fd5ea94366346373fcbcd06e2",
+      "baseline_size": 3542,
+      "outputs": [
+        {
+          "path": "common/country_leader/00_hok_traits.txt",
+          "sha256": "720c219ca3ffc4a6b6f8d2d417ccd04a8bd4a013c419ee23bfe82e26d6b01456",
+          "size": 138
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__001_KOR_conservative_nationalist.txt",
+          "sha256": "d8ddd520a8576e0053cdccae8e4bc1871a319842d63497f0349d8942e6d61ae1",
+          "size": 354
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__002_KOR_likes_america.txt",
+          "sha256": "4fbb91fc8a2b070ee770541b3a3d11b062bf04f819ea6be085ce8cb156855b8b",
+          "size": 303
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__003_KOR_white_tiger.txt",
+          "sha256": "cca78c049ea58b6e7c8243237eace89c3f3a25f7c949108d59c2fcf3372c9dde",
+          "size": 297
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__004_KOR_dislikes_japan.txt",
+          "sha256": "e37e1c87604289093fa59f23568cea4f2764fa075f5785679776b3e4e9581a2d",
+          "size": 341
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__005_KOR_korean_fascist.txt",
+          "sha256": "647e6a46e5f1299a6f6f32a51e268d1ddca9e27ae2ac305c047e2e8505898a52",
+          "size": 319
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__006_KOR_popular_politician.txt",
+          "sha256": "dfeccc3fe11f59c4f0fc689d41ff1ceb86e6e9045a50caaa92e535c716232702",
+          "size": 337
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__007_KOR_reluctant_stalinist.txt",
+          "sha256": "c9d0cc3461dbc6763f05ba3873e3edec35c519a52821e7cc8afdfc874804316b",
+          "size": 346
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__008_KOR_national_integrationist.txt",
+          "sha256": "d176d580771d94d3bb8fe84505678ff6a67fe19aa6d1eaccfac6df589f6dcbd9",
+          "size": 293
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__009_KOR_korean_gladston.txt",
+          "sha256": "26075adf8cca082f2b2a2b322d0c3569895a8877b5a8f6b16886a7b0ee63cd35",
+          "size": 265
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__010_KOR_republican_royal_family.txt",
+          "sha256": "a0eadaca56136cbbf65cdde3f3c8dea9970d29463d5ef7566cd6afa2b2418720",
+          "size": 316
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__011_KOR_extravagant.txt",
+          "sha256": "cd46988d4cabb25bf384d0d75aa4c3753b676eadacaf3ec83b063ec1621451a6",
+          "size": 260
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__012_KOR_awakened_social_democrat.txt",
+          "sha256": "689b7d719cab5a6c07f1384268369af624111d520360e67e7c1e4f55acfe2b0f",
+          "size": 333
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__013_KOR_feminist_ultranationalist.txt",
+          "sha256": "57aca5010983a32027f661d7449801a229bede42ba0109e3d0caa7d71888144c",
+          "size": 335
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__014_KOR_economist.txt",
+          "sha256": "2b56101b8759d01b05c5f75e757ab72216e1f81921c1dfada52036118dff81b0",
+          "size": 290
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__015_KOR_minister_of_defense.txt",
+          "sha256": "4dcba6fe138cf5943cb5e0c3b8a8d58e6224a85cbe579e4e9617c5629a33bebf",
+          "size": 379
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__016_KOR_communist_intellectual.txt",
+          "sha256": "462622cece30f6f592c60ce62770ded8199f48a9f744e61862529adc39b3ded4",
+          "size": 312
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__017_KOR_appeaser.txt",
+          "sha256": "18488e7f89baead35316c66dd2a8dfed728a9d67d6ed639e1d6cf147dec42f2b",
+          "size": 268
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__018_KOR_liberal_journalist.txt",
+          "sha256": "9bb547f1bf4c5354238fac6287e6db65f02c8dcc0c61dbeaab10637b8e905736",
+          "size": 311
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__019_KOR_compassionate_gentleman.txt",
+          "sha256": "b402ceddcaaf3ad64a22e4d2dbc19f6882ffe325dee28caf3bb05ad270cb4da6",
+          "size": 332
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__020_KOR_puppet_intellectual.txt",
+          "sha256": "e12ef6460f60b7d31bcdfd8b5b33c2af3a188d4614e39542f59370c0d5de8abf",
+          "size": 280
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "common/country_leader/00_hok_traits.txt",
+          "start": 0,
+          "end": 19
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__001_KOR_conservative_nationalist.txt",
+          "start": 126,
+          "end": 342
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__002_KOR_likes_america.txt",
+          "start": 126,
+          "end": 291
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__003_KOR_white_tiger.txt",
+          "start": 126,
+          "end": 285
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__004_KOR_dislikes_japan.txt",
+          "start": 126,
+          "end": 329
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__005_KOR_korean_fascist.txt",
+          "start": 126,
+          "end": 307
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__006_KOR_popular_politician.txt",
+          "start": 126,
+          "end": 325
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__007_KOR_reluctant_stalinist.txt",
+          "start": 126,
+          "end": 334
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__008_KOR_national_integrationist.txt",
+          "start": 126,
+          "end": 281
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__009_KOR_korean_gladston.txt",
+          "start": 126,
+          "end": 253
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__010_KOR_republican_royal_family.txt",
+          "start": 126,
+          "end": 304
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__011_KOR_extravagant.txt",
+          "start": 126,
+          "end": 248
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__012_KOR_awakened_social_democrat.txt",
+          "start": 126,
+          "end": 321
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__013_KOR_feminist_ultranationalist.txt",
+          "start": 126,
+          "end": 323
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__014_KOR_economist.txt",
+          "start": 126,
+          "end": 278
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__015_KOR_minister_of_defense.txt",
+          "start": 126,
+          "end": 367
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__016_KOR_communist_intellectual.txt",
+          "start": 126,
+          "end": 300
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__017_KOR_appeaser.txt",
+          "start": 126,
+          "end": 256
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__018_KOR_liberal_journalist.txt",
+          "start": 126,
+          "end": 299
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__019_KOR_compassionate_gentleman.txt",
+          "start": 126,
+          "end": 320
+        },
+        {
+          "path": "common/country_leader/00_hok_traits__020_KOR_puppet_intellectual.txt",
+          "start": 126,
+          "end": 268
+        },
+        {
+          "path": "common/country_leader/00_hok_traits.txt",
+          "start": 126,
+          "end": 138
+        }
+      ],
+      "definitions": [
+        "KOR_conservative_nationalist",
+        "KOR_likes_america",
+        "KOR_white_tiger",
+        "KOR_dislikes_japan",
+        "KOR_korean_fascist",
+        "KOR_popular_politician",
+        "KOR_reluctant_stalinist",
+        "KOR_national_integrationist",
+        "KOR_korean_gladston",
+        "KOR_republican_royal_family",
+        "KOR_extravagant",
+        "KOR_awakened_social_democrat",
+        "KOR_feminist_ultranationalist",
+        "KOR_economist",
+        "KOR_minister_of_defense",
+        "KOR_communist_intellectual",
+        "KOR_appeaser",
+        "KOR_liberal_journalist",
+        "KOR_compassionate_gentleman",
+        "KOR_puppet_intellectual"
+      ],
+      "reason": "Unowned HOK-only independent definitions; donor native leaf names, exact existing definition payloads and declaration order retained.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false,
+        "evidence": {
+          "exact_path_collisions": [],
+          "logical_id_collisions": [],
+          "installed_db_file_examples": [
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\country_leader\\00_traits.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\country_leader\\r56_companies_traits.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\country_leader\\r56_traits.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\country_leader\\r56_WHY_characters_traits.txt"
+          ],
+          "schema_scope": "Existing sibling-file accumulation and same wrapper/namespace syntax; runtime UI/load remains separate verification."
+        }
+      }
+    },
+    {
+      "original_path": "common/decisions/categories/JAP_HoK_decision_category.txt",
+      "baseline_sha256": "c1d138fc2c72c56ce4ce51a1437a8dcb60a774383c9ca983ebe13d25588e5ced",
+      "baseline_size": 185,
+      "outputs": [
+        {
+          "path": "common/decisions/categories/JAP_HoK_decision_category.txt",
+          "sha256": "b2de80ea60bc0cb8c750ab759786805dba180725cfaa697dbcb67a187a0a8d2c",
+          "size": 109
+        },
+        {
+          "path": "common/decisions/categories/JAP_HoK_decision_category__001_JAP_war_on_korea_category.txt",
+          "sha256": "2b2d4125ea3ab0671c5014072a65e1fb4ccae441e2f2e6a3d7f4309e72ee11a3",
+          "size": 292
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "common/decisions/categories/JAP_HoK_decision_category.txt",
+          "start": 0,
+          "end": 0
+        },
+        {
+          "path": "common/decisions/categories/JAP_HoK_decision_category__001_JAP_war_on_korea_category.txt",
+          "start": 107,
+          "end": 290
+        },
+        {
+          "path": "common/decisions/categories/JAP_HoK_decision_category.txt",
+          "start": 107,
+          "end": 109
+        }
+      ],
+      "definitions": [
+        "JAP_war_on_korea_category"
+      ],
+      "reason": "Unowned HOK-only independent definitions; donor native leaf names, exact existing definition payloads and declaration order retained.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false,
+        "evidence": {
+          "exact_path_collisions": [],
+          "logical_id_collisions": [],
+          "installed_db_file_examples": [
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\decisions\\categories\\00_decision_categories.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\decisions\\categories\\00_formable_categories.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\decisions\\categories\\ALB_decision_categories.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\decisions\\categories\\ARG_decision_categories.txt"
+          ],
+          "schema_scope": "Existing sibling-file accumulation and same wrapper/namespace syntax; runtime UI/load remains separate verification."
+        }
+      }
+    },
+    {
+      "original_path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers.txt",
+      "baseline_sha256": "ebbd31c2c4460d3a9edba537b36206c4fe87dc44cee3f48ed900157e6417166f",
+      "baseline_size": 1106,
+      "outputs": [
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers.txt",
+          "sha256": "5671882a4878621a22c58aa75229295f7b2d4d173449e724deed2366ceee063d",
+          "size": 115
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__001_chinese_separatism.txt",
+          "sha256": "7e256277d7b801dbcf425c429014e64dcddcdcb6bafeaee9bd1a368b41f9f878",
+          "size": 306
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__002_weakened_chinese_separatism.txt",
+          "sha256": "1bb18c3a7056ab5a0fa7a1c9f03bbf33b5f6ed732571b19a23c039b56450bc2e",
+          "size": 319
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__003_jewish_autonomous_community.txt",
+          "sha256": "81882d639ed481f6a8f00ed5e6f0dc6ef7eacca92850411638bc12564e6d0d97",
+          "size": 305
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__004_russian_autonomous_community.txt",
+          "sha256": "0ee8c98d50a00b2c1b8b08ed427126d60152f739252d292ad142c347f47f2675",
+          "size": 310
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__005_samchung_re_education_camp.txt",
+          "sha256": "7895ed0a51ea8ed65a39aeafe71a6891ef80225a10e6bca8750a659eb10e87d7",
+          "size": 433
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers.txt",
+          "start": 0,
+          "end": 0
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__001_chinese_separatism.txt",
+          "start": 107,
+          "end": 298
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__002_weakened_chinese_separatism.txt",
+          "start": 107,
+          "end": 311
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__003_jewish_autonomous_community.txt",
+          "start": 107,
+          "end": 297
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__004_russian_autonomous_community.txt",
+          "start": 107,
+          "end": 302
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers__005_samchung_re_education_camp.txt",
+          "start": 107,
+          "end": 425
+        },
+        {
+          "path": "common/dynamic_modifiers/0_HoK_dynamic_modifiers.txt",
+          "start": 107,
+          "end": 115
+        }
+      ],
+      "definitions": [
+        "chinese_separatism",
+        "weakened_chinese_separatism",
+        "jewish_autonomous_community",
+        "russian_autonomous_community",
+        "samchung_re_education_camp"
+      ],
+      "reason": "Unowned HOK-only independent definitions; donor native leaf names, exact existing definition payloads and declaration order retained.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false,
+        "evidence": {
+          "exact_path_collisions": [],
+          "logical_id_collisions": [],
+          "installed_db_file_examples": [
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\dynamic_modifiers\\0_dynamic_modifiers.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\dynamic_modifiers\\AFG.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\dynamic_modifiers\\AST.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\dynamic_modifiers\\cw_dynamic_modifiers.txt"
+          ],
+          "schema_scope": "Existing sibling-file accumulation and same wrapper/namespace syntax; runtime UI/load remains separate verification."
+        }
+      }
+    },
+    {
+      "original_path": "common/game_rules/hok_game_rules.txt",
+      "baseline_sha256": "27befd5f8ecc782a1c35c5c867d188ea61c01dcd3116deda45bc528be2a0dd26",
+      "baseline_size": 2506,
+      "outputs": [
+        {
+          "path": "common/game_rules/hok_game_rules.txt",
+          "sha256": "872fd146d95d4a2f5767860610a83d75a61e863a115c650a993de5bedf4f14f5",
+          "size": 1126
+        },
+        {
+          "path": "common/game_rules/hok_game_rules__001_KOR_ai_behavior_KOR_AI_BEHAVIOR.txt",
+          "sha256": "b4abda360093eb54d6ee64f8abee66a547fb92b7813d15673dbf901d31bfa56a",
+          "size": 1786
+        },
+        {
+          "path": "common/game_rules/hok_game_rules__002_kor_HoK_ragnarok_status_HOK_RAGNAROK_STATUS.txt",
+          "sha256": "24938b9f4d7dbbc35a4ed14615f5de1661433637311b9b0a3cdeb94e4b0dfd25",
+          "size": 1461
+        },
+        {
+          "path": "common/game_rules/hok_game_rules__003_kor_gookppong_status_GOOKPPONG_STATUS.txt",
+          "sha256": "ef9f2512620aeb2b5c825ece357e5927ad078c8140d63bce4756d5863680ae0f",
+          "size": 1618
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "common/game_rules/hok_game_rules.txt",
+          "start": 0,
+          "end": 0
+        },
+        {
+          "path": "common/game_rules/hok_game_rules__001_KOR_ai_behavior_KOR_AI_BEHAVIOR.txt",
+          "start": 107,
+          "end": 767
+        },
+        {
+          "path": "common/game_rules/hok_game_rules__002_kor_HoK_ragnarok_status_HOK_RAGNAROK_STATUS.txt",
+          "start": 107,
+          "end": 442
+        },
+        {
+          "path": "common/game_rules/hok_game_rules__003_kor_gookppong_status_GOOKPPONG_STATUS.txt",
+          "start": 107,
+          "end": 599
+        },
+        {
+          "path": "common/game_rules/hok_game_rules.txt",
+          "start": 107,
+          "end": 1126
+        }
+      ],
+      "definitions": [
+        "KOR_AI_BEHAVIOR",
+        "HOK_RAGNAROK_STATUS",
+        "GOOKPPONG_STATUS"
+      ],
+      "reason": "Unowned HOK-only independent definitions; donor native leaf names, exact existing definition payloads and declaration order retained.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false,
+        "evidence": {
+          "exact_path_collisions": [],
+          "logical_id_collisions": [],
+          "installed_db_file_examples": [
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\common\\game_rules\\00_game_rules.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Hearts of Iron IV\\common\\game_rules\\00_game_rules.txt"
+          ],
+          "schema_scope": "Existing sibling-file accumulation and same wrapper/namespace syntax; runtime UI/load remains separate verification."
+        }
+      }
+    },
+    {
+      "original_path": "events/HoK_ragnarok.txt",
+      "baseline_sha256": "ef24adcc34a3332efcb7de6457e87bf5db131b7a88597cf0d58e5c418f06daec",
+      "baseline_size": 5037,
+      "outputs": [
+        {
+          "path": "events/HoK_ragnarok.txt",
+          "sha256": "630f423d4ec9fbea3c2266209f2b87c1db3f4164a4f65232f01040806bc10ec6",
+          "size": 504
+        },
+        {
+          "path": "events/HoK_ragnarok__002_hokRagnarok_2.txt",
+          "sha256": "2b01bab1229ea570f1a71b292b47d5ead84d78cc3539c1c41f03c364d530c6c0",
+          "size": 891
+        },
+        {
+          "path": "events/HoK_ragnarok__003_hokRagnarok_3.txt",
+          "sha256": "9b1e6bf93df172634ddc99b6d5f1fe9a32d7bace6ac15b91ec957e5a6f3b6a7f",
+          "size": 1075
+        },
+        {
+          "path": "events/HoK_ragnarok__004_hokRagnarok_4.txt",
+          "sha256": "ba57d75e442e84c51e1b35dc37f4f8606e069ea4a4b70bbd69d5f41624ece990",
+          "size": 975
+        },
+        {
+          "path": "events/HoK_ragnarok__005_hokRagnarok_5.txt",
+          "sha256": "2048c39ae102e79129c485742928b626b267dce75644509099e3ddd9a51153d0",
+          "size": 950
+        },
+        {
+          "path": "events/HoK_ragnarok__006_hokRagnarok_6.txt",
+          "sha256": "b42f59a5994ab44748217e1a8cbd7bb726e36ca48be2cc2ef3d9e0232094e89b",
+          "size": 900
+        },
+        {
+          "path": "events/HoK_ragnarok__007_hokRagnarok_7.txt",
+          "sha256": "942c0db183907ff1fd006bfba3da1d172c9f074b0c45dd3a8121abfd86e61b2e",
+          "size": 665
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "events/HoK_ragnarok.txt",
+          "start": 0,
+          "end": 29
+        },
+        {
+          "path": "events/HoK_ragnarok.txt",
+          "start": 136,
+          "end": 504
+        },
+        {
+          "path": "events/HoK_ragnarok__002_hokRagnarok_2.txt",
+          "start": 136,
+          "end": 891
+        },
+        {
+          "path": "events/HoK_ragnarok__003_hokRagnarok_3.txt",
+          "start": 136,
+          "end": 1075
+        },
+        {
+          "path": "events/HoK_ragnarok__004_hokRagnarok_4.txt",
+          "start": 136,
+          "end": 975
+        },
+        {
+          "path": "events/HoK_ragnarok__005_hokRagnarok_5.txt",
+          "start": 136,
+          "end": 950
+        },
+        {
+          "path": "events/HoK_ragnarok__006_hokRagnarok_6.txt",
+          "start": 136,
+          "end": 900
+        },
+        {
+          "path": "events/HoK_ragnarok__007_hokRagnarok_7.txt",
+          "start": 136,
+          "end": 665
+        },
+        {
+          "path": "events/HoK_ragnarok.txt",
+          "start": 504,
+          "end": 504
+        }
+      ],
+      "definitions": [
+        "hokRagnarok.1",
+        "hokRagnarok.2",
+        "hokRagnarok.3",
+        "hokRagnarok.4",
+        "hokRagnarok.5",
+        "hokRagnarok.6",
+        "hokRagnarok.7"
+      ],
+      "reason": "Unowned HOK-only independent definitions; donor native leaf names, exact existing definition payloads and declaration order retained.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false,
+        "evidence": {
+          "exact_path_collisions": [],
+          "logical_id_collisions": [],
+          "installed_db_file_examples": [
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\events\\00_r56_debug_test.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\events\\AAT_Denmark.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\events\\AAT_Finland.txt",
+            "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\394360\\820260968\\events\\AAT_Iceland.txt"
+          ],
+          "schema_scope": "Existing sibling-file accumulation and same wrapper/namespace syntax; runtime UI/load remains separate verification."
+        }
+      }
+    },
+    {
+      "original_path": "interface/random_portraits_HoK.gfx",
+      "baseline_sha256": "e1964cde0d0cedbaed6137ed3965e10a26800a15cfbea0b2735731a1e8c9a580",
+      "baseline_size": 3622,
+      "outputs": [
+        {
+          "path": "interface/random_portraits_HoK.gfx",
+          "sha256": "b95b033e6d935ec5524b34816cd21072d3a993ac2ea471b055c0bf7add1463ce",
+          "size": 2648,
+          "responsibility": "army_commanders",
+          "definitions": 18
+        },
+        {
+          "path": "interface/random_portraits_HoK__01_naval_commanders.gfx",
+          "sha256": "722708feb300fb494747442d50e2ea63e82f1288733dc7ee771ab77ae148ad45",
+          "size": 1266,
+          "responsibility": "naval_commanders",
+          "definitions": 8
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "interface/random_portraits_HoK.gfx",
+          "start": 0,
+          "end": 15
+        },
+        {
+          "path": "interface/random_portraits_HoK.gfx",
+          "start": 152,
+          "end": 2643
+        },
+        {
+          "path": "interface/random_portraits_HoK__01_naval_commanders.gfx",
+          "start": 150,
+          "end": 1263
+        },
+        {
+          "path": "interface/random_portraits_HoK__01_naval_commanders.gfx",
+          "start": 1263,
+          "end": 1266
+        }
+      ],
+      "definitions": 26,
+      "reason": "Unowned HOK sprite registry: adopt the donor native leaf file names and contiguous responsibility boundaries. No engine IDs or raw sprite bodies changed.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false
+      }
+    },
+    {
+      "original_path": "interface/technologies_kor.gfx",
+      "baseline_sha256": "e43f135842a413adf5f971e379232e1137550c9dfc8e3bf866be0c4cfd8b8fa2",
+      "baseline_size": 38999,
+      "outputs": [
+        {
+          "path": "interface/technologies_kor.gfx",
+          "sha256": "3858172f38a4b29489a94f3ae9eba645b7a2615c3c72e58fac5f761c2002df31",
+          "size": 11035,
+          "responsibility": "aircraft",
+          "definitions": 80
+        },
+        {
+          "path": "interface/technologies_kor__01_armor.gfx",
+          "sha256": "53a6f7ee85d919991941fb85a41d6bd9929e67bc6f948cae05a149a7e47359f3",
+          "size": 9402,
+          "responsibility": "armor",
+          "definitions": 62
+        },
+        {
+          "path": "interface/technologies_kor__02_land_support.gfx",
+          "sha256": "f4b455c42b4ac6c42bcffde556c46043fccba17be073eb32b6897c854a0bdef9",
+          "size": 2995,
+          "responsibility": "land_support",
+          "definitions": 19
+        },
+        {
+          "path": "interface/technologies_kor__03_naval.gfx",
+          "sha256": "7e68471ec0d4e2a16c386cc18629a72a10005800c11f4dd6db4f87fd4c41e7e4",
+          "size": 9146,
+          "responsibility": "naval",
+          "definitions": 63
+        },
+        {
+          "path": "interface/technologies_kor__04_special_projects.gfx",
+          "sha256": "b77927b1769a0bee53998804222637e701cec7e823e5f958685fa6c0fb17deda",
+          "size": 7178,
+          "responsibility": "special_projects",
+          "definitions": 38
+        }
+      ],
+      "reconstruction_slices": [
+        {
+          "path": "interface/technologies_kor.gfx",
+          "start": 0,
+          "end": 15
+        },
+        {
+          "path": "interface/technologies_kor.gfx",
+          "start": 152,
+          "end": 11030
+        },
+        {
+          "path": "interface/technologies_kor__01_armor.gfx",
+          "start": 150,
+          "end": 9397
+        },
+        {
+          "path": "interface/technologies_kor__02_land_support.gfx",
+          "start": 150,
+          "end": 2990
+        },
+        {
+          "path": "interface/technologies_kor__03_naval.gfx",
+          "start": 150,
+          "end": 9141
+        },
+        {
+          "path": "interface/technologies_kor__04_special_projects.gfx",
+          "start": 150,
+          "end": 7169
+        },
+        {
+          "path": "interface/technologies_kor__04_special_projects.gfx",
+          "start": 7169,
+          "end": 7178
+        }
+      ],
+      "definitions": 262,
+      "reason": "Unowned HOK sprite registry: adopt the donor native leaf file names and contiguous responsibility boundaries. No engine IDs or raw sprite bodies changed.",
+      "validation": {
+        "ordered_definition_tokens_equal": true,
+        "raw_reconstruction_equal": true,
+        "host_exact_collision": false,
+        "logical_collision": false
+      }
+    }
+  ]
+}

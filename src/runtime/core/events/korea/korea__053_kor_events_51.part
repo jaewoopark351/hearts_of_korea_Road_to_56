@@ -1,0 +1,98 @@
+
+
+#british destroyer arrive at incheon(KOR)
+country_event = {
+	id = kor_events.51
+	title = kor_events.51.t
+	desc = kor_events.51.d
+	picture = GFX_report_event_usa_destroyers
+	
+	is_triggered_only = yes
+	
+	option = {	#very good!
+		name = kor_events.51.a
+		ai_chance = {
+			base = 10
+		}
+		
+		if = {
+			limit = { has_dlc = "Man the Guns" }
+			create_equipment_variant = {
+				name = "Hangang Class"
+				type = ship_hull_light_1
+				name_group = KOR_DD_HISTORICAL
+				parent_version = 0
+				modules = {
+					fixed_ship_battery_slot = dp_light_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+					fixed_ship_radar_slot = ship_sonar_1
+					fixed_ship_engine_slot = light_ship_engine_1
+					fixed_ship_torpedo_slot = ship_torpedo_1
+					mid_1_custom_slot = ship_torpedo_1
+					rear_1_custom_slot = ship_depth_charge_1
+				}
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Hangang"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Aprok"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Duman"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Yeongsan"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Soyang"
+			}
+		}
+		
+		else = {
+			create_equipment_variant = {
+				name = "Hangang Class"
+				type = destroyer_1
+				upgrades = {
+					destroyer_engine_upgrade = 1
+				}
+			}
+			create_ship = {
+				type = destroyer_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Hangang"
+			}
+			create_ship = {
+				type = destroyer_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Aprok"
+			}
+			create_ship = {
+				type = destroyer_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Duman"
+			}
+			create_ship = {
+				type = destroyer_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Yeongsan"
+			}
+			create_ship = {
+				type = destroyer_1
+				equipment_variant = "Hangang Class"
+				name = "ROKS Soyang"
+			}
+		}
+	}
+}

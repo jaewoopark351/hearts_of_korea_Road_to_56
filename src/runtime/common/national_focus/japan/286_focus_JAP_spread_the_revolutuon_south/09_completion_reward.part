@@ -1,0 +1,91 @@
+
+
+		completion_reward = {
+
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = MAL
+						original_tag = SNG
+						original_tag = BRM
+						original_tag = VIN
+						original_tag = CAM
+						original_tag = LAO
+						original_tag = CHM
+						original_tag = SIA
+						original_tag = PHI
+						original_tag = MAL
+						original_tag = SNG
+						original_tag = INS
+						original_tag = AST
+						original_tag = NZL
+						original_tag = SAR
+						original_tag = SAB
+						original_tag = BRN
+					}
+					is_subject = no
+					NOT = {
+						has_government = communism
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				# Demand Submission
+				country_event = {
+					id = SEA_japan_foreign_policy.132
+					hours = 6
+				}	
+				custom_effect_tooltip = if_they_accept_tt
+				effect_tooltip = {
+					ROOT = {
+						puppet = {
+							target = PREV
+							end_wars = yes
+							end_civil_wars = no
+						}
+					}
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = MAL
+						original_tag = SNG
+						original_tag = BRM
+						original_tag = VIN
+						original_tag = CAM
+						original_tag = LAO
+						original_tag = CHM
+						original_tag = SIA
+						original_tag = PHI
+						original_tag = MAL
+						original_tag = SNG
+						original_tag = INS
+						original_tag = AST
+						original_tag = NZL
+					}
+					is_subject = yes
+					NOT = {
+						has_government = communism
+						is_ally_with = ROOT
+						has_war_with = ROOT
+					}
+				}
+				# Stir Communist Sentiment and gain a puppet wargoal 
+				country_event = {
+					id = SEA_japan_popup_events.37
+					hours = 6
+				}	
+				ROOT = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = PREV
+						expire = 0
+					}	
+				}
+			}
+
+		}

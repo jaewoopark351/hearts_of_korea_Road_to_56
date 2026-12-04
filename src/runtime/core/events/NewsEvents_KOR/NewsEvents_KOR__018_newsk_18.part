@@ -1,0 +1,39 @@
+
+
+#The Fall of Sinking (KOR)
+news_event = {
+	id = newsk.18
+	title = newsk.18.title
+	desc = newsk.18.desc
+	picture = GFX_newsk_event_011
+
+	major = yes
+	
+	trigger = {
+		328 = { is_controlled_by = KOR }
+		328 = { is_owned_by = MAN }
+		KOR = { has_war_with = MAN }
+		NOT = { has_global_flag = fall_of_sinking_kor }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_sinking_kor
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.18.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.18.b
+		trigger = {
+			tag = KOR
+		}
+	}
+}

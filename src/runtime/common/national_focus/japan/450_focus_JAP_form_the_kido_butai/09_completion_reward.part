@@ -1,0 +1,11 @@
+
+
+		completion_reward = {
+			
+			JAP_add_or_modify_army_and_naval_air_services = yes
+			add_to_variable = { JAP_airforce_sortie_efficiency = 0.1 tooltip = sortie_efficiency_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_form_the_kido_butai_tt
+		}

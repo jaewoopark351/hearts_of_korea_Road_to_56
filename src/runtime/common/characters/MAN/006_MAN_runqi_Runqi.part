@@ -1,0 +1,20 @@
+
+	
+	MAN_runqi = {
+		name = "Runqi"
+		portraits={
+			civilian={
+				small = "gfx/interface/ideas/man/advisors/kr_idea_MAN_advisor_runqi.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = runqi
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				royal
+			}
+		}
+	}

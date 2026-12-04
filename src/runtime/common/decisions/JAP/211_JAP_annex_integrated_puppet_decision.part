@@ -1,0 +1,75 @@
+
+
+	JAP_annex_integrated_puppet_decision = {
+		icon = GFX_decision_eng_trade_unions_demand
+		priority = 10
+
+		ai_will_do = {
+			base = 50
+		}
+		
+		fire_only_once = yes
+
+		target_array = ROOT.subjects
+
+		target_trigger = {
+			FROM = {
+				is_subject_of = ROOT
+				capital_scope = { 
+					OR = {
+						is_on_continent = asia 
+						is_on_continent = australia 
+						is_on_continent = middle_east 
+					}
+				}
+				NOT = { has_country_flag = JAP_sent_annex_proposal_flag }
+				#is_neighbor_of = ROOT 
+			}
+		}
+
+		visible = {
+			has_completed_focus = JAP_greater_east_asian_federation
+		}
+
+		available = {
+			is_subject = no
+			has_government = democratic
+		}
+
+		days_remove = 70
+
+		cost = 200
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.109
+					hours = 12
+				}
+				set_country_flag = JAP_sent_annex_proposal_flag
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				annex_country = {
+					target = FROM
+					transfer_troops = yes
+				}	
+				FROM = {
+					every_core_state = {
+						limit = {
+							OR = {
+								is_on_continent = asia 
+								is_on_continent = australia 
+								is_on_continent = middle_east 
+							}
+						}
+						add_core_of = ROOT
+					}
+				}
+			}
+			
+		}
+	}

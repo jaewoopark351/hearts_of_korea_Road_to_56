@@ -1,0 +1,27 @@
+
+
+# Call Pact Members to War (Instigator)
+country_event = {
+	id = SEA_japan_foreign_policy.85
+	title = SEA_japan_foreign_policy.85.t
+	desc = SEA_japan_foreign_policy.85.d
+	picture = GFX_report_event_soviet_tanks
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_japan_foreign_policy.85.a
+		every_other_country = {
+			limit = {
+				has_idea = JAP_POL_anti_soviet_pact
+				NOT = { has_war_with = SOV }
+				is_subject = no
+				any_other_country = {
+					has_idea = JAP_POL_anti_soviet_pact
+					has_war_with = SOV
+				}
+			}
+			country_event = { id = SEA_japan_foreign_policy.86 days = 1 }
+		}
+	}
+}

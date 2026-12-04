@@ -1,0 +1,9 @@
+		id = KOR_future_of_the_republic
+		icon = GFX_focus_kor_future_of_the_republic
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20260922_kpopmodder: Reserve compact space for the two communist policy branches.
+		x = 127
+		y = 0
+		cost = 1
+		available_if_capitulated = no

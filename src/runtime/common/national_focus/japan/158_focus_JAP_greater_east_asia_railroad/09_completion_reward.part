@@ -1,0 +1,26 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_greater_east_asia_railroad_tt
+			every_state = {
+				limit = {
+					is_controlled_by_ROOT_or_ally = yes
+					infrastructure < 2
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}	
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			JAP_add_or_modify_east_asia_co_prosperity_sphere = yes
+
+			add_to_variable = { JAP_east_asia_co_prosperity_sphere_production_speed_rail_way_factor = 0.1 tooltip = production_speed_rail_way_factor_tt }
+			add_to_variable = { JAP_east_asia_co_prosperity_sphere_production_speed_supply_node_factor = 0.15 tooltip = production_speed_supply_node_factor_tt }
+			#add_to_variable = { JAP_east_asia_co_prosperity_sphere_resources_to_overlord_factor = 0.05 tooltip = resources_to_overlord_factor_tt }
+			
+		}

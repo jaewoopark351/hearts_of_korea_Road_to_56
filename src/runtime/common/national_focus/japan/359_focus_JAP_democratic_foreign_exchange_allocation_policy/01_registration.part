@@ -1,0 +1,6 @@
+		id = JAP_democratic_foreign_exchange_allocation_policy
+		icon = GFX_focus_JAP_foreign_exchange_allocation_policy
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = 1
+		y = 1
+		relative_position_id = JAP_invest_in_foreign_industries

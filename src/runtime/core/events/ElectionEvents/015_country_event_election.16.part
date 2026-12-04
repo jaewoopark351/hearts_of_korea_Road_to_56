@@ -1,0 +1,35 @@
+
+
+# Election in Fascist Country (Supports Government)
+country_event = {
+	id = election.16
+	title = election.16.t
+	desc = election.16.d
+	picture = GFX_report_event_gathering_protest
+	
+	is_triggered_only = yes
+
+	trigger = {
+		# HOK owns Korea's post-focus election flow.
+		NOT = {
+			AND = {
+				tag = KOR
+				has_completed_focus = KOR_democracy_advance_forward
+			}
+		}
+		NOT = { 
+			AND = { 
+				tag = USA 
+				date < 1949.1.1
+			} 
+		}
+		OR = { NOT = { original_tag = SPR } NOT = { date < 1937.1.1 } }
+		has_government = fascism
+		fascism > 0.5
+	}
+	
+	option = {
+		name = election.16.a
+		add_stability = 0.05
+	}
+}

@@ -1,0 +1,22 @@
+
+
+# Notification event for Japan upon USA denying full sovereignty to the Phillipines
+country_event = {
+	id = wtt_japan.106
+	title = wtt_japan.104.t
+	desc = wtt_japan.106.desc
+	picture = GFX_report_event_generic_usa_treaty
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.106.a
+		ai_chance = {
+			base = 1
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = FROM
+		}
+	}
+}

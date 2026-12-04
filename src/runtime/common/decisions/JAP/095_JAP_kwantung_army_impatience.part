@@ -1,0 +1,142 @@
+	
+	### MISSIONS ###
+	
+	# Kwantung Army Growing Impatient
+	JAP_kwantung_army_impatience = {
+
+		priority = 100
+
+		icon = GFX_decision_jap_conquer_china #GFX_decision_generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = JAP.kwantung_army_timeout_time_var # 725, Should timeout about half a year after the historical Marco Polo Bridge Incident
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			original_tag = JAP
+			has_civil_war = no
+			is_subject = no 
+			NOT = { has_war_with = CHI }
+			NOT = {
+				has_completed_focus = JAP_subdue_the_kwantung_army
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			IF = {
+				limit = {
+					OR = {
+						HBC = {
+							OR = {
+								controls_state = 608
+								controls_state = 614
+							}
+						}
+						XIC = {
+							OR = {
+								controls_state = 608
+								controls_state = 614
+							}
+						}
+						CHI = { #if CHI owns one of these states, they get the event
+							OR = {
+								controls_state = 608
+								controls_state = 614
+								controls_state = 743 
+							}
+						}
+					}	
+				}
+				CHI = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					PRC = { #only fires the event for PRC if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+						AND = {
+							controls_state = 608
+							controls_state = 614
+						}
+					}
+				}
+				PRC = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					SHX = { #only fires the event for SHX if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+						AND = {
+							controls_state = 608
+							controls_state = 614
+						}
+					}
+				}
+				SHX = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					SND = { #only fires the event for SND if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+						AND = {
+							controls_state = 608
+							controls_state = 597
+							controls_state = 614
+						}
+					}
+				}
+				SND = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE = {
+				608 = {
+					OWNER = {
+						country_event = {
+							id = china.1
+							days = 1
+							random_days = 3
+						}
+					}
+				}
+			}
+			add_named_threat = { threat = 2 name = JAP_intervene_in_china } # From threat = 1 to 2 due to no escalation tension
+
+			hidden_effect = {
+				set_country_flag = JAP_kwantung_army_went_in_on_china
+			}
+
+		}
+
+	}

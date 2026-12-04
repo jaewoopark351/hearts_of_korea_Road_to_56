@@ -1,0 +1,7 @@
+
+		completion_reward = {
+			add_tech_bonus = { name = HOK_KOR_nrsc_delivery_schedules bonus = 1.5 uses = 1 category = industry }
+			unlock_decision_category_tooltip = HOK_KOR_fascist_procurement_programs
+			unlock_decision_tooltip = HOK_KOR_nrsc_emergency_deliveries_project
+			unlock_decision_tooltip = HOK_KOR_nrsc_material_contracts_project
+		}

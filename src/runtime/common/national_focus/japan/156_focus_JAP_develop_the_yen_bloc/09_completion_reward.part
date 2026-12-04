@@ -1,0 +1,39 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					any_country = {
+						has_idea = JAP_MAN_joint_economic_block_idea
+					}
+				}
+				every_country = {
+					limit = {
+						has_idea = JAP_MAN_joint_economic_block_idea
+					}
+					swap_ideas = {
+						remove_idea = JAP_MAN_joint_economic_block_idea
+						add_idea = JAP_yen_bloc_idea
+					}	
+				}
+					
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			every_other_country = {
+				limit = {
+					is_ally_with = ROOT
+					NOT = {
+						has_idea = JAP_MAN_joint_economic_block_idea
+						has_idea = JAP_yen_bloc_idea
+					}
+				}
+				add_ideas = JAP_yen_bloc_idea
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			custom_effect_tooltip = JAP_develop_the_yen_bloc_tt
+			
+		}

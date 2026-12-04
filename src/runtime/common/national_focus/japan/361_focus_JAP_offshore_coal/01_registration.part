@@ -1,0 +1,6 @@
+		id = JAP_offshore_coal
+		icon = GFX_focus_JAP_expand_coal_islands
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = 1
+		y = 1
+		relative_position_id = JAP_taiheyo_belt

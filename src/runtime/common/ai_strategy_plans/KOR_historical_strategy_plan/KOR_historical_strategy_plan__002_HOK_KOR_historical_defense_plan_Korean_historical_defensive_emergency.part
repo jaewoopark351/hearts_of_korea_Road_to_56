@@ -1,0 +1,57 @@
+
+
+#20260921_kpopmodder: Boost the two existing defensive-war focuses only while the Kim Gu route can use them.
+HOK_KOR_historical_defense_plan = {
+	name = "Korean historical defensive emergency"
+	desc = "Conditional focus priorities supporting the existing Korean historical plan"
+	allowed = { original_tag = KOR }
+	enable = {
+		OR = {
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEFAULT }
+			}
+			has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEMOCRATIC }
+		}
+		has_completed_focus = KOR_president_kim_gu
+		has_government = democratic
+		has_defensive_war = yes
+		has_completed_focus = KOR_national_unity
+		has_completed_focus = KOR_expend_military_budget
+		NOT = {
+			AND = {
+				has_completed_focus = KOR_call_up_the_rokrf
+				has_completed_focus = KOR_homeland_defence_special_act
+			}
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				OR = {
+					AND = {
+						is_historical_focus_on = yes
+						has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEFAULT }
+					}
+					has_game_rule = { rule = KOR_AI_BEHAVIOR option = DEMOCRATIC }
+				}
+				has_completed_focus = KOR_president_kim_gu
+				has_government = democratic
+				has_defensive_war = yes
+				has_completed_focus = KOR_national_unity
+				has_completed_focus = KOR_expend_military_budget
+				NOT = {
+					AND = {
+						has_completed_focus = KOR_call_up_the_rokrf
+						has_completed_focus = KOR_homeland_defence_special_act
+					}
+				}
+			}
+		}
+	}
+	focus_factors = {
+		KOR_call_up_the_rokrf = 50
+		KOR_homeland_defence_special_act = 50
+	}
+	weight = { factor = 1.0 }
+}

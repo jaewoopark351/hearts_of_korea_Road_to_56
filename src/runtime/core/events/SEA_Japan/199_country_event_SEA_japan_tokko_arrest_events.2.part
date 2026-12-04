@@ -1,0 +1,117 @@
+
+
+# The Cox Incident - event for JAP
+country_event = {
+	id = SEA_japan_tokko_arrest_events.2
+	title = SEA_japan_tokko_arrest_events.2.t
+	desc = SEA_japan_tokko_arrest_events.2.desc
+	picture = GFX_report_event_japanese_reply
+
+	trigger = {
+
+		original_tag = JAP
+
+		date > 1940.06.01
+
+		date < 1942.07.27
+		
+		has_completed_focus = JAP_crackdown_on_foreign_agents
+
+		NOT = {
+			has_country_flag = JAP_tokko_arrests_cooldown_flag
+		}
+
+		has_civil_war = no
+
+		is_subject = no
+
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
+
+		ENG = {
+			exists = yes
+			NOT = {
+				is_ally_with = ROOT
+			}
+		}
+
+		NOT = {
+			has_idea = JAP_increased_national_security_lar
+			has_idea = JAP_increased_national_security_no_lar
+		}
+
+	}
+
+	mean_time_to_happen = { days = 30 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	# Foreign Agents get what they deserve!
+	option = {
+		name = SEA_japan_tokko_arrest_events.2.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_popularity = {
+			ideology = ENG
+			popularity = -0.05
+		}	
+
+		add_political_power = 25
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		custom_effect_tooltip = JAP_cox_incident_tt
+		ENG = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = ENG_cox_incident_opm
+			}	
+		}
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		IF = {
+			limit = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			add_timed_idea = {
+				idea = JAP_increased_national_security_no_lar
+				days = 180
+			}	
+		}
+		ELSE = {
+			add_timed_idea = {
+				idea = JAP_increased_national_security_lar
+				days = 180
+			}	
+		}
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+
+	# Try not to anger the [ENG.GetAdjective]
+	option = {
+		name = SEA_japan_tokko_arrest_events.2.b
+		ai_chance = {
+			base = 0
+		}
+
+		add_stability = -0.02
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+}

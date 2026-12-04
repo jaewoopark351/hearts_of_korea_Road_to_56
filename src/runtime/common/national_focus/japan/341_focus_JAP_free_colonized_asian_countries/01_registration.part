@@ -1,0 +1,6 @@
+		id = JAP_free_colonized_asian_countries
+		icon = GFX_focus_JAP_free_colonised_asian_countries
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = -2
+		y = 1
+		relative_position_id = JAP_democratic_war_with_china

@@ -1,0 +1,10 @@
+
+
+#20260923_kpopmodder: Apply regional benefits only to an eligible Korean-owned and fully controlled state.
+HOK_KOR_mc_community_services_1 = {
+	enable = { ROOT = { is_owned_by = KOR is_fully_controlled_by = KOR KOR = { has_capitulated = no has_government = democratic } } }
+	remove_trigger = { ROOT = { OR = { NOT = { is_owned_by = KOR } NOT = { is_fully_controlled_by = KOR } KOR = { has_capitulated = yes } KOR = { NOT = { has_government = democratic } } } } }
+	icon = GFX_idea_HOK_KOR_icon_mc_community_services_1
+	local_manpower = 0.15
+	state_production_speed_buildings_factor = 0.1
+}

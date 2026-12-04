@@ -1,0 +1,23 @@
+
+
+		bypass = {
+			OR = {
+				IF = {
+					limit = {
+						MAN = { is_subject_of = ROOT }
+					}
+					MAN = {
+						OR = {
+							has_completed_focus = MAN_reclaim_the_empire_2
+							has_completed_focus = MAN_the_kwantung_connection_2
+						}
+					}
+				}
+				CHI = {
+					is_subject_of = ROOT
+				}
+				PRC = { is_subject_of = ROOT }
+				any_subject_country = { has_completed_focus = CHI_a_japanese_national_government }
+				any_subject_country = { has_completed_focus = CHI_proclaim_rival_government }
+			}
+		}

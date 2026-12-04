@@ -1,0 +1,6 @@
+
+
+	bypass = {
+		NOT = { country_exists = TIB }
+		TIB = { is_subject_of = ROOT }
+	}

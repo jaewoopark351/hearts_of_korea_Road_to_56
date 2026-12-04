@@ -1,0 +1,21 @@
+
+
+		available = {
+			TIB = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					is_in_faction_with = ROOT
+				}
+			}
+			OR = {
+				has_war_with = CHI
+				CHI = {
+					exists = no
+				}
+				has_subject = CHI
+				has_subject = PRC	#56
+				has_subject = RNG
+			}
+			JAP_army_faction_is_at_least_influential = yes
+		}

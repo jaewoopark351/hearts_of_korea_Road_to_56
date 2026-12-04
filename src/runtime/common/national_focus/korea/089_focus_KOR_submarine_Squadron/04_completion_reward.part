@@ -1,0 +1,145 @@
+
+		completion_reward = {
+			show_unit_leaders_tooltip = KOR_Jamsoo_Park
+			navy_experience = 25
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_equipment_production = {
+						equipment = {
+							type = ship_hull_submarine_1
+							creator = "KOR" 
+							version_name = "Type II-K Class"
+						}
+						requested_factories = 1
+						progress = 1.00
+						amount = 1
+				}
+				add_equipment_production = {
+						equipment = {
+							type = ship_hull_submarine_1
+							creator = "KOR" 
+							version_name = "Type II-K Class"
+						}
+						requested_factories = 1
+						progress = 1.00
+						amount = 1
+				}
+				add_equipment_production = {
+						equipment = {
+							type = ship_hull_submarine_1
+							creator = "KOR" 
+							version_name = "Type II-K Class"
+						}
+						requested_factories = 1
+						progress = 1.00
+						amount = 1
+				}
+				add_equipment_production = {
+						equipment = {
+							type = ship_hull_submarine_1
+							creator = "KOR" 
+							version_name = "Type II-K Class"
+						}
+						requested_factories = 1
+						progress = 1.00
+						amount = 1
+				}
+				add_equipment_production = {
+						equipment = {
+							type = ship_hull_submarine_1
+							creator = "KOR" 
+							version_name = "Type II-K Class"
+						}
+						requested_factories = 1
+						progress = 1.00
+						amount = 1
+				}
+				add_equipment_production = {
+						equipment = {
+							type = ship_hull_submarine_1
+							creator = "KOR" 
+							version_name = "Type II-K Class"
+						}
+						requested_factories = 1
+						progress = 1.00
+						amount = 1
+				}
+				add_equipment_production = {
+						equipment = {
+							type = ship_hull_submarine_1
+							creator = "KOR" 
+							version_name = "Type II-K Class"
+						}
+						requested_factories = 1
+						progress = 1.00
+						amount = 1
+				}
+			}
+			else = {
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = "KOR" 
+					}
+					requested_factories = 1
+					progress = 1.00
+					amount = 1
+				}
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = "KOR" 
+					}
+					requested_factories = 1
+					progress = 1.00
+					amount = 1
+				}
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = "KOR" 
+					}
+					requested_factories = 1
+					progress = 1.00
+					amount = 1
+				}
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = "KOR" 
+					}
+					requested_factories = 1
+					progress = 1.00
+					amount = 1
+				}
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = "KOR" 
+					}
+					requested_factories = 1
+					progress = 1.00
+					amount = 1
+				}
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = "KOR" 
+					}
+					requested_factories = 1
+					progress = 1.00
+					amount = 1
+				}
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = "KOR" 
+					}
+					requested_factories = 1
+					progress = 1.00
+					amount = 1
+				}
+			}
+		}

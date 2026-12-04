@@ -1,0 +1,59 @@
+
+
+	# Invest in the Urbanization of §Y[FROM.GetName]§!
+	JAP_improve_the_category_of_state_decision = {
+		icon = GFX_decision_generic_construction
+	
+		allowed = {
+			original_tag = JAP
+			has_dlc = "No Compromise, No Surrender"
+		}
+		
+		visible = {
+			has_completed_focus = JAP_further_rural_investments
+		}
+		
+		available = {
+		}
+
+		state_target = any_owned_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_core_of = ROOT
+	        	is_owned_and_controlled_by = ROOT
+	        	infrastructure > 3 # It needs to be 4 or higher 
+	        	has_state_flag = JAP_can_upgrade_this_states_level_flag
+	        }
+	    }
+	    on_map_mode = map_and_decisions_view 
+
+	    cost = 35	
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 14
+
+		modifier = {
+			consumer_goods_factor = 0.05
+		}
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+			FROM = {
+				ETH_upgrade_state_category = yes
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { is_controlled_by = ROOT }
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}

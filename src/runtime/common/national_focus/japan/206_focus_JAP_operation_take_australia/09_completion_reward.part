@@ -1,0 +1,71 @@
+
+
+		completion_reward = {
+
+			add_timed_idea = {
+				idea = JAP_operation_an_idea
+				days = 365
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			IF = {
+				limit = {
+					NOT = {
+						has_war_with = AST
+						has_wargoal_against = {
+							target = AST
+						}
+						has_subject = AST
+						is_in_faction_with = AST
+					}
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = AST
+					expire = 0
+				}		
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					NOT = {
+						has_war_with = NZL
+						has_wargoal_against = {
+							target = NZL
+						}
+						has_subject = NZL
+						is_in_faction_with = NZL
+					}
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = NZL
+					expire = 0
+				}		
+			}
+
+			add_ai_strategy = {
+				type = antagonize
+				id = AST
+				value = 100
+			}
+			add_ai_strategy = {
+				type = antagonize
+				id = NZL
+				value = 100
+			}
+			add_ai_strategy = {
+				type = conquer
+				id = AST
+				value = 50
+			}
+			add_ai_strategy = {
+				type = conquer
+				id = NZL
+				value = 50
+			}
+			
+		}

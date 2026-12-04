@@ -1,0 +1,16 @@
+
+
+# Event for Japan that China has rejected
+country_event = {
+	id = wtt_japan.128
+	title = wtt_japan.128.t
+	desc = wtt_japan.128.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# They have rejected our surrender offer.
+	option = {
+		name = wtt_japan.128.a
+	}
+}

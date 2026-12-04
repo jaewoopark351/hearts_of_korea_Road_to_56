@@ -1,0 +1,20 @@
+
+	
+	MAN_nakajima_kesago={
+		name= MAN_nakajima_kesago
+		portraits={
+			army={
+				small= "gfx/interface/ideas/idea_generic_air_asia_2.dds"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = nakajima_kesago
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+		}
+	}

@@ -1,0 +1,6 @@
+
+		completion_reward = {
+			set_rule = { can_create_factions = yes }
+			#20261031_kpopmodder: Create the same liberation-front faction through its explicit modern template.
+			create_faction_from_template = HOK_KOR_faction_template_asian_liberation_front
+		}

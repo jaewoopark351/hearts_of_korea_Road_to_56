@@ -1,0 +1,6 @@
+		id = JAP_ensure_temporary_peace_with_china
+		icon = GFX_focus_generic_mountain_fortification
+		#mutually_exclusive = { focus = JAP_the_harakiri_debate }
+		x = 2
+		y = 1
+		relative_position_id = JAP_hokushin_ron

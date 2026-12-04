@@ -1,0 +1,17 @@
+
+
+		UKR = {
+			minor = yes
+			history = UKR_GATHERING_STORM_r56_DESC
+			ideology = democratic
+			version = base_game
+			label = { country_europe country_releasable }
+			ideas = {
+				GEN_Anti_Invasion_I
+			}
+			focuses = {
+				UKR_free_and_at_peace
+				UKR_a_condominium_in_western_ukraine
+				UKR_free_the_oppressed_cossacks
+			}
+		}

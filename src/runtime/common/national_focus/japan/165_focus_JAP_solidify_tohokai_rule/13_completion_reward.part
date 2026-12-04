@@ -1,0 +1,17 @@
+
+
+		completion_reward = {
+
+			add_political_power = 75
+
+			set_party_name = {
+				ideology = fascism
+				long_name = JAP_tohokai_party_long
+				name = JAP_tohokai_party
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_big_government_faction_gain = yes
+			
+		}

@@ -1,0 +1,9 @@
+		id = KOR_confiscation_of_chaebol_assets
+		icon = GFX_focus_POL_riot_of_37
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_proclaim_peoples_republic_of_korea
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 2
+		cost = 5
+		available_if_capitulated = no

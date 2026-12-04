@@ -1,0 +1,20 @@
+
+
+
+		completion_reward = {
+			every_other_country = {
+				limit = { 
+					OR = {
+						is_major = yes 
+						original_tag = PRC
+					}
+					has_government = communism
+				}
+				add_opinion_modifier = { target = ROOT modifier = JAP_anti_communist_bulwark }
+				ROOT = { add_opinion_modifier = { target = PREV modifier = JAP_anti_communist_bulwark } }
+			}
+			# SOV = { add_opinion_modifier = { target = ROOT modifier = JAP_anti_communist_bulwark } }
+			# PRC = { add_opinion_modifier = { target = ROOT modifier = JAP_anti_communist_bulwark } }
+			# add_opinion_modifier = { target = SOV modifier = JAP_anti_communist_bulwark }
+			# add_opinion_modifier = { target = PRC modifier = JAP_anti_communist_bulwark }
+		}

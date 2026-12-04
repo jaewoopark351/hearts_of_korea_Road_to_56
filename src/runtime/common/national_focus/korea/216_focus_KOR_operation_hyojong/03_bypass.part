@@ -1,0 +1,7 @@
+
+		bypass = {
+			OR = {
+				SOV = { exists = no }
+				KOR = { has_war_with = SOV }
+			}
+		}

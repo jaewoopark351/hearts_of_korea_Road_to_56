@@ -1,0 +1,31 @@
+
+
+	KOR_Hongil_Kim={
+		name=KOR_hongil_kim
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Hongil_Kim"
+				small="GFX_Portrait_KOR_Hongil_Kim_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = hongil_kim
+			ledger = army
+			allowed = {
+				original_tag = KOR
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 100
+		}
+		corps_commander={
+			traits={ infantry_officer inflexible_strategist career_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=2
+		}
+	}

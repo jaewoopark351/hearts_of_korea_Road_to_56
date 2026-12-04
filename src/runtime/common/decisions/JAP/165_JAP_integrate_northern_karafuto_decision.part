@@ -1,0 +1,65 @@
+
+
+	# Integrate Northern Karafuto
+	JAP_integrate_northern_karafuto_decision  = {
+
+		priority = 20
+
+		icon = GFX_decision_generic_form_nation
+
+		ai_will_do = {
+			base = 10
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 655
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			655 = {
+				OR = {
+					is_owned_by = JAP
+					is_controlled_by = JAP
+				}
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		}
+	
+		available = {
+			controls_state = 655
+		}
+
+		cost = 30
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			655 = {
+				add_core_of = ROOT
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}

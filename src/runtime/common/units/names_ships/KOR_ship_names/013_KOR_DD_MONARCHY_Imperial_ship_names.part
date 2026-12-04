@@ -1,0 +1,22 @@
+
+
+KOR_DD_MONARCHY = {
+	name = "Imperial ship names"
+
+	for_countries = { KOR }
+
+	can_use = {
+		has_government = neutrality
+	}
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+
+	prefix = "KES "
+	fallback_name = "Destroyer %d"
+
+	unique = {
+		"Nongo" "Soju" "Huangfeng" "Komar" "Sin Hung" "Ku Song" "Daedong" "Chungmu" "Seoul" "Busan" "Chungbuk" "Jeonbuk" "Daegu" "Incheon" "Daejeon" "Gwangju" "Gangwon" "Gyeonggi" "Jeonju" "Chungnam" "Gyeongnam" "Asan" "Ungpo" "Gyeongbuk"
+		"Jeonnam" "Jeju" "Sejong Daewang" "Yulgok Yi I" "Seoae Ryu Sungryong" "Chungmugong Yi Sunshin" "Munmu Daewang" "Dae Joyeong" "Wang Geon" "Kang Gam-chan" "Choi Young" "Kwanggaeto Daewang" "Ulchi Moonduk" "Yang Manchoon"
+	}
+}

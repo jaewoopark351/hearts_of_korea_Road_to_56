@@ -1,0 +1,16 @@
+
+
+country_event = { #Appoint Chief of Navy
+	id = SEA_imperial_influence_events.220
+	title = SEA_imperial_influence_events.220.t
+	desc = SEA_imperial_influence_events.220.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_naval_faction_demands_political_appointment
+	}
+}

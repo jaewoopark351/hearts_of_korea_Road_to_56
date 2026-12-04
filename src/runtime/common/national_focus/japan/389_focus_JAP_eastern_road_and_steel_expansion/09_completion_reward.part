@@ -1,0 +1,118 @@
+
+
+		completion_reward = {
+
+			328 = {
+				add_resource = {
+					type = aluminium
+					amount = 4
+				}
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+				add_resource = {
+					type = Coal
+					amount = 6
+				}
+			}
+
+			IF = {
+				limit = {
+					328 = { #Kirin
+						infrastructure < 5
+					}
+				}
+				328 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+
+			IF = {
+				limit = {
+					has_subject = MAN
+				}
+				MAN = {
+					IF = {
+						limit = {
+							controls_state = 328
+							controls_state = 715
+							controls_state = 716
+						}
+						build_railway = { #in Kirin
+							path = { 4572 }
+						}
+						build_railway = { #in Liaoning
+							path = { 916 4642 4572 }
+						}
+						build_railway = { #in Liaotung
+							path = { 11808 }
+						}
+					}
+					ELSE_IF = {
+						limit = {
+							controls_state = 328
+							controls_state = 717
+						}
+						build_railway = { #in Kirin
+							path = { 4572 7663 9913 9928 }
+						}
+						build_railway = { #in Sungkiang
+							path = { 11893 6964 9897 }
+						}
+					}
+					IF = {
+						limit = {
+							controls_state = 716
+						}
+						build_railway = { #Mukden-Korean border
+							path = { 11771 9885 3895 3839 3970 6981 }
+						}
+						build_railway = { #Mukden - Dalian
+							path = { 11771 987 9781 11764 964 3783 6851 1150 }
+						}
+					}
+					IF = {
+						limit = {
+							controls_state = 716
+							controls_state = 610
+						}
+						build_railway = { #Mukden - Chinese border
+							path = { 11771 6951 11815 9835 6837 11886 3900 }
+						}
+					}
+				}
+			}
+			ELSE = {
+				IF = {
+					limit = {
+						controls_state = 716
+					}
+					build_railway = { #Mukden-Korean border
+						path = { 11771 9885 3895 3839 3970 6981	}
+					}
+					build_railway = { #Mukden - Dalian
+						path = { 11771 987 9781 11764 964 3783 6851 1150 }
+					}
+				}
+				IF = {
+					limit = {
+						controls_state = 716
+						controls_state = 610
+					}
+					build_railway = { #Mukden - Chinese border
+						path = { 11771 6951 11815 9835 6837 11886 3900 }
+					}
+				}
+			}
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_yosuke_matsuoka
+
+		}

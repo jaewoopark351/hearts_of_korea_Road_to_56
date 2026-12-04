@@ -1,0 +1,94 @@
+
+
+	# Growing Unrest in the Shanghai Concession
+	JAP_growing_unrest_in_the_shanghai_concession = {
+
+		priority = 100
+
+		icon = GFX_decision_jap_conquer_china #GFX_decision_generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 365
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			original_tag = JAP
+			has_civil_war = no
+			is_subject = no 
+			NOT = { has_war_with = CHI }
+			NOT = {
+				has_completed_focus = JAP_subdue_the_kwantung_army
+			}
+			613 = {
+				OWNER = {
+					is_literally_china = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT # In case someone other than CHI owns this for example 
+					}
+				}
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			IF = {
+				limit = {
+					CHI = { #if CHI owns the state, they get the event
+						controls_state = 613
+					}
+				}
+				CHI = {
+					country_event = {
+						id = SEA_japan_popup_events.19
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					PRC = {
+						controls_state = 613
+					}
+				}
+				PRC = {
+					country_event = {
+						id = SEA_japan_popup_events.19
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE = {
+				613 = {
+					OWNER = {
+						country_event = {
+							id = SEA_japan_popup_events.19
+							days = 1
+							random_days = 3
+						}	
+					}
+				}
+			}
+			add_named_threat = { threat = 3 name = JAP_shanghai_ultimatum } 
+
+			hidden_effect = {
+				set_country_flag = JAP_post_marco_polo_event_triggered_flag 
+			}
+
+		}
+
+	}

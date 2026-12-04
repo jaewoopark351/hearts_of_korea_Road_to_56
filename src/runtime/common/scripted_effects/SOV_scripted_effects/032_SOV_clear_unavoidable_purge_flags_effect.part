@@ -1,0 +1,12 @@
+
+
+SOV_clear_unavoidable_purge_flags_effect = {
+	hidden_effect = {
+		if = {
+			limit = {
+				has_country_flag = SOV_purge_event_unavoidable_flag
+			}
+			clr_country_flag = SOV_purge_event_unavoidable_flag
+		}
+	}
+}

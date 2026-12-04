@@ -1,0 +1,22 @@
+
+
+	KOR_Wonbong_Kim={
+		name=KOR_wonbong_kim
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Wonbong_Kim"
+				small="GFX_Portrait_KOR_Wonbong_Kim_small"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = wonbong_kim
+			allowed = {
+				has_completed_focus = KOR_formation_of_the_provisional_peoples_committee
+			}
+			traits = {
+				army_chief_morale_2
+			}
+			cost = 100
+		}
+	}

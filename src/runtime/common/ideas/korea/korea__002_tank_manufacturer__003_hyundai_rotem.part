@@ -1,0 +1,18 @@
+
+
+		hyundai_rotem = {
+			picture = kor_hyundai
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			available = {
+				has_completed_focus = KOR_armored_focus
+			}
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { heavy_tank_manufacturer }
+		}

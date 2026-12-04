@@ -1,0 +1,26 @@
+
+
+# [FROM.GetNameDefCap] Cancels our Resource Rights to [655.GetName] - event for JAP   
+country_event = {
+	id = SEA_japan_popup_events.47
+	title = SEA_japan_popup_events.47.t
+	desc = SEA_japan_popup_events.47.desc
+	picture = GFX_report_event_soviet_japanese_pact
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# A Storm is brewing in the north...
+	option = {
+		name = SEA_japan_popup_events.47.a
+		
+		effect_tooltip = {
+			ROOT = { 
+				remove_resource_rights = 655 
+			}
+		}
+
+	}
+
+}

@@ -1,0 +1,30 @@
+
+
+#facist korea damend shandong
+country_event = {
+	id = kor_events.25
+	title = kor_events.25.t
+	desc = kor_events.25.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#accept their demand
+		name = kor_events.25.a
+		ai_chance = {
+			factor = 9
+		}
+		KOR = {
+			country_event = { id = kor_events.26 days = 1 }
+		}
+	}
+	option = {	#ignore their demand
+		name = kor_events.25.b
+		ai_chance = {
+			factor = 1
+		}
+		KOR = {
+			country_event = { id = kor_events.27 days = 1 }
+		}
+	}
+}

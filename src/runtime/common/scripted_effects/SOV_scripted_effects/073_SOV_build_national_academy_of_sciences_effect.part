@@ -1,0 +1,17 @@
+
+
+SOV_build_national_academy_of_sciences_effect = {
+	if = {
+		limit = {
+			country_exists = FROM
+		}
+		custom_effect_tooltip = SOV_national_academy_of_sciences_construction_independent_tt
+	}
+	else = {
+		custom_effect_tooltip = SOV_national_academy_of_sciences_construction_integrated_tt
+	}
+	ROOT = {
+		custom_effect_tooltip = SOV_national_academy_of_sciences_research_tt
+		add_to_variable = { SOV_academy_of_sciences_research_speed_factor = SOV_national_academy_of_sciences_research_increase }
+	}
+}

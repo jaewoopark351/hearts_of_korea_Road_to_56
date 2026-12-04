@@ -1,0 +1,26 @@
+
+
+	completion_reward = {
+		561 = { add_claim_by = ROOT }
+		560 = { add_claim_by = ROOT }
+		657 = { add_claim_by = ROOT }
+		409 = { add_claim_by = ROOT }
+		408 = { add_claim_by = ROOT }
+		every_other_country = {
+			limit = {
+				OR = {
+					controls_state = 561
+					controls_state = 560
+					controls_state = 657
+					controls_state = 409
+					controls_state = 408
+				}
+			}
+			ROOT = {
+				create_wargoal = {
+					type = annex_everything
+					target = PREV
+				}
+			}
+		}
+	}

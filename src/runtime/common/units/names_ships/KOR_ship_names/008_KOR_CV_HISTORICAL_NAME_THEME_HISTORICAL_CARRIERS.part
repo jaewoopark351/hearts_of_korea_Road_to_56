@@ -1,0 +1,16 @@
+
+
+KOR_CV_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+
+	for_countries = { KOR }
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	prefix = "ROKS "
+	fallback_name = "Hangmo %d"	
+
+	unique = {	
+		#mountain of Korea
+		"Baekdusan" "Hanrasan" "Geumgangsan" "Myohyangsan" "Samgaksan" "Jirisan" "Seoraksan" "Odaesan" "Geumjeongsan" "Mudeungsan"
+	}
+}

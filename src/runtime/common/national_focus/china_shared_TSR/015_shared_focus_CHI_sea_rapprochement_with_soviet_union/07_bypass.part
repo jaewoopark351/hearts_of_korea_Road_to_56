@@ -1,0 +1,8 @@
+
+
+	bypass = {
+		OR = {
+			has_non_aggression_pact_with = SOV
+			is_in_faction_with = SOV
+		}
+	}

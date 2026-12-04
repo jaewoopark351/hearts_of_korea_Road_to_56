@@ -1,0 +1,35 @@
+
+
+#Fires off when Japan starts to send National Spirits to change countries to Communism - for Others 
+country_event = {
+	id = SEA_japan_popup_events.37
+	title = SEA_japan_popup_events.37.t
+	desc = SEA_japan_popup_events.37.desc
+	picture = GFX_report_event_communists_cheer
+
+	is_triggered_only = yes
+
+	option = { #Accept Communism
+		ai_chance = {
+			base = 100
+		}
+		name = SEA_japan_popup_events.37.a
+
+		add_timed_idea = {
+			idea = JAP_fifth_international_agitation
+			days = 720
+		}
+		add_stability = -0.05
+		set_country_flag = received_JAP_communist_international_agitation
+	}
+
+	option = { #Clamp Down on Communism
+		ai_chance = {
+			base = 0
+		}
+		name = SEA_japan_popup_events.37.b
+		
+		add_political_power = -150
+		add_stability = 0.05
+	}
+}

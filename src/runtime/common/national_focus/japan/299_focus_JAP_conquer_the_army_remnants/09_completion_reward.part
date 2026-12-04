@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+				
+			MAN = {
+				every_core_state = {
+					add_claim_by = ROOT
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			create_wargoal = {
+				type = annex_everything
+				target = MAN
+				expire = 0
+			}	
+			
+		}

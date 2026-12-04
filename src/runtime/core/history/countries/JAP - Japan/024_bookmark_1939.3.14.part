@@ -1,0 +1,95 @@
+
+
+# HOK starts independent in 1936; initialize RT56-equivalent resistance on annexation.
+1939.3.14 = {
+	525 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	919 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1150 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	920 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1148 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1144 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1145 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1149 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1146 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	527 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1151 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	917 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1153 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	918 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+	1152 = {
+		start_resistance = yes
+		set_compliance = 15
+		set_resistance = 1
+		set_garrison_strength = 1.0
+	}
+}

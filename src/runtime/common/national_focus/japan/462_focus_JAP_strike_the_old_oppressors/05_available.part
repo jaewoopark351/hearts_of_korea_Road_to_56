@@ -1,0 +1,9 @@
+
+		available = {
+			is_subject = no
+			USA = {
+				NOT = {
+					has_government = ROOT
+				}
+			}
+		}

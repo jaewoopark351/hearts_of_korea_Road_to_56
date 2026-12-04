@@ -1,0 +1,35 @@
+
+
+		success_factors = {
+			success = {
+				base = 0.05
+				experience = {
+					weight = 0.3
+					start_weight = -0.15
+					reference = 0.5
+				}
+				organisation = {
+					weight = 0.05
+					start_weight = -0.1
+					reference = 100
+				}
+				strength = {
+					weight = 0.05
+					start_weight = -0.1
+					reference = 1
+				}
+				recon = {
+					weight = 0.025
+					reference = 10
+				}
+				air_superiority = {
+					reference = 1
+					start_reference = 0.5
+					weight = 0.2
+				}
+				intel = {
+					weight = 0.15
+					reference = 100
+				}
+			}
+		}

@@ -1,0 +1,18 @@
+
+
+	on_uncapitulation = {
+		effect = {		#feel free to remove this same block in exile_government_reinstated if the two always coincide
+			if = {
+				limit = {
+					original_tag = PHI
+					has_government = democratic
+					date > 1943.1.1
+				}
+				set_country_flag = PHI_early_presidential_election
+				country_event = {
+					id = SEA_PHI_political_events.63
+					days = 250
+				}
+			}
+		}
+	}

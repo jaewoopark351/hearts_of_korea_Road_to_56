@@ -1,0 +1,6 @@
+		id = JAP_ensure_cross_party_support
+		icon = GFX_goal_generic_national_unity
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = -1
+		y = 1
+		relative_position_id = JAP_build_an_anti_army_coalition

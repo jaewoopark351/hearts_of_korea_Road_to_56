@@ -1,0 +1,34 @@
+
+
+should_have_english_medals_trigger = {
+	OR = {
+		original_tag = ENG
+		AND = {
+			original_tag = CAN
+			is_in_faction_with = ENG
+		}
+		AND = {
+			original_tag = SAF
+			is_in_faction_with = ENG
+		}		
+		AND = {
+			original_tag = AST
+			is_in_faction_with = ENG
+		}		
+		AND = {
+			original_tag = NZL
+			is_in_faction_with = ENG
+		}
+		AND = {
+			original_tag = RAJ
+			has_cosmetic_tag = RAJ_UK
+			is_in_faction_with = ENG
+		}
+		AND = {
+			original_tag = MAL
+			has_cosmetic_tag = MAL_UK
+			is_in_faction_with = ENG
+		}						
+	}
+	
+}

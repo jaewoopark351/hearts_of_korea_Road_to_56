@@ -1,0 +1,27 @@
+
+
+country_event = {
+	id = wtt_warlord_vs_prc.36
+	title = wtt_warlord_vs_prc.36.t
+	desc = wtt_warlord_vs_prc.36.desc
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_warlord_vs_prc.36.a
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = wtt_warlord_vs_prc.36.b
+		
+		dismantle_faction = yes
+		
+		ai_chance = {
+			base = 0
+		}
+	}
+}

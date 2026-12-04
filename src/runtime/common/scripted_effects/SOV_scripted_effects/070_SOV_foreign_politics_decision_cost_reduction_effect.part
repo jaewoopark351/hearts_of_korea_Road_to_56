@@ -1,0 +1,17 @@
+
+
+SOV_foreign_politics_decision_cost_reduction_effect = { #Add more diplomacy vars here to divide and round them
+	divide_variable = { SOV_pressure_country_government_cost = 2 }
+	divide_variable = { SOV_promote_ideology_rallies_cost = 2 }
+	divide_variable = { SOV_send_ultimatum_to_country_cost = 2 }
+	divide_variable = { SOV_send_infantry_equipment_cost = 2 }
+	divide_variable = { SOV_peace_deal_cost = 2 }
+	divide_variable = { SOV_sinkiang_proposal_cost = 2 }
+
+	round_variable = SOV_pressure_country_government_cost
+	round_variable = SOV_promote_ideology_rallies_cost
+	round_variable = SOV_send_ultimatum_to_country_cost
+	round_variable = SOV_send_infantry_equipment_cost
+	round_variable = SOV_peace_deal_cost
+	round_variable = SOV_sinkiang_proposal_cost
+}

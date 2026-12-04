@@ -1,0 +1,7 @@
+
+		completion_reward = {
+			HOK_KOR_initialize_civic_system = yes
+			set_country_flag = HOK_KOR_civic_panel_unlocked
+			add_political_power = 150
+			unlock_decision_category_tooltip = HOK_KOR_civic_balance
+		}

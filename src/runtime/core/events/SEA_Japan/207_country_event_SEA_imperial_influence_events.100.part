@@ -1,0 +1,76 @@
+
+
+###############################
+	### FACTION DEMANDS ###
+###############################
+
+#ARMY Demands
+country_event = { #The Army FAILED to meet their demands
+	id = SEA_imperial_influence_events.100
+	title = SEA_imperial_influence_events.100.t
+	desc = SEA_imperial_influence_events.100.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.b #Very Intentional 
+
+		IF = {
+			limit = {
+				check_variable = { JAP_army_faction_demand_failure = 1 }
+			}
+			army_experience = -10
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = { JAP_army_faction_demand_failure = 2 }
+			}
+			army_experience = -15
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = { JAP_army_faction_demand_failure = 3 }
+			}
+			army_experience = -20
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = { JAP_army_faction_demand_failure = 4 }
+			}
+			army_experience = -25
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = { JAP_army_faction_demand_failure = 5 }
+			}
+			army_experience = -25
+			add_command_power = -15
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = { JAP_army_faction_demand_failure = 6 }
+			}
+			army_experience = -25
+			add_command_power = -25
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = { JAP_army_faction_demand_failure = 7 }
+			}
+			add_war_support = -0.05
+			army_experience = -25
+			add_command_power = -25
+		}
+		#Reset the variable
+		set_variable = { JAP_army_faction_demand_failure = 0 }
+
+		JAP_small_army_faction_loss = yes
+
+		hidden_effect = {
+			JAP_faction_demand_finalize_mission_effect = yes
+			JAP_faction_demand_add_to_failed_missions = yes
+		}
+
+	}
+}

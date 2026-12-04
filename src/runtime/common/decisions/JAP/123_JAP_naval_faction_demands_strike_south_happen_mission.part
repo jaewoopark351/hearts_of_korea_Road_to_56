@@ -1,0 +1,73 @@
+
+
+	JAP_naval_faction_demands_strike_south_happen_mission = {
+
+		priority = 10
+
+		icon = GFX_decision_JAP_naval_faction
+
+		allowed = { always = no }
+
+		visible = {
+		}
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 365
+
+		is_good = no
+
+		#fire_only_once = yes
+
+		#cancel_if_not_visible = yes
+		cancel_trigger = {
+			has_completed_focus = JAP_strike_the_southern_road
+			OR = {
+				has_war_with = ENG
+				has_war_with = USA
+				has_war_with = PHI
+				has_war_with = INS
+				has_war_with = MAL
+			}
+		}
+
+		cancel_effect = {
+			add_mastery_bonus  = {
+				bonus = 0.25
+				days = 180
+				name = JAP_strike_the_southern_road
+				track = capital_ships
+			}
+			add_mastery_bonus  = {
+				bonus = 0.25
+				days = 180
+				name = JAP_strike_the_southern_road
+				track = carriers
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_command_power = 25
+			add_war_support = 0.05
+			custom_effect_tooltip = generic_skip_one_line_tt
+			JAP_big_naval_faction_gain = yes
+		}
+
+		timeout_effect = { #Fails
+			
+			country_event = {
+				id = SEA_imperial_influence_events.501
+				hours = 1
+			}
+			effect_tooltip = {
+				navy_experience = -50
+				add_command_power = -50
+				add_political_power = -50
+				add_war_support = -0.1
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+				
+				JAP_small_naval_faction_loss = yes
+			}
+		}
+	}

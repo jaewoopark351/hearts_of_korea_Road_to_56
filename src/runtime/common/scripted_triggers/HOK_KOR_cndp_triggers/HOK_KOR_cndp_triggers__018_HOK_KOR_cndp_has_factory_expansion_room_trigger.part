@@ -1,0 +1,167 @@
+
+
+#20261108_kpopmodder: Require demonstrable factory-type capacity; conservatively reject indeterminate empty states at 20 or more unlocked slots.
+HOK_KOR_cndp_has_factory_expansion_room_trigger = {
+	OR = {
+		AND = {
+			free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 0 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 1 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 1 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 2 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 2 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 3 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 3 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 4 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 4 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 5 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 5 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 6 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 6 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 7 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 7 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 8 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 8 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 9 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 9 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 10 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 10 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 11 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 11 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 12 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 12 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 13 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 13 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 14 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 14 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 15 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 15 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 16 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 16 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 17 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 17 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 18 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 18 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = arms_factory size > 19 include_locked = yes }
+			NOT = { free_building_slots = { building = arms_factory size > 19 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 0 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 1 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 2 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 2 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 3 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 3 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 4 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 4 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 5 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 5 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 6 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 6 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 7 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 7 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 8 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 8 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 9 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 9 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 10 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 10 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 11 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 11 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 12 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 12 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 13 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 13 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 14 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 14 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 15 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 15 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 16 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 16 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 17 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 17 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 18 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 18 include_locked = no } }
+		}
+		AND = {
+			free_building_slots = { building = industrial_complex size > 19 include_locked = yes }
+			NOT = { free_building_slots = { building = industrial_complex size > 19 include_locked = no } }
+		}
+	}
+}

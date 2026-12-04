@@ -1,0 +1,71 @@
+#20261011_kpopmodder: Clamp four independent saved variables and replace obsolete influence, policy and corruption tiers.
+HOK_KOR_sync_civic_state = {
+	clamp_variable = { var = HOK_KOR_chaebol_influence min = 0 max = 100 }
+	clamp_variable = { var = HOK_KOR_civic_influence min = 0 max = 100 }
+	clamp_variable = { var = HOK_KOR_procurement_corruption min = 0 max = 100 }
+	clamp_variable = { var = HOK_KOR_institutional_capture min = 0 max = 100 }
+	if = {
+		limit = { check_variable = { var = HOK_KOR_chaebol_influence value = 75 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_chaebol_established
+		remove_ideas = HOK_KOR_chaebol_interfering
+		if = { limit = { NOT = { has_idea = HOK_KOR_chaebol_dominant } } add_ideas = HOK_KOR_chaebol_dominant }
+	} else_if = {
+		limit = { check_variable = { var = HOK_KOR_chaebol_influence value = 50 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_chaebol_established
+		remove_ideas = HOK_KOR_chaebol_dominant
+		if = { limit = { NOT = { has_idea = HOK_KOR_chaebol_interfering } } add_ideas = HOK_KOR_chaebol_interfering }
+	} else_if = {
+		limit = { check_variable = { var = HOK_KOR_chaebol_influence value = 25 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_chaebol_interfering
+		remove_ideas = HOK_KOR_chaebol_dominant
+		if = { limit = { NOT = { has_idea = HOK_KOR_chaebol_established } } add_ideas = HOK_KOR_chaebol_established }
+	} else = {
+		remove_ideas = HOK_KOR_chaebol_established
+		remove_ideas = HOK_KOR_chaebol_interfering
+		remove_ideas = HOK_KOR_chaebol_dominant
+	}
+	if = {
+		limit = { check_variable = { var = HOK_KOR_civic_influence value = 75 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_civic_established
+		remove_ideas = HOK_KOR_civic_interfering
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_dominant } } add_ideas = HOK_KOR_civic_dominant }
+	} else_if = {
+		limit = { check_variable = { var = HOK_KOR_civic_influence value = 50 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_civic_established
+		remove_ideas = HOK_KOR_civic_dominant
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_interfering } } add_ideas = HOK_KOR_civic_interfering }
+	} else_if = {
+		limit = { check_variable = { var = HOK_KOR_civic_influence value = 25 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_civic_interfering
+		remove_ideas = HOK_KOR_civic_dominant
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_established } } add_ideas = HOK_KOR_civic_established }
+	} else = {
+		remove_ideas = HOK_KOR_civic_established
+		remove_ideas = HOK_KOR_civic_interfering
+		remove_ideas = HOK_KOR_civic_dominant
+	}
+	if = {
+		limit = { has_country_flag = HOK_KOR_policy_cooperation }
+		if = { limit = { NOT = { has_idea = HOK_KOR_chaebol_cooperation } } add_ideas = HOK_KOR_chaebol_cooperation }
+	} else = { remove_ideas = HOK_KOR_chaebol_cooperation }
+	if = {
+		limit = { has_country_flag = HOK_KOR_policy_civic_reform NOT = { has_country_flag = HOK_KOR_prosecutorial_takeover } }
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_reform } } add_ideas = HOK_KOR_civic_reform }
+	} else = { remove_ideas = HOK_KOR_civic_reform }
+	if = {
+		limit = { has_country_flag = HOK_KOR_policy_public_ownership }
+		if = { limit = { NOT = { has_idea = HOK_KOR_public_ownership } } add_ideas = HOK_KOR_public_ownership }
+	} else = { remove_ideas = HOK_KOR_public_ownership }
+	if = {
+		limit = { check_variable = { var = HOK_KOR_procurement_corruption value = 70 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_procurement_corruption_moderate
+		if = { limit = { NOT = { has_idea = HOK_KOR_procurement_corruption_severe } } add_ideas = HOK_KOR_procurement_corruption_severe }
+	} else_if = {
+		limit = { check_variable = { var = HOK_KOR_procurement_corruption value = 40 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_procurement_corruption_severe
+		if = { limit = { NOT = { has_idea = HOK_KOR_procurement_corruption_moderate } } add_ideas = HOK_KOR_procurement_corruption_moderate }
+	} else = {
+		remove_ideas = HOK_KOR_procurement_corruption_moderate
+		remove_ideas = HOK_KOR_procurement_corruption_severe
+	}
+}

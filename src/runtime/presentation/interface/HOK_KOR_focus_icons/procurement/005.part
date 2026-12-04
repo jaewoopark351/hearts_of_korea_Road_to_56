@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_procurement_contracts"
+		texturefile = "gfx/interface/goals/HOK_KOR/procurement_contracts.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_ammunition_standards"
+		texturefile = "gfx/interface/goals/HOK_KOR/ammunition_standards.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_ordnance_inspection"
+		texturefile = "gfx/interface/goals/HOK_KOR/ordnance_inspection.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_field_maintenance"
+		texturefile = "gfx/interface/goals/HOK_KOR/field_maintenance.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_distributed_ordnance_depots"
+		texturefile = "gfx/interface/goals/HOK_KOR/distributed_ordnance_depots.dds"
+	}

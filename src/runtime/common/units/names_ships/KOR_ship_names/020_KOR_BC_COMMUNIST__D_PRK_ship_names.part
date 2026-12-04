@@ -1,0 +1,27 @@
+
+
+KOR_BC_COMMUNIST = {
+	name = "(D)PRK ship names"
+
+	for_countries = { KOR NKR }
+
+	can_use = {
+		OR = {
+			tag = NKR
+			AND = {
+				tag = KOR
+				has_government = communism
+			}
+		}
+	}
+
+	type = ship
+	ship_types = { ship_hull_heavy battle_cruiser }
+
+	prefix = "KPNS "
+	fallback_name = "Battlecruiser %d"
+
+	unique = {
+		"Dumangang" "Amnokgang" "Daedonggang" "Nakdonggang" "Imjingang"
+	}
+}

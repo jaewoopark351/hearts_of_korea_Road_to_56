@@ -1,0 +1,58 @@
+
+		completion_reward = {
+			create_wargoal = {
+				target = "CHI"
+				type = puppet_wargoal_focus
+				expire = 0
+			}
+			if = {
+				limit = { 
+					GXC = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "GXC"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+			if = {
+				limit = { 
+					YUN = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "YUN"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+			if = {
+				limit = { 
+					XSM = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "XSM"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+			if = {
+				limit = { 
+					SIK = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "SIK"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+			if = {
+				limit = { 
+					SHX = { NOT = { has_government = communism } }
+				}
+				create_wargoal = {
+					target = "SHX"
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+		}

@@ -1,0 +1,15 @@
+
+
+#Japanese notification event that Germany has decided to not join war against SOV
+country_event = {
+	id = wtt_japan.117
+	title = wtt_japan.117.t
+	desc = wtt_japan.117.desc
+	picture = GFX_report_event_japan_europe_pact
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.117.a
+	}
+}

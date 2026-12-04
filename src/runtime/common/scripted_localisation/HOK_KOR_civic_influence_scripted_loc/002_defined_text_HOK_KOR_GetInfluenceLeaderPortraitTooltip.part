@@ -1,0 +1,26 @@
+
+
+defined_text = {
+	name = HOK_KOR_GetInfluenceLeaderPortraitTooltip
+	text = {
+		trigger = {
+			OR = {
+				has_country_leader = { character = KOR_syngman_rhee ruling_only = yes }
+				has_country_leader = { character = KOR_Gu_Kim ruling_only = yes }
+				has_country_leader = { character = KOR_Boseon_Yoon ruling_only = yes }
+				has_country_leader = { character = KOR_Gang_Lee ruling_only = yes }
+				has_country_leader = { character = KOR_provisional_peoples_committee ruling_only = yes }
+				has_country_leader = { character = KOR_Woonhyung_Yeo ruling_only = yes }
+				has_country_leader = { character = KOR_Heonyoung_Park ruling_only = yes }
+				has_country_leader = { character = KOR_Beomseok_Lee ruling_only = yes }
+				has_country_leader = { character = KOR_Yeonsu_Gye ruling_only = yes }
+				has_country_leader = { character = KOR_Eun_Lee ruling_only = yes }
+				has_country_leader = { character = KOR_Changho_Ahn ruling_only = yes }
+				has_country_leader = { name = "Deoksugung Pyeonguihoe" ruling_only = yes }
+				has_country_leader = { name = "Gim Teuleo" ruling_only = yes }
+			}
+		}
+		localization_key = HOK_KOR_civic_ui_leader_tt
+	}
+	text = { localization_key = HOK_KOR_civic_ui_leader_unmapped_tt }
+}

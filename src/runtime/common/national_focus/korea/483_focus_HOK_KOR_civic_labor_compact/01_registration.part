@@ -1,0 +1,7 @@
+		id = HOK_KOR_civic_labor_compact
+		icon = GFX_HOK_KOR_focus_civic_labor_compact
+		#20261012_kpopmodder: Leave space for the three-policy exclusions before the civic production reforms.
+		relative_position_id = HOK_KOR_civic_break_monopolies
+		x = 0
+		y = 2
+		cost = 5

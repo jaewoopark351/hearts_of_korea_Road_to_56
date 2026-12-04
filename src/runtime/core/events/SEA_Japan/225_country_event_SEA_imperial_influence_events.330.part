@@ -1,0 +1,47 @@
+
+
+country_event = { #Change Economy Laws
+	id = SEA_imperial_influence_events.330
+	title = SEA_imperial_influence_events.330.t
+	desc = SEA_imperial_influence_events.330.desc
+	picture = GFX_report_event_JAP_imperial_influence
+	
+	is_triggered_only = yes
+
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_zaibatsu_faction_demands_economy_law_change
+
+		hidden_effect = {
+			IF = {
+				limit = {
+					OR = {
+						has_idea = tot_economic_mobilisation
+						has_idea = national_defense_state
+					}
+				}
+				set_country_flag = JAP_in_on_total_economic_mobilization_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = war_economy
+				}
+				set_country_flag = JAP_in_on_war_economy_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = partial_economic_mobilisation
+				}
+				set_country_flag = JAP_in_on_partial_economic_mobilisation_flag
+			}
+			ELSE_IF = {
+				limit = {
+					has_idea = low_economic_mobilisation
+				}
+				set_country_flag = JAP_in_on_low_economic_mobilisation_flag
+			}
+		}
+
+	}
+}

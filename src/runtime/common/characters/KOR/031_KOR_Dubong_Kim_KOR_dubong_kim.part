@@ -1,0 +1,21 @@
+
+
+	KOR_Dubong_Kim={
+		name=KOR_dubong_kim
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Dubong_Kim_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = dubong_kim
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat }
+			traits  = {
+				communist_revolutionary
+			}
+		}
+	}

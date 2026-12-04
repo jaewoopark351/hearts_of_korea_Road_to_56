@@ -1,0 +1,53 @@
+
+
+ #Notification event that Tripartite Pact has been signed
+country_event = {
+	id = wtt_japan.111
+	title = wtt_japan.111.t
+	desc = wtt_japan.111.desc
+	picture = GFX_report_event_japan_europe_pact
+
+	is_triggered_only = yes
+	
+	option = {
+		name = excellent
+		ai_chance = {
+			base = 10
+		}
+		effect_tooltip = {
+			event_target:JAP_initiator = {
+				give_guarantee = event_target:ITA_fascism
+				give_guarantee = event_target:GER_fascism
+			}
+			event_target:GER_fascism = {
+				give_guarantee = event_target:ITA_fascism
+				give_guarantee = event_target:JAP_initiator
+			}
+			event_target:ITA_fascism = {
+				give_guarantee = event_target:JAP_initiator
+				give_guarantee = event_target:GER_fascism
+			}
+		}
+		hidden_effect = {
+			every_country = {
+				limit = {
+					is_literally_china = yes
+				}
+				event_target:ITA_fascism = {
+					add_ai_strategy = {
+						type = alliance
+						id = PREV
+						value = -500
+					}
+				}
+				event_target:GER_fascism = {
+					add_ai_strategy = {
+						type = alliance
+						id = PREV
+						value = -500
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,36 @@
+
+
+# Pro-Japanese Forces Assault our Positions! - event for SHX
+country_event = {
+	id = SEA_japan_foreign_policy.31
+	title = SEA_japan_foreign_policy.31.t
+	desc = SEA_japan_foreign_policy.31.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# Show them who they're dealing with
+	option = { 
+		name = SEA_japan_foreign_policy.31.a
+
+		add_war_support = 0.05
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_timed_idea = {
+			idea = SHX_suiyuan_campaign_idea
+			days = 70
+		}	
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_equipment_to_stockpile = { 
+			type = infantry_equipment_0
+			amount = 500
+			producer = ROOT
+		}	
+
+	}
+}

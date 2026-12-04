@@ -1,0 +1,41 @@
+
+
+	# Yi Kang
+	KOR_yi_kang = {
+		name = "Yi Kang"
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOR/kr_portrait_KOR_Yi_Kang.dds"
+				small = "gfx/interface/ideas/kor/kr_idea_KOR_advisor_yi_kang.dds"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = KOR_yi_kang
+			allowed = {
+				original_tag  = KOR
+			}
+			available = {
+				has_completed_focus = KOR_constitutional_monarchy
+			}
+			traits = {
+				constitutional_monarch
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = {
+				has_completed_focus = KOR_constitutional_monarchy
+				OR = {
+					has_government = democratic
+					has_government = neutrality
+				}
+			}
+		}
+	}

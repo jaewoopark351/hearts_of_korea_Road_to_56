@@ -1,0 +1,55 @@
+
+
+#Fall of Chongqing (KOR)
+news_event = {
+	id = newsk.24
+	title = newsk.24.title
+	desc = newsk.24.desc
+	picture = GFX_newsk_event_006
+
+	major = yes
+	
+	#20261112_kpopmodder: Check Chongqing province and match its owner to Korea's war opponent.
+	trigger = {
+		KOR = { controls_province = 6999 }
+		OR = {
+			AND = {
+				1116 = { is_owned_by = CHI }
+				KOR = { has_war_with = CHI }
+			}
+			AND = {
+				1116 = { is_owned_by = SIC }
+				KOR = { has_war_with = SIC }
+			}
+		}
+		NOT = { has_global_flag = fall_of_chongqing_kor }
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_chongqing_kor
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.24.a
+		trigger = {
+			NOT = { tag = CHI }
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.24.b
+		trigger = {
+			tag = CHI
+		}
+	}
+	option = {
+		name = newsk.24.c
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

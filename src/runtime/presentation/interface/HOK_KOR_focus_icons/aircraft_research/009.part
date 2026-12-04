@@ -1,0 +1,26 @@
+
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_domestic_aircraft_designs"
+		texturefile = "gfx/interface/goals/HOK_KOR/domestic_aircraft_designs.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_foreign_aircraft_designs"
+		texturefile = "gfx/interface/goals/HOK_KOR/foreign_aircraft_designs.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_formation_flying"
+		texturefile = "gfx/interface/goals/HOK_KOR/formation_flying.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_air_maintenance_school"
+		texturefile = "gfx/interface/goals/HOK_KOR/air_maintenance_school.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_HOK_KOR_focus_combat_lessons_center"
+		texturefile = "gfx/interface/goals/HOK_KOR/combat_lessons_center.dds"
+	}

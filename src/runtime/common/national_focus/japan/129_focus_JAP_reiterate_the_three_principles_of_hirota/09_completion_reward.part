@@ -1,0 +1,38 @@
+
+
+		completion_reward = {
+
+			add_timed_idea = {
+				idea = JAP_anti_communist_crackdowns_idea
+				days = 360
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			CHI = {
+				country_event = {
+					id = SEA_japan_foreign_policy.32
+					hours = 12
+					random_hours = 24
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				CHI = {
+					add_timed_idea = {
+						idea = JAP_anti_communist_crackdowns_idea
+						days = 360
+					}	
+
+					add_timed_idea = {
+						idea = CHI_suppression_of_anti_japanese_sentiments_idea
+						days = 360
+					}
+				}
+			}
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_government_faction_gain = yes
+			
+		}

@@ -1,0 +1,11 @@
+
+
+		available = {
+			any_core_state = {
+				is_owned_by = ROOT
+				OR = {
+					has_state_category = large_town
+					has_state_category = town
+				}
+			}		
+		}

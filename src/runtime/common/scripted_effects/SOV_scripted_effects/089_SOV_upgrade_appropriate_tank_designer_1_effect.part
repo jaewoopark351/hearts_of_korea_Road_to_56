@@ -1,0 +1,232 @@
+
+
+
+########    ###    ##    ## ##    ##    ########  ########  ######  ####  ######   ##    ## ######## ########
+   ##      ## ##   ###   ## ##   ##     ##     ## ##       ##    ##  ##  ##    ##  ###   ## ##       ##     ##
+   ##     ##   ##  ####  ## ##  ##      ##     ## ##       ##        ##  ##        ####  ## ##       ##     ##
+   ##    ##     ## ## ## ## #####       ##     ## ######    ######   ##  ##   #### ## ## ## ######   ########
+   ##    ######### ##  #### ##  ##      ##     ## ##             ##  ##  ##    ##  ##  #### ##       ##   ##
+   ##    ##     ## ##   ### ##   ##     ##     ## ##       ##    ##  ##  ##    ##  ##   ### ##       ##    ##
+   ##    ##     ## ##    ## ##    ##    ########  ########  ######  ####  ######   ##    ## ######## ##     ##
+
+
+ #######                                #
+    #       ##    #    #  #    #       ##
+    #      #  #   ##   #  #   #       # #
+    #     #    #  # #  #  ####          #
+    #     ######  #  # #  #  #          #
+    #     #    #  #   ##  #   #         #
+    #     #    #  #    #  #    #      #####
+
+#Why do I do this to myself?! D:
+SOV_upgrade_appropriate_tank_designer_1_effect = {
+	#MOROZOV
+	if = {
+		limit = {
+			has_idea = SOV_morozov_design_bureau
+		}
+		set_country_flag = SOV_merge_tank_morozov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_morozov_design_bureau
+			add_idea = SOV_morozov_design_bureau_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_morozov_design_bureau_2
+		}
+		set_country_flag = SOV_merge_tank_morozov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_morozov_design_bureau_2
+			add_idea = SOV_morozov_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_morozov_design_bureau_3
+		}
+		set_country_flag = SOV_merge_tank_morozov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_morozov_design_bureau_3
+			add_idea = SOV_morozov_design_bureau_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_morozov_design_bureau_2_3
+		}
+		set_country_flag = SOV_merge_tank_morozov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_morozov_design_bureau_2_3
+			add_idea = SOV_morozov_design_bureau_final
+		}
+	}
+
+	#ASTROV
+	else_if = {
+		limit = {
+			has_idea = SOV_astrov_design_bureau
+		}
+		set_country_flag = SOV_merge_tank_astrov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_astrov_design_bureau
+			add_idea = SOV_astrov_design_bureau_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_astrov_design_bureau_2
+		}
+		set_country_flag = SOV_merge_tank_astrov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_astrov_design_bureau_2
+			add_idea = SOV_astrov_design_bureau_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_astrov_design_bureau_3
+		}
+		set_country_flag = SOV_merge_tank_astrov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_astrov_design_bureau_3
+			add_idea = SOV_astrov_design_bureau_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_astrov_design_bureau_2_3
+		}
+		set_country_flag = SOV_merge_tank_astrov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_astrov_design_bureau_2_3
+			add_idea = SOV_astrov_design_bureau_final
+		}
+	}
+
+	#OKMO
+	else_if = {
+		limit = {
+			has_idea = SOV_okmo
+		}
+		set_country_flag = SOV_merge_tank_okmo_1_flag
+		swap_ideas = {
+			remove_idea = SOV_okmo
+			add_idea = SOV_okmo_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_okmo_2
+		}
+		set_country_flag = SOV_merge_tank_okmo_1_flag
+		swap_ideas = {
+			remove_idea = SOV_okmo_2
+			add_idea = SOV_okmo_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_okmo_3
+		}
+		set_country_flag = SOV_merge_tank_okmo_1_flag
+		swap_ideas = {
+			remove_idea = SOV_okmo_3
+			add_idea = SOV_okmo_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_okmo_2_3
+		}
+		set_country_flag = SOV_merge_tank_okmo_1_flag
+		swap_ideas = {
+			remove_idea = SOV_okmo_2_3
+			add_idea = SOV_okmo_final
+		}
+	}
+
+	#mytishchy
+	else_if = {
+		limit = {
+			has_idea = SOV_mytishchy_machine_building_plant
+		}
+		set_country_flag = SOV_merge_tank_mytishchy_1_flag
+		swap_ideas = {
+			remove_idea = SOV_mytishchy_machine_building_plant
+			add_idea = SOV_mytishchy_machine_building_plant_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_mytishchy_machine_building_plant_2
+		}
+		set_country_flag = SOV_merge_tank_mytishchy_1_flag
+		swap_ideas = {
+			remove_idea = SOV_mytishchy_machine_building_plant_2
+			add_idea = SOV_mytishchy_machine_building_plant_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_mytishchy_machine_building_plant_3
+		}
+		set_country_flag = SOV_merge_tank_mytishchy_1_flag
+		swap_ideas = {
+			remove_idea = SOV_mytishchy_machine_building_plant_3
+			add_idea = SOV_mytishchy_machine_building_plant_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_mytishchy_machine_building_plant_2_3
+		}
+		set_country_flag = SOV_merge_tank_mytishchy_1_flag
+		swap_ideas = {
+			remove_idea = SOV_mytishchy_machine_building_plant_2_3
+			add_idea = SOV_mytishchy_machine_building_plant_final
+		}
+	}
+
+	#KIROV
+	else_if = {
+		limit = {
+			has_idea = SOV_kirov
+		}
+		set_country_flag = SOV_merge_tank_kirov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_kirov
+			add_idea = SOV_kirov_1
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_kirov_2
+		}
+		set_country_flag = SOV_merge_tank_kirov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_kirov_2
+			add_idea = SOV_kirov_1_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_kirov_3
+		}
+		set_country_flag = SOV_merge_tank_kirov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_kirov_3
+			add_idea = SOV_kirov_1_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = SOV_kirov_2_3
+		}
+		set_country_flag = SOV_merge_tank_kirov_1_flag
+		swap_ideas = {
+			remove_idea = SOV_kirov_2_3
+			add_idea = SOV_kirov_final
+		}
+	}
+}

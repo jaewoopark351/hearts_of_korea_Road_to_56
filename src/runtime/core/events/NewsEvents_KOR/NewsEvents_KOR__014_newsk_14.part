@@ -1,0 +1,40 @@
+
+
+#Korea proclaim revive of Goguryeo
+news_event = {
+	id = newsk.14
+	title = newsk.14.title
+	desc = newsk.14.desc
+	picture = GFX_news_event_generic_parliament
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.14.a
+		trigger = {
+			NOT = { tag = KOR }
+			NOT = { tag = JAP }
+			NOT = { tag = CHI }
+		}
+	}
+	option = {
+		name = newsk.14.b
+		trigger = {
+			tag = JAP
+		}
+	}
+	option = {
+		name = newsk.14.c
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsk.14.d
+		trigger = {
+			tag = CHI
+		}
+	}
+}

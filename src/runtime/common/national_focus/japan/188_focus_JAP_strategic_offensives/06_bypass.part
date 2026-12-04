@@ -1,0 +1,10 @@
+
+
+		bypass = {
+			OR = {
+				owns_state = 613
+				CHI = {
+					is_subject_of = ROOT
+				}
+			}
+		}

@@ -1,0 +1,150 @@
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				if = {
+					limit = {
+						KOR = { has_completed_focus = KOR_battleship_focus }
+					}
+					custom_effect_tooltip = KOR_fate_of_hms_tiger_BC_tt
+					create_equipment_variant = {
+						name = "Sejong the Great Class"
+						type = ship_hull_heavy_2
+						name_group = KOR_BB_HISTORICAL
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_heavy_battery_2
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = heavy_ship_engine_2
+							fixed_ship_secondaries_slot = ship_secondaries_2
+							fixed_ship_armor_slot = ship_armor_bb_2
+							front_1_custom_slot = ship_anti_air_2
+							mid_1_custom_slot = empty
+							mid_2_custom_slot = ship_secondaries_2
+							rear_1_custom_slot = ship_heavy_battery_2
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = ship_hull_heavy_2
+							creator = "KOR" 
+							version_name = "Sejong the Great Class"
+						}
+						requested_factories = 1
+						progress = 0.90
+						amount = 1
+					}
+					add_equipment_production = {
+						equipment = {
+							type = ship_hull_heavy_2
+							creator = "KOR" 
+							version_name = "Sejong the Great Class"
+						}
+						requested_factories = 1
+						progress = 0.35
+						amount = 1
+					}
+				}
+				if = {
+					limit = {
+						KOR = { has_completed_focus = KOR_carrier_focus }
+					}
+					custom_effect_tooltip = KOR_fate_of_hms_tiger_CV_tt
+					create_equipment_variant = {
+						name = "Baekdusan Class"
+						type = ship_hull_carrier_conversion_bb
+						name_group = KOR_CV_HISTORICAL
+						parent_version = 0
+						modules = {
+							fixed_ship_deck_slot_1 = ship_deck_space
+							fixed_ship_deck_slot_2 = ship_deck_space
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = carrier_ship_engine_2
+							fixed_ship_secondaries_slot = empty
+							mid_1_custom_slot = ship_deck_space
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = ship_hull_carrier_conversion_bb
+							creator = "KOR" 
+							version_name = "Baekdusan Class"
+						}
+						requested_factories = 1
+						progress = 0.80
+						amount = 1
+					}
+					add_equipment_production = {
+						equipment = {
+							type = ship_hull_carrier_conversion_bb
+							creator = "KOR" 
+							version_name = "Baekdusan Class"
+						}
+						requested_factories = 1
+						progress = 0.20
+						amount = 1
+					}
+				}
+				else = {
+					custom_effect_tooltip = KOR_fate_of_hms_tiger_tt
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						KOR = { has_completed_focus = KOR_battleship_focus }
+					}
+					custom_effect_tooltip = KOR_fate_of_hms_tiger_BC_tt
+					add_equipment_production = {
+						equipment = {
+							type = battleship_2
+							creator = "KOR" 
+						}
+						requested_factories = 1
+						progress = 0.90
+						amount = 1
+					}
+					add_equipment_production = {
+						equipment = {
+							type = battleship_2
+							creator = "KOR" 
+						}
+						requested_factories = 1
+						progress = 0.35
+						amount = 1
+					}
+				}
+				if = {
+					limit = {
+						KOR = { has_completed_focus = KOR_carrier_focus }
+					}
+					custom_effect_tooltip = KOR_fate_of_hms_tiger_CV_tt
+					add_equipment_production = {
+						equipment = {
+							type = carrier_1
+							creator = "KOR" 
+						}
+						requested_factories = 1
+						progress = 0.80
+						amount = 1
+					}
+					add_equipment_production = {
+						equipment = {
+							type = carrier_1
+							creator = "KOR" 
+						}
+						requested_factories = 1
+						progress = 0.20
+						amount = 1
+					}
+				}
+				else = {
+					custom_effect_tooltip = KOR_fate_of_hms_tiger_tt
+				}
+			}
+		}

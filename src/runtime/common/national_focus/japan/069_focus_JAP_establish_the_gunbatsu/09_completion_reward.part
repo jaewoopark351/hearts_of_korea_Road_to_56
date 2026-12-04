@@ -1,0 +1,20 @@
+
+
+		completion_reward = {
+
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.1
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			country_event = {
+				id = SEA_japan_popup_events.8
+			}	
+				
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_government_faction_loss = yes
+			
+		}

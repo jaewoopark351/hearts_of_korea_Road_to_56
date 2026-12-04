@@ -1,0 +1,9 @@
+
+
+	available = {
+		NOT = { USA = { has_country_flag = joseph_stilwell_sent_to_china } }
+		USA_will_support = yes
+		USA = {
+			has_civil_war = no
+		}
+	}

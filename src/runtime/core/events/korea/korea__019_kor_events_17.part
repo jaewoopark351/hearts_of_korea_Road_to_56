@@ -1,0 +1,31 @@
+
+
+#facist Korean wants to buy our weapons - event for JAP
+country_event = {
+	id = kor_events.17
+	title = kor_events.17.t
+	desc = kor_events.17.d
+	picture = GFX_report_event_merchant_ship_01
+	
+	is_triggered_only = yes
+	
+	option = {	#sure why not?
+		name = kor_events.17.a
+		ai_chance = {
+			factor = 100
+		}
+		KOR = {
+			add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 10000 producer = JAP }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 1000 producer = JAP } 
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 1000 producer = JAP } 
+			add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 700 producer = JAP } 
+		}
+	}
+	
+	option = { #nope.
+		name = kor_events.17.b
+		ai_chance = {
+			factor = 0
+		}
+	}
+}

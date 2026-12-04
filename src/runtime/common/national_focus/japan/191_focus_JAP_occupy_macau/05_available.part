@@ -1,0 +1,22 @@
+
+
+		available = {
+			is_subject = no
+			592 = {
+				CONTROLLER = { 
+					OR = {
+						original_tag = ROOT
+						is_ally_with = ROOT
+					}
+				}
+			}
+			729 = { 
+				CONTROLLER = { 
+					owns_state = PREV
+					NOT = {
+						has_war_with = ROOT
+						is_ally_with = ROOT
+					}
+				} 
+			}
+		}

@@ -1,0 +1,113 @@
+
+
+		completion_reward = {
+
+			custom_effect_tooltip = JAP_a_mongol_volunteer_army_1_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			add_ideas = JAP_mongolian_independence_army_reestablished_idea
+			custom_effect_tooltip = JAP_a_mongol_volunteer_army_tt
+			hidden_effect = {
+				IF = {
+					limit = {
+						MAN = {
+							is_ally_with = ROOT
+						}
+					}
+					MAN = {
+						add_ideas = JAP_mongolian_independence_army_reestablished_idea
+					}
+				}
+				IF = {
+					limit = {
+						MEN = {
+							is_ally_with = ROOT
+						}
+					}
+					MEN = {
+						add_ideas = JAP_mongolian_independence_army_reestablished_idea
+					}
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+				
+			IF = {
+				limit = {
+					MAN = {
+						exists = no
+						761 = { # Hulunbuir
+							is_owned_and_controlled_by = ROOT
+						}
+					}
+				}
+				MAN = {
+					MAN_jonjurjab = { set_nationality = ROOT }
+					MAN_urzhin_garmaev = { set_nationality = ROOT }
+				}
+			}
+			IF = {
+				limit = {
+					MEN = {
+						exists = no
+						611 = { # South Chahar
+							is_owned_and_controlled_by = ROOT
+						}
+					}
+				}
+				MEN = {
+					MEN_jodbajab = { set_nationality = ROOT }
+					MEN_li_shouxin = { set_nationality = ROOT }
+				}
+			}
+
+			hidden_effect = {
+
+				delete_unit_template_and_units = {
+					division_template = "Mongoru Dokuritsu-gun"
+					disband = yes #if yes, will refund equipment/manpower.
+				}
+
+				division_template = {
+					name = "Mongoru Dokuritsu-gun"
+					division_names_group = MON_INF_01
+					role = garrison
+					template_counter = 110
+					is_locked = no
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+
+			}
+
+			#custom_effect_tooltip = generic_skip_one_line_tt
+
+			761 = {
+				create_unit = {
+				    division = "name = \"Dai-Ichi Mongoru Dokuritsu-gun\" division_template = \"Mongoru Dokuritsu-gun\" start_experience_factor = 0.3 start_equipment_factor = 0.9"
+				    owner = ROOT
+				    officer = {
+				    	name = MAN_kanjurjab
+				    }
+				}
+				create_unit = {
+				    division = "name = \"Dai-Ni Mongoru Dokuritsu-gun\" division_template = \"Mongoru Dokuritsu-gun\" start_experience_factor = 0.2 start_equipment_factor = 0.7"
+				    owner = ROOT
+				    officer = {
+				    	name = MON_navaanneren
+				    }
+				}
+			}
+			
+		}

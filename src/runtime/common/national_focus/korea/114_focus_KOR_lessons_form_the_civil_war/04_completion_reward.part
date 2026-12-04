@@ -1,0 +1,16 @@
+
+		completion_reward = {
+			remove_ideas = KOR_ridiculed_army
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = land_doctrine
+			}
+			
+			show_unit_leaders_tooltip = KOR_Il_Nam
+			show_unit_leaders_tooltip = KOR_Yonggeon_Choe
+			show_unit_leaders_tooltip = KOR_Chaek_Kim
+			show_unit_leaders_tooltip = KOR_Gyeongsu_Ryu	
+		}

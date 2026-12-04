@@ -1,0 +1,25 @@
+
+
+
+# The four main islands only. Okinawa, Karafuto and the Kurils are deliberately excluded: they are small enough that
+# a full levy dumped into them would overstack a handful of provinces.
+JAP_is_main_home_islands_state = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_is_main_home_islands_state_tt
+		OR = {
+			state = 536 # Hokkaido
+			state = 533 # Kita-Tohoku
+			state = 1019 # Minami-Tohoku
+			state = 534 # Koshinetsu
+			state = 535 # Hokuriku
+			state = 282 # Kanto
+			state = 532 # Tokai
+			state = 531 # Kansai
+			state = 530 # Shikoku
+			state = 529 # Sanyo
+			state = 1020 # Sanin
+			state = 528 # Hokubu Kyushu
+			state = 1018 # Minami Kyushu
+		}
+	}
+}

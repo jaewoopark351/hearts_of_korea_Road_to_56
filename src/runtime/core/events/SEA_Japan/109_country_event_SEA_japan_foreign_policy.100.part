@@ -1,0 +1,51 @@
+
+
+
+# Japan wants us to get the currency union spirit - event for Japanese ally
+country_event = { 
+	id = SEA_japan_foreign_policy.100
+	title = SEA_japan_foreign_policy.100.t
+	desc = SEA_japan_foreign_policy.100.desc 
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Yes pliz
+		name = SEA_japan_foreign_policy.100.a	
+		ai_chance = {
+			base = 100
+		}
+
+		add_ideas = JAP_pacific_customs_union_member
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.101
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+	option = { # No thx
+		name = SEA_japan_foreign_policy.100.b	
+		ai_chance = {
+			base = 0
+		}
+
+		add_political_power = -10
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.102
+				hours = 6
+				random_hours = 12
+			}	
+		}
+
+	}
+}

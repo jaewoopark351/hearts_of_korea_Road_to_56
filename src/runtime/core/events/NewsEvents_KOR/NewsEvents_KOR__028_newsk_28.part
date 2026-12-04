@@ -1,0 +1,41 @@
+
+
+#The Second Hwan-Finn Hyperwar
+#The Liberation of Seoul (KOR)
+news_event = {
+	id = newsk.28
+	title = newsk.28.title
+	desc = newsk.28.desc
+	picture = GFX_newsk_event_020
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_global_flag = liberation_of_seoul }
+		has_global_flag = fall_of_seoul_jap
+	}
+	
+	immediate = {
+		set_global_flag = liberation_of_seoul
+	}
+	
+	option = {
+		name = newsk.28.a
+		trigger = {
+			NOT = {
+				TAG = KOR
+				TAG = JAP
+			}
+		}
+	}
+	option = {
+		name = newsk.28.b
+		trigger = { TAG = KOR }
+	}
+	option = {
+		name = newsk.28.c
+		trigger = { TAG = JAP }
+	}
+}

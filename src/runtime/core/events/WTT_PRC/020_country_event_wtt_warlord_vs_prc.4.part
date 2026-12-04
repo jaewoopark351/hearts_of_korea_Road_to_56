@@ -1,0 +1,27 @@
+
+
+#Warlord is told they are now the new WTT_communist_china.
+country_event = {
+	id = wtt_warlord_vs_prc.4
+	title = wtt_warlord_vs_prc.4.t
+	desc = wtt_warlord_vs_prc.4.desc
+	picture = GFX_report_event_stalin_01
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_warlord_vs_prc.4.a
+		
+		effect_tooltip = {
+			load_focus_tree = china_communist_focus
+			PRC_soviet_tribute_level_up = yes
+		}
+		set_cosmetic_tag = CHI_warlord_PRC
+		every_state = {
+			limit = {
+				is_core_of = PRC
+			}
+			add_core_of = ROOT
+		}
+	}
+}

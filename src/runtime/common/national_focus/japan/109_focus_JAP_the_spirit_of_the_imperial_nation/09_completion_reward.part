@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_state_shintoism = yes
+
+			add_to_variable = { JAP_state_shinotism_pocket_penalty = -0.05 tooltip = pocket_penalty_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			unlock_decision_category_tooltip = JAP_state_shintoism_decisions
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_heisuke_yanagawa
+				
+			
+		}

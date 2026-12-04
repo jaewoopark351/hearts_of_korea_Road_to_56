@@ -1,0 +1,16 @@
+
+
+		available = {
+			has_government = communism 
+			is_subject = no
+			KOR = {
+				exists = yes
+				is_subject = no
+				has_civil_war = no
+				NOT = {
+					is_ally_with = ROOT
+					has_war_with = ROOT
+					has_government = communism
+				}
+			}
+		}

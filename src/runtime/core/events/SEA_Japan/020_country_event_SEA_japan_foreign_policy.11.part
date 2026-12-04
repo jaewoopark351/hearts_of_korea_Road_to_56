@@ -1,0 +1,66 @@
+
+
+#FROM hands over Tonkin - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.11
+	title = SEA_japan_foreign_policy.11.t
+	desc = SEA_japan_foreign_policy.11.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Perfect!
+	option = {
+		name = SEA_japan_foreign_policy.11.a
+		ai_chance = {
+			base = 100
+		}
+
+		add_political_power = 25
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		transfer_state = 671
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		hidden_effect = {
+			delete_unit_template_and_units = {
+				division_template = "Hanoi Minpei"
+				disband = yes #if yes, will refund equipment/manpower.
+			}
+
+			division_template = {
+			    name = "Hanoi Minpei"
+			    #is_locked = yes
+			    division_names_group = JAP_INF_01 # Should maybe be a specific milita names one?
+				role = garrison
+			    priority = 0
+			    regiments = {
+			        militia = { x = 0 y = 0 }
+			        militia = { x = 0 y = 1 }
+			        militia = { x = 0 y = 2 }
+			        militia = { x = 1 y = 0 }
+			        militia = { x = 1 y = 1 }
+			    }
+			}
+		}
+		
+		random_state = {
+			limit = {
+				state = 671
+			}
+			create_unit = {
+			    division = "name = \"1 Hanoi Minpei\" division_template = \"Hanoi Minpei\" start_experience_factor = 0.5 start_equipment_factor = 0.7"
+			    owner = PREV
+			}
+			create_unit = {
+			    division = "name = \"2 Hanoi Minpei\" division_template = \"Hanoi Minpei\" start_experience_factor = 0.5 start_equipment_factor = 0.7"
+			    owner = PREV
+			}
+		}
+
+	}
+}

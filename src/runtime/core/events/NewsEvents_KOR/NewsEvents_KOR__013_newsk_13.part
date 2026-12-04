@@ -1,0 +1,26 @@
+
+
+#Rise of Asian union
+news_event = {
+	id = newsk.13
+	title = newsk.13.title
+	desc = newsk.13.desc
+	picture = GFX_newsk_event_003
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.13.a
+		trigger = {
+			NOT = { tag = KOR }
+		}
+	}
+	option = {
+		name = newsk.13.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

@@ -1,0 +1,210 @@
+
+
+		completion_reward = {
+
+			add_manpower = 15000
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					609 = {
+						air_base < 9
+					}
+				}
+				609 = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}	
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			ELSE_IF = {
+				limit = {
+					609 = {
+						air_base < 10
+					}
+				}
+				609 = {
+					add_building_construction = {
+						type = air_base
+						level = 1
+						instant_build = yes
+					}	
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			IF = {
+				limit = {
+					609 = {
+						free_building_slots = {
+							building = supply_node
+							size > 0
+							province = 1052
+						}	
+					}
+				}
+				609 = {
+					add_building_construction = {
+						type = supply_node
+						level = 1
+						instant_build = yes
+						province =  1052
+					}	
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			IF = {
+				limit = {
+					NOT = {
+						has_active_mission = JAP_kwantung_army_impatience
+					}
+				}
+
+				IF = {
+					limit = {
+						CHI = { #if CHI owns one of these states, they get the event
+							OR = {
+								controls_state = 608
+								controls_state = 597
+								controls_state = 614
+								controls_state = 743 
+							}
+						}
+					}
+					CHI = {
+						country_event = {
+							id = china.1
+							days = 1
+							random_days = 3
+						}	
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						PRC = { #only fires the event for PRC if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+							AND = {
+								controls_state = 608
+								controls_state = 614
+							}
+						}
+					}
+					PRC = {
+						country_event = {
+							id = china.1
+							days = 1
+							random_days = 3
+						}	
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						SHX = { #only fires the event for SHX if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+							AND = {
+								controls_state = 608
+								controls_state = 614
+							}
+						}
+					}
+					SHX = {
+						country_event = {
+							id = china.1
+							days = 1
+							random_days = 3
+						}	
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						SND = { #only fires the event for SND if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+							AND = {
+								controls_state = 608
+								controls_state = 597
+								controls_state = 614
+							}
+						}
+					}
+					SND = {
+						country_event = {
+							id = china.1
+							days = 1
+							random_days = 3
+						}	
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						XIC = { #only fires the event for XIC if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+							AND = {
+								controls_state = 608
+								controls_state = 1118 
+								controls_state = 614
+							}
+						}
+					}
+					XIC = {
+						country_event = {
+							id = china.1
+							days = 1
+							random_days = 3
+						}	
+					}
+				}
+				ELSE = {
+					608 = {
+						OWNER = {
+							country_event = {
+								id = china.1
+								days = 1
+								random_days = 3
+							}
+						}
+					}
+				}
+				add_named_threat = { threat = 2 name = JAP_intervene_in_china } # From threat = 1 to 2 due to no escalation tension
+
+			}
+			ELSE_IF = {
+				limit = {
+					has_active_mission = JAP_kwantung_army_impatience
+				}
+
+				add_days_mission_timeout = {
+				    mission = JAP_kwantung_army_impatience
+				    days = -365 
+				}
+				custom_effect_tooltip = JAP_reinforce_the_beijing_garrison_tt
+
+			}
+
+			add_ai_strategy = {
+				type = antagonize
+				id = CHI
+				value = 100
+			}
+			add_ai_strategy = {
+				type = antagonize
+				id = PRC
+				value = 100
+			}
+			add_ai_strategy = {
+				type = antagonize
+				id = SND
+				value = 100
+			}
+
+			hidden_effect = {
+				set_global_flag = JAP_triggered_war_with_china_manually_flag
+				CHI = {
+					add_days_mission_timeout = {
+					    mission = CHI_kwantung_army_impatience_dummy
+					    days = -365 
+					}
+				}
+			}
+			
+		}

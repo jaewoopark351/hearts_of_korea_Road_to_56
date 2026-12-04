@@ -1,0 +1,22 @@
+
+
+	KOR_Beomseok_Lee={ #Fascist Leader
+		name=KOR_beomseok_lee
+		portraits={
+			civilian={
+				large="GFX_Portrait_KOR_Beomseok_Lee"
+			}
+			army={
+				large="GFX_Portrait_KOR_Beomseok_Lee"
+				small="GFX_Portrait_KOR_Beomseok_Lee_small"
+			}
+		}
+		corps_commander={
+			traits={ armor_officer harsh_leader }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=4
+			logistics_skill=1
+		}
+	}

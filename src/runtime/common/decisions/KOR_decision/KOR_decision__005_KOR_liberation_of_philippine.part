@@ -1,0 +1,99 @@
+
+	
+	KOR_liberation_of_philippine = {
+	
+		icon = generic_form_nation
+		
+		available = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+			controls_state = 623
+			controls_state = 327
+			controls_state = 625
+			controls_state = 624
+			controls_state = 627
+			controls_state = 626
+			#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+			controls_state = 628
+			controls_state = 1108
+			controls_state = 1109
+			controls_state = 1110
+		}
+		
+		cost = 0
+		
+		visible = {
+			has_completed_focus = KOR_asian_independence_support
+			has_government = democratic
+		}
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = PHI
+					NOT = { NOR = { has_government = democratic } }
+				}
+				hidden_effect = {
+					PHI = {
+						set_state_controller = 623
+						set_state_controller = 327
+						set_state_controller = 625
+						set_state_controller = 624
+						set_state_controller = 627
+						set_state_controller = 626
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						set_state_controller = 628
+						set_state_controller = 1108
+						set_state_controller = 1109
+						set_state_controller = 1110
+					}
+				}
+				PHI = {
+					start_civil_war = {
+						ideology = democratic
+						size = 1
+						
+						transfer_state = 623
+						transfer_state = 327
+						transfer_state = 625
+						transfer_state = 624
+						transfer_state = 627
+						transfer_state = 626
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						transfer_state = 628
+						transfer_state = 1108
+						transfer_state = 1109
+						transfer_state = 1110
+						set_cosmetic_tag = PHI_free
+						KOR = {
+							puppet = PREV
+							set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+						}
+					}
+				}
+			}
+			else = {
+				PHI = {
+					transfer_state = 623
+					transfer_state = 327
+					transfer_state = 625
+					transfer_state = 624
+					transfer_state = 627
+					transfer_state = 626
+					#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+					transfer_state = 628
+					transfer_state = 1108
+					transfer_state = 1109
+					transfer_state = 1110
+					set_cosmetic_tag = PHI_free
+				}
+				set_autonomy = { target = PHI autonomy_state = autonomy_dominion }
+			}
+		}
+	}

@@ -1,0 +1,40 @@
+
+
+	on_civil_war_end_before_annexation = {
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						original_tag = SPR
+						has_volunteers_amount_from = {
+							tag = PHI
+							count > 0
+						}
+					}
+				}
+				PHI = {
+					set_country_flag = PHI_support_scw_faction_lost
+				}
+			}
+			if = {
+				limit = {
+					original_tag = SPR
+					has_volunteers_amount_from = {
+						tag = PHI
+						count > 0
+					}
+					NOT = {
+						any_other_country = {
+							original_tag = SPR
+							NOT = {
+								tag = FROM
+							}
+						}
+					}
+				}
+				PHI = {
+					set_country_flag = PHI_support_scw_faction_won
+				}
+			}
+		}
+	}

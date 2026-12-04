@@ -1,0 +1,64 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}	
+				mio:JAP_nakajima_organization = {
+					add_mio_size = 1
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			add_breakthrough_progress = {
+				specialization = specialization_air
+				value = 0.25
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			IF = {
+				limit = {
+					has_dlc = "Gotterdammerung"
+				}
+				custom_effect_tooltip = GER_unlocks_statue_of_liberty_raid_tt
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+				
+				JAP_add_or_modify_advanced_weapon_projects = yes
+				IF = {
+					limit = {
+						NOT = { is_special_project_completed = sp_air_intercontinental_bomber }
+					}
+					add_to_variable = { 
+						JAP_advanced_weapons_sp_air_intercontinental_bomber_speed_factor = 0.25 #This is the focus of this focus, so extra speed
+						tooltip = sp_air_intercontinental_bomber_speed_factor_tt
+					}
+				}
+				IF = {
+					limit = {
+						NOT = { is_special_project_completed = sp_air_mothership_aircraft }
+					}
+					add_to_variable = { 
+						JAP_advanced_weapons_sp_air_mothership_aircraft_speed_factor = 0.15
+						tooltip = sp_air_mothership_aircraft_speed_factor_tt
+					}
+				}
+				add_to_variable = { JAP_advanced_weapons_production_speed_air_facility_factor = 0.1 tooltip = production_speed_air_facility_factor_tt }
+				
+			}
+			ELSE = {
+				add_tech_bonus = {
+					name = JAP_project_z_bomber_project
+					bonus = 1
+					uses = 1
+					category = transport_planes_cat
+					category = cat_strategic_bomber
+				}
+				JAP_add_or_modify_advanced_weapon_projects = yes
+				add_to_variable = { JAP_advanced_weapons_production_speed_air_facility_factor = 0.1 tooltip = production_speed_air_facility_factor_tt }
+			}
+
+		}

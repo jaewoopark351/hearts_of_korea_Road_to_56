@@ -1,0 +1,74 @@
+
+
+SOV_increase_opposition_navy_support_small = {
+	IF = {
+		limit = {
+			SOV_is_opposition = yes 
+		}
+		custom_effect_tooltip = SOV_increase_opposition_navy_support_small_tt
+		hidden_effect = {
+			random_list = {
+				25 = {}
+				50 = {
+					IF = {
+						limit = { SOV_is_left_opposition = yes }
+						add_to_variable = { SOV.SOV_left_opposition_navy_support = 0.02 }
+						clamp_variable = {
+							var = SOV.SOV_left_opposition_navy_support
+							max = 0.9
+							min = 0.1
+						}
+					}
+					ELSE_IF = {
+						limit = { SOV_is_right_opposition = yes }
+						add_to_variable = { SOV.SOV_right_opposition_navy_support = 0.02 }
+						clamp_variable = {
+							var = SOV.SOV_right_opposition_navy_support
+							max = 0.9
+							min = 0.1
+						}
+					}
+					ELSE_IF = {
+						limit = { SOV_is_exiles = yes }
+						add_to_variable = { SOV.SOV_exiles_navy_support = 0.02 }
+						clamp_variable = {
+							var = SOV.SOV_exiles_navy_support
+							max = 0.9
+							min = 0.1
+						}
+					}
+				}
+				25 = {
+					IF = {
+						limit = { SOV_is_left_opposition = yes }
+						add_to_variable = { SOV.SOV_left_opposition_navy_support = 0.05 }
+						clamp_variable = {
+							var = SOV.SOV_left_opposition_navy_support
+							max = 0.9
+							min = 0.1
+						}
+					}
+					ELSE_IF = {
+						limit = { SOV_is_right_opposition = yes }
+						add_to_variable = { SOV.SOV_right_opposition_navy_support = 0.05 }
+						clamp_variable = {
+							var = SOV.SOV_right_opposition_navy_support
+							max = 0.9
+							min = 0.1
+						}
+					}
+					ELSE_IF = {
+						limit = { SOV_is_exiles = yes }
+						add_to_variable = { SOV.SOV_exiles_navy_support = 0.05 }
+						clamp_variable = {
+							var = SOV.SOV_exiles_navy_support
+							max = 0.9
+							min = 0.1
+						}
+					}
+				}
+			}
+		}
+	}
+	SOV_get_centre_military_support = yes 
+}

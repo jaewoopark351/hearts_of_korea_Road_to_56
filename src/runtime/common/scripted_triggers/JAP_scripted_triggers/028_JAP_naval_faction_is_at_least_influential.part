@@ -1,0 +1,18 @@
+
+
+JAP_naval_faction_is_at_least_influential = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_naval_faction_is_at_least_influential_tt
+		OR = {
+			has_idea = JAP_naval_faction_tier_3_equal_army
+			has_idea = JAP_naval_faction_tier_3_greater_1
+			has_idea = JAP_naval_faction_tier_3_greater_2
+			has_idea = JAP_naval_faction_tier_3_lesser_1
+			has_idea = JAP_naval_faction_tier_3
+			has_idea = JAP_naval_faction_tier_4_greater_1
+			has_idea = JAP_naval_faction_tier_4_greater_2
+			has_idea = JAP_naval_faction_tier_4_greater_3
+			has_idea = JAP_naval_faction_tier_4
+		}
+	}
+}

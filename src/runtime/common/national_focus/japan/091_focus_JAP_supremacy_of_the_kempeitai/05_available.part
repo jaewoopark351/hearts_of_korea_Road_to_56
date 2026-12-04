@@ -1,0 +1,9 @@
+
+
+		available = {
+			JAP_army_faction_is_at_least_influential = yes
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}

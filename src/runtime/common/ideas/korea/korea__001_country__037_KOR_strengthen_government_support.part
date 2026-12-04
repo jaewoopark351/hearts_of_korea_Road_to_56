@@ -1,0 +1,17 @@
+
+		
+		KOR_strengthen_government_support = {
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no # Added via focus
+			}
+
+			allowed_civil_war = {
+				has_government = democratic
+			}
+
+			modifier = {
+				stability_weekly = 0.002
+				democratic_drift = 0.10
+			}
+		}

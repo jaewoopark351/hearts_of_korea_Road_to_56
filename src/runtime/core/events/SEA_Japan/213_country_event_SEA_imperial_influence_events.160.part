@@ -1,0 +1,16 @@
+
+
+country_event = { #More Tanks
+	id = SEA_imperial_influence_events.160
+	title = SEA_imperial_influence_events.160.t
+	desc = SEA_imperial_influence_events.160.desc
+	picture = GFX_report_event_JAP_imperial_influence
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = SEA_imperial_influence_events.00.a #Intentional
+
+		activate_mission = JAP_army_faction_demands_more_tanks
+	}
+}

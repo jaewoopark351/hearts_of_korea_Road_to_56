@@ -1,0 +1,18 @@
+
+
+#Provoke Japan - event for PRC - bridge blown
+country_event = {
+	id = wtt_prc.31
+	title = wtt_prc.30.t
+	desc = wtt_prc.31.desc
+	picture = GFX_report_event_generic_train
+
+	is_triggered_only = yes
+
+	
+	
+	option = {
+		name = wtt_prc.30.a #okay
+		
+	}
+}

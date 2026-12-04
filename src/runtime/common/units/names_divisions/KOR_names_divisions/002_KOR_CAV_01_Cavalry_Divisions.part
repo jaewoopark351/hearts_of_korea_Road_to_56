@@ -1,0 +1,49 @@
+
+
+
+KOR_CAV_01 = 
+{
+	name = "Cavalry Divisions"
+
+	for_countries = { KOR }
+
+	can_use = { always = yes }
+
+	division_types = { "cavalry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { KOR_INF_01 }
+
+	fallback_name = "Je %d Gibyeong-Sadan"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "Je %d Gibyeong-Sadan 'Dok-rip-mun'" }			#All Fictional
+		2 = { "Je %d Gibyeong-Sadan 'Han-ra-san'" }
+		3 = { "Je %d Gibyeong-Sadan 'Mu-gung-hwa'" }
+		5 = { "Je %d Gibyeong-Sadan 'Gae-ma'" }
+		6 = { "Je %d Gibyeong-Sadan 'Dong-myeong'" }
+		7 = { "Je %d Gibyeong-Sadan 'Byeol-mu'" }
+		8 = { "Je %d Gibyeong-Sadan 'Seon-gi'" }
+		9 = { "Je %d Gibyeong-Sadan 'Gap-sa'" }
+		11 = { "Je %d Gibyeong-Sadan 'Heuk-ma'" }
+		12 = { "Je %d Gibyeong-Sadan 'Sam-jok-o'" }
+		13 = { "Je %d Gibyeong-Sadan 'Sal-su'" }
+		15 = { "Je %d Gibyeong-Sadan 'Nagaja!'" }
+		16 = { "Je %d Gibyeong-Sadan 'Bal-gup'" }
+		17 = { "Je %d Gibyeong-Sadan 'Gwi-ju'" }
+		19 = { "Je %d Gibyeong-Sadan 'Jeok-to-ma'" }
+		20 = { "Je %d Gibyeong-Sadan 'Yong-hwa'" }
+		21 = { "Je %d Gibyeong-Sadan 'Jin-maeng'" }
+		22 = { "Je %d Gibyeong-Sadan 'Il-so'" }
+		23 = { "Je %d Gibyeong-Sadan 'Gyeon-gang'" }
+		25 = { "Je %d Gibyeong-Sadan 'Dae-son'" }
+		26 = { "Je %d Gibyeong-Sadan 'Hong-hwa'" }
+		27 = { "Je %d Gibyeong-Sadan 'Ma-bu'" }
+		28 = { "Je %d Gibyeong-Sadan 'Gyeol-sa'" }
+		29 = { "Je %d Gibyeong-Sadan 'Sang-cheon'" }
+		30 = { "Je %d Gibyeong-Sadan 'Eun-ma'" }
+	}
+}

@@ -1,0 +1,8 @@
+
+		available = {
+			is_subject = no
+			NOT = { has_war_with = event_target:WTT_communist_china }
+			event_target:WTT_communist_china = {
+				has_government = communism
+			}
+		}

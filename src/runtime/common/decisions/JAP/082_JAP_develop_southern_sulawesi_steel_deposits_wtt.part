@@ -1,0 +1,84 @@
+
+
+	JAP_develop_southern_sulawesi_steel_deposits_wtt = { #Toraja
+
+		icon = steel
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+			673 = { is_controlled_by_ROOT_or_subject = yes }
+			has_tech = excavation4
+			num_of_civilian_factories_available_for_projects > 7
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 673
+			}
+		}
+
+		visible = {
+			has_completed_focus = JAP_sea_exploit_southern_resource_area
+			673 = {
+				NOT = {
+					has_state_flag = {
+						flag = toraja_steel_developed
+						value = 2
+					}
+				}
+			}
+		}
+
+		cost = 50
+		days_remove = toraja_steel_duration?30
+
+		modifier = {
+			civilian_factory_use = 8
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = repeatable_decision_tt
+			add_to_variable = { var = toraja_steel_duration value = 30 }
+			673 = {
+				if = {
+					limit = {
+						NOT = {
+							has_state_flag = toraja_steel_developed
+						}
+					}
+					set_state_flag = {
+						flag = toraja_steel_developed
+						value = 1
+					}
+				}
+				else = {
+					modify_state_flag = {
+						flag = toraja_steel_developed
+						value = 1
+					}
+				}
+			}
+			673 = {
+				add_resource = {
+					type = steel
+					amount = 5
+				}
+			}
+		}
+
+		complete_effect = {
+			if = {
+				limit = {
+					check_variable = { var = toraja_steel_duration value = 30 compare = less_than }
+				}
+				set_variable = { var = toraja_steel_duration value = 60 }
+			}
+		}
+	}

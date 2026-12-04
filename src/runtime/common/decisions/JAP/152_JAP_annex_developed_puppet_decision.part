@@ -1,0 +1,63 @@
+
+
+	# Integrate the §Y[FROM.GetAdjective]§! Civilian Administration
+	JAP_annex_developed_puppet_decision = {
+		icon = GFX_decision_eng_trade_unions_demand
+		priority = 2
+
+		ai_will_do = {
+			base = 50
+		}
+		
+		fire_only_once = yes
+
+		target_array = ROOT.subjects
+
+		target_trigger = {
+			FROM = {
+				capital_scope = { 
+					OR = {
+						is_on_continent = asia
+						is_on_continent = australia
+						is_on_continent = middle_east
+					}
+				}
+				has_country_flag = JAP_has_developed_froms_industry_once_already_flag
+				has_idea = JAP_yen_bloc_idea
+			}
+		}
+
+		visible = {
+			has_completed_focus = JAP_promote_pan_asianism
+		}
+
+		available = {
+			is_subject = no
+			is_faction_leader = yes
+		}
+
+		days_remove = 35
+
+		cost = 100
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.50
+					hours = 12
+				}
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				annex_country = {
+					target = FROM
+					transfer_troops = yes
+				}	
+				custom_effect_tooltip = JAP_annex_developed_puppet_decision_tt
+			}
+			
+		}
+	}

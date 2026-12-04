@@ -1,0 +1,18 @@
+
+
+#Japanese ambassador's warning before second korean-japanese war
+country_event = {
+	id = kor_events.20
+	title = kor_events.20.t
+	desc = kor_events.20.d
+	picture = GFX_report_event_japanese_transport_soldiers
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.20.a
+		ai_chance = {
+			factor = 10
+		}
+	}
+}

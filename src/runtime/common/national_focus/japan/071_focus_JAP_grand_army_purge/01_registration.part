@@ -1,0 +1,6 @@
+		id = JAP_grand_army_purge
+		icon = GFX_focus_IRQ_attempted_assasination_of_sidqi
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = -1
+		y = 1
+		relative_position_id = JAP_establish_the_gunbatsu

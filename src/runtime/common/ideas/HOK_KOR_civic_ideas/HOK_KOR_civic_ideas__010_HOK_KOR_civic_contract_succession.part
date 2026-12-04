@@ -1,0 +1,13 @@
+
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_contract_succession = {
+			picture = HOK_KOR_icon_license_participant_idea
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				line_change_production_efficiency_factor = 0.1
+			}
+		}

@@ -1,0 +1,31 @@
+
+
+# Rumors of a Military Coup - event for JAP
+country_event = {
+	id = SEA_japan_popup_events.10
+	title = SEA_japan_popup_events.10.t
+	desc = SEA_japan_popup_events.10.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# How dishonorable! We must act swiftly!
+	option = {
+		name = SEA_japan_popup_events.10.a
+
+		add_stability = -0.02
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		unlock_decision_tooltip = JAP_increase_takahashi_korekiyo_security_decision
+		unlock_decision_tooltip = JAP_increase_jotaro_watanabe_security_decision
+
+		hidden_effect = {
+			set_country_flag = JAP_can_now_save_advisors_flag
+		}
+
+	}
+
+}

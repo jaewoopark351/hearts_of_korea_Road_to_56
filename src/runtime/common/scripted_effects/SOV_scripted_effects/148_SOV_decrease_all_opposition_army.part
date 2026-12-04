@@ -1,0 +1,24 @@
+
+
+SOV_decrease_all_opposition_army = {
+	custom_effect_tooltip = SOV_decrease_all_opposition_army_tt
+	subtract_from_variable = { SOV.SOV_left_opposition_army_support = 0.02 }
+	subtract_from_variable = { SOV.SOV_right_opposition_army_support = 0.02 }
+	subtract_from_variable = { SOV.SOV_exiles_army_support = 0.02 }
+	clamp_variable = {
+		var = SOV.SOV_left_opposition_army_support
+		max = 0.9
+		min = 0.1
+	}
+	clamp_variable = {
+		var = SOV.SOV_right_opposition_army_support
+		max = 0.9
+		min = 0.1
+	}
+	clamp_variable = {
+		var = SOV.SOV_exiles_army_support
+		max = 0.9
+		min = 0.1
+	}
+	SOV_get_centre_military_support = yes 
+}

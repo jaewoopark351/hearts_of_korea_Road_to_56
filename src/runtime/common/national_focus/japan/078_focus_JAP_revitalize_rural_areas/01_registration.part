@@ -1,0 +1,6 @@
+		id = JAP_revitalize_rural_areas
+		icon = GFX_focus_generic_welfare
+		#mutually_exclusive = { focus = JAP_the_unthinkable_option }
+		x = -1
+		y = 1
+		relative_position_id = JAP_oppose_the_zaibatsus

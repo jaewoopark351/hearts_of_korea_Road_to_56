@@ -1,0 +1,12 @@
+	#20261031_kpopmodder: Use Gyeonggi's current controller as the daily dispatcher so fixed-country checks remain bounded after Korean annexation.
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = HOK_KOR_soyang_managed_water
+					525 = { is_controlled_by = ROOT }
+				}
+				HOK_KOR_soyang_check_safety_effect = yes
+			}
+		}
+	}

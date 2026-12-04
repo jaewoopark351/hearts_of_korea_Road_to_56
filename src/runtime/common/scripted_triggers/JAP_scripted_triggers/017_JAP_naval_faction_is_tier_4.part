@@ -1,0 +1,9 @@
+
+JAP_naval_faction_is_tier_4 = {
+	OR = {
+		has_idea = JAP_naval_faction_tier_4_greater_1
+		has_idea = JAP_naval_faction_tier_4_greater_2
+		has_idea = JAP_naval_faction_tier_4_greater_3
+		has_idea = JAP_naval_faction_tier_4
+	}
+}

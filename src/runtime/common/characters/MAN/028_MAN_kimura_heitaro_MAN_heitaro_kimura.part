@@ -1,0 +1,54 @@
+
+	
+	MAN_kimura_heitaro={
+		name= MAN_heitaro_kimura
+		portraits={
+			army={
+				small = "gfx/interface/ideas/idea_generic_army_asia_2.dds"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = kimura_heitaro
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+			}
+			traits = {
+				army_chief_organizational_2
+			}
+			cost = 100
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.15
+							localization = MAN_heitaro_kimura
+						}
+					}
+				}
+			}
+		}
+	}

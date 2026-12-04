@@ -1,0 +1,111 @@
+
+
+# Event for MAN that Japan wants to surrender
+country_event = {
+	id = wtt_japan.129
+	title = wtt_japan.126.t
+	desc = wtt_japan.126.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# We accept their surrender.
+	option = {
+		name = wtt_japan.126.a
+		ai_chance = {
+			factor = 1
+		}
+		effect_tooltip = {
+			if = {
+				limit = {
+					NOT = {
+						any_country = {
+							is_literally_china = yes
+							controls_state = 525
+							AND = { controls_state = 527 controls_state = 1151 }
+							AND = { controls_state = 917 controls_state = 1153 }
+							AND = { controls_state = 918 controls_state = 1152 }
+							AND = { controls_state = 919 controls_state = 1150 }
+							AND = { controls_state = 920 controls_state = 1148 }
+							controls_state = 1144
+							AND = { controls_state = 1145 controls_state = 1149 }
+							controls_state = 1146
+						}
+					}
+				}
+				FROM = { release = KOR }
+				KOR = {
+					transfer_state = 525
+					transfer_state = 527
+					transfer_state = 1151
+					transfer_state = 917
+					transfer_state = 1153
+					transfer_state = 918
+					transfer_state = 1152
+					transfer_state = 919
+					transfer_state = 1150
+					transfer_state = 920
+					transfer_state = 1148
+					transfer_state = 1144
+					transfer_state = 1145
+					transfer_state = 1149
+					transfer_state = 1146
+				}				
+			}
+			if = {
+				limit = {
+					524 = {
+						is_controlled_by = JAP
+					}
+				}
+				transfer_state = 524
+			}
+			MAN = {
+				every_controlled_state = {
+					limit = {
+						OR = {
+							is_owned_by = JAP
+							AND = {
+								is_owned_by = MEN
+								MEN = { is_subject_of = JAP }
+							}
+						}
+						NOT = {
+							state = 525
+							OR = { state = 527 state = 1151 }
+							OR = { state = 917 state = 1153 }
+							OR = { state = 918 state = 1152 }
+							OR = { state = 919 state = 1150 }
+							OR = { state = 920 state = 1148 }
+							state = 1144
+							OR = { state = 1145 state = 1149 }
+							state = 1146
+						}
+					}
+					every_country = {
+						limit = {
+							original_tag = MAN
+							controls_state = PREV
+						}
+						transfer_state = PREV
+					}
+				}
+				white_peace = JAP
+			}
+		}
+		FROM = {
+			country_event = { id = wtt_japan.130 }
+		}
+	}
+
+	# No surrender! We want total victory!
+	option = {
+		name = wtt_japan.126.b
+		ai_chance = {
+			factor = 0
+		}
+		FROM = {
+			country_event = { id = wtt_japan.128 }
+		}
+	}
+}

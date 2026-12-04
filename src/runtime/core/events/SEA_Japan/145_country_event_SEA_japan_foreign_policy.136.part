@@ -1,0 +1,59 @@
+
+
+# An Attack on Pearl Harbor - event for USA 
+country_event = {
+	id = SEA_japan_foreign_policy.136
+	title = SEA_japan_foreign_policy.136.t
+	desc = SEA_japan_foreign_policy.136.desc
+	picture = GFX_report_event_usa_pearl_harbor_airphoto
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes 
+
+	# This day will live on in infamy!
+	option = {
+		name = SEA_japan_foreign_policy.136.a
+
+		add_war_support = 0.05
+
+		IF = {
+			limit = {
+				has_country_flag = JAP_inflicted_loss_nr_3
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = JAP_day_of_infamy_3 
+					days = 180
+				}	
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				has_country_flag = JAP_inflicted_loss_nr_2
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = JAP_day_of_infamy_2 
+					days = 180
+				}	
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				has_country_flag = JAP_inflicted_loss_nr_1
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = JAP_day_of_infamy_1 
+					days = 180
+				}	
+			}
+		}
+
+	}
+
+}

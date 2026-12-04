@@ -1,0 +1,28 @@
+
+
+KOR_SS_COMMUNIST = {
+	name = "(D)PRK ship names"
+
+	for_countries = { KOR NKR }
+
+	can_use = {
+		OR = {
+			tag = NKR
+			AND = {
+				tag = KOR
+				has_government = communism
+			}
+		}
+	}
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+
+	prefix = "KPNS "
+	fallback_name = "Submarine %d"
+
+	unique = {
+		"Sinpo" "Gorae" "Sang-o" "Yono" "Dolgorae 051" "Dolgorae 052" "Dolgorae 053" "Dosan Ahn Changho" "Ahn Mu" "Yi Dong-nyeong" "Lee Bong-chang" "Son Won Il" "Jeong Ji" "An Jung-geun" "Kim Jwa-jin" "Yun Bong-gil" "Yu Gwan-sun"
+		"Hong Beom-do" "Lee Beom-seok" "Shin Dol-seok" "Jang Bogo" "Yi Cheon" "Choe Museon" "Park Wi" "Lee Jongmoo" "Jung Woon" "Lee Sun-sin" "Na Dae-yong" "Yi Eokgi"
+	}
+}

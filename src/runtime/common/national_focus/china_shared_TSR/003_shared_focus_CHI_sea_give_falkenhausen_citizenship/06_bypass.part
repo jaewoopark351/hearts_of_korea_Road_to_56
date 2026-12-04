@@ -1,0 +1,10 @@
+
+
+	bypass = {
+		custom_trigger_tooltip = { 
+			tooltip = falkenhausen_tt
+			any_other_country = {
+				has_completed_focus = CHI_sea_give_falkenhausen_citizenship
+			}	
+		}
+	}

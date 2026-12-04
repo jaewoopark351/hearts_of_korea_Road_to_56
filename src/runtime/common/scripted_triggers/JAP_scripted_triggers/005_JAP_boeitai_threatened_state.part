@@ -1,0 +1,11 @@
+
+
+# Intact, but the enemy is next door or can land here.
+JAP_boeitai_threatened_state = {
+	JAP_is_main_home_islands_state = yes
+	is_fully_controlled_by = ROOT
+	is_coastal = yes
+	any_neighbor_state = {
+		NOT = { is_controlled_by = ROOT }
+	}
+}

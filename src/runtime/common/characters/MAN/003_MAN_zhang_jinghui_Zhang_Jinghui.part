@@ -1,0 +1,48 @@
+
+	
+	MAN_zhang_jinghui={
+		name= "Zhang Jinghui"
+		portraits={
+			civilian = {
+				large= "gfx/leaders/MAN/r56_portrait_MAN_zhang_jinghui.dds"
+				small= "gfx/interface/ideas/man/advisors/r56_idea_MAN_advisor_zhang_jinghui_civ.dds"
+			}
+		}
+		country_leader={
+			ideology= fascism_ideology
+			expire="1959.11.1.1"
+			id=-1
+			traits={
+				puppet_prime_minister_fascism
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = zhang_jinghui_civilian
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				NOT = { has_country_flag = MAN_jinghui_undermined }
+				NOT = {
+					has_country_leader = {
+						character = MAN_zhang_jinghui
+						ruling_only = yes
+					}
+				}
+			}
+			traits = {
+				puppet_prime_minister_fascism
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = {NOT = { has_country_flag = MAN_jinghui_undermined }}
+		}
+	}

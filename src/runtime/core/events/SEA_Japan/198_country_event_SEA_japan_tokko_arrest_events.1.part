@@ -1,0 +1,71 @@
+
+
+
+
+
+
+
+###################################################
+################# TOKKO EVENTS ####################
+###################################################
+
+
+# The Popular Front Incident - event for JAP
+country_event = {
+	id = SEA_japan_tokko_arrest_events.1
+	title = SEA_japan_tokko_arrest_events.1.t
+	desc = SEA_japan_tokko_arrest_events.1.desc
+	picture = GFX_report_event_JAP_communists_arrested
+
+	trigger = {
+
+		original_tag = JAP
+
+		date > 1937.12.01
+
+		date < 1939.06.01
+		
+		has_completed_focus = JAP_crackdown_on_foreign_agents
+
+		NOT = {
+			has_country_flag = JAP_tokko_arrests_cooldown_flag
+		}
+
+		has_civil_war = no
+
+		is_subject = no
+
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
+
+	}
+
+	mean_time_to_happen = { days = 30 }
+
+	hidden = no
+
+	fire_only_once = yes
+
+	# Great
+	option = {
+		name = SEA_japan_tokko_arrest_events.1.a
+
+		add_popularity = {
+			ideology = communism
+			popularity = -0.05
+		}	
+
+		add_stability = 0.03
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		custom_effect_tooltip = JAP_popular_front_incident_tt
+
+		hidden_effect = {
+			set_country_flag = { flag = JAP_tokko_arrests_cooldown_flag value = 1 days = 60 }
+		}
+		
+	}
+}

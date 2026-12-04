@@ -1,0 +1,8 @@
+
+		dynamic = yes
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 15
+		y = 0
+		cost = 5
+		available_if_capitulated = no

@@ -1,0 +1,24 @@
+
+
+country_event = { #FROM accepts tighter federation
+	id = SEA_japan_foreign_policy.110
+	title = SEA_japan_foreign_policy.110.t
+	desc = SEA_japan_foreign_policy.110.desc
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+
+	option = { #great!
+		name = SEA_japan_foreign_policy.110.a
+
+		annex_country = {
+			target = FROM
+			transfer_troops = yes
+		}	
+		FROM = {
+			every_core_state = {
+				add_core_of = ROOT
+			}
+		}
+
+	}
+}

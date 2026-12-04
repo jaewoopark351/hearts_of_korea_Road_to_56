@@ -1,0 +1,12 @@
+
+
+SOV_paranoia_medium_decrease_effect = {
+	if = {
+		limit = {
+			has_country_flag = SOV_paranoia_system_active_flag
+		}
+		custom_effect_tooltip = SOV_paranoia_medium_decrease_effect_tt
+		add_to_variable = { SOV_paranoia = SOV_paranoia_medium_decrease }
+		SOV_paranoia_clamp_and_update_ui_effect = yes
+	}
+}

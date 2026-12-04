@@ -1,0 +1,22 @@
+
+
+KOR_SS_MONARCHY = {
+	name = "Imperial ship names"
+
+	for_countries = { KOR }
+
+	can_use = {
+		has_government = neutrality
+	}
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+
+	prefix = "KES "
+	fallback_name = "Submarine %d"
+
+	unique = {
+		"Dolgorae 051" "Dolgorae 052" "Dolgorae 053" "Dosan Ahn Changho" "Ahn Mu" "Yi Dong-nyeong" "Lee Bong-chang" "Son Won Il" "Jeong Ji" "An Jung-geun" "Kim Jwa-jin" "Yun Bong-gil" "Yu Gwan-sun"
+		"Hong Beom-do" "Lee Beom-seok" "Shin Dol-seok" "Jang Bogo" "Yi Cheon" "Choe Museon" "Park Wi" "Lee Jongmoo" "Jung Woon" "Lee Sun-sin" "Na Dae-yong" "Yi Eokgi"
+	}
+}

@@ -1,0 +1,77 @@
+
+		completion_reward = {
+			# Gyeonggi
+			if = {
+				limit = {
+					controls_state = 525
+					525 = {
+						air_base < 9
+					}
+				}
+				525 = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+
+			# Pyeongan
+			if = {
+				limit = {
+					controls_state = 527
+					controls_state = 1151
+					527 = {
+						air_base < 9
+					}
+				}
+				527 = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+
+			# Gyeongsang
+			if = {
+				limit = {
+					controls_state = 920
+					controls_state = 1148
+					1148 = {
+						air_base < 9
+					}
+				}
+				1148 = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+
+			# Hamgyeong
+			if = {
+				limit = {
+					controls_state = 918
+					controls_state = 1152
+				}
+				if = {
+					limit = {
+						1152 = {
+							air_base < 10
+						}
+					}
+					1152 = {
+						add_building_construction = {
+							type = air_base
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+		}

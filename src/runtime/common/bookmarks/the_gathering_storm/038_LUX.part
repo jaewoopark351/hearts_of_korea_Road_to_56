@@ -1,0 +1,20 @@
+
+
+		LUX = {
+			minor = yes
+			history = "LUX_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			label = { country_europe }
+			ideas = {
+				r56_legacy_of_luxembourg_crisis_1
+				BEL_LUX_BEL_customs_union
+				r56_LUX_economic_dependence_1
+				LUX_charlotte
+			}
+			focuses = {
+				LUX_another_declaration_of_neutrality
+				LUX_commemorate_independence
+				LUX_european_revolution
+			}
+		}

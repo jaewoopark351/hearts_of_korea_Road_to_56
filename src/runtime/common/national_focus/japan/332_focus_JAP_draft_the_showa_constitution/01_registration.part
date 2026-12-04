@@ -1,0 +1,6 @@
+		id = JAP_draft_the_showa_constitution
+		icon = GFX_focus_JAP_draft_the_showa_constitution
+		#mutually_exclusive = { focus = JAP_mitsumasa_yonai_focus }
+		x = 4
+		y = 1
+		relative_position_id = JAP_machida_chuuji_focus

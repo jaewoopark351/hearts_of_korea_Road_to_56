@@ -1,0 +1,25 @@
+
+
+		completion_reward = {
+				
+			IF = {
+				limit = {
+					NOT = {
+						has_country_leader = {
+							ruling_only = yes
+							character = JAP_mitsumasa_yonai
+						}	
+					}
+				}
+				add_country_leader_role = {
+					character = JAP_mitsumasa_yonai
+					promote_leader = yes
+					country_leader = {
+						ideology = conservatism
+						expire = "1989.1.1.1"
+						traits = { JAP_moderate_navy_leader } 
+					}
+				}
+			}
+			
+		}

@@ -1,0 +1,15 @@
+
+
+	available = {
+		OR = {
+			USA_will_support = yes
+			has_government = neutrality
+			USA = { has_government = ROOT }
+		}
+		USA = {
+			has_capitulated = no
+			NOT = {
+				has_War_with = ROOT
+			}
+		}
+	}

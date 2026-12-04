@@ -1,0 +1,48 @@
+
+		#20260921_kpopmodder: Keep compact sectors stationary when obsolete branches are hidden.
+		#20260922_kpopmodder: Align the republic entry with the completed HIDE route; exclude conflicting route completions.
+		offset = {
+			x = -48
+			y = 0
+			trigger = {
+				has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE }
+				has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat
+				NOT = {
+					OR = {
+						has_completed_focus = KOR_democracy_advance_forward
+						has_completed_focus = KOR_empowering_the_nrsc
+						has_completed_focus = KOR_urihwangsilsaranghoe
+					}
+				}
+			}
+		}
+		offset = {
+			x = -35
+			y = 0
+			trigger = {
+				has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE }
+				has_completed_focus = KOR_democracy_advance_forward
+				NOT = {
+					OR = {
+						has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat
+						has_completed_focus = KOR_empowering_the_nrsc
+						has_completed_focus = KOR_urihwangsilsaranghoe
+					}
+				}
+			}
+		}
+		offset = {
+			x = -44
+			y = 0
+			trigger = {
+				has_game_rule = { rule = obsolete_focus_branches_visibility option = HIDE }
+				has_completed_focus = KOR_empowering_the_nrsc
+				NOT = {
+					OR = {
+						has_completed_focus = KOR_long_live_the_dictatorship_of_the_proletariat
+						has_completed_focus = KOR_democracy_advance_forward
+						has_completed_focus = KOR_urihwangsilsaranghoe
+					}
+				}
+			}
+		}

@@ -1,0 +1,67 @@
+
+
+	MAN_kishi_nobosuke = {
+		name= MAN_kishi_nobosuke 
+		portraits={
+			civilian={
+				large="gfx/leaders/MAN/rt56_portrait_MAN_kishi_nobosuke.dds"
+				small = "gfx/interface/ideas/man/advisors/rt56_idea_MAN_kishi_nobosuke.dds"
+			}
+		}
+		country_leader={
+			ideology= fascism_ideology
+			expire="1967.7.17.1"
+			id=-1
+			traits={
+				monster_of_the_showa_era
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = MAN_kishi_nobosuke
+			allowed = {
+				original_tag = MAN
+			}
+			available = {
+				IF = {
+					limit = {
+						JAP = {
+							OR = {
+								has_government = democratic
+								has_government = communism
+							}
+						}
+
+					}
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+				else = {
+					is_subject_of = JAP
+				}
+				NOT = {
+					has_country_leader = {
+						character = MAN_kishi_nobosuke
+					}
+				}
+			}
+			traits = {
+				economic_manager
+			}
+			on_add = {
+				owner = {
+					if = {
+						limit = {
+							is_subject = yes
+						}
+						add_autonomy_ratio = {
+							value = -0.15
+							localization = MAN_kishi_nobosuke
+						}
+					}
+				}
+			}
+		}
+	}

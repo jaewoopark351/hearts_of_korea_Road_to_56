@@ -1,0 +1,15 @@
+
+
+		bypass = {
+			613 = {
+				OR = {
+					is_owned_by = ROOT
+					OWNER = {
+						is_ally_with = ROOT
+					}
+					OWNER = {
+						has_war_with = ROOT
+					}
+				}
+			}
+		}

@@ -1,0 +1,19 @@
+
+
+	KOR_Hakgyu_Kim={
+		name=KOR_hakgyu_kim
+		portraits={
+			army={
+				large="GFX_Portrait_KOR_Hakgyu_Kim"
+				small="GFX_Portrait_KOR_Hakgyu_Kim_small"
+			}
+		}
+		corps_commander={
+			traits={ trickster }
+			skill=2
+			attack_skill=2
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=1
+		}
+	}

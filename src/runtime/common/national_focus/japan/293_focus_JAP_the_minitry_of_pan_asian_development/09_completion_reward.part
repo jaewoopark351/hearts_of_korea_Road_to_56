@@ -1,0 +1,15 @@
+
+
+		completion_reward = {
+			
+			every_other_country = {
+				limit = {
+					is_ally_with = ROOT
+					NOT = {
+						has_idea = JAP_ministry_of_pan_asian_development_idea
+					}
+				}
+				add_ideas = JAP_ministry_of_pan_asian_development_idea
+			}	
+			
+		}

@@ -1,0 +1,15 @@
+
+
+country_event = { #FROM rejects industrial relocation for now
+	id = SEA_japan_foreign_policy.91
+	title = SEA_japan_foreign_policy.91.t
+	desc = SEA_japan_foreign_policy.91.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { #angy
+		name = SEA_japan_foreign_policy.91.a
+
+	}
+}

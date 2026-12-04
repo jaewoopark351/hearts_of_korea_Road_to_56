@@ -1,0 +1,15 @@
+
+		#20260921_kpopmodder: Strengthen the requested rewards while preserving other focus effects.
+		completion_reward = {
+			add_tech_bonus = {
+				name = HOK_KOR_ordnance_inspection
+				bonus = 1.0
+				uses = 1
+				category = artillery
+			}
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" tag = KOR }
+				mio:KOR_hanhwa_organization = { add_mio_funds = 300 }
+			}
+			else = { army_experience = 10 }
+		}

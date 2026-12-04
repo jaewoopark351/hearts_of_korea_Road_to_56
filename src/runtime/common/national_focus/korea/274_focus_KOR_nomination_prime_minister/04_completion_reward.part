@@ -1,0 +1,17 @@
+
+		
+		completion_reward = {
+			add_trait = {
+				character = "KOR_Eun_Lee"
+				ideology = conservatism
+				trait = popular_figurehead
+			}
+			set_politics = { ruling_party = democratic elections_allowed = yes }
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.2
+			}
+			hidden_effect = {
+				set_cosmetic_tag = KOR_neutrality
+			}
+		}

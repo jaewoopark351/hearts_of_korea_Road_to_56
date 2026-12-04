@@ -1,0 +1,10 @@
+		id = KOR_the_vanguard_of_asian_democracy
+		icon = GFX_focus_kor_the_vanguard_of_asian_democracy
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_independent_party_in_power
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = -5
+		y = 2
+		cost = 5#20260921_kpopmodder : 아시아 민주주의의 선봉 중점 일수 줄임
+		available_if_capitulated = no

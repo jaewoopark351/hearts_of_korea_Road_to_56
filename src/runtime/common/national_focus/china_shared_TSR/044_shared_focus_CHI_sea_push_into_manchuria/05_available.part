@@ -1,0 +1,10 @@
+
+
+	available = {
+		is_subject = no
+		OR = {
+			controls_state = 716
+			controls_state = 714
+			controls_state = 761
+		}
+	}

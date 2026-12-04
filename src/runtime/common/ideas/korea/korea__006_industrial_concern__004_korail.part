@@ -1,0 +1,17 @@
+
+
+		korail = {
+			
+			picture = kor_korail
+
+			allowed = {
+				original_tag = KOR
+			}
+			
+			cost = 150
+			research_bonus = {
+				train_tech = 0.15
+			}
+			
+			traits = { railway_company }
+		}

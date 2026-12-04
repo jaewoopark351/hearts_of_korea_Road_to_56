@@ -1,0 +1,9 @@
+
+		
+		completion_reward = {
+			create_wargoal = {
+				target = SOV
+				type = annex_everything
+				expire = 0
+			}
+		}

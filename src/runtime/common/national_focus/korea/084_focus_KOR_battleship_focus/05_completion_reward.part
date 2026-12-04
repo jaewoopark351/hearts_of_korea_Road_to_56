@@ -1,0 +1,21 @@
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				set_technology = { basic_ship_hull_heavy = 1 }
+			}
+			else = {
+				set_technology = { basic_battlecruiser = 1 }
+				set_technology = { basic_battleship = 1 }
+			}
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+			}
+		}

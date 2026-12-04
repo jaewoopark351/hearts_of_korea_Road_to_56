@@ -1,0 +1,23 @@
+
+
+	KOR_Gwansun_Yoo={
+		name=KOR_gwansun_yoo
+		portraits={
+			army={
+				small="GFX_Portrait_KOR_Gwansun_Yoo_small"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = gwansun_yoo
+			allowed  = {
+				original_tag = KOR
+			}
+			available = { 
+				NOT = { has_government = fascism }
+			}
+			traits  = {
+				KOR_feminist_ultranationalist
+			}
+		}
+	}

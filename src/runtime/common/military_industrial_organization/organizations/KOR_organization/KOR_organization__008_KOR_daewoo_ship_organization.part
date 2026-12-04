@@ -1,0 +1,32 @@
+
+
+
+#SHIP
+
+KOR_daewoo_ship_organization = {
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_kor_daewoo_ship
+	allowed = {
+		tag = KOR
+	}
+	available = {
+		owner = { has_completed_focus = KOR_invitation_of_foreign_naval_designers }
+	}
+
+	#20261031_kpopmodder: Add a focus-gated company specialization while preserving the inherited MIO tree and access rules.
+	add_trait = {
+		token = HOK_KOR_mio_trait_daewoo_heavy_gun_mounts
+		name = HOK_KOR_mio_trait_daewoo_heavy_gun_mounts
+		icon = GFX_HOK_KOR_mio_trait_daewoo_heavy_gun_mounts
+		special_trait_background = yes
+		position = { x = 2 y = 0 }
+		relative_position_id = generic_mio_trait_primary_battery_layout
+		any_parent = { generic_mio_trait_primary_battery_layout }
+		available = {
+			FROM = { has_completed_focus = KOR_large_surface_fleet }
+		}
+		equipment_bonus = {
+			hg_attack = 0.1
+		}
+	}
+}

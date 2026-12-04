@@ -1,0 +1,16 @@
+
+		
+		KOR_korean_dream = {
+			picture = prc_low_popular_support3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				has_government = democratic
+			}
+
+			modifier = {
+				weekly_manpower = 400
+			}
+		}

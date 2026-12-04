@@ -1,0 +1,11 @@
+
+
+		available = {
+			has_government = democratic
+			is_subject = no
+			ENG = {
+				has_government = democratic
+				#is_faction_leader = yes
+			}
+			NOT = { has_war_with = ENG }
+		}

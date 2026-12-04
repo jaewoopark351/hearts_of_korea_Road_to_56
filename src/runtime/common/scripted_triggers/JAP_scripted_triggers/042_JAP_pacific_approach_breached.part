@@ -1,0 +1,11 @@
+
+
+### Home islands facing the Pacific - the decisive landing zone, so this approach takes precedence over the others.
+JAP_pacific_approach_breached = {
+	OR = {
+		282 = { NOT = { is_fully_controlled_by = JAP } }
+		532 = { NOT = { is_fully_controlled_by = JAP } }
+		530 = { NOT = { is_fully_controlled_by = JAP } }
+		1019 = { NOT = { is_fully_controlled_by = JAP } }
+	}
+}

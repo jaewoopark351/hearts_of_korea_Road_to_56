@@ -1,0 +1,17 @@
+
+soundeffect =
+{
+    name = "KOR_infantry_move_out"
+    sounds = {
+		sound = kor_Positive_001
+		sound = kor_Positive_002
+		sound = kor_Positive_003
+		sound = kor_Positive_004
+		sound = kor_Positive_005
+    }
+	max_audible = 1.3
+	max_audible_behaviour = fail
+	volume = 1.0
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}

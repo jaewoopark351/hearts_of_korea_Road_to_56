@@ -1,0 +1,14 @@
+
+
+    # If Lithuania is a Soviet Puppet, the Soviets want Memel for it
+    SOV_wants_memel = {
+        peace_action_type = { take_states }
+        enable = {
+            tag = SOV  # Negotiatior is soviet union
+            LIT = { pc_is_puppeted_by = ROOT }
+            FROM = { tag = LIT }  # And the negotiator is also taking for themselves
+            FROM.FROM.FROM = { state = 188 }  # Memel
+        }
+
+        ai_desire = 75  # 75 percent higher desire
+    }

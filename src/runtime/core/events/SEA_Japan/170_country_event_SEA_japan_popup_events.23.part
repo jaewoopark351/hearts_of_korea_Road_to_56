@@ -1,0 +1,33 @@
+
+
+# The Complacent Emperor - event for JAP 
+country_event = {
+	id = SEA_japan_popup_events.23
+	title = SEA_japan_popup_events.23.t
+	desc = SEA_japan_popup_events.23.desc
+	picture = GFX_report_event_JAP_diet_speech
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Very well, Nobuhito will take his place
+	option = {
+		name = SEA_japan_popup_events.23.a
+
+		custom_effect_tooltip = JAP_nobuhito_takes_up_the_throne_tt
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		add_timed_idea = {
+			idea = JAP_royal_support_for_civilian_government_idea
+			days = 365
+		}	
+
+		hidden_effect = {
+			set_country_flag = JAP_nobuhito_is_the_current_regent_or_emperor_flag
+		}
+
+	}
+
+}

@@ -1,0 +1,11 @@
+
+
+JAP_civilian_government_faction_is_at_least_influential = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_civilian_government_is_at_least_influential_tt
+		OR = {
+			has_idea = JAP_government_faction_tier_3
+			has_idea = JAP_government_faction_tier_4 
+		}
+	}
+}

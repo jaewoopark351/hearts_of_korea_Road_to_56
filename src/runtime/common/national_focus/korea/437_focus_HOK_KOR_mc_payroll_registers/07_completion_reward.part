@@ -1,0 +1,4 @@
+
+		completion_reward = {
+			328 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_local_services_1 } } } 941 = { if = { limit = { is_owned_by = ROOT is_fully_controlled_by = ROOT } add_dynamic_modifier = { modifier = HOK_KOR_mc_local_services_1 } } }
+		}

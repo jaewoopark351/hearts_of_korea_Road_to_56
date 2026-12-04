@@ -1,0 +1,31 @@
+
+
+		completion_reward = {
+
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.05
+			}	
+			add_political_power = 25
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_crackdown_on_foreign_agents_tt
+
+			IF = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				JAP_add_or_modify_showa_statism = yes
+
+				add_to_variable = { JAP_showa_statism_operative_slot = 1 tooltip = operative_slot_tt }
+			}
+			
+			hidden_effect = {
+
+			}
+			
+		}

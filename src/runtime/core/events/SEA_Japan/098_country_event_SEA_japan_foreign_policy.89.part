@@ -1,0 +1,419 @@
+
+
+
+country_event = { #FROM asked about resources for industry
+	id = SEA_japan_foreign_policy.89
+	title = SEA_japan_foreign_policy.89.t
+	desc = SEA_japan_foreign_policy.89.desc
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+
+	option = { #sure
+		name = SEA_japan_foreign_policy.89.a
+		ai_chance = {
+			base = 10
+		}
+
+		IF = {
+			limit = { FROM = { has_country_flag = JAP_requests_oil_flag }}
+
+			FROM.FROM = {
+				add_resource = {
+					type = oil
+					amount = -10
+				}
+
+				set_state_flag = JAP_trades_for_oil_here_flag
+
+				IF = {
+					limit = { 
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+							include_locked = yes
+						}
+					}
+
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+
+				ELSE = {
+					ROOT = {
+						random_core_state = {
+							limit = {
+								free_building_slots = {
+									building = industrial_complex
+									size > 0
+									include_locked = yes
+								}
+							}
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+
+			FROM = {
+				random_core_state = {
+					limit = {
+						industrial_complex > 0
+					}
+
+					remove_building = {
+						type = industrial_complex 
+						level = 1
+					}
+				}
+
+				IF = {
+					limit = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = JAP_industrial_relocation_resources
+							}
+						}
+
+					}
+					add_dynamic_modifier = {
+						modifier = JAP_industrial_relocation_resources
+					}
+				}
+
+				ELSE = {
+					custom_effect_tooltip = JAP_industrial_relocation_resources_modify_tt
+				}
+
+				
+				add_to_variable = { JAP_industrial_relocation_resources_country_resource_oil = 10 tooltip = country_resource_oil_tt }
+
+				clr_country_flag = JAP_requests_oil_flag
+
+				hidden_effect = {
+					country_event = {
+						id = SEA_japan_foreign_policy.90
+						hours = 6
+					}
+				}
+			}
+			
+		}
+
+		ELSE_IF = {
+			limit = { FROM = { has_country_flag = JAP_requests_tungsten_flag }}
+
+			FROM.FROM = {
+				add_resource = {
+					type = tungsten
+					amount = -10
+				}
+
+				set_state_flag = JAP_trades_for_tungsten_here_flag
+
+				IF = {
+					limit = { 
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+							include_locked = yes
+						}
+					}
+
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+
+				ELSE = {
+					ROOT = {
+						random_core_state = {
+							limit = {
+								free_building_slots = {
+									building = industrial_complex
+									size > 0
+									include_locked = yes
+								}
+							}
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+
+			FROM = {
+				random_core_state = {
+					limit = {
+						industrial_complex > 0
+					}
+
+					remove_building = {
+						type = industrial_complex 
+						level = 1
+					}
+				}
+
+				IF = {
+					limit = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = JAP_industrial_relocation_resources
+							}
+						}
+
+					}
+					add_dynamic_modifier = {
+						modifier = JAP_industrial_relocation_resources
+					}
+				}
+
+				ELSE = {
+					custom_effect_tooltip = JAP_industrial_relocation_resources_modify_tt
+				}
+				
+				add_to_variable = { JAP_industrial_relocation_resources_country_resource_tungsten = 10 tooltip = country_resource_tungsten_tt }
+				
+
+				clr_country_flag = JAP_requests_tungsten_flag
+
+				hidden_effect = {
+					country_event = {
+						id = SEA_japan_foreign_policy.90
+						hours = 6
+					}
+				}
+			}
+		}
+
+		ELSE_IF = {
+			limit = { FROM = { has_country_flag = JAP_requests_chromium_flag }}
+
+			FROM.FROM = {
+				add_resource = {
+					type = chromium
+					amount = -10
+				}
+
+				set_state_flag = JAP_trades_for_chromium_here_flag
+
+				IF = {
+					limit = { 
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+							include_locked = yes
+						}
+					}
+
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+
+				ELSE = {
+					ROOT = {
+						random_core_state = {
+							limit = {
+								free_building_slots = {
+									building = industrial_complex
+									size > 0
+									include_locked = yes
+								}
+							}
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+
+			FROM = {
+				random_core_state = {
+					limit = {
+						industrial_complex > 0
+					}
+
+					remove_building = {
+						type = industrial_complex 
+						level = 1
+					}
+				}
+
+				IF = {
+					limit = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = JAP_industrial_relocation_resources
+							}
+						}
+
+					}
+					add_dynamic_modifier = {
+						modifier = JAP_industrial_relocation_resources
+					}
+				}
+
+				ELSE = {
+					custom_effect_tooltip = JAP_industrial_relocation_resources_modify_tt
+				}
+				
+				add_to_variable = { JAP_industrial_relocation_resources_country_resource_chromium = 10 tooltip = country_resource_chromium_tt }
+
+				clr_country_flag = JAP_requests_chromium_flag
+
+				hidden_effect = {
+					country_event = {
+						id = SEA_japan_foreign_policy.90
+						hours = 6
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = { FROM = { has_country_flag = JAP_requests_rubber_flag }}
+
+				FROM.FROM = {
+					add_resource = {
+						type = rubber
+						amount = -10
+					}
+
+					set_state_flag = JAP_trades_for_rubber_here_flag
+
+					IF = {
+						limit = { 
+							free_building_slots = {
+								building = industrial_complex
+								size > 0
+								include_locked = yes
+							}
+						}
+
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+
+					ELSE = {
+						ROOT = {
+							random_core_state = {
+								limit = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+								}
+							}
+							add_building_construction = {
+								type = industrial_complex
+								level = 1
+								instant_build = yes
+							}
+						}
+					}
+				}
+
+				FROM = {
+					random_core_state = {
+						limit = {
+							industrial_complex > 0
+						}
+
+						remove_building = {
+							type = industrial_complex 
+							level = 1
+						}
+					}
+
+					IF = {
+						limit = {
+							NOT = {
+								has_dynamic_modifier = {
+									modifier = JAP_industrial_relocation_resources
+								}
+							}
+
+						}
+						add_dynamic_modifier = {
+							modifier = JAP_industrial_relocation_resources
+						}
+					}
+
+					ELSE = {
+						custom_effect_tooltip = JAP_industrial_relocation_resources_modify_tt
+					}
+					
+					add_to_variable = { JAP_industrial_relocation_resources_country_resource_rubber = 10 tooltip = country_resource_chromium_tt }
+
+					clr_country_flag = JAP_requests_rubber_flag
+
+					hidden_effect = {
+						country_event = {
+							id = SEA_japan_foreign_policy.90
+							hours = 6
+						}
+					}
+				}
+			}
+		}
+	}
+
+	option = { #no, you can ask me later
+		name = SEA_japan_foreign_policy.89.b
+		ai_chance = {
+			base = 2
+			modifier = {
+				factor = 10
+				has_opinion = {
+					target = FROM
+					value < 0
+				}
+			}
+		}
+
+		FROM = {
+			IF = {
+				limit = { has_country_flag = JAP_requests_oil_flag }
+
+				clr_country_flag = JAP_requests_oil_flag
+			}
+			ELSE_IF = {
+				limit = { has_country_flag = JAP_requests_tungsten_flag }
+
+				clr_country_flag = JAP_requests_tungsten_flag
+			}
+			ELSE_IF = {
+				limit = { has_country_flag = JAP_requests_chromium_flag }
+
+				clr_country_flag = JAP_requests_chromium_flag
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			country_event = {
+				id = SEA_japan_foreign_policy.91
+				days = 2
+			}
+		}
+	}
+}

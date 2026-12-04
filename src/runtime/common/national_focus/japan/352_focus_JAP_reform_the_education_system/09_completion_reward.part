@@ -1,0 +1,21 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_research_speed_factor = 0.1 tooltip = research_speed_factor_tt }
+
+			#custom_effect_tooltip = generic_skip_one_line_tt
+
+			#custom_effect_tooltip = available_industrial_concern
+			#show_ideas_tooltip = doumei_tsushin
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_taketora_ogata
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = JAP_yoshihige_abe
+			
+		}

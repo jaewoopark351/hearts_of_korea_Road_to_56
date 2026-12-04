@@ -1,0 +1,35 @@
+
+
+# Siam Refuses to Submit - event for JAP
+country_event = {
+	id = SEA_japan_foreign_policy.9
+	title = SEA_japan_foreign_policy.9.t
+	desc = SEA_japan_foreign_policy.9.desc
+	picture = GFX_report_event_japanese_army_parade
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	# Tennoheika Banzai!
+	option = {
+		name = SEA_japan_foreign_policy.9.a
+		ai_chance = {
+			base = 100
+		}
+
+		create_wargoal = {
+			type = puppet_wargoal_focus
+			target = FROM
+			expire = 0
+		}	
+
+		add_ai_strategy = {
+			type = antagonize
+			id = SIA
+			value = 50
+		}
+
+	}
+
+}

@@ -1,0 +1,38 @@
+
+
+#manchurian protesters
+country_event = {
+	id = kor_events.18
+	title = kor_events.18.t
+	desc = kor_events.18.d
+	picture = GFX_report_event_yugoslavian_cavalry
+	
+	is_triggered_only = yes
+	
+	option = { #Get them out of our land
+		name = kor_events.18.a
+		ai_chance = {
+			factor = 100
+		}
+		
+		716 = {
+			add_manpower = -2000000
+		}
+		328 = {
+			add_manpower = -2000000
+		}
+		
+		608 = {
+			add_manpower = 500000
+		}
+		609 = {
+			add_manpower = 500000
+		}
+		610 = {
+			add_manpower = 500000
+		}
+		611 = {
+			add_manpower = 500000
+		}
+	}
+}

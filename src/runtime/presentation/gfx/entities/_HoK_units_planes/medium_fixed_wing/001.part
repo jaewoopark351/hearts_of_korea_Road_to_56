@@ -1,0 +1,25 @@
+
+
+
+entity = {
+	name = "hok_rt56_KOR_medium_plane_entity"
+	pdxmesh = "hok_rt56_KOR_plane_medium_mesh"
+	locator = { name = "engine1"	position =	{ 5 0 -10	} }
+	locator = { name = "engine2"	position =	{ -5 0 -10	} }
+	locator = { name = "bomb"		position = 	{ 0 0 0		} }
+
+	state = { name = "bomb" animation = "idle" 
+		event = { time = 0 node = "bomb"	particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "supply" animation = "idle"
+		event = { time = 0 node = "bomb"	particle = "supply_drop_particle" keep_particle = yes }
+	}
+	state = { name = "idle" animation = "idle"
+		event = { trigger_once = yes sound = { soundeffect = "airplane_medium_idle_01" } }
+	}
+	state = { name = "crash" animation = "idle" 
+		event = { time = 0 node = "engine1"	particle = "explosion_particle" keep_particle = yes sound = { soundeffect = "airplane_crash" } }
+		event = { time = 0 node = "engine2"	particle = "explosion_particle" keep_particle = yes sound = { soundeffect = "airplane_crash" } }
+	}
+	scale = 0.122
+}

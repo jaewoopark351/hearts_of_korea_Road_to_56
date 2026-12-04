@@ -1,0 +1,25 @@
+
+		
+		completion_reward = {
+			remove_trait = {
+				character = "KOR_Eun_Lee"
+				trait = politically_connected
+			}
+			add_trait = {
+				character = "KOR_Eun_Lee"
+				trait = brilliant_strategist
+			}
+			add_trait = {
+				character = "KOR_Eun_Lee"
+				ideology = despotism
+				trait = great_war_hero
+			}
+			
+			hidden_effect = {
+				add_trait = {
+					character = "KOR_Eun_Lee"
+					ideology = conservatism
+					trait = great_war_hero
+				}
+			}
+		}

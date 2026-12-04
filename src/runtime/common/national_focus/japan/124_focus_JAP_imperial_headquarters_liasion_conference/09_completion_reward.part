@@ -1,0 +1,18 @@
+
+
+		completion_reward = {
+
+			army_experience = 25
+			navy_experience = 25
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			every_army_leader = {
+				add_planning = 1
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_small_naval_faction_gain = yes
+			
+		}

@@ -1,0 +1,67 @@
+
+
+# Wang Jingwei Defects - event for RNG
+country_event = {
+	id = SEA_japan_foreign_policy.62
+	title = SEA_japan_foreign_policy.62.t
+	desc = SEA_japan_foreign_policy.62.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = yes
+	
+	# He will make for a strong leader
+	option = { 
+		name = SEA_japan_foreign_policy.62.a
+		ai_chance = {
+			base = 100
+		}
+		
+		# This all makes for a much better tooltip
+		hidden_effect = {
+			CHI_wang_jingwei = {
+				remove_country_leader_role = {
+					ideology = despotism
+				}
+			}
+		}
+		add_country_leader_role = {
+			character = CHI_wang_jingwei
+			promote_leader = yes
+			country_leader = {
+				ideology = despotism
+				expire = "1965.1.1.1"
+				traits = { eager_collaborator generallissimo } 
+			}
+		}	
+		hidden_effect = {
+			add_country_leader_role = {
+				character = CHI_wang_jingwei
+				promote_leader = yes
+				country_leader = {
+					ideology = emperor_fascism
+					expire = "1965.1.1.1"
+					traits = { eager_collaborator generallissimo } 
+				}
+			}	
+		}
+
+	}
+
+	# Sun Dianying is more capable
+	option = { 
+		name = SEA_japan_foreign_policy.62.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 50
+				is_historical_focus_on = no
+			}
+		}
+		
+		add_political_power = 75
+
+	}
+
+}

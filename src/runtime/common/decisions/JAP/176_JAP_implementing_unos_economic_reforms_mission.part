@@ -1,0 +1,51 @@
+
+
+
+	### MISSIONS ###
+
+	# Implementing Kōzō Uno's Economic Reforms
+	JAP_implementing_unos_economic_reforms_mission = {
+
+		priority = 250
+
+		icon = GFX_decision_generic_consumer_goods
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 360
+
+		fire_only_once = no
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			has_government = communism
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = yes
+
+		timeout_effect = {
+			
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_consumer_goods_factor = -0.025 tooltip = consumer_goods_factor_tt }
+
+			hidden_effect = { activate_mission = JAP_implementing_unos_economic_reforms_mission }
+			
+		}
+	}
+
+
+
+
+}
+
+# The People's Republic
+JAP_the_peoples_state_decisions = {

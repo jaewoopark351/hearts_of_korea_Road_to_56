@@ -1,0 +1,27 @@
+
+
+#support korean revolution?(for SOV)
+country_event = {
+	id = kor_events.40
+	title = kor_events.40.t
+	desc = kor_events.40.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#sure. why not?
+		name = kor_events.40.a
+		ai_chance = {
+			factor = 10
+		}
+		KOR = {
+			country_event = { id = kor_events.41 days = 1 }
+		}
+	}
+	option = {	#nope.
+		name = kor_events.40.b
+		ai_chance = {
+			factor = 0
+		}
+	}
+}

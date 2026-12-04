@@ -1,0 +1,43 @@
+
+		available = {
+			FRA = {
+				NOT = { has_war_with = ROOT }
+				OR = {
+					VIN = { is_subject_of = FRA }
+					#20261108_kpopmodder: Support RT56's existing French Indochina subject without weakening its territorial checks.
+					FRI = {
+						is_subject_of = FRA
+						owns_state = 670
+						has_full_control_of_state = 670
+						owns_state = 671
+						has_full_control_of_state = 671
+						owns_state = 286
+						has_full_control_of_state = 286
+						owns_state = 741
+						has_full_control_of_state = 741
+						owns_state = 924
+						has_full_control_of_state = 924
+						owns_state = 925
+						has_full_control_of_state = 925
+						owns_state = 926
+						has_full_control_of_state = 926
+						owns_state = 927
+						has_full_control_of_state = 927
+						owns_state = 928
+						has_full_control_of_state = 928
+					}
+					AND = {
+						has_full_control_of_state = 670
+						has_full_control_of_state = 671
+						has_full_control_of_state = 286
+						has_full_control_of_state = 741
+						#20261108_kpopmodder: Include the reviewed RT56 successor states in the same regional path.
+						has_full_control_of_state = 924
+						has_full_control_of_state = 925
+						has_full_control_of_state = 926
+						has_full_control_of_state = 927
+						has_full_control_of_state = 928
+					}
+				}
+			}
+		}

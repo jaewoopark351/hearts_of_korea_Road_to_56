@@ -1,0 +1,15 @@
+
+
+		available = {
+			OR = {
+				KOR = {
+					exists = yes
+					is_subject_of = ROOT
+				}
+				KOR = {
+					all_core_state = {
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}

@@ -1,0 +1,65 @@
+
+
+		completion_reward = {
+
+			JAP_add_or_modify_imperial_way = yes
+
+			add_to_variable = { JAP_the_imperial_way_war_support_factor = 0.05 tooltip = war_support_factor_tt }
+			add_to_variable = { JAP_the_imperial_way_drift_defence_factor = 0.1 tooltip = drift_defence_factor_tt }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+				long_name = JAP_neutrality_party_kodoha_long
+				name = JAP_neutrality_party_kodoha
+			}	
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.1
+			}	
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.1
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_big_army_faction_gain = yes
+
+			activate_mission = JAP_kwantung_army_impatience
+				
+			hidden_effect = {
+
+				set_cosmetic_tag = JAP_kodoha 
+
+				country_event = {
+					id = SEA_japan_popup_events.4
+					days = 7
+					random_days = 4
+				}	
+
+				set_global_flag = { 
+					flag = JAP_marco_polo_remaining_days
+					days = 725
+				}
+
+				IF = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+				
+				news_event = { 
+					id = wtt_news.27 
+					days = 4 
+				} 
+				
+			}
+
+		}

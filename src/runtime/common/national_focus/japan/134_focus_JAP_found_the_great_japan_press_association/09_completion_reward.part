@@ -1,0 +1,16 @@
+
+
+		completion_reward = {
+
+			add_timed_idea = {
+				idea = JAP_press_association_idea
+				days = 180
+			}	
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_industrial_concern
+			show_ideas_tooltip = doumei_tsushin
+				
+			
+		}

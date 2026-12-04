@@ -1,0 +1,34 @@
+
+
+		completion_reward = {
+
+			MAN = {
+				army_experience = 50
+				add_manpower = 20000
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_equipment_to_stockpile = { 
+					type = infantry_equipment
+					amount = 500
+					producer = JAP
+				}
+				add_equipment_to_stockpile = { 
+					type = support_equipment
+					amount = 150
+					producer = JAP
+				}	
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_doctrine_cost_reduction = {
+					name = JAP_build_up_the_manchurian_army
+					cost_reduction = 0.5
+					uses = 2
+					category = land_doctrine	
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_autonomy_ratio = {
+					value = -0.08333
+					localization = JAP_build_up_the_manchurian_army
+				}
+			}
+				
+			
+		}

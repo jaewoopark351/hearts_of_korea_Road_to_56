@@ -1,0 +1,9 @@
+		id = KOR_katusa
+		icon = GFX_focus_ETH_peacekeeping_forces
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_usfk
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 2
+		cost = 5
+		available_if_capitulated = no

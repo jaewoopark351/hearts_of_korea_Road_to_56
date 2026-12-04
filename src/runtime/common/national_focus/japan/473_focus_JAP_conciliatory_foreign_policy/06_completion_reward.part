@@ -1,0 +1,19 @@
+
+
+		completion_reward = {
+			add_political_power = 80
+			add_war_support = -0.05
+			every_other_country = {
+				limit = {
+					is_major = yes
+					has_war = no
+					is_subject = no
+				}
+				add_opinion_modifier = { target = ROOT modifier = small_increase }
+				add_ai_strategy = {
+					type = befriend
+					id = ROOT
+					value = 10
+				}
+			}
+		}

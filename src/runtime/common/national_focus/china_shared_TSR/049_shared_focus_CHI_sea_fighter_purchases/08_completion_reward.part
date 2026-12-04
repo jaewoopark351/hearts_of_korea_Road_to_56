@@ -1,0 +1,98 @@
+
+
+	completion_reward = {
+		custom_effect_tooltip = CHI_purchase_fighters_tt
+		if = {
+			limit = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_completed_focus = CHI_sea_british_cooperation
+						has_completed_focus = CHI_sea_mission_to_the_us
+					}
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = small_plane_airframe
+					seller_trigger = CHI_plane_seller_for_subsidy
+				}
+			}
+			if = {
+				limit = {
+					has_completed_focus = CHI_british_cooperation
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = small_plane_airframe
+					seller_tags = { ENG } 
+				}
+			}
+			if = {
+				limit = {
+					has_completed_focus = CHI_sea_mission_to_the_us
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = small_plane_airframe
+					seller_tags = { USA } 
+				}
+			}
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_dlc = "By Blood Alone"
+					}
+				}
+				if = {
+					limit = {
+						not = {
+							has_tech = early_fighter
+						}
+					}
+					set_technology = { early_fighter = 1 }
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_british_cooperation
+						not = { has_war_with = ENG }
+					}
+					add_equipment_to_stockpile = { type = fighter_equipment_0 amount = 50 producer = ENG }
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_mission_to_the_us
+						not = { has_war_with = USA }
+					}
+					add_equipment_to_stockpile = { type = fighter_equipment_0 amount = 50 producer = USA }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						not = {
+							has_tech = iw_small_airframe
+						}
+					}
+					set_technology = { iw_small_airframe = 1 }
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_british_cooperation
+						not = { has_war_with = ENG }
+					}
+					add_equipment_to_stockpile = { type = small_plane_airframe_0 amount = 50 producer = ENG variant_name = "Gloster Gladiator"}
+				}
+				if = {
+					limit = {
+						has_completed_focus = CHI_sea_mission_to_the_us
+						not = { has_war_with = USA }
+					}
+					add_equipment_to_stockpile = { type = small_plane_airframe_1 amount = 50 producer = USA variant_name = "P-36A"}
+				}
+			}
+		}
+	}
