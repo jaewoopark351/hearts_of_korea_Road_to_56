@@ -862,6 +862,8 @@ on_actions = {
 							load_oob = "gookppong_KOR_naval_legacy"
 						}
 					}
+					#20261205_kpopmodder: Apply the shared fifty-submarine reinforcement after the great-power naval OOB.
+					HOK_KOR_add_starting_submarines = yes
 					
 					if = {
 						limit = { has_dlc = "By Blood Alone" }

@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+  "source_kind": "reviewed-working-tree-snapshot",
+  "compatibility_base": "8e66b264fbbe39c4df1d6e7a473dce442db19cc0",
+  "rt56_manifest": "5733458096425594575",
+  "game_metadata": "Operation Postern v1.20.1.0.0fd1 (724a)",
+  "snapshot": "docs/upstream/hok-december-update-20261205",
+  "source_files": {
+    "common/scripted_effects/HOK_KOR_democratic_arsenal_effects.txt": {
+      "snapshot": "source/common/scripted_effects/HOK_KOR_democratic_arsenal_effects.txt",
+      "sha256": "b74832a257ddcb007b97a48c71532837f60224072b3955280d0513747f2d69ce",
+      "size": 2647
+    },
+    "common/scripted_effects/HOK_KOR_democratic_arsenal_allocation_effects.txt": {
+      "snapshot": "source/common/scripted_effects/HOK_KOR_democratic_arsenal_allocation_effects.txt",
+      "sha256": "72d23134d9ae24a7326d81739df649bdb0b03f9da4dd32f7adb616e95eaa87d3",
+      "size": 7495
+    },
+    "common/scripted_triggers/HOK_KOR_democratic_arsenal_allocation_triggers.txt": {
+      "snapshot": "source/common/scripted_triggers/HOK_KOR_democratic_arsenal_allocation_triggers.txt",
+      "sha256": "a77c81daabaef2e13809a915bd9db53718360992f3884f503a6694fcc07971aa",
+      "size": 1333
+    },
+    "events/HOK_KOR_democratic_arsenal.txt": {
+      "snapshot": "source/events/HOK_KOR_democratic_arsenal.txt",
+      "sha256": "fd27353415da6699d0e350dc74542db142c54c232326f317dae8fc1247ba6420",
+      "size": 1389
+    },
+    "interface/HOK_KOR_democratic_arsenal.gfx": {
+      "snapshot": "source/interface/HOK_KOR_democratic_arsenal.gfx",
+      "sha256": "e92b0a3fa18e23cdc5057542763011718215461981150f633cab1897536ac26a",
+      "size": 453
+    },
+    "gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds": {
+      "snapshot": "source/gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds",
+      "sha256": "302c31c5101b6b66f79f55f45d85130f1b251cd8f3ef7d17fcfc5f1698a47084",
+      "size": 147264
+    },
+    "gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds": {
+      "snapshot": "source/gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds",
+      "sha256": "ffacbbde1ed1748d484a1751f6035b8603cd48ae0ee98a22a5ab70f2a58ad854",
+      "size": 243092
+    },
+    "localisation/english/HOK_KOR_democratic_arsenal_l_english.yml": {
+      "snapshot": "source/localisation/english/HOK_KOR_democratic_arsenal_l_english.yml",
+      "sha256": "c158368b42ccf1e064cbeffe8693855cb2a2cbe2b3b4c75234c2f66511daf6e0",
+      "size": 2738
+    },
+    "localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml": {
+      "snapshot": "source/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml",
+      "sha256": "5194b01f51b92c98a760ef8a86dae08194f915fbbfa10808f637633e9f2caf50",
+      "size": 2737
+    },
+    "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt": {
+      "snapshot": "source/common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
+      "sha256": "28b32a99e026acf2c0f15eca5b50932b54a79f081364cc5a829dc076ec591894",
+      "size": 1322
+    },
+    "common/on_actions/HOK_KOR_starting_navy_on_actions.txt": {
+      "snapshot": "source/common/on_actions/HOK_KOR_starting_navy_on_actions.txt",
+      "sha256": "255a4f423091478f0bf57f202948148a23a97a49cd07fe5b8b34928b042cac7e",
+      "size": 407
+    },
+    "history/units/HOK_KOR_starting_submarines_mtg.txt": {
+      "snapshot": "source/history/units/HOK_KOR_starting_submarines_mtg.txt",
+      "sha256": "8b0072d27813ddf62ac017e5beb6a55b717a8da08065d7aa1485ad5a6fc0c8c3",
+      "size": 8814
+    },
+    "history/units/HOK_KOR_starting_submarines_legacy.txt": {
+      "snapshot": "source/history/units/HOK_KOR_starting_submarines_legacy.txt",
+      "sha256": "428f045c804650aa2666b4e16c8af8d4b94dcd194f3814eaabcc66946488a0f4",
+      "size": 8314
+    },
+    "compat-before/common/national_focus/korea.txt": {
+      "snapshot": "compat-before/common/national_focus/korea.txt",
+      "sha256": "265d1e087e00acedaa12a4a4bbd3b573db6919da08196504874d0b49f3c53f48",
+      "size": 522588
+    },
+    "compat-before/history/countries/KOR - Korea.txt": {
+      "snapshot": "compat-before/history/countries/KOR - Korea.txt",
+      "sha256": "68f9298e2ec6644f1aef49f29e214aecb70437c6f5dfec71c74263d1374f179e",
+      "size": 12353
+    },
+    "compat-before/common/on_actions/gookppong_on_actions.txt": {
+      "snapshot": "compat-before/common/on_actions/gookppong_on_actions.txt",
+      "sha256": "4897468356a87a4362239cdae9935f965d43e544df9df6fb27fad0d77808a1a7",
+      "size": 41798
+    }
+  },
+  "donor_files": {
+    "common/national_focus/korea.txt": {
+      "snapshot": "source/common/national_focus/korea.txt",
+      "sha256": "0be26b7d2056d9d54e4a7c04adefb11282553ee6de3fefb672272b4a55a9a66f",
+      "size": 489680
+    },
+    "common/on_actions/HOK_KOR_starting_navy_on_actions.txt": {
+      "snapshot": "source/common/on_actions/HOK_KOR_starting_navy_on_actions.txt",
+      "sha256": "255a4f423091478f0bf57f202948148a23a97a49cd07fe5b8b34928b042cac7e",
+      "size": 407
+    },
+    "common/scripted_effects/HOK_KOR_democratic_arsenal_allocation_effects.txt": {
+      "snapshot": "source/common/scripted_effects/HOK_KOR_democratic_arsenal_allocation_effects.txt",
+      "sha256": "72d23134d9ae24a7326d81739df649bdb0b03f9da4dd32f7adb616e95eaa87d3",
+      "size": 7495
+    },
+    "common/scripted_effects/HOK_KOR_democratic_arsenal_effects.txt": {
+      "snapshot": "source/common/scripted_effects/HOK_KOR_democratic_arsenal_effects.txt",
+      "sha256": "b74832a257ddcb007b97a48c71532837f60224072b3955280d0513747f2d69ce",
+      "size": 2647
+    },
+    "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt": {
+      "snapshot": "source/common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
+      "sha256": "28b32a99e026acf2c0f15eca5b50932b54a79f081364cc5a829dc076ec591894",
+      "size": 1322
+    },
+    "common/scripted_effects/HOK_refactor_startup_gookppong_on_actions_KOR_02_036_armed_forces.txt": {
+      "snapshot": "source/common/scripted_effects/HOK_refactor_startup_gookppong_on_actions_KOR_02_036_armed_forces.txt",
+      "sha256": "5c418af37366c5db40f118d35723382cea7c102df9a1a64b0118e556e653511b",
+      "size": 11553
+    },
+    "common/scripted_triggers/HOK_KOR_democratic_arsenal_allocation_triggers.txt": {
+      "snapshot": "source/common/scripted_triggers/HOK_KOR_democratic_arsenal_allocation_triggers.txt",
+      "sha256": "a77c81daabaef2e13809a915bd9db53718360992f3884f503a6694fcc07971aa",
+      "size": 1333
+    },
+    "docs/HOK_KOREAN_DEMOCRATIC_ARSENAL_PLAN.md": {
+      "snapshot": "source/docs/HOK_KOREAN_DEMOCRATIC_ARSENAL_PLAN.md",
+      "sha256": "ad2c92f47fa15a3a68e57caa45a5bad86bfc20147c5dab7a8ed3988b890029e4",
+      "size": 44168
+    },
+    "docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md": {
+      "snapshot": "source/docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md",
+      "sha256": "a49780ebacb0196415923e7794595828a7e3bef09a128329b6fa232e527aba9d",
+      "size": 153130
+    },
+    "docs/architecture/content-flow.md": {
+      "snapshot": "source/docs/architecture/content-flow.md",
+      "sha256": "0711fdd2f67feca00c29fa5ebc678a4734ad647b94155e48a84cbc847379b274",
+      "size": 14907
+    },
+    "docs/incidents/2026-12-04-korean-submarine-reinforcements.md": {
+      "snapshot": "source/docs/incidents/2026-12-04-korean-submarine-reinforcements.md",
+      "sha256": "745dec1c372b6017e871e38544fc3784ebf8b6c83cc1e8b78e0a8e19656cf797",
+      "size": 32488
+    },
+    "events/HOK_KOR_democratic_arsenal.txt": {
+      "snapshot": "source/events/HOK_KOR_democratic_arsenal.txt",
+      "sha256": "fd27353415da6699d0e350dc74542db142c54c232326f317dae8fc1247ba6420",
+      "size": 1389
+    },
+    "gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds": {
+      "snapshot": "source/gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds",
+      "sha256": "302c31c5101b6b66f79f55f45d85130f1b251cd8f3ef7d17fcfc5f1698a47084",
+      "size": 147264
+    },
+    "gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds": {
+      "snapshot": "source/gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds",
+      "sha256": "ffacbbde1ed1748d484a1751f6035b8603cd48ae0ee98a22a5ab70f2a58ad854",
+      "size": 243092
+    },
+    "history/countries/KOR - Korea.txt": {
+      "snapshot": "source/history/countries/KOR - Korea.txt",
+      "sha256": "240fad18d7c53a57cab0cee44623da4bb3faa361c5f64a40dce7e6489336f8e1",
+      "size": 12578
+    },
+    "history/units/HOK_KOR_starting_submarines_legacy.txt": {
+      "snapshot": "source/history/units/HOK_KOR_starting_submarines_legacy.txt",
+      "sha256": "428f045c804650aa2666b4e16c8af8d4b94dcd194f3814eaabcc66946488a0f4",
+      "size": 8314
+    },
+    "history/units/HOK_KOR_starting_submarines_mtg.txt": {
+      "snapshot": "source/history/units/HOK_KOR_starting_submarines_mtg.txt",
+      "sha256": "8b0072d27813ddf62ac017e5beb6a55b717a8da08065d7aa1485ad5a6fc0c8c3",
+      "size": 8814
+    },
+    "interface/HOK_KOR_democratic_arsenal.gfx": {
+      "snapshot": "source/interface/HOK_KOR_democratic_arsenal.gfx",
+      "sha256": "e92b0a3fa18e23cdc5057542763011718215461981150f633cab1897536ac26a",
+      "size": 453
+    },
+    "localisation/english/HOK_KOR_democratic_arsenal_l_english.yml": {
+      "snapshot": "source/localisation/english/HOK_KOR_democratic_arsenal_l_english.yml",
+      "sha256": "c158368b42ccf1e064cbeffe8693855cb2a2cbe2b3b4c75234c2f66511daf6e0",
+      "size": 2738
+    },
+    "localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml": {
+      "snapshot": "source/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml",
+      "sha256": "5194b01f51b92c98a760ef8a86dae08194f915fbbfa10808f637633e9f2caf50",
+      "size": 2737
+    },
+    "src/runtime/common/national_focus/korea/147_focus_KOR_the_vanguard_of_asian_democracy/04_completion_reward.part": {
+      "snapshot": "source/src/runtime/common/national_focus/korea/147_focus_KOR_the_vanguard_of_asian_democracy/04_completion_reward.part",
+      "sha256": "c523bbeb0bb308e5a3fcf5b8c3466ee8093f2a1d132f34be35d0781d5ad04b6a",
+      "size": 279
+    },
+    "src/runtime/core/history/countries/KOR - Korea/002_persistent_initialization.part": {
+      "snapshot": "source/src/runtime/core/history/countries/KOR - Korea/002_persistent_initialization.part",
+      "sha256": "4bb96d667349c07d3155fc2ab7c21b6b66f27cb312415b29c1dcdf152587ef18",
+      "size": 482
+    }
+  },
+  "outputs": {
+    "common/scripted_effects/HOK_KOR_democratic_arsenal_effects.txt": {
+      "source": "common/scripted_effects/HOK_KOR_democratic_arsenal_effects.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "2c2cc96b4855c4f2057bc7493316910f228a71ca0541c70f7c0e41f1e6418421",
+      "size": 2744,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgdGhlIEhPSyBzaXgtcGx1cy1mb3VyIGFyc2VuYWwgd29ya2Zsb3cgdG8gdGhlIFJUNTYgY29tcGF0aWJpbGl0eSBtb2QuCg=="
+        }
+      ],
+      "classification": "ADD"
+    },
+    "common/scripted_effects/HOK_KOR_democratic_arsenal_allocation_effects.txt": {
+      "source": "common/scripted_effects/HOK_KOR_democratic_arsenal_allocation_effects.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "e577f48d5715c1b61101911e1196414d7df50b69760581dd0c1e6f8a30eb6102",
+      "size": 8015,
+      "edits": [
+        {
+          "start": 1521,
+          "end": 1521,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFByZXNlcnZlIEhPSyBmYWN0b3J5IGFsbG9jYXRpb24gYW5kIG1hcCBlYWNoIGhvbWVsYW5kIGRlc3RpbmF0aW9uIHRvIHRoZSBlc3RhYmxpc2hlZCBSVDU2IGNvbXBhdGliaWxpdHkgc3RhdGUuDQo="
+        },
+        {
+          "start": 1659,
+          "end": 2322,
+          "before": "CTEwMjggPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwMzEgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwODggPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwODYgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwODcgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwODIgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwMzAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwMjkgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwODkgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwOTAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwODMgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwOTEgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTEwODQgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0K",
+          "after": "CTkxOCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQoJMTE0NSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQoJMTE1MCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQoJMTE0OCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQoJMTE0OSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQoJOTE5ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9vcGVuID0geWVzIH0NCgk5MjAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTExNDQgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTExNTEgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTExNTIgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX29wZW4gPSB5ZXMgfQ0KCTkxNyA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQoJMTE1MyA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQoJMTE0NiA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfb3BlbiA9IHllcyB9DQo="
+        },
+        {
+          "start": 2882,
+          "end": 2882,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFByZXNlcnZlIEhPSyBmYWN0b3J5IGFsbG9jYXRpb24gYW5kIG1hcCBlYWNoIGhvbWVsYW5kIGRlc3RpbmF0aW9uIHRvIHRoZSBlc3RhYmxpc2hlZCBSVDU2IGNvbXBhdGliaWxpdHkgc3RhdGUuDQo="
+        },
+        {
+          "start": 3032,
+          "end": 3747,
+          "before": "CTEwMjggPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgkxMDMxID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9waHlzaWNhbCA9IHllcyB9DQoJMTA4OCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODYgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgkxMDg3ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9waHlzaWNhbCA9IHllcyB9DQoJMTA4MiA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwMzAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgkxMDI5ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9waHlzaWNhbCA9IHllcyB9DQoJMTA4OSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwOTAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgkxMDgzID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9waHlzaWNhbCA9IHllcyB9DQoJMTA5MSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODQgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCg==",
+          "after": "CTkxOCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0KCTExNDUgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgkxMTUwID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9waHlzaWNhbCA9IHllcyB9DQoJMTE0OCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0KCTExNDkgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgk5MTkgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgk5MjAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgkxMTQ0ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9waHlzaWNhbCA9IHllcyB9DQoJMTE1MSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0KCTExNTIgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgk5MTcgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfdW51c2VkX3BoeXNpY2FsID0geWVzIH0NCgkxMTUzID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3VudXNlZF9waHlzaWNhbCA9IHllcyB9DQoJMTE0NiA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV91bnVzZWRfcGh5c2ljYWwgPSB5ZXMgfQ0K"
+        },
+        {
+          "start": 4234,
+          "end": 4234,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFByZXNlcnZlIEhPSyBmYWN0b3J5IGFsbG9jYXRpb24gYW5kIG1hcCBlYWNoIGhvbWVsYW5kIGRlc3RpbmF0aW9uIHRvIHRoZSBlc3RhYmxpc2hlZCBSVDU2IGNvbXBhdGliaWxpdHkgc3RhdGUuDQo="
+        },
+        {
+          "start": 4369,
+          "end": 5019,
+          "before": "CTEwMjggPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJMTAzMSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgkxMDg4ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTEwODYgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJMTA4NyA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgkxMDgyID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTEwMzAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJMTAyOSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgkxMDg5ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTEwOTAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJMTA4MyA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgkxMDkxID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTEwODQgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQo=",
+          "after": "CTkxOCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgkxMTQ1ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTExNTAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJMTE0OCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgkxMTQ5ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTkxOSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgk5MjAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJMTE0NCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCgkxMTUxID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTExNTIgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJOTE3ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX29wZW4gPSB5ZXMgfQ0KCTExNTMgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2Vfb3BlbiA9IHllcyB9DQoJMTE0NiA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9vcGVuID0geWVzIH0NCg=="
+        },
+        {
+          "start": 5514,
+          "end": 5514,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFByZXNlcnZlIEhPSyBmYWN0b3J5IGFsbG9jYXRpb24gYW5kIG1hcCBlYWNoIGhvbWVsYW5kIGRlc3RpbmF0aW9uIHRvIHRoZSBlc3RhYmxpc2hlZCBSVDU2IGNvbXBhdGliaWxpdHkgc3RhdGUuDQo="
+        },
+        {
+          "start": 5661,
+          "end": 6363,
+          "before": "CTEwMjggPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwMzEgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODggPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODYgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODcgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODIgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwMzAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwMjkgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODkgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwOTAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODMgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwOTEgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTEwODQgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0K",
+          "after": "CTkxOCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQoJMTE0NSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQoJMTE1MCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQoJMTE0OCA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQoJMTE0OSA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQoJOTE5ID0geyBIT0tfS09SX2Fyc2VuYWxfdHJ5X3JldXNlX3BoeXNpY2FsID0geWVzIH0NCgk5MjAgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTExNDQgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTExNTEgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTExNTIgPSB7IEhPS19LT1JfYXJzZW5hbF90cnlfcmV1c2VfcGh5c2ljYWwgPSB5ZXMgfQ0KCTkxNyA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQoJMTE1MyA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQoJMTE0NiA9IHsgSE9LX0tPUl9hcnNlbmFsX3RyeV9yZXVzZV9waHlzaWNhbCA9IHllcyB9DQo="
+        }
+      ],
+      "classification": "ADD"
+    },
+    "common/scripted_triggers/HOK_KOR_democratic_arsenal_allocation_triggers.txt": {
+      "source": "common/scripted_triggers/HOK_KOR_democratic_arsenal_allocation_triggers.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "68311a62f7198d2c6c11d68756ea03f7a6e868c8d38785879a45cba8244439f9",
+      "size": 1421,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFJlc3RyaWN0IEhPSyBhcnNlbmFsIGdyYW50cyB0byB0aGUgZXN0YWJsaXNoZWQgZmlmdGVlbiBLb3JlYW4gY29tcGF0aWJpbGl0eSBzdGF0ZXMuDQo="
+        },
+        {
+          "start": 180,
+          "end": 418,
+          "before": "CQlzdGF0ZSA9IDUyNQ0KCQlzdGF0ZSA9IDUyNw0KCQlzdGF0ZSA9IDEwMjgNCgkJc3RhdGUgPSAxMDMxDQoJCXN0YXRlID0gMTA4OA0KCQlzdGF0ZSA9IDEwODYNCgkJc3RhdGUgPSAxMDg3DQoJCXN0YXRlID0gMTA4Mg0KCQlzdGF0ZSA9IDEwMzANCgkJc3RhdGUgPSAxMDI5DQoJCXN0YXRlID0gMTA4OQ0KCQlzdGF0ZSA9IDEwOTANCgkJc3RhdGUgPSAxMDgzDQoJCXN0YXRlID0gMTA5MQ0KCQlzdGF0ZSA9IDEwODQNCg==",
+          "after": "CQlzdGF0ZSA9IDUyNQoJCXN0YXRlID0gNTI3CgkJc3RhdGUgPSA5MTgKCQlzdGF0ZSA9IDExNDUKCQlzdGF0ZSA9IDExNTAKCQlzdGF0ZSA9IDExNDgKCQlzdGF0ZSA9IDExNDkKCQlzdGF0ZSA9IDkxOQoJCXN0YXRlID0gOTIwCgkJc3RhdGUgPSAxMTQ0CgkJc3RhdGUgPSAxMTUxCgkJc3RhdGUgPSAxMTUyCgkJc3RhdGUgPSA5MTcKCQlzdGF0ZSA9IDExNTMKCQlzdGF0ZSA9IDExNDYK"
+        }
+      ],
+      "classification": "ADD"
+    },
+    "events/HOK_KOR_democratic_arsenal.txt": {
+      "source": "events/HOK_KOR_democratic_arsenal.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "34a271c6f10603d64ab3b9b2a7ea7416f7bd22ba3c39a8bb15726b7ac7ed2e26",
+      "size": 1506,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgdGhlIEhPSyBkZWNsYXJhdGlvbiwgcmV0cnkgYW5kIHdvcmxkIG5ld3Mgd2l0aG91dCBjaGFuZ2luZyB0aGVpciBvbmUtdGltZSBncmFudCBzZXF1ZW5jZS4K"
+        }
+      ],
+      "classification": "ADD"
+    },
+    "interface/HOK_KOR_democratic_arsenal.gfx": {
+      "source": "interface/HOK_KOR_democratic_arsenal.gfx",
+      "source_kind": "donor-working-tree",
+      "sha256": "d04974ac2abd1924fefb820be8f8ab198a6594ddb3a728c83d8cf5f9de3bd5de",
+      "size": 564,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFJlZ2lzdGVyIHRoZSBzZWxlY3RlZCBIT0sgS29yZWFuIGZhY3RvcnkgcGhvdG9ncmFwaHMgbG9jYWxseSBmb3IgdGhlIGNvbXBhdGliaWxpdHkgcG9ydC4K"
+        }
+      ],
+      "classification": "ADD"
+    },
+    "gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds": {
+      "source": "gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds",
+      "source_kind": "donor-working-tree",
+      "sha256": "302c31c5101b6b66f79f55f45d85130f1b251cd8f3ef7d17fcfc5f1698a47084",
+      "size": 147264,
+      "edits": [],
+      "classification": "ASSET_COPY"
+    },
+    "gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds": {
+      "source": "gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds",
+      "source_kind": "donor-working-tree",
+      "sha256": "ffacbbde1ed1748d484a1751f6035b8603cd48ae0ee98a22a5ab70f2a58ad854",
+      "size": 243092,
+      "edits": [],
+      "classification": "ASSET_COPY"
+    },
+    "localisation/english/HOK_KOR_democratic_arsenal_l_english.yml": {
+      "source": "localisation/english/HOK_KOR_democratic_arsenal_l_english.yml",
+      "source_kind": "donor-working-tree",
+      "sha256": "6b49b778487f5e68b7c33c13eef8b14b5e5852fc6c9862b506b6a7bc4042ab51",
+      "size": 2726,
+      "edits": [
+        {
+          "start": 14,
+          "end": 2738,
+          "before": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFJlbmFtZSB0aGUgYXJzZW5hbCB3b3JsZCBuZXdzIGFuZCBzdHJlbmd0aGVuIGl0cyBkZW1vY3JhdGljIHJlc29sdmUgaW4gYm90aCBLb3JlYW4tdGV4dCBjaGFubmVscy4KIzIwMjYxMjA0X2twb3Btb2RkZXI6IFByZXNlbnQgdGhlIGRlbW9jcmF0aWMgYXJzZW5hbCBmb2N1cywgc2luZ2xlLW9wdGlvbiBldmVudCBhbmQgd29ybGQgbmV3cyBpbiBib3RoIEtvcmVhbi10ZXh0IGNoYW5uZWxzLgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWwuMS50OjAgIuyVhOyLnOyVhOydmCDrr7zso7zso7zsnZgg67OR6riw7LC9IgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWwuMS5kZXNjOjAgIuyekOycoOuKlCDshKDslrjrp4zsnLzroZwg7KeA7Lyc7KeA7KeAIOyViuuKlOuLpC4g66+87KO87KO87J2Y66W8IOyngO2CrCDsnZjsp4DqsIAg7J6I64uk66m0LCDqt7gg7J2Y7KeA66W8IOuSt+uwm+y5qO2VoCDshozstJ3qs7wg64yA7Y+s64+EIOyeiOyWtOyVvCDtlZzri6QuXG5cbuuMgO2VnOuvvOq1reydgCDrjZQg7J207IOBIOuLpOuluCDrgpjrnbzsnZgg66y06riw7JmAIO2YuOydmOunjOydhCDquLDri6TrprQg7IiYIOyXhuuLpC4g7KCE6rWt7J2YIOqzteyepeyXkCDsg4jroZzsmrQg7IOd7IKw7ISk67mE66W8IOuTpOydtOqzoCwg7Jqw66as7J2YIOq4sOyIoOqzvCDrhbjrj5nsnLzroZwg7J6Q7Jyg66W8IOyngO2CrCDrrLTquLDrpbwg66eM65Ok7Ja07JW8IO2VnOuLpC5cblxu7JWE7Iuc7JWE7J2YIOuvvOyjvOyjvOydmOqwgCDsi7jsm4zslbwg7ZWc64uk66m0LCDrjIDtlZzrr7zqta3snZgg6rO17J6l7J2AIOq3uCDsi7jsm4DsnYQg65K367Cb7Lmo7ZWgIOqyg+ydtOuLpC4iCiBIT0tfS09SX2RlbW9jcmF0aWNfYXJzZW5hbC4xLmE6MCAi7Jqw66as6rCAIOyVhOyLnOyVhOydmCDrr7zso7zso7zsnZgg67OR6riw7LC97J20IOuQoCDqsoPsnbTri6QuIgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWwuMi50OjAgIuyVhOyLnOyVhOydmCDrr7zso7zso7zsnZgg67OR6riw7LC9IgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWwuMi5kZXNjOjAgIuuMgO2VnOuvvOq1reydtCDigJjslYTsi5zslYTsnZgg66+87KO87KO87J2YIOuzkeq4sOywveKAmeydhCDsnpDsnoTtlZjrqbAg64yA6rec66qoIOq1sOyImOyCsOyXhSDtmZXstqnsnYQg7ISg7Ja47ZaI64ukLiDsoITqta3snZgg6rO17J6l7JeQ7ISc64qUIOyaqeq0keuhnOqwgCDrtojsnYQg67Cd7Z6I6rOgLCDrhbjrj5nsnpDsmYAg6riw7Iig7J6Q65Ok7J20IOyekOycoOulvCDsp4Dtgqwg7IaM7LSd6rO8IOuMgO2PrOulvCDrp4zrk6TslrQg64K06rOgIOyeiOuLpC5cblxu4oCY64+F7J6s6rCAIOy0ney5vOuhnCDtj4ntmZTrpbwg7JyE7ZiR7ZWc64uk66m0LCDrr7zso7zso7zsnZjsl5Drj4Qg7Iqk7Iqk66Gc66W8IOyngO2CrCDqsJXssqDsnbQg7J6I7Ja07JW8IO2VnOuLpC7igJkg7ZWc6rWtIOygleu2gOydmCDshKDslrjsnYAg7KCc6rWt7J2YIO2MveywveyXkCDsp5PriIzrprAg7JWE7Iuc7JWE7JeQIOyauOugpCDtjbzsoYzri6QuIOuNlCDsnbTsg4Eg7Je06rCV7J2YIO2YuOydmOyXkCDsmrTrqoXsnYQg66eh6riw7KeAIOyViuqyoOuLpOuKlCDqs7XtmZTqta3snZgg6rKw7J2Y6rCAIOydtOygnCDqsJXssqDqs7wg7ZmU7JW97J2YIO2Yle2DnOulvCDqsJbstpTqs6Ag7J6I64ukLlxuXG7rjIDtlZzrr7zqta3snZgg6rO17J6l7JeQ7IScIOyauOumrOuKlCDrp53suZgg7IaM66as64qUIOyVhOyLnOyVhOydmCDsnpDsnKDrpbwg7Zal7ZWcIOyVveyGjeydtOuLpC4g66+87KO87KO87J2Y6rCAIOyLuOybjOyVvCDtlaAg65WMLCDqt7gg7Iu47JuA7J2EIOuyhO2FqCDrgrwg66y06riw6rCAIOydtOqzs+yXkOyEnCDrp4zrk6TslrTsp4gg6rKD7J2064ukLiIKIEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsLjIuYTowICLslYTsi5zslYTsnZgg7J6Q7Jyg6rCAIOqwleyyoOydhCDslrvsl4jri6QuIgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWxfZm9jdXNfdHQ6MCAi6rWt64K0IOyXrOufrCDsp4Dsl63sl5Ag6rWw7IiY6rO17J6lIMKnWTbqsJzCpyHrpbwg67aE7IKwIOuwsOy5mO2VqeuLiOuLpC5cbuuwsOy5mOqwgCDrgZ3rgpjrqbQgwqdZ7JWE7Iuc7JWE7J2YIOuvvOyjvOyjvOydmCDrs5HquLDssL3CpyEg7IKs6rG07J20IOuwnOyDne2VmOupsCwg7IKs6rG07J2YIOyEoO2DneyngOulvCDriITrpbTrqbQg6rWw7IiY6rO17J6lIMKnWTTqsJzCpyHrpbwg7LaU6rCA66GcIOuwm+yKteuLiOuLpC5cbiRIT0tfS09SX2RlbW9jcmF0aWNfYXJzZW5hbF9wZW5kaW5nX3R0JCIKIEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsX2V2ZW50X3R0OjAgIuq1reuCtCDsl6zrn6wg7KeA7Jet7JeQIOq1sOyImOqzteyepSDCp1k06rCcwqch66W8IOy2lOqwgOuhnCDrtoTsgrAg67Cw7LmY7ZWp64uI64ukLlxu67Cw7LmY6rCAIOuBneuCmOuptCDCp1nslYTsi5zslYTsnZgg66+87KO87KO87J2YIOuzkeq4sOywvcKnISDribTsiqTqsIAg67Cc7IOd7ZWp64uI64ukLlxuJEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsX3BlbmRpbmdfdHQkIgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWxfcGVuZGluZ190dDowICLrsLDsuZjtlaAg7IiYIOyXhuuKlCDqs7XsnqXsnYAg6rWt64K0IOyngOyXreqzvCDqsbTshKQg6rO16rCE7J2EIO2ZleuztO2VmOuptCDsiJzssKjsoIHsnLzroZwg67Cw7LmY65Cp64uI64ukLiIK",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgdGhlIGFyc2VuYWwgZXZlbnQgdGV4dCB3aXRoIEtvcmVhbiBhbmQgRW5nbGlzaCBtZWFuaW5ncywgc3RhYmxlIGtleXMgYW5kIHBlbmRpbmctZ3JhbnQgbm90aWNlcy4KIzIwMjYxMjA1X2twb3Btb2RkZXI6IFNvdXJjZSBIT0s6IFJlbmFtZSB0aGUgYXJzZW5hbCB3b3JsZCBuZXdzIGFuZCBzdHJlbmd0aGVuIGl0cyBkZW1vY3JhdGljIHJlc29sdmUgaW4gYm90aCBLb3JlYW4tdGV4dCBjaGFubmVscy4KIzIwMjYxMjA0X2twb3Btb2RkZXI6IFNvdXJjZSBIT0s6IFByZXNlbnQgdGhlIGRlbW9jcmF0aWMgYXJzZW5hbCBmb2N1cywgc2luZ2xlLW9wdGlvbiBldmVudCBhbmQgd29ybGQgbmV3cyBpbiBib3RoIEtvcmVhbi10ZXh0IGNoYW5uZWxzLgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWwuMS50OjAgIkFzaWEncyBBcnNlbmFsIG9mIERlbW9jcmFjeSIKIEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsLjEuZGVzYzowICJGcmVlZG9tIGNhbm5vdCBiZSBkZWZlbmRlZCBieSBkZWNsYXJhdGlvbnMgYWxvbmUuIElmIHdlIGhhdmUgdGhlIHdpbGwgdG8gZGVmZW5kIGRlbW9jcmFjeSwgd2UgbXVzdCBhbHNvIGhhdmUgdGhlIHJpZmxlcyBhbmQgZ3VucyB0byBzdXN0YWluIGl0LlxuXG5UaGUgUmVwdWJsaWMgb2YgS29yZWEgY2FuIG5vIGxvbmdlciBzaW1wbHkgd2FpdCBmb3Igb3RoZXIgY291bnRyaWVzJyB3ZWFwb25zIGFuZCBnb29kd2lsbC4gV2UgbXVzdCBlcXVpcCBmYWN0b3JpZXMgYWNyb3NzIHRoZSBjb3VudHJ5IHdpdGggbmV3IG1hY2hpbmVyeSBhbmQgdXNlIG91ciBvd24gc2tpbGwgYW5kIGxhYm91ciB0byBmb3JnZSB0aGUgd2VhcG9ucyB0aGF0IHdpbGwgZGVmZW5kIG91ciBmcmVlZG9tLlxuXG5JZiBkZW1vY3JhY3kgaW4gQXNpYSBtdXN0IGZpZ2h0LCB0aGUgZmFjdG9yaWVzIG9mIHRoZSBSZXB1YmxpYyBvZiBLb3JlYSB3aWxsIHN1c3RhaW4gdGhlaXIgc3RydWdnbGUuIgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWwuMS5hOjAgIldlIHNoYWxsIGJlY29tZSBBc2lhJ3MgYXJzZW5hbCBvZiBkZW1vY3JhY3kuIgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWwuMi50OjAgIkFzaWEncyBBcnNlbmFsIG9mIERlbW9jcmFjeSIKIEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsLjIuZGVzYzowICJUaGUgUmVwdWJsaWMgb2YgS29yZWEgaGFzIGRlY2xhcmVkIGl0c2VsZiAnQXNpYSdzIGFyc2VuYWwgb2YgZGVtb2NyYWN5JywgYW5ub3VuY2luZyBhIG1ham9yIGV4cGFuc2lvbiBvZiBpdHMgYXJtYW1lbnRzIGluZHVzdHJ5LiBGdXJuYWNlcyBibGF6ZSBpbiBmYWN0b3JpZXMgYWNyb3NzIHRoZSBjb3VudHJ5IGFzIHdvcmtlcnMgYW5kIGVuZ2luZWVycyBwcm9kdWNlIHRoZSByaWZsZXMgYW5kIGd1bnMgdGhhdCB3aWxsIGRlZmVuZCBmcmVlZG9tLlxuXG4nSWYgZGljdGF0b3JzaGlwIHRocmVhdGVucyBwZWFjZSBieSBmb3JjZSBvZiBhcm1zLCBkZW1vY3JhY3kgdG9vIG11c3QgaGF2ZSB0aGUgc3RlZWwgdG8gZGVmZW5kIGl0c2VsZi4nIFRoZSBLb3JlYW4gZ292ZXJubWVudCdzIGRlY2xhcmF0aW9uIGhhcyBlY2hvZWQgYWNyb3NzIGFuIEFzaWEgYnVyZGVuZWQgYnkgaW1wZXJpYWwgZXhwYW5zaW9uLiBUaGUgcmVwdWJsaWMncyByZXNvbHZlIHRvIGNlYXNlIGVudHJ1c3RpbmcgaXRzIGZhdGUgdG8gdGhlIGdvb2R3aWxsIG9mIHRoZSBncmVhdCBwb3dlcnMgaXMgbm93IHRha2luZyBzaGFwZSBpbiBzdGVlbCBhbmQgZ3VucG93ZGVyLlxuXG5UaGUgcmluZ2luZyBoYW1tZXJzIG9mIHRoZSBSZXB1YmxpYyBvZiBLb3JlYSdzIGZhY3RvcmllcyBhcmUgYSBwbGVkZ2UgdG8gQXNpYSdzIGZyZWVkb20uIFdoZW4gZGVtb2NyYWN5IG11c3QgZmlnaHQsIHRoZSB3ZWFwb25zIHRvIHN1c3RhaW4gdGhhdCBzdHJ1Z2dsZSB3aWxsIGJlIGZvcmdlZCBoZXJlLiIKIEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsLjIuYTowICJBc2lhJ3MgZnJlZWRvbSBoYXMgZm91bmQgaXRzIHN0ZWVsLiIKIEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsX2ZvY3VzX3R0OjAgIkFkZCDCp1k2wqchIG1pbGl0YXJ5IGZhY3RvcmllcyBhY3Jvc3Mgc2V2ZXJhbCByZWdpb25zIG9mIG91ciBob21lbGFuZC5cbk9uY2UgdGhleSBoYXZlIGJlZW4gcGxhY2VkLCB0aGUgwqdZQXNpYSdzIEFyc2VuYWwgb2YgRGVtb2NyYWN5wqchIGV2ZW50IHdpbGwgZmlyZS4gU2VsZWN0aW5nIGl0cyBvcHRpb24gZ3JhbnRzIMKnWTTCpyEgYWRkaXRpb25hbCBtaWxpdGFyeSBmYWN0b3JpZXMuXG4kSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWxfcGVuZGluZ190dCQiCiBIT0tfS09SX2RlbW9jcmF0aWNfYXJzZW5hbF9ldmVudF90dDowICJBZGQgwqdZNMKnISBtb3JlIG1pbGl0YXJ5IGZhY3RvcmllcyBhY3Jvc3Mgc2V2ZXJhbCByZWdpb25zIG9mIG91ciBob21lbGFuZC5cbk9uY2UgdGhleSBoYXZlIGJlZW4gcGxhY2VkLCB0aGUgwqdZQXNpYSdzIEFyc2VuYWwgb2YgRGVtb2NyYWN5wqchIG5ld3MgZXZlbnQgd2lsbCBmaXJlLlxuJEhPS19LT1JfZGVtb2NyYXRpY19hcnNlbmFsX3BlbmRpbmdfdHQkIgogSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWxfcGVuZGluZ190dDowICJGYWN0b3JpZXMgdGhhdCBjYW5ub3QgYmUgcGxhY2VkIHdpbGwgYmUgYWRkZWQgaW4gdHVybiBvbmNlIGRvbWVzdGljIHRlcnJpdG9yeSBhbmQgY29uc3RydWN0aW9uIHNwYWNlIGFyZSBzZWN1cmVkLiIK"
+        }
+      ],
+      "classification": "ADD"
+    },
+    "localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml": {
+      "source": "localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml",
+      "source_kind": "donor-working-tree",
+      "sha256": "60509973551076bae994c75d6db1cd1089d4f51d3133403087c58eb7a2af698a",
+      "size": 2860,
+      "edits": [
+        {
+          "start": 13,
+          "end": 13,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgdGhlIGFyc2VuYWwgZXZlbnQgdGV4dCB3aXRoIEtvcmVhbiBhbmQgRW5nbGlzaCBtZWFuaW5ncywgc3RhYmxlIGtleXMgYW5kIHBlbmRpbmctZ3JhbnQgbm90aWNlcy4K"
+        }
+      ],
+      "classification": "ADD"
+    },
+    "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt": {
+      "source": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "62765d2dbec6b6e934131c7d444bb3d05f26f8d95625a5da1fdf471c65a83b5c",
+      "size": 1444,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgdGhlIEtvcmVhbiBvbmUtdGltZSBzdWJtYXJpbmUgcmVpbmZvcmNlbWVudCB3aGlsZSByZXRhaW5pbmcgUlQ1NiBuYXZhbCBlcXVpcG1lbnQgZGVmaW5pdGlvbnMuDQo="
+        }
+      ],
+      "classification": "ADD"
+    },
+    "common/on_actions/HOK_KOR_starting_navy_on_actions.txt": {
+      "source": "common/on_actions/HOK_KOR_starting_navy_on_actions.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "183d74a6248bea6e47670ea07deea51e55361beb5b195c514d00cfae93394176",
+      "size": 523,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgbm9ybWFsIGFuZCBtaWRkbGUtcG93ZXIgc3VibWFyaW5lIGRlbGl2ZXJ5IHdpdGhvdXQgZGVwZW5kaW5nIG9uIHN0YXJ0dXAgY2FsbGJhY2sgb3JkZXIuDQo="
+        }
+      ],
+      "classification": "ADD"
+    },
+    "history/units/HOK_KOR_starting_submarines_mtg.txt": {
+      "source": "history/units/HOK_KOR_starting_submarines_mtg.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "6b0796099c0e2c067f567dd93bcb053f093deffe32145d8897b4705d3a310d78",
+      "size": 8914,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgdGhlIEtvcmVhbiAyMC8yMC8xMCByZWluZm9yY2VtZW50IGF0IHRoZSBwcmVzZXJ2ZWQgV29uc2FuIHByb3ZpbmNlIDg0OC4NCg=="
+        }
+      ],
+      "classification": "ADD"
+    },
+    "history/units/HOK_KOR_starting_submarines_legacy.txt": {
+      "source": "history/units/HOK_KOR_starting_submarines_legacy.txt",
+      "source_kind": "donor-working-tree",
+      "sha256": "e9f57b67c4a30e86679b29f3c0b9125c050773b71c93b0f4c314b7721df79ed8",
+      "size": 8421,
+      "edits": [
+        {
+          "start": 0,
+          "end": 0,
+          "before": "",
+          "after": "IzIwMjYxMjA1X2twb3Btb2RkZXI6IFBvcnQgdGhlIGxlZ2FjeSBLb3JlYW4gMjAvMjAvMTAgcmVpbmZvcmNlbWVudCBhdCB0aGUgcHJlc2VydmVkIFdvbnNhbiBwcm92aW5jZSA4NDguDQo="
+        }
+      ],
+      "classification": "ADD"
+    },
+    "common/national_focus/korea.txt": {
+      "source": "compat-before/common/national_focus/korea.txt",
+      "source_kind": "compatibility-predecessor",
+      "sha256": "319aed3dfd999d97f59e632e29b76d14a2d7c74bb6c32fc48e044e8ba3acdd21",
+      "size": 522924,
+      "edits": [
+        {
+          "start": 166990,
+          "end": 167020,
+          "before": "CQkJYWRkX3BvbGl0aWNhbF9wb3dlciA9IDE1MA0K",
+          "after": "CQkJIzIwMjYxMjA1X2twb3Btb2RkZXI6IEFkb3B0IHRoZSBIT0sgc2l4LWZhY3RvcnkgZ3JhbnQgYW5kIGZvdXItZmFjdG9yeSBkZWNsYXJhdGlvbiByZXdhcmQgaW4gdGhlIGNvbXBhdGliaWxpdHkgcG9ydC4NCgkJCSMyMDI2MTIwNF9rcG9wbW9kZGVyOiBSZXBsYWNlIHBvbGl0aWNhbCBwb3dlciB3aXRoIHNpeCBkb21lc3RpYyBmYWN0b3JpZXMgYW5kIHRoZSBkZW1vY3JhdGljIGFyc2VuYWwgZXZlbnQgY2hhaW4uDQoJCQljdXN0b21fZWZmZWN0X3Rvb2x0aXAgPSBIT0tfS09SX2RlbW9jcmF0aWNfYXJzZW5hbF9mb2N1c190dA0KCQkJaGlkZGVuX2VmZmVjdCA9IHsgSE9LX0tPUl9kZW1vY3JhdGljX2Fyc2VuYWxfc3RhcnQgPSB5ZXMgfQ0K"
+        }
+      ],
+      "classification": "THREE_WAY_MERGE",
+      "previous_sha256": "265d1e087e00acedaa12a4a4bbd3b573db6919da08196504874d0b49f3c53f48",
+      "part": "src/runtime/common/national_focus/korea/147_focus_KOR_the_vanguard_of_asian_democracy/04_completion_reward.part"
+    },
+    "history/countries/KOR - Korea.txt": {
+      "source": "compat-before/history/countries/KOR - Korea.txt",
+      "source_kind": "compatibility-predecessor",
+      "sha256": "46a6f88cbf78ebc38f36bc155cc3e025db6709f3b6ddd312fcfc9c9fd512bc4a",
+      "size": 12513,
+      "edits": [
+        {
+          "start": 343,
+          "end": 343,
+          "before": "",
+          "after": "DQojMjAyNjEyMDVfa3BvcG1vZGRlcjogUmVzdHJpY3QgdGhlIGZpZnR5IHN0YXJ0aW5nLXN1Ym1hcmluZSByZWluZm9yY2VtZW50IHRvIGZyZXNoIEtvcmVhbiBnYW1lcy4NCnNldF9jb3VudHJ5X2ZsYWcgPSBIT0tfS09SX3N0YXJ0aW5nX3N1Ym1hcmluZXNfdjFfZWxpZ2libGUNCg=="
+        }
+      ],
+      "classification": "OVERRIDE",
+      "previous_sha256": "68f9298e2ec6644f1aef49f29e214aecb70437c6f5dfec71c74263d1374f179e",
+      "part": "src/runtime/core/history/countries/KOR - Korea/002_persistent_initialization.part"
+    },
+    "common/on_actions/gookppong_on_actions.txt": {
+      "source": "compat-before/common/on_actions/gookppong_on_actions.txt",
+      "source_kind": "compatibility-predecessor",
+      "sha256": "8f1044880e460e76f126456c9a2101a1f221ee5129ff38dea30d2b1fd36913ad",
+      "size": 41950,
+      "edits": [
+        {
+          "start": 38514,
+          "end": 38514,
+          "before": "",
+          "after": "CQkJCQkjMjAyNjEyMDVfa3BvcG1vZGRlcjogQXBwbHkgdGhlIHNoYXJlZCBmaWZ0eS1zdWJtYXJpbmUgcmVpbmZvcmNlbWVudCBhZnRlciB0aGUgZ3JlYXQtcG93ZXIgbmF2YWwgT09CLg0KCQkJCQlIT0tfS09SX2FkZF9zdGFydGluZ19zdWJtYXJpbmVzID0geWVzDQo="
+        }
+      ],
+      "classification": "THREE_WAY_MERGE",
+      "previous_sha256": "4897468356a87a4362239cdae9935f965d43e544df9df6fb27fad0d77808a1a7"
+    }
+  },
+  "ledger_before": {
+    "snapshot": "ledger-before.csv",
+    "sha256": "6bdad4cdac1f74dc5e65364091f64dce92463222d1a2c250ea1965cadf99af62",
+    "size": 1007479
+  },
+  "ledger_path": "docs/audits/2026-09-06-production-file-classification.csv",
+  "state_priority": [
+    525,
+    527,
+    918,
+    1145,
+    1150,
+    1148,
+    1149,
+    919,
+    920,
+    1144,
+    1151,
+    1152,
+    917,
+    1153,
+    1146
+  ],
+  "donor_asset_manifest": "docs/data/HOK_KOREAN_DEMOCRATIC_ARSENAL_ASSET_MANIFEST.json",
+  "donor_asset_manifest_sha256": "ff6149d68294381eca9793409b3bd38f43fec0c12271c5d7e9568e1ac7adddf9"
+}

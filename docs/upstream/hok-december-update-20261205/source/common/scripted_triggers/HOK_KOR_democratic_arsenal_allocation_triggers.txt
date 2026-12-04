@@ -1,0 +1,47 @@
+#20261204_kpopmodder: Restrict arsenal construction to owned, fully controlled Korean homeland states on the current split map.
+HOK_KOR_arsenal_owned_homeland_state = {
+	OR = {
+		state = 525
+		state = 527
+		state = 1028
+		state = 1031
+		state = 1088
+		state = 1086
+		state = 1087
+		state = 1082
+		state = 1030
+		state = 1029
+		state = 1089
+		state = 1090
+		state = 1083
+		state = 1091
+		state = 1084
+	}
+	is_owned_by = KOR
+	is_fully_controlled_by = KOR
+}
+
+#20261204_kpopmodder: Use existing unlocked factory space before granting any construction slot.
+HOK_KOR_arsenal_open_factory_space = {
+	HOK_KOR_arsenal_owned_homeland_state = yes
+	free_building_slots = {
+		building = arms_factory
+		size > 0
+		include_constructions = yes
+	}
+}
+
+#20261204_kpopmodder: Include locked capacity and queued construction together; the engine rejects adding include_constructions to include_locked.
+HOK_KOR_arsenal_physical_factory_space = {
+	HOK_KOR_arsenal_owned_homeland_state = yes
+	free_building_slots = {
+		building = arms_factory
+		size > 0
+		include_locked = yes
+	}
+}
+
+#20261204_kpopmodder: Allow the pending-factory workflow to distinguish a destination from an exhausted homeland.
+HOK_KOR_arsenal_has_factory_destination = {
+	any_owned_state = { HOK_KOR_arsenal_physical_factory_space = yes }
+}

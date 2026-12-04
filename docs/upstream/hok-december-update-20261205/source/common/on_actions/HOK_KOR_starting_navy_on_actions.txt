@@ -1,0 +1,18 @@
+#20261204_kpopmodder: Grant the same fifty submarines in normal and middle-power starts without relying on callback file order.
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_game_rule = {
+							rule = kor_gookppong_status
+							option = GOOKPPONG_ENABLED
+						}
+					}
+				}
+				KOR = { HOK_KOR_add_starting_submarines = yes }
+			}
+		}
+	}
+}

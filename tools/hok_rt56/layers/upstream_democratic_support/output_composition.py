@@ -66,6 +66,8 @@ def build_outputs() -> dict[str, bytes]:
         record = lock()['outputs'][name]
         if sha(data) != record['sha256'] or len(data) != record['size']:
             raise ValueError(f'democratic generated output drift: {name}')
-    return outputs
+    #20261205_kpopmodder: Keep the verified November generation as the ancestor of the bounded December focus reward.
+    from upstream_december_update import finalize_one as december_finalize
+    return {name: december_finalize(name, data) for name, data in outputs.items()}
 
 

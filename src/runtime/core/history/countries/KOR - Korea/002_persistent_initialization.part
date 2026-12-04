@@ -5,3 +5,6 @@ set_country_flag = HOK_KOR_cndp_state_projects_v1
 
 #20261114_kpopmodder: Mark new games for focus-based commander unlocks while preserving legacy saves.
 set_country_flag = HOK_KOR_commander_focus_unlock_v1
+
+#20261205_kpopmodder: Restrict the fifty starting-submarine reinforcement to fresh Korean games.
+set_country_flag = HOK_KOR_starting_submarines_v1_eligible

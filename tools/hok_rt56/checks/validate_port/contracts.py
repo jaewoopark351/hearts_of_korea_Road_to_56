@@ -19,6 +19,9 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_COMPAT_REMOTE_FILE_ID = "3796816200"
 
 GENERATOR_CHECKS = (
+    #20261205_kpopmodder: Check raw December outputs independently before any bounded ancestor reconstruction.
+    ("Korean December arsenal and submarine update", "upstream_december_update.py", "--check"),
+    ("Korean December update provenance", "upstream_december_update.py", "--ledger-check"),
     #20261120_kpopmodder: Prove the raw democratic module before any exact historical projection.
     ("Korean democratic support and Shandong", "upstream_democratic_support.py", "--check"),
     #20261114_kpopmodder: Check raw commander unlocks and legacy guards before any historical projection.

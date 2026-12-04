@@ -1,5 +1,11 @@
 # 물리 소스·정의 등록·게임 수명주기
 
+<a id="december-startup-20261205"></a>
+
+**2026-12-05 후속:** 새 KOR history의 `HOK_KOR_starting_submarines_v1_eligible`를 받은 시작만 잠수함50척의 대상이다. 일반/중견국은 새 `HOK_KOR_starting_navy_on_actions.txt`의 startup에서, 강대국은 기존 `gookppong_on_actions.txt`가 MTG/legacy 해군을 불러온 직후 `HOK_KOR_add_starting_submarines`를 호출한다. helper의 granted guard는 반복 지급을 차단하고 DLC에 맞는 설계와20/20/10 전대 OOB를 선택한다. 변경 전 저장에 history나 eligible을 소급하지 않는다.
+
+D14/D21은 새 history·DLC OOB·callback·기능별 guard·저장 복원의 일반 관계를 이미 구분하므로 그림을 유지한다. 새 경로는 그 관계의 구체 구현이다. 이번 설치 관측은 HOI4 `1.20.1.0.0fd1`, RT56 manifest `5733458096425594575`이며 아래11월20일 값은 당시 이력이다. 현재 원본+원본 영어 번역 두 모드는 RT56 시험 구성이 아니며 설정을 바꾸지 않았다. [현재 이식·미검증 기록](../implementation/2026-12-05-hok-december-update-port.md)을 함께 읽는다.
+
 기준: **2026-11-20, Asia/Seoul**. 호환판 `9a01955785bcdd827c9c85522537a0bfc57ed654` 위 현재 미커밋 작업 트리의 소스 설명이다. 이번 작업은 문서·도표만 상세화한다. 게임 로드·UI·효과·저장은 기존 기록의 소스·조건에 한정하며 새로 실행하지 않았다. [상세화 기록](../implementation/2026-11-20-architecture-detail-expansion.md).
 
 [전체 목차](README.md) · [유지·갱신 안내](maintenance.md) · [문서 인덱스](../README.md)

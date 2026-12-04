@@ -1,0 +1,43 @@
+#20261204_kpopmodder: Deploy fifty 1936 raiders in 20/20/10 task forces across fresh Korean starts with one-time delivery.
+HOK_KOR_add_starting_submarines = {
+	if = {
+		limit = {
+			has_country_flag = HOK_KOR_starting_submarines_v1_eligible
+			NOT = { has_country_flag = HOK_KOR_starting_submarines_v1_granted }
+		}
+		if = {
+			limit = { has_dlc = "Man the Guns" }
+			set_technology = {
+				improved_ship_torpedo_launcher = 1
+				popup = no
+			}
+			create_equipment_variant = {
+				name = "Type VII-K Class 1936"
+				type = ship_hull_submarine_2
+				name_group = KOR_FISH
+				parent_version = 0
+				modules = {
+					fixed_ship_torpedo_slot = ship_torpedo_sub_2
+					fixed_ship_engine_slot = sub_ship_engine_2
+					rear_1_custom_slot = ship_torpedo_sub_2
+				}
+			}
+			load_oob = "HOK_KOR_starting_submarines_mtg"
+			else = {
+				#20261204_kpopmodder: Enable the same reproducible 1936 reinforcement in the non-modular navy.
+				set_technology = {
+					basic_submarine = 1
+					popup = no
+				}
+				create_equipment_variant = {
+					name = "Type VII-K Class 1936"
+					type = submarine_2
+					name_group = KOR_SS_HISTORICAL
+					parent_version = 0
+				}
+				load_oob = "HOK_KOR_starting_submarines_legacy"
+			}
+		}
+		set_country_flag = HOK_KOR_starting_submarines_v1_granted
+	}
+}

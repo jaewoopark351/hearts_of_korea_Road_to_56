@@ -1,5 +1,11 @@
 # 고정 입력과 생성 출력의 소유권
 
+<a id="december-generation-20261205"></a>
+
+**2026-12-05 후속:** `upstream_december_update.py`·`hok_december_update_lock.json`은 선택한 원본 working-tree 입력과 기존 포트3출력의 정확한 선조/최종 바이트를 고정한다. 중점·이력은 기존 조각을 공통 조립하고, 강대국 callback은 기존 포트의 해군 로드 직후만 후속 변환한다.13개 신규 직접 출력도 정확한 출처·한국 지도/영어 적응을 검사한다. 기존 source pins·raw 검사·legacy 쓰기 guard는 유지하며 확인된 후속 바이트만 해당 역사 검사에 전달한다. scoped 원장 overlay는 이16출력의 기존 행/추가 provenance만 갱신한다.
+
+D08/D20/D22는 선택 snapshot·잠금·후속 finalizer·raw 확인·정확한 역사 역변환·별도 원장을 이미 설명하므로 그림을 유지한다. 새 계층은 이 경로의 구체 소유자이며 전역 `Path`/읽기 대체가 아니다. 새 소스 대응·출력·게임 검증 대기는 [현재 구현 기록](../implementation/2026-12-05-hok-december-update-port.md)과 [선택 입력](../upstream/hok-december-update-20261205/README.md)을 따른다.
+
 기준: **2026-12-03, Asia/Seoul**. 호환판 `9eac565f9bc8b9be2a79aec4dafc014c5ca90288` 위 원본 HOK 정렬 리팩터링의 실제 소스 관계다. 공통 조립 경로·개별 정의·기존 RT56 생성기의 명시된 쓰기 경계와 native 이관 원장을 설명한다. [편집 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md), [이관 인덱스](../data/HOK_RT56_REFACTOR_SOURCE_INDEX.json), [구현·검증 기록](../implementation/2026-12-03-donor-aligned-refactoring.md)을 현재 기준으로 읽는다. 11월20일 [상세화 기록](../implementation/2026-11-20-architecture-detail-expansion.md)은 당시 도입 이력이다.
 
 [전체 목차](README.md) · [유지·갱신 안내](maintenance.md) · [문서 인덱스](../README.md)

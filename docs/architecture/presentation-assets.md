@@ -1,5 +1,7 @@
 # 현지화·이미지·모델·음성의 상세 표시 경로
 
+**2026-12-05 후속:** 병기창 중점·국내 사건·세계 뉴스·보류 안내의9키를 한영 별도 본문으로 추가했다. 공용 pending 치환과 색상·줄바꿈·수치 의미를 보존하며, 신규 sprite2는 로컬 DDS2를 참조한다. 선택 PNG2와 AI 생성 출처·원본 manifest는 [자산 기록](../assets/democratic-arsenal/README.md)에 있다. D11/D12/D26의 소비자→키/registry→payload 관계는 동일하므로 그림을 유지한다. 소스·DDS 실크기 확인과 실제 C0/C1 UI 대기는 [현재 기록](../implementation/2026-12-05-hok-december-update-port.md)을 따른다.
+
 소스 읽기 기준: **2026-11-20, Asia/Seoul**, 호환판 `9a01955785bcdd827c9c85522537a0bfc57ed654` 위 미커밋 작업 트리. 이번 변경은 문서이며 현지화 값·GFX·DDS·모델·음성·모드 구성을 변경하지 않는다. 관계 설명, 문서 렌더링, 게임 화면·효과·저장 증거를 구분한다. 이번 문서 작업의 범위·산출물은 [상세화 기록](../implementation/2026-11-20-architecture-detail-expansion.md)을 따른다.
 
 [전체 목차](README.md) · [도메인](domain-model.md) · [로드와 수명주기](load-and-lifecycle.md) · [유지 안내](maintenance.md)

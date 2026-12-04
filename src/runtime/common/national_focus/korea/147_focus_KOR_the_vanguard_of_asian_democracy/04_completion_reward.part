@@ -1,5 +1,8 @@
 
 		
 		completion_reward = {
-			add_political_power = 150
+			#20261205_kpopmodder: Adopt the HOK six-factory grant and four-factory declaration reward in the compatibility port.
+			#20261204_kpopmodder: Replace political power with six domestic factories and the democratic arsenal event chain.
+			custom_effect_tooltip = HOK_KOR_democratic_arsenal_focus_tt
+			hidden_effect = { HOK_KOR_democratic_arsenal_start = yes }
 		}

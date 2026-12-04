@@ -1,6 +1,9 @@
 #20261203_kpopmodder: Preserve korean_state_split historical view in the legacy public namespace.
 def historical_bytes(relative: str | Path, data: bytes) -> bytes:
     """Undo only a hash-verified final update for independent older contracts."""
+    #20261205_kpopmodder: Prove the exact December history/callback delta before tracing the unchanged split ancestry.
+    from upstream_december_update import historical_bytes as december_historical
+    data=december_historical(relative,data)
     #20261109_kpopmodder: Reverse only the registered review repair before unchanged split/content/host ancestry.
     from review_followup import historical_bytes as review_historical
     data=review_historical(relative,data)

@@ -1,0 +1,177 @@
+#20261204_kpopmodder: Unlock only the space needed for one prevalidated factory, then recheck capacity before consuming its reward.
+HOK_KOR_arsenal_place_factory = {
+	set_temp_variable = { HOK_KOR_arsenal_slot_attempts = 25 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { var = HOK_KOR_arsenal_slot_attempts value = 0 compare = greater_than }
+			HOK_KOR_arsenal_physical_factory_space = yes
+			NOT = {
+				free_building_slots = {
+					building = arms_factory
+					size > 0
+					include_constructions = yes
+				}
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		subtract_from_temp_variable = { HOK_KOR_arsenal_slot_attempts = 1 }
+	}
+	if = {
+		limit = { HOK_KOR_arsenal_open_factory_space = yes }
+		add_building_construction = {
+			type = arms_factory
+			level = 1
+			instant_build = yes
+		}
+		set_state_flag = HOK_KOR_arsenal_received_factory
+		KOR = { subtract_from_variable = { HOK_KOR_arsenal_factories_pending = 1 } }
+	}
+}
+
+#20261204_kpopmodder: Consume a pending reward only at an eligible state; keep previously rewarded regions distinct when requested.
+HOK_KOR_arsenal_try_unused_open = {
+	if = {
+		limit = {
+			KOR = { check_variable = { HOK_KOR_arsenal_factories_pending > 0 } }
+			HOK_KOR_arsenal_open_factory_space = yes
+			NOT = { has_state_flag = HOK_KOR_arsenal_received_factory }
+		}
+		HOK_KOR_arsenal_place_factory = yes
+	}
+}
+
+#20261204_kpopmodder: Keep a deterministic domestic priority order without random selection or foreign-state fallback.
+HOK_KOR_arsenal_pass_unused_open = {
+	525 = { HOK_KOR_arsenal_try_unused_open = yes }
+	527 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1028 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1031 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1088 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1086 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1087 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1082 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1030 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1029 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1089 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1090 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1083 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1091 = { HOK_KOR_arsenal_try_unused_open = yes }
+	1084 = { HOK_KOR_arsenal_try_unused_open = yes }
+}
+
+#20261204_kpopmodder: Consume a pending reward only at an eligible state; keep previously rewarded regions distinct when requested.
+HOK_KOR_arsenal_try_unused_physical = {
+	if = {
+		limit = {
+			KOR = { check_variable = { HOK_KOR_arsenal_factories_pending > 0 } }
+			HOK_KOR_arsenal_physical_factory_space = yes
+			NOT = { has_state_flag = HOK_KOR_arsenal_received_factory }
+		}
+		HOK_KOR_arsenal_place_factory = yes
+	}
+}
+
+#20261204_kpopmodder: Keep a deterministic domestic priority order without random selection or foreign-state fallback.
+HOK_KOR_arsenal_pass_unused_physical = {
+	525 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	527 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1028 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1031 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1088 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1086 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1087 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1082 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1030 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1029 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1089 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1090 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1083 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1091 = { HOK_KOR_arsenal_try_unused_physical = yes }
+	1084 = { HOK_KOR_arsenal_try_unused_physical = yes }
+}
+
+#20261204_kpopmodder: Consume a pending reward only at an eligible state; keep previously rewarded regions distinct when requested.
+HOK_KOR_arsenal_try_reuse_open = {
+	if = {
+		limit = {
+			KOR = { check_variable = { HOK_KOR_arsenal_factories_pending > 0 } }
+			HOK_KOR_arsenal_open_factory_space = yes
+		}
+		HOK_KOR_arsenal_place_factory = yes
+	}
+}
+
+#20261204_kpopmodder: Keep a deterministic domestic priority order without random selection or foreign-state fallback.
+HOK_KOR_arsenal_pass_reuse_open = {
+	525 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	527 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1028 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1031 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1088 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1086 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1087 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1082 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1030 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1029 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1089 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1090 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1083 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1091 = { HOK_KOR_arsenal_try_reuse_open = yes }
+	1084 = { HOK_KOR_arsenal_try_reuse_open = yes }
+}
+
+#20261204_kpopmodder: Consume a pending reward only at an eligible state; keep previously rewarded regions distinct when requested.
+HOK_KOR_arsenal_try_reuse_physical = {
+	if = {
+		limit = {
+			KOR = { check_variable = { HOK_KOR_arsenal_factories_pending > 0 } }
+			HOK_KOR_arsenal_physical_factory_space = yes
+		}
+		HOK_KOR_arsenal_place_factory = yes
+	}
+}
+
+#20261204_kpopmodder: Keep a deterministic domestic priority order without random selection or foreign-state fallback.
+HOK_KOR_arsenal_pass_reuse_physical = {
+	525 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	527 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1028 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1031 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1088 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1086 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1087 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1082 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1030 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1029 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1089 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1090 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1083 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1091 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+	1084 = { HOK_KOR_arsenal_try_reuse_physical = yes }
+}
+
+#20261204_kpopmodder: Distribute at most the six or four pending factories through bounded passes and retain any unplaceable balance for the workflow retry.
+HOK_KOR_arsenal_distribute_pending = {
+	HOK_KOR_arsenal_pass_unused_open = yes
+	HOK_KOR_arsenal_pass_unused_physical = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_open = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+	HOK_KOR_arsenal_pass_reuse_physical = yes
+}

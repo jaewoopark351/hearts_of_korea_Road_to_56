@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "scope": "Two AI-generated fictional Korean factory photographs replacing only the democratic arsenal domestic-event and news picture references.",
+  "authorship": {
+    "generated_art": "AI-generated fictional artwork; selection, DDS export and integration by kpopmodder. Not an archival photograph.",
+    "tool": "Built-in image_gen",
+    "model": "Not exposed by the built-in tool",
+    "external_reference_images": []
+  },
+  "working_evidence": "C:/hoi/test/korean-democratic-arsenal-asian-photos-20261205/",
+  "assets": [
+    {
+      "role": "domestic",
+      "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a240d4-5f67-7ec3-8071-dc7de25e71d2\\exec-01021b55-e6d5-49fe-9e9c-22a6f705036e.png",
+      "preserved_selected_original": "C:\\hoi\\test\\korean-democratic-arsenal-asian-photos-20261205\\selected-originals\\domestic.png",
+      "project_selected_original": "docs/assets/democratic-arsenal/generated/photos/domestic_selected.png",
+      "source_dimensions": [
+        1368,
+        1150
+      ],
+      "source_sha256": "48085c0aa903854e472365b3413b545ea6fc1f1524848d1df71f57943e3eb146",
+      "runtime_path": "gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds",
+      "runtime_dimensions": [
+        209,
+        176
+      ],
+      "runtime_mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_sha256": "302c31c5101b6b66f79f55f45d85130f1b251cd8f3ef7d17fcfc5f1698a47084",
+      "processing": "Non-creative runtime export only: whole-canvas Lanczos downscale to the existing event display dimensions, RGBA uncompressed DDS. No crop or scene editing.",
+      "event_id": "HOK_KOR_democratic_arsenal.1",
+      "sprite": "GFX_HOK_KOR_democratic_arsenal_domestic",
+      "sprite_definition": "interface/HOK_KOR_democratic_arsenal.gfx",
+      "frames": 1,
+      "dds_encoding": "Uncompressed 32-bit RGBA",
+      "prompt": "Use case: historical-scene. Asset: Hearts of Iron IV Korean country-event illustration, final small display 209 by 176 pixels. Create a newly invented photorealistic black-and-white 1930s press photograph of KOREAN men and women working in a Korean armaments machine shop in an alternate-history democratic Republic of Korea, circa 1936. The Korean workers' faces are clearly visible in the foreground: one adult male machinist and one adult female inspector, with two other Korean workers in the middle distance, natural unposed expressions. Plain period cotton work jackets, rolled sleeves, simple flat work caps. Cast-iron belt-driven lathes and metal parts on wooden benches, tall factory windows, believable period machinery and hands. Broad recognizable subjects, clear at tiny game-event size. Authentic analog grain and slightly faded silver-gelatin contrast, very mild warm paper tone, no modern film grading. The image should look like a small old rectangular photographic PAPER PRINT with thin irregular off-white worn edges, very slight counterclockwise tilt and a second dark paper corner behind it, isolated on a genuinely TRANSPARENT background. Photo print fills almost all canvas, compact near-square landscape aspect 1.19:1. No text, no lettering, no flags, no logos, no imperial Japanese insignia, no modern machines, no exaggerated damage. This is fictional AI artwork, not a claimed historical document."
+    },
+    {
+      "role": "news",
+      "generation_original": "C:\\Users\\jaewo\\.codex\\generated_images\\01a240d4-5f67-7ec3-8071-dc7de25e71d2\\exec-b2378682-3497-49ca-ad45-2ac1c9223d4c.png",
+      "preserved_selected_original": "C:\\hoi\\test\\korean-democratic-arsenal-asian-photos-20261205\\selected-originals\\news.png",
+      "project_selected_original": "docs/assets/democratic-arsenal/generated/photos/news_selected.png",
+      "source_dimensions": [
+        2020,
+        778
+      ],
+      "source_sha256": "7f0aeb69baea04d49a1641b24686a9acc937c9df8fbb42147cbb4b7c05230dbc",
+      "runtime_path": "gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds",
+      "runtime_dimensions": [
+        397,
+        153
+      ],
+      "runtime_mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_sha256": "ffacbbde1ed1748d484a1751f6035b8603cd48ae0ee98a22a5ab70f2a58ad854",
+      "processing": "Non-creative runtime export only: whole-canvas Lanczos downscale to the existing event display dimensions, RGBA uncompressed DDS. No crop or scene editing.",
+      "event_id": "HOK_KOR_democratic_arsenal.2",
+      "sprite": "GFX_HOK_KOR_democratic_arsenal_news",
+      "sprite_definition": "interface/HOK_KOR_democratic_arsenal.gfx",
+      "frames": 1,
+      "dds_encoding": "Uncompressed 32-bit RGBA",
+      "prompt": "Use case: historical-scene. Asset: Hearts of Iron IV world-news event photo, final display 397 by 153 pixels. Create a newly invented photorealistic BLACK-AND-WHITE 1930s Korean press photograph, a very wide panorama of a busy Korean armaments factory floor in an alternate-history democratic Republic of Korea, circa 1936. All visible workers are KOREAN men and women, with naturally clear East Asian Korean faces. Three adult Korean workers occupy the lower-middle foreground, concentrating on inspecting rows of machined steel parts at a bench; behind them are cast-iron machine tools, overhead belt drives, wooden crates and large industrial windows. Period cotton work clothes and plain caps, no uniforms. Show organized industrial expansion and purposeful work, candid documentary composition, clear broad silhouettes even at tiny 397x153 event size. Wide horizontal 2.6:1 composition; keep faces and meaningful action in the central horizontal band so it fits the panoramic frame. Full-bleed photo only, NO paper border, NO newspaper page, no caption, no text, no lettering, no flags, no national symbols, no imperial Japanese imagery, no modern equipment. Natural silver-gelatin tones, restrained grain, period press contrast, no artificial cinematic shine. This is fictional AI artwork, not a claimed historical document."
+    }
+  ],
+  "validation": {
+    "native_size_previews": "Inspected both decoded DDS textures at their final display dimensions; domestic alpha preserved; news fully opaque.",
+    "runtime_ui": "CONFIRMED 2026-12-05: both replacement photographs displayed correctly in a fresh DirectX 11 process, Operation Postern v1.20.1.0.0fd1 (7fef), Korean UI, 38 DLC and the existing two-mod playset. The external startup fixture called the original start helper; the original domestic single button led to the world news. Domestic paper-print transparency and the wide news frame fit without missing textures or overflow.",
+    "runtime_evidence": "C:/hoi/test/korean-democratic-arsenal-asian-photos-20261205/runtime-ui-review.json",
+    "runtime_screenshots": [
+      "C:/hoi/test/korean-democratic-arsenal-asian-photos-20261205/screenshots/country-event.png",
+      "C:/hoi/test/korean-democratic-arsenal-asian-photos-20261205/screenshots/world-news.png"
+    ],
+    "logs": "logs-ui/ contains the final archived run. All 19 error rows match the baseline after timestamp/game-date normalization; no new errors. Existing descriptor, Romanian medal trigger and random.log rename warnings remain outside the image task; their root causes are not determined here.",
+    "restoration": "The test game exited normally. All five backed-up configuration files match the original bytes and SHA-256; original translation launcher pointer restored. configuration-restoration.json and screenshots/steam-play-restored.png are retained in the external evidence directory.",
+    "limits": "This image-only run does not repeat normal 35-day progression, save/load, other-country UI or DLC/multiplayer testing. Earlier gameplay validation remains separately recorded."
+  }
+}

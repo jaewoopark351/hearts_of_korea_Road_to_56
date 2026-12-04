@@ -1,5 +1,11 @@
 # 콘텐츠 호출·진행·배치와 기능별 시퀀스
 
+<a id="december-update-20261205"></a>
+
+**2026-12-05 후속:** `KOR_the_vanguard_of_asian_democracy` 완료 보상은 공개 tooltip과 숨은 `HOK_KOR_democratic_arsenal_start` 호출이다. start는 최초6개 pending을 설정하고 continue → distribute_pending → 네 우선순위 pass → state scope의 place_factory를 호출한다. 실제 지급한 수량만 KOR pending에서 뺀다.6개가 끝나면 국내 사건1, 단일 선택 → confirm의 추가4개가 끝나면 세계 뉴스2를 보낸다. 공간이 부족하면 단일 queued flag와7일 뒤 숨은 사건3 → retry → continue로 남은 지급을 재시도한다. 전체15주는 기존 호환 지도 대응을 사용하며 해외 fallback이 없다. 기존150정치력은 이 보상으로 교체한다.
+
+중점 선행·35일·배치·AI와 지원 결정 경로는 그대로다. D05는 시민사회/CNDP/민주 지원/정보국의 선택된 대표 경로이며 전체 모듈 목록이 아니므로 유지한다. D06/D07의 선행·좌표, D23–D25의 기존 기능 시퀀스도 바뀌지 않았다. 새 호출·표시·지역/표식의 처리와 실제 검증은 [후속 기록](../implementation/2026-12-05-hok-december-update-port.md)을 따른다.
+
 기준: **2026-11-20, Asia/Seoul**. `feat/korean-focus-update-20260922@9a01955785bcdd827c9c85522537a0bfc57ed654` 위 현재 미커밋 작업 트리의 소스 설명이다. 이번은 문서·도표만 상세화하며 게임 코드·설정·검증 결과를 바꾸지 않는다.
 
 [전체 목차](README.md) · [도메인과 scope](domain-model.md) · [산둥 사례](shandong-government.md) · [상세화 기록](../implementation/2026-11-20-architecture-detail-expansion.md) · [유지 안내](maintenance.md)

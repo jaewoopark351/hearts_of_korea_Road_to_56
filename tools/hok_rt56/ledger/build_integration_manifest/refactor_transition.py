@@ -19,15 +19,21 @@ def historical_output_bytes(relative: str) -> bytes:
 
 def build_csv():
     payload, counts, collisions = _refactor_previous_build_csv()
-    return _refactor_ledger_bytes(REPO_ROOT, payload), counts, collisions
+    #20261205_kpopmodder: Append the exact December provenance after every unchanged historical/native ledger layer.
+    from upstream_december_update import ledger_bytes as december_ledger_bytes
+    return december_ledger_bytes(_refactor_ledger_bytes(REPO_ROOT, payload)), counts, collisions
 
 
 def build_state_split_csv():
-    return _refactor_ledger_bytes(REPO_ROOT, _refactor_previous_build_state_split_csv())
+    #20261205_kpopmodder: Keep scoped historical regeneration on the same reviewed December successor rows.
+    from upstream_december_update import ledger_bytes as december_ledger_bytes
+    return december_ledger_bytes(_refactor_ledger_bytes(REPO_ROOT, _refactor_previous_build_state_split_csv()))
 
 
 def build_prospecting_csv():
-    return _refactor_ledger_bytes(REPO_ROOT, _refactor_previous_build_prospecting_csv())
+    #20261205_kpopmodder: Preserve December additions when the existing prospecting provenance is regenerated.
+    from upstream_december_update import ledger_bytes as december_ledger_bytes
+    return december_ledger_bytes(_refactor_ledger_bytes(REPO_ROOT, _refactor_previous_build_prospecting_csv()))
 
 
 def build_refactor_csv():

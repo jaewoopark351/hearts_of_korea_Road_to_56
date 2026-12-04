@@ -44,6 +44,9 @@ def main() -> int:
             #20261109_kpopmodder: Check/write final review bytes without changing the historical split output pin.
             from review_followup import finalize_one as review_finalize
             data=review_finalize(name,data)
+            #20261205_kpopmodder: Compare the checked December startup successor while retaining the old split generation pin.
+            from upstream_december_update import finalize_one as december_finalize
+            data=december_finalize(name,data)
             #20261110_kpopmodder: Protect and admit only exact registered industry ancestors when this older CLI advances them.
             from upstream_industry_update import lock as industry_lock, preflight_outputs as industry_preflight
             industry_preflight({name:data})

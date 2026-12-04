@@ -1,0 +1,174 @@
+# 대한민국 잠수함 50척 증원·일반 시작 수정·전대 배치 · 2026-12-04
+
+> **최신 상태:** 일반·중견국·강대국에 추가하는 50척을 예비 함대 대신 **20·20·10척의 세 잠수전대**로 편성했다. [전대 배치 후속](#deployment-20261204)이 현재 구현·검증 기준이다. 아래 초기 강대국 전용 구현과 [일반 시작 수정](#normal-start-correction-20261204), 당시 예비 함대 관측은 각각 이전 소스의 이력이다.
+
+## 범위와 기준
+
+- 사용자는 기존 함명과 무작위 함명을 재사용하여 **1936년형 잠수함 50척 추가**를 승인했다. 앞서 논의한 **`GOOKPPONG_ENABLED` 강대국 대한민국**에 적용하며, 일반·중견국 시작과 기존 함선의 성능은 유지한다.
+- 의도는 일본 수송로와 해군 운용에 부담을 주는 통상파괴 전력 보강이다. 제해권 확보나 일본 상대 전투 성과를 입증한 기록이 아니다.
+- 시작 소스: `C:\hoi\hearts_of_korea`, branch `feat/korean-focus-expansion-ai`, HEAD `9346b3588ff1b08e1a57b1d392ce078ad6110933`. 시작 시 작업 트리는 깨끗했다.
+- 이번 첫 실행에서 설치본 **`Operation Postern v1.20.1.0.0fd1` / 체크섬 `c872`**를 확인했다. 수량 수정 후 프로세스를 완전히 재시작한 두 번째 실행의 메뉴 체크섬은 **`cc49`**다. 두 실행은 소스가 다른 별도 관측이다. 이전 [리팩토링 실행 기록](2026-12-03-project-refactoring.md)의 결과를 이번 결과로 옮기지 않으며 descriptor의 `1.19.*`도 별도 선언값이다.
+- 작업 방법은 [런타임 원본 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md), 범위와 표시 경로 검토는 [변경 영향 검토 절차](../HOK_CHANGE_COVERAGE_REVIEW.md)와 [현지화 검토 스킬](../../.agents/skills/hok-localisation-review/SKILL.md)을 적용했다.
+
+## 실제 입력과 보존 위치
+
+게임 사용자 데이터 원본은 `C:\Users\jaewo\OneDrive\문서\Paradox Interactive\Hearts of Iron IV\`이다. 실행 전 설정·로그·소스의 증거 사본과 이번 보조 출력은 **`C:\hoi\test\korean-submarines-50-20261204\`**에 둔다.
+
+| 외부 작업 경로 | 역할 |
+|---|---|
+| `source-before\common\scripted_effects\` | 아래 두 helper의 수정 전 원본 사본. 저장소가 계속 편집 원본이며 사본을 게임 입력으로 사용하지 않는다. |
+| `run1-amount-failure-source\common\scripted_effects\` | 첫 실행에서 1척만 생성된 `amount = 50` 구현의 helper008·036 사본. 초기 원본과 수정 후 재시험 소스를 구분. |
+| `user-data-before\` | 실행 전 `dlc_load.json`, `gameplaysettings.txt`, `pdx_settings.txt`, `settings.txt` 보존 사본 |
+| `logs-before\` | 새 실행 전 사용자 데이터 로그의 증거 사본 |
+| `runtime-assembly-check.txt`, `static-validation.json` | 첫 실행 전 조립 확인과 **51 PASS / 0 FAIL** 소스 검사. 단일 `amount` 호출의 실제 수량은 입증하지 못한 초기 자료. |
+| `runtime-assembly-check-final.txt`, `static-validation-final.json` | 개별 생성 50회로 수정한 뒤 조립 확인과 **55 PASS / 0 FAIL** 소스 검사. 첫 실행 자료와 구분. |
+| `saves-before.json`, `test-game-pid.txt` | 기존 저장 목록과 이번 시험 프로세스 식별 자료 |
+| `screenshots/`, `logs-run1-amount-failure/`, `logs-run2-final/`, `log-review-final.json` | 실패한 첫 실행과 최종 새 게임의 화면·로그·한정된 오류 비교. 사용자 데이터의 원본 로그와 구분. |
+| `settings-restoration.json` | 시험 종료 후 설정 4개와 실행 전 사본의 바이트 해시 대조 |
+| `save-preservation-final.json` | 기존 저장 208개의 이름·크기·수정 시각(밀리초 정밀도) 대조. 변경 전 전체 저장의 내용 해시를 확보한 자료는 아님. |
+| `runtime-outcome-final.json` | 최종 실제 수량·모듈 관측의 적용 범위·함명·검증 한계·종료 결과를 묶은 인계 색인 |
+
+실행 전 `dlc_load.json`에는 다음 네 pointer가 순서대로 선택되어 있었고 `disabled_dlcs`는 빈 목록이었다. 이는 소유 DLC 전체의 검증 결과가 아니다.
+
+이번 실행에서 **DLC 38개, 모드 4개, 게임 언어 한국어** 구성을 확인했다.
+
+| pointer | 실제 소스 경로 |
+|---|---|
+| `mod/hearts of korea.mod` | `C:/hoi/hearts_of_korea` |
+| `mod/Hearts of Korea the greatest.mod` | `C:/hoi/Hearts-of-Korea-the-greatest` |
+| `mod/Hearts of Korea anime.mod` | `C:/hoi/Hearts-of-Korea-anime` |
+| `mod/hearts_of_korea_korean_names.mod` | `C:/hoi/hearts_of_korea_korean_names` |
+
+함명 서브모드는 `history/units/KOR_1936_naval_{mtg,legacy}.txt`와 `gookppong_KOR_naval_{mtg,legacy}.txt`를 같은 상대 경로로 제공한다. 따라서 본체 OOB에만 50척을 추가하면 활성 서브모드의 OOB가 그 변경을 덮어쓸 수 있다. 기존 OOB를 그대로 로드한 **다음**에 국가 효과로 증원하여 이 충돌을 피한다. 외부 모드와 함명 목록은 수정하지 않았다.
+
+## 구현과 근거
+
+수정 생산 파일은 다음 **직접 편집 helper 두 개**다. 두 파일 모두 런타임 manifest의 조립 출력에 없으며 [현행 소스 인덱스](../data/HOK_RUNTIME_SOURCE_INDEX.json)에 이미 매핑되어 있다. 국가 이력 조각·manifest·OOB는 변경하지 않았다.
+
+| 파일 | 변경 |
+|---|---|
+| [연구·설계 helper008](../../common/scripted_effects/HOK_refactor_startup_gookppong_on_actions_KOR_02_008_research_and_dlc.txt) | MTG 분기에 어뢰 II 기술과 별도 설계 추가. legacy 분기에 같은 이름의 기본 1936년형 설계 추가. |
+| [함대 helper036](../../common/scripted_effects/HOK_refactor_startup_gookppong_on_actions_KOR_02_036_armed_forces.txt) | 각 DLC 분기의 기존 `load_oob` 직후 이름·`amount` 없는 `create_ship`을 50회 순서대로 실행. 단일 호출의 수량 불일치를 실제 실행 후 수정한 구성. |
+
+호출자는 기존 `common/on_actions/gookppong_on_actions.txt`의 `GOOKPPONG_ENABLED` 분기이며 KOR 국가 scope에서 helper008이 helper036보다 먼저 실행된다. 기존 호출·효과·순서·CRLF와 `Type VII-K Class` 설계를 유지하고, 새 변경에는 `#20261204_kpopmodder:` 주석을 남겼다.
+
+| 구성 | MTG | MTG 미사용 |
+|---|---|---|
+| 새 설계명 | `Type VII-K Class 1936` | 동일 |
+| 선체 | `ship_hull_submarine_2` | `submarine_2` |
+| 무장·엔진 | 고정·후방 어뢰 슬롯 각각 `ship_torpedo_sub_2`, 엔진 `sub_ship_engine_2` | 모듈·추가 업그레이드 없는 기존 1936년형 기본값 |
+| 설계의 함명 그룹 | 기존 `KOR_FISH` | 기존 `KOR_SS_HISTORICAL` |
+| 추가 호출 수 | 개별 `create_ship` 50회 | 개별 `create_ship` 50회 |
+
+`KOR_FISH`는 기존 무작위 어류 함명 목록이며 새 설계의 디자이너·후속 생산용 선택으로 등록했다. **startup `create_ship`이 이 그룹을 사용한다고 단정하지 않는다.** 최초 실행의 실제 생성 함명은 `ROKS SS-41`이었으므로 국가 기본 함명 체계의 SS 번호를 선택한 것으로 관측했다. legacy의 `KOR_SS_HISTORICAL`은 `ship_hull_submarine`과 `submarine`을 모두 대상으로 명시한다. 사용자가 허용한 기존 함명 체계 재사용을 유지하며 이름·현지화 키·목록을 새로 만들거나 별도 무작위 선택 코드를 추가하지 않았다.
+
+설치 원본 `documentation/effects_documentation.html`의 `create_ship` 항목은 COUNTRY scope, 선택적인 `name`·`creator`, `amount`와 예비 함대 배치를 설명한다. 그러나 **아래 첫 실행은 `amount = 50`의 수량 설명과 달랐다.** 최종 소스는 그 인자에 의존하지 않는다. `events/BFTB_Bulgaria.txt`에는 이름을 생략한 개별 잠수함 생성 사례가 있다. 선체·슬롯·기술연도는 설치 원본 `common/units/equipment/ship_hull_submarine.txt`, `common/units/equipment/modules/00_ship_modules.txt`, `common/technologies/MTG_naval.txt`, `MTG_naval_Support.txt`를 확인했다. 원본 설치본은 읽기 전용으로 유지했다.
+
+MTG의 `improved_ship_torpedo_launcher` 해금은 같은 설계의 재생산을 위한 변경이다. 이 기술은 **수상함 어뢰관 II도 함께 해금**한다. 이 부수 효과는 강대국·MTG 분기에만 한정되며 일반·중견국 시작 연구는 변경하지 않는다.
+
+## 변경 영향 대장
+
+| 판정 | 대상과 근거 |
+|---|---|
+| **changed** | 강대국 helper008의 새 설계·MTG 어뢰 II 해금, helper036의 DLC별 50척 생성. 새 게임 초기화 경로에 통합. |
+| **intentionally retained** | 기존 `Type VII-K Class`와 배치 함선, 기존 OOB·함명 서브모드·무작위 이름 풀·한국어 표시 경로. 기존 효과·호출 순서 유지. |
+| **intentionally retained** | 일반·중견국 시작. 두 helper의 기존 호출자가 강대국 옵션에 한정되므로 새 증원 경로를 추가하지 않음. |
+| **intentionally retained** | 기존 아키텍처 도표. 기존 startup→국가 helper→OOB/효과 관계와 물리 파일 경로가 유지되므로 그림을 변경하지 않음. |
+| **excluded** | 주·프로빈스·지도 변경. 새 효과는 COUNTRY scope이고 `848` 등 위치 참조를 추가하지 않음. 기존 저장 자동 이관·전투 AI·전대 재편·다른 함종 보상도 범위 밖. |
+| **changed / 확인** | 최종 MTG 새 게임에서 예비 잠수함 50척·전체 잠수함 95척·전체 함선 164척과 기존 SS 번호 자동 함명 사용을 관측. 아래 화면 증거 참조. |
+| **unresolved** | 일반/중견국 실제 진행, legacy 실행, 저장 재로드와 장기 통상파괴 성과. 소스 대조를 실행 결과로 대신하지 않음. |
+
+## 검증 상태와 남은 범위
+
+- **초기 소스/조립 확인:** 첫 실행 전 `static-validation.json`은 **51 PASS / 0 FAIL**, `runtime-assembly-check.txt`는 **174 outputs, 12618 fragments, 0 stale**이었다. `git diff --check`도 통과했다. 이는 아래 수량 결함을 발견하기 전 결과이며 `amount = 50`의 실행 성능을 입증하지 못했다.
+- **초기 독립 소스 검토:** 다른 에이전트가 두 생산 diff, 강대국·DLC gate, 국가 scope, 설계 생성 선행, 기존 효과 보존과 직접 편집 위치를 읽기 검토했다. 소스 검토는 `amount`의 실제 실행 수량과 기본 함명 선택을 입증하지 못했다.
+- **첫 실행 실패 확인:** 네 모드를 선택한 강대국 대한민국 새 게임에서 예비 함대에 **1척만 생성**되었고 총 함선 **115척**, 잠수함 **46척**이었다. 생성 함명은 `ROKS SS-41`이었다. 증거는 외부 작업 폴더의 `screenshots/run1-amount50-created-one.png`, 당시 소스는 위 `run1-amount-failure-source\`에 보존했다.
+- **수량 수정:** helper036의 MTG·legacy 분기 각각에서 `amount = 50` 한 호출을 이름·`amount` 없는 동일 설계 생성 호출 **50회**로 교체했다. helper008과 기존 효과는 이 수정에서 변경하지 않았다. 아래 최종 MTG 새 게임에서 실제 50척 생성을 확인했다.
+- **수정 후 소스/조립 확인:** `static-validation-final.json`은 **55 PASS / 0 FAIL**, `runtime-assembly-check-final.txt`는 **174 outputs, 12618 fragments, 0 stale**이다. 구문·범위·보존·호출 수 확인을 실제 게임의 수량·표시·저장 증거와 구분한다.
+- **최종 새 게임 효과·UI 확인:** 완전 재시작한 `cc49` 실행에서 1936년 1월 1일 12시, 강대국 규칙을 정상 선택해 대한민국을 시작했다. 강제 효과나 재로드 명령 없이 **기존 114척 + 신규 50척 = 164척**, **기존 잠수함 45척 + 신규 50척 = 95척**, 예비 함대 **50척**을 관측했다. `screenshots/run2-submarines95-reserve50.png`, `run2-fleet164-newnames-start.png`에 수량과 `ROKS SS-41`–`SS-45` 표시가 있다. 전체 50개 함명의 중복 여부를 별도로 전수 열람한 것은 아니다.
+- **설계 UI 확인:** 첫 실행의 동일한 helper008 설계에서 어뢰관 II 두 모듈·엔진 II, 설계 어뢰공격 34.0·속도 18.0kn·가시성 19.3을 실제 확인했다(`screenshots/run1-design-modules.png`). 개별 미숙련 함선의 어뢰공격 표시는 30.6이었으며 설계 기본값과 구분한다. 수량 수정에서 helper008 바이트는 그대로 유지했고 최종 50척의 목록도 같은 설계명을 표시했다. 이를 실제 해전 성과나 AI 운용의 증거로 확대하지 않는다.
+- **로그:** 최종 로그는 `logs-run2-final/`, 대조는 `log-review-final.json`에 있다. 마지막 게임 날짜는 1936.01.01.12이며 수정 helper·신규 설계·선택 모듈·함선 생성 명령을 지목하는 오류는 없었다. 다른 기존 메시지 29행·21종은 첫 실행과 동일했고 별도 로그 이름 변경 실패도 실행 전 자료에 있었다. 전체 무오류나 기존 경고의 원인을 입증한 것은 아니다.
+- **설정·저장 한계:** `save_as_binary`를 바꾸려던 `WriteAllText`는 접근 거부로 실패했고 기본 `save_as_binary=yes`가 유지됐다. 보안 설정은 변경하지 않았다. 실행 중 `graceful_exit=no` 차이는 종료 후 없어졌으며 설정 4개 모두 실행 전 사본과 바이트 해시가 일치했다(`settings-restoration.json`; 덮어쓰기 복원이 필요하지 않았다). 저장 창에서 고유 시험 이름을 입력하려 했으나 자동 입력이 실제 필드에 반영되지 않아 저장 버튼을 누르지 않고 취소했다(`screenshots/run2-save-name-input-unresponsive.png`). 새 저장·재로드와 기존 저장 호환은 미검증이다.
+- **종료·보존 확인:** 두 시험 게임을 정상 종료했고 최종 HOI4 프로세스는 0개였다. 기존 저장 208개는 추가·삭제·이름·크기·기록한 정밀도의 수정 시각 변화가 없었다(`save-preservation-final.json`). 저장의 전체 내용 해시 보존까지 확인한 것은 아니다. Steam의 실행 중/중지 중 표시가 남아 정상 Stop을 시도했고, 다른 실행 게임과 대기 다운로드가 없고 네트워크·디스크 0bps인 것을 확인한 뒤 Steam 메뉴의 정상 종료·재시작을 수행했다. 최종 라이브러리의 초록 **플레이** 버튼을 직접 확인했다(`screenshots/final-steam-play.png`). 사용자 앱을 강제 종료하지 않았다. 시험·진단 자료는 위 외부 작업 경로에만 만들었으며 저장소에 새 시험 산출물을 넣지 않았다.
+- legacy 실행, 일반/중견국 회귀, 기존 저장 호환, 장기 밸런스·AI·멀티플레이는 이 소스 검토로 입증되지 않는다. 기존 저장에 자동으로 50척을 지급하는 별도 이관 코드는 추가하지 않았다.
+- 커밋·푸시·업로드·외부 발행은 하지 않았다.
+
+<a id="normal-start-correction-20261204"></a>
+
+## 일반 대한민국 시작 누락 수정 후속 · 2026-12-04
+
+### 확인된 범위 오류와 현재 기준
+
+사용자가 제공한 1936년 1월 2일 08시 화면에는 전체 함선 **21척**, 기존 잠수함 **5척**이 표시됐다. 이는 본체의 일반 시작 편제와 같고, 앞선 증원이 `GOOKPPONG_ENABLED` 강대국 callback에만 연결돼 일반 시작에서는 실행되지 않는 소스와 대응한다. **root가 사용자의 적용 범위를 강대국 옵션으로 잘못 한정한 오류**다. 이전 강대국 새 게임의 50척 지급 관측은 이 일반 시작 누락을 반증하지 않는다.
+
+현재 요구는 일반·중견국·강대국 대한민국 새 게임 모두에 같은 1936년형 잠수함 **50척을 한 번만 추가**하는 것이다. 기존 함선·설계·함명 목록과 다른 국력 보상은 유지한다. 작업 시작 HEAD는 계속 `9346b3588ff1b08e1a57b1d392ce078ad6110933`이며, 앞선 미커밋 작업을 보존하고 필요한 경로로 이관했다. 후속 작업의 수정 전 사본·조립 기록·검사 자료는 **`C:\hoi\test\korean-submarines-normal-start-20261204\`**에 둔다. 이 폴더의 `source-before/`에는 이전 작업 상태의 helper008·036과 국가 이력 조각, 이 문서의 수정 전 사본을 보존했으며 앞선 시험 폴더는 변경하지 않았다.
+
+이번 읽기 확인 시 선택된 구성은 **HOK → Hearts of Korea English Translation Anime Modder's Edition** 두 모드다. 앞선 네 모드 시험과 다른 구성이다. 현재 번역 소스의 관련 경로와 `replace_path`를 대조했으며, 아래 새 파일·helper·국가 이력 경로를 덮어쓰는 관련 정의나 대체 경로는 확인되지 않았다. 이를 실제 실행에서 모든 번역·이름 표시가 검증됐다는 뜻으로 확대하지 않는다.
+
+### 수정한 원본과 호출 경로
+
+| 입력·경로 | 현재 처리와 보존 근거 |
+|---|---|
+| [공용 잠수함 효과](../../common/scripted_effects/HOK_KOR_starting_submarines_effects.txt) | 새 직접 정의 `HOK_KOR_add_starting_submarines`. 설계·기술·이름 없는 개별 생성 50회를 DLC별로 한곳에 두고, 앞서 실제 지급을 확인한 모듈 구성을 유지한다. `amount` 인자에 의존하지 않는다. |
+| [일반·중견국 startup](../../common/on_actions/HOK_KOR_starting_navy_on_actions.txt) | `NOT GOOKPPONG_ENABLED` 조건에서 KOR 국가 scope로 공용 효과를 호출한다. 다른 callback 파일의 선후 순서를 전제로 하지 않는다. |
+| [강대국 helper036](../../common/scripted_effects/HOK_refactor_startup_gookppong_on_actions_KOR_02_036_armed_forces.txt) | 기존 DLC별 해군 OOB 로드가 모두 끝난 뒤 공용 효과를 한 번 호출한다. 기존 강대국 SS-1–40 로드 뒤 자동 함명을 선택하며 일반·중견국 callback에서는 제외돼 중복 지급하지 않는다. |
+| [강대국 helper008](../../common/scripted_effects/HOK_refactor_startup_gookppong_on_actions_KOR_02_008_research_and_dlc.txt) | 앞서 추가한 잠수함 설계·기술 블록을 공용 효과로 옮기고 이전 작업 전 원본 바이트로 복원했다. 기존 강대국의 다른 연구·설계·효과 순서는 유지한다. |
+| [국가 이력의 편집 조각002](../../src/runtime/core/history/countries/KOR%20-%20Korea/002_persistent_initialization.part) → [게임용 KOR 국가 이력](../../history/countries/KOR%20-%20Korea.txt) | 새 게임에 `HOK_KOR_starting_submarines_v1_eligible`을 설정한다. 기존 조각 바이트와 끝 경계를 유지해 추가했고, manifest는 그대로 둔 채 기존 국가 이력 출력 하나만 다시 조립했다. 생성 출력을 직접 편집하지 않았다. |
+
+공용 효과는 **eligible 존재 AND granted 부재**를 확인한다. 50척 생성 후 `HOK_KOR_starting_submarines_v1_granted`을 남겨 같은 초기화가 반복돼도 다시 지급하지 않는다. 이전 저장에는 새 국가 이력의 eligible 표식이 없으므로 자동 지급하지 않는다. MTG는 앞선 선체 II·어뢰관 II 두 모듈·엔진 II와 `KOR_FISH` 설계를 유지하고, legacy는 `basic_submarine` 해금 후 `submarine_2`·기존 `KOR_SS_HISTORICAL`을 사용한다. MTG 어뢰 II 기술이 수상함 어뢰관 II도 해금하는 부수 효과는 이제 해당 새 게임의 공용 증원에 따라 적용된다.
+
+함명 풀과 외부 번역·이름 모드는 변경하지 않았다. 앞선 실행의 SS 번호 자동 선택과 디자이너의 어류 이름 그룹은 별개로 기록하며, 공용 효과 이관만으로 새 일반 시작의 실제 이름 표시가 확인됐다고 쓰지 않는다. 주·프로빈스·항구 참조와 지도도 변경하지 않았다.
+
+### 예상 수량과 검증 범위
+
+다음은 소스상 기존 함대에 50척을 더한 **기대값**이며 이번 후속의 새 UI 관측이 아니다.
+
+| 시작 규칙 | 기존 전체 / 잠수함 | 수정 후 기대 전체 / 잠수함 |
+|---|---:|---:|
+| 일반, MTG·legacy | 21 / 5 | **71 / 55** |
+| 중견국, MTG·legacy | 32 / 7 | **82 / 57** |
+| 강대국, MTG | 114 / 45 | **164 / 95** |
+| 강대국, legacy | 111 / 45 | **161 / 95** |
+
+- **소스·조립 확인:** root가 `build_runtime.py --write`에서 **174 outputs, 12618 fragments, 1 regenerated**를 확인했다. 다시 `--check`한 결과는 **0 stale**이며, 재생성 경로는 `history/countries/KOR - Korea.txt` 하나다. 기록은 외부 후속 작업 폴더의 `runtime-assembly-write.txt`, `runtime-assembly-check.txt`에 있다. CRLF 조각의 실제 줄끝을 유지한 `git -c core.whitespace=cr-at-eol diff --check`도 통과했다.
+- **분기·중복 지급 검사:** 독립 정적 검사 **82 PASS / 0 FAIL**을 확인했다(`static-scope-validation.json`). 일반·중견국·강대국 × MTG 유무의 6개 소스 경로가 각각 50척을 생성하며 위 기대 수량과 일치했다. 재호출·이미 지급됨·구버전 저장의 자격 표식 부재도 확인했다. 기존 helper008·036 효과와 함명 풀의 보존, 생성 국가 이력의 표식 외 바이트 보존도 대조했다. 검사기의 초기 가정 오류 3건(OOB 호출의 확장자 생략과 조각 끝 개행)을 수정한 이유와 최초 결과는 같은 JSON에 남겼다. 이 결과는 소스 평가이며 엔진 실행·화면 관측을 대신하지 않는다.
+- **기존 실행 환경:** 읽기 전용 `system.log` 확인 결과, 사용자 기존 프로세스는 **1.20.1.0.0fd1 (31ab)**, DLC **38개**, 실제 활성 모드 **HOK + English Translation**으로 시작했다. `31ab`는 수정 전 사용자 프로세스의 체크섬이며 수정본의 체크섬이나 실행 검증 결과가 아니다. 외부 후속 작업 폴더의 `selected-mods-read-only.json`, `protected-user-game.json`에 환경 근거를 보존했다.
+- **실행 미수행:** 사용자 소유 HOI4 프로세스 **PID 23872**, 시작 **21:38:26**을 보호한다. 이번 후속에서는 게임을 실행·종료·조작하거나 설정·플레이셋을 바꾸지 않았다. 따라서 새 일반·중견국 callback, 최종 강대국 공용 호출, legacy, 저장 재로드의 실제 실행은 아직 검증하지 않았다. 앞서 모듈 블록과 50척을 관측한 결과는 이관 전 강대국 경로의 증거이며 새 일반 callback을 입증하지 않는다.
+- **적용 시점:** 수정된 startup과 국가 이력을 읽으려면 **HOI4를 완전히 종료·재시작하고 새 게임을 시작해야 한다.** 현재 실행 중인 게임이나 기존 저장에는 자동으로 50척이 추가되지 않는다.
+- **다이어그램 의도적 유지:** 기존 개념도 D05·D13·D14의 startup→국가 효과, 물리 입력, 새 게임 이력과 저장의 구분은 유지된다. 새 구체적 호출은 위 표로 기록하고 도표 원본·미리보기·이미지·갤러리를 변경하거나 렌더하지 않았다.
+- 이번 후속에서 커밋·푸시·업로드·외부 발행은 하지 않았다. 시험 자료를 저장소 안에 만들거나 사용자 저장을 수정하지 않았다.
+
+<a id="deployment-20261204"></a>
+
+## 20·20·10척 전대 배치 후속 · 2026-12-04
+
+사용자는 추가 50척을 처음부터 배치하고 **20척·20척·10척**으로 나누도록 요청했다. 이번 변경은 기존 일반 시작 수정과 설계를 유지하면서 추가분의 초기 편성만 바꾼다. 기존 잠수함 5척과 중견국·강대국의 별도 증원은 보존한다. 이전 `create_ship`의 예비 함대 관측은 현재 배치 구현의 검증으로 재사용하지 않는다.
+
+작업 소스는 같은 branch·HEAD와 앞선 미커밋 작업이다. 수정 전 사본과 helper·보고서·로그·화면 증거의 위치는 **`C:\hoi\test\korean-submarines-deployment-20261204\`**다. `source-before/`에 공용 효과·callback·이 문서의 이전 사본, `implementation-manifest.json`에 실제 변경·추가 경로와 함명 출처를 보존했다. 앞선 두 시험 폴더는 역사 자료로 유지한다.
+
+### 변경과 영향 대장
+
+| 기능·후보 | 기대 결과와 근거 | 처리 |
+|---|---|---|
+| `HOK_KOR_add_starting_submarines` | 설치본 `documentation/effects_documentation.html:2882`는 `create_ship`이 예비 함대로 보낸다고 명시한다. 기존 설계 등록 뒤 DLC별 고유 증원 OOB를 `load_oob`로 불러온다. | **수정** — 개별 생성 50회를 배치 OOB로 교체. 기술·모듈·eligible/granted·호출 scope와 순서는 보존. |
+| [MTG 증원 OOB](../../history/units/HOK_KOR_starting_submarines_mtg.txt), [legacy 증원 OOB](../../history/units/HOK_KOR_starting_submarines_legacy.txt) | 바닐라와 기존 정상 해군 OOB의 `units → fleet → task_force → ship` 구조를 따른다. `Jamsuham Saryeongbu II` 함대 아래 `Je 5/6/7 Jamsu-Jeondae`를 각각 20/20/10척으로 지정한다. | **추가** — 기존 OOB와 다른 경로·함대명을 사용해 외부 이름 모드의 기존 OOB 덮어쓰기와 같은 이름 병합 추정을 피함. manifest에 없는 직접 정의이며 생성 출력이 아님. |
+| 함명·표시 | 기존 `KOR_FISH`의 첫 50개, `Yeon-eo`부터 `Nu-chi`까지에 기존 `ROKS ` 접두사를 붙인다. `unique` 풀에 대한 검증되지 않은 `ordered_name` 적용 대신 명시 이름을 쓴다. | **수정** — 자동 SS 번호에서 승인된 기존 어류 이름 재사용으로 변경. 풀·현지화 키·외부 번역은 **의도적 유지**. 함대·전대명은 기존 로마자 표기 방식의 직접 문자열이며 별도 내부 키를 노출하지 않음. |
+| 항구 프로빈스848 | [함경 주1028](../../history/states/1028%20-%20Hamgyong.txt)의 소속 프로빈스, 1936년 KOR 소유, 해군기지3. `map/definition.csv:849`에서 해안 육지이며 기존 잠수전대의 항구와 같다. | **추가 참조** — 함대의 `naval_base`와 세 전대의 `location`에 사용. 지도·소유·건물과 기존 항구 참조는 **의도적 유지**. 1939년 날짜별 일본 이관은 이번 1936년 범위에서 **제외**. |
+| 일반·중견국 callback / 강대국 helper036 / 국가 이력002 | 앞선 공용 지급 호출·새 게임 자격·중복 방지를 그대로 사용한다. | **의도적 유지** — 이번 후속 시작 사본과 바이트가 같음. 기존 저장 소급 지급·편성 이관은 **제외**. |
+| 활성 번역·기존 함대 | 현재 선택은 HOK + English Translation Anime Modder's Edition. 번역 사본의 `docs/interface/localisation`과 descriptor에 신규 OOB·공용 효과를 가리는 관련 경로·`replace_path`가 없다. | **의도적 유지** — 다른 저장소는 편집하지 않음. 기존 함대·설계와 어류 풀을 보존하며 새 50개 명시 이름과 기존 해군 OOB의 명시 이름은 중복되지 않음. |
+
+이름 수·함대 수는 별개다. 새 함대 1개, 새 전대 3개, 새 잠수함 50척이며 일반 시작 기대 총량은 전체71척·잠수함55척이다. 중견국82/57, 강대국MTG164/95·legacy161/95 기대값은 앞선 공용 지급 수정과 같다. 항구에 편성된 상태로 시작하며 해역·통상파괴 임무는 자동 지정하지 않는다.
+
+### 검증과 한계
+
+- **소스:** 독립 검사 `static-deployment-validation.json` **80 PASS / 0 FAIL**. 두 OOB의 구조·20/20/10·50개 함명·설계 연결·항구, 6개 시작/DLC 경로, 재지급 차단과 구버전 저장 제외를 확인했다. 기존 callback·helper·국가 이력과 설계·기술의 보존도 대조했다.
+- **조립·차이:** `runtime-assembly-check.txt`에서 **174 outputs / 12618 fragments / 0 stale**. `git -c core.whitespace=cr-at-eol diff --check` 통과. 이번 배치 후속은 조립 원본이나 생성 출력을 변경하지 않았다.
+- **실제 새 게임·UI:** 완전 재시작한 **1.20.1.0.0fd1 (bb42)**, HOK + 영문 번역 2모드, 로그상 활성 DLC38개에서 1936년 대한민국의 국력 규칙 **기본**을 직접 확인하고 시작했다. 시험 PID18796은 22:09:11에 시작했으며 사용자의 이전 게임 프로세스는 이 작업 전에 이미 종료돼 있었다. 1936.01.01.12 일시정지 상태에서 기존21척과 추가50척, **전체71척·잠수함55척**, `Jamsuham Saryeongbu II`의 **50척 / 3전대 / 20·20·10척**, 원산 모항·함경남도 정박과 기존5척의 별도 전대를 관측했다. `normal-rule-default.png`, `normal-deployed50-20-20-10.png`, `normal-taskforce7-ten.png`에 근거를 보존했다. 강제 효과·콘솔 재로드를 사용하지 않았다.
+- **실제 함명·선체:** `normal-fishnames-design.png`에서 제7전대의 `ROKS Baemjang-eo`, `Gomchi`, `Supsang-eo`, `Gaesang-eo`, `Hyungsang-eo`와 새 설계명을 확인했다. 화면의 **기초 잠수함**은 설치본 `localisation/korean/equip_naval_l_korean.yml:138`의 `ship_hull_submarine_2` 표시이며 legacy `submarine_2`는 같은 파일4행의 **잠수함 II**다. 활성 두 모드에 해당 기본 선체 키의 덮어쓰기는 확인되지 않아 모듈식 분기 실행을 강하게 뒷받침한다. `Man the Guns` 정의는 설치본 `integrated_dlc/dlc023_man_the_guns/dlc023.dlc`에 있으므로 활성 DLC 목록의 이름 부재를 미설치로 판정하지 않는다. 50개 이름 전수 UI 열람·모듈 재검사는 이번에 하지 않았으며 이전 동일 모듈 설계의 관측과 구분한다.
+- **실행 로그:** `logs-final/`과 독립 검토 `runtime-log-review.json`에서 마지막 날짜1936.01.01.12, 새 잠수함 효과·OOB·설계·선체·모듈을 지목하는 오류 **0건**을 확인했다. 이전 오류17종은 유지됐고 설정 화면에서 `difficulty_setting_item/background` 경고9회가 새로 관측됐다. 활성 번역의 GUI 표시 경로에 대응하나 원인은 미확정이며 잠수함 오류로 귀속하거나 이번 범위에서 수리하지 않았다.
+- **설정·저장 보존:** `settings-preservation.json`에서 `dlc_load.json`, `pdx_settings.txt`, `settings.txt` 3개가 실행 전 사본과 SHA-256 일치했다. 임시 설정·플레이셋 변경은 없었다. `save-preservation.json`에서 기존 저장 **208개**의 이름·크기·기록 정밀도의 수정 시각 변화가0개였다. 최초 비교는 직렬화된 날짜 문자열과 DateTime 객체를 섞어 허위 차이를 냈으므로 양쪽을 같은 형식으로 직렬화해 다시 대조했으며 최초 보고서도 외부 폴더에 보존했다. 전체 저장 내용 해시·새 저장 왕복·기존 저장 호환을 입증한 검사는 아니다. 새 저장은 만들지 않았다.
+- **검증 한계:** 이번 엔진 관측은 위 일반 시작·모듈식 선체 구성의 초기 배치에 한정한다. 중견국·강대국·legacy의 새 배치는 소스 검증이며 별도 실행하지 않았다. 장기 통상파괴 효과·AI·멀티플레이·저장 재로드는 검증하지 않았다.
+- **시험 종료·Steam 상태:** 시험 게임은 메뉴의 정상 종료로 닫았고 남은 HOI4·launcher 프로세스0개를 확인했다. 실행 전과 종료 후 Steam이 프로세스 부재에도 실행 중/중지 중 표시를 유지했으므로 정상 Stop을 시도했다. 다른 게임·대기 다운로드가 없고 네트워크·디스크0bps인 것을 확인한 뒤 두 시점 모두 Steam 메뉴의 정상 종료·재시작으로 정리했다. 강제 종료는 사용하지 않았다. 최종 라이브러리의 초록 **플레이** 버튼을 `screenshots/final-steam-play.png`에 보존했다. 설정 복원 덮어쓰기는 필요하지 않았으며 `runtime-outcome.json`에 최종 소스 해시와 관측 범위를 남겼다.
+- **기존 시험 산출물:** `docs/assets/korean-fascist-mobilization-validation-20260923/`의 `hide-upper.png`, `normal-completion.png`, `normal-progress.png`, `show-upper.png` 총 **815,391바이트**는 이번에 확인한 기존 시험 그림이며 외부 이관·정리가 미결이다. 이번 편성 작업의 정리 범위가 아니므로 그대로 두었다. 새 시험 자료는 외부 작업 폴더에만 둔다.
+- **다이어그램:** D05·D13·D14의 startup→국가 효과→초기 편성, 물리 입력과 새 게임/저장 구분 관계는 유지한다. 구체적 새 OOB 연결은 위 대장에 기록했고 도표·렌더 결과는 **의도적 유지**했다.
+- 적용은 **완전 재시작 후 새 게임**부터다. 이미 생성된 예비 함대나 기존 저장은 이 초기화 변경으로 재편성되지 않는다. 커밋·푸시·업로드·발행은 수행하지 않았다.

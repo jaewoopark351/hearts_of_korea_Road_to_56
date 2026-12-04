@@ -6842,5 +6842,58 @@
         }
       ]
     }
-  ]
+  ],
+  "content_update_20261205": {
+    "role": "Bounded December content successor. Earlier source/guard hashes remain historical refactoring evidence.",
+    "lock": "tools/hok_december_update_lock.json",
+    "implementation": "docs/implementation/2026-12-05-hok-december-update-port.md",
+    "standalone_entry": "tools/upstream_december_update.py",
+    "sources": [
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "29df99c9dbbe2b87b214e2b942faeadeab24ca60371153f4a2c39b96dc11a6e2",
+        "current_bytes": 11631
+      },
+      {
+        "path": "tools/hok_rt56/layers/korean_state_split/finalization.py",
+        "current_sha256": "06197bead74a41f24fd6bd03d1bbe2a1be4a4e32ec8b69080c50e668e75489d1",
+        "current_bytes": 3494
+      },
+      {
+        "path": "tools/hok_rt56/layers/korean_state_split/historical_view.py",
+        "current_sha256": "2290386660cdedc4289851512b14ed78fcc2627c2398b5c9aa38265855949e73",
+        "current_bytes": 1604
+      },
+      {
+        "path": "tools/hok_rt56/layers/korean_state_split/output_composition.py",
+        "current_sha256": "afab0e9d2571f9a4c27a496e8be02dcd93c5c7a77bd64ca7e605400387edde7e",
+        "current_bytes": 5231
+      },
+      {
+        "path": "tools/hok_rt56/layers/upstream_democratic_support/finalization.py",
+        "current_sha256": "79d78dc3f67a2655f8fb909d10e585ab762be7952bca918e3949b258d4536c40",
+        "current_bytes": 2000
+      },
+      {
+        "path": "tools/hok_rt56/layers/upstream_democratic_support/historical_view.py",
+        "current_sha256": "e370e3ef75ab4542b64037bb0cec1abd183e94a65333acf28ef9116f0a22a408",
+        "current_bytes": 716
+      },
+      {
+        "path": "tools/hok_rt56/layers/upstream_democratic_support/output_composition.py",
+        "current_sha256": "ee61443e0338bd026f3b0fc5e6f32c93623b1df1849d5c75101e89d3125188d7",
+        "current_bytes": 4605
+      },
+      {
+        "path": "tools/hok_rt56/ledger/build_integration_manifest/refactor_transition.py",
+        "current_sha256": "1ece2d2bb81c2c44d68751dc7e28385bdf2d73e02947fc77fa95a6419b193aa9",
+        "current_bytes": 4117
+      },
+      {
+        "path": "tools/upstream_december_update.py",
+        "current_sha256": "64a73682c3b9b6a3c9fff2661a389cab46910181c6ed6d8d957565185febad08",
+        "current_bytes": 12221
+      }
+    ]
+  }
 }

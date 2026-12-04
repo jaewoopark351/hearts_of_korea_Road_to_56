@@ -1,0 +1,69 @@
+#20261204_kpopmodder: Deploy the fifty 1936 reinforcements in three existing-port task forces of 20, 20 and 10.
+units = {
+	fleet = {
+		name = "Jamsuham Saryeongbu II"
+		naval_base = 848
+		task_force = {
+			name = "Je 5 Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS Yeon-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Gwisang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Gaoli" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Ing-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Cheongsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Sancheon-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Neob-chi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Hongsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Galchi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Bung-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Nalchi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Hong-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Myeong-tae" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Baegsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Chamdom" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Baemsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Myeol-chi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Cheong-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Heug-sang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Meog-jang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+		}
+		task_force = {
+			name = "Je 6 Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS Magwisang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Ung-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Eunsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Gangjunchi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Byeolsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Go-laesang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Bing-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Eun-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Baeng-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Sangalchi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Mil-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Mangdung-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Haema" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Go-deung-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Kkongchi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Kkochisang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Hwang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Megi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Jachi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Jeon-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+		}
+		task_force = {
+			name = "Je 7 Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS Baemjang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Gomchi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Supsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Gaesang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Hyungsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Gaesjang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Hwandosang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Nong-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Agsang-eo" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+			ship = { name = "ROKS Nu-chi" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = KOR version_name = "Type VII-K Class 1936" } } }
+		}
+	}
+}

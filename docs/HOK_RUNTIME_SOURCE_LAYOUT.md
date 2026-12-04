@@ -1,5 +1,7 @@
 # 런타임 소스와 편집 원본 안내
 
+**2026-12-05 콘텐츠 후속:** 병기창·시작 잠수함·변경된 중점 보상/이력/강대국 callback을 수정·재생성·검증하기 전에 [후속 구현 기록](implementation/2026-12-05-hok-december-update-port.md)과 [선택 입력](upstream/hok-december-update-20261205/README.md)을 읽는다. 공통 조립227출력·12,609조각은 유지하며,13개 신규 직접 파일과22개 정의의 대응을 소스 인덱스에 추가했다. 기존 `baseline_sha256`는 리팩터링 선조이므로 새 콘텐츠에 맞춰 갱신하지 않는다. 강대국 callback은 기존 writer와 `upstream_december_update.py`의 정확한 후속 변환 소유이며 직접 출력 편집 대상이 아니다.
+
 2026-12-03, Asia/Seoul. 원본 HOK와 편집 구조를 맞춘 뒤의 안내다. **런타임 텍스트·조각·도구·생성 담당을 수정하기 전에** 이 문서와 [구현·실제 검증 기록](implementation/2026-12-03-donor-aligned-refactoring.md)을 읽는다. [계획](plans/2026-12-03-project-refactoring-plan.md)의 원복 직후 상태와 후속 구현을 구분하며, 현재 요청의 작업 모드는 [AGENTS.md](../AGENTS.md)를 따른다.
 
 ## 편집할 위치 찾기

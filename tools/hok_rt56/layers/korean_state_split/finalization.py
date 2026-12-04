@@ -7,7 +7,9 @@ def finalize_one(relative: str | Path, data: bytes) -> bytes:
     #20261109_kpopmodder: Keep the bounded review repair last and idempotent for every existing owner.
     from review_followup import finalize_one as review_finalize, historical_bytes as review_historical
     def finish(payload: bytes) -> bytes:
-        return review_finalize(relative,host_finalize(relative,content_finalize(relative,payload)))
+        #20261205_kpopmodder: Preserve the pinned split ancestor and then apply only the checked Korean startup successor.
+        from upstream_december_update import finalize_one as december_finalize
+        return december_finalize(relative,review_finalize(relative,host_finalize(relative,content_finalize(relative,payload))))
     data=review_historical(relative,data)
     data=historical_generator_input(relative,data)
     name=Path(relative).as_posix()

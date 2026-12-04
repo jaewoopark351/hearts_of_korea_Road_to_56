@@ -1,0 +1,71 @@
+#20261204_kpopmodder: Replace the vanguard's political power with a one-time six-factory grant and the arsenal event chain.
+HOK_KOR_democratic_arsenal_start = {
+	if = {
+		limit = {
+			tag = KOR
+			NOT = { has_country_flag = HOK_KOR_arsenal_started }
+		}
+		set_country_flag = HOK_KOR_arsenal_started
+		set_variable = { HOK_KOR_arsenal_factories_pending = 6 }
+		HOK_KOR_democratic_arsenal_continue = yes
+	}
+}
+
+#20261204_kpopmodder: Advance each stage only after its domestic factories are placed, preserving blocked grants for bounded weekly retries.
+HOK_KOR_democratic_arsenal_continue = {
+	if = {
+		limit = {
+			tag = KOR
+			has_country_flag = HOK_KOR_arsenal_started
+		}
+		HOK_KOR_arsenal_distribute_pending = yes
+		if = {
+			limit = {
+				check_variable = { var = HOK_KOR_arsenal_factories_pending value = 0 compare = greater_than }
+				NOT = { has_country_flag = HOK_KOR_arsenal_retry_queued }
+			}
+			set_country_flag = HOK_KOR_arsenal_retry_queued
+			country_event = { id = HOK_KOR_democratic_arsenal.3 days = 7 }
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { var = HOK_KOR_arsenal_factories_pending value = 0 compare = greater_than } }
+				has_country_flag = HOK_KOR_arsenal_choice_confirmed
+				NOT = { has_country_flag = HOK_KOR_arsenal_news_sent }
+			}
+			set_country_flag = HOK_KOR_arsenal_news_sent
+			news_event = { id = HOK_KOR_democratic_arsenal.2 hours = 1 }
+		}
+		if = {
+			limit = {
+				NOT = { check_variable = { var = HOK_KOR_arsenal_factories_pending value = 0 compare = greater_than } }
+				NOT = { has_country_flag = HOK_KOR_arsenal_choice_confirmed }
+				NOT = { has_country_flag = HOK_KOR_arsenal_domestic_event_sent }
+			}
+			set_country_flag = HOK_KOR_arsenal_domestic_event_sent
+			country_event = { id = HOK_KOR_democratic_arsenal.1 hours = 1 }
+		}
+	}
+}
+
+#20261204_kpopmodder: Grant the single domestic option's four factories once before dispatching the world news.
+HOK_KOR_democratic_arsenal_confirm = {
+	if = {
+		limit = {
+			tag = KOR
+			has_country_flag = HOK_KOR_arsenal_started
+			has_country_flag = HOK_KOR_arsenal_domestic_event_sent
+			NOT = { has_country_flag = HOK_KOR_arsenal_choice_confirmed }
+			NOT = { check_variable = { var = HOK_KOR_arsenal_factories_pending value = 0 compare = greater_than } }
+		}
+		set_country_flag = HOK_KOR_arsenal_choice_confirmed
+		set_variable = { HOK_KOR_arsenal_factories_pending = 4 }
+		HOK_KOR_democratic_arsenal_continue = yes
+	}
+}
+
+#20261204_kpopmodder: Consume the one queued retry before attempting any retained grant again.
+HOK_KOR_democratic_arsenal_retry = {
+	clr_country_flag = HOK_KOR_arsenal_retry_queued
+	HOK_KOR_democratic_arsenal_continue = yes
+}

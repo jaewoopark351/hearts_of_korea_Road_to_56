@@ -1,0 +1,14 @@
+#20261205_kpopmodder: Register the selected HOK Korean factory photographs locally for the compatibility port.
+spriteTypes = {
+	#20261205_kpopmodder: Use project-owned AI Korean factory photographs for the arsenal declaration and world news.
+	spriteType = {
+		name = "GFX_HOK_KOR_democratic_arsenal_domestic"
+		texturefile = "gfx/event_pictures/HOK_KOR/democratic_arsenal/domestic.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_HOK_KOR_democratic_arsenal_news"
+		texturefile = "gfx/event_pictures/HOK_KOR/democratic_arsenal/news.dds"
+		noOfFrames = 1
+	}
+}
