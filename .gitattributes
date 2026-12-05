@@ -681,3 +681,7 @@ tools/hok_english_prose_review_lock.json text eol=crlf
 docs/upstream/hok-english-manchurian-alignment-20261206/** -text
 tools/english_manchurian_alignment.py text eol=lf
 tools/hok_english_manchurian_alignment_lock.json text eol=crlf
+
+#20261206_kpopmodder: Retain exact pinned alignment and prose-review lock bytes across fresh checkouts.
+tools/hok_english_alignment_lock.json text eol=crlf
+tools/hok_english_prose_review_lock.json text eol=crlf
