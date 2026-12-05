@@ -1,5 +1,9 @@
 # 런타임 소스와 편집 원본 안내
 
+**병무청 사진 후속:** 사건 사진 DDS와 출처 GFX를 수정·재생성·검증하기 전에 [입영통지서 그림 이식](implementation/2026-12-05-mma-callup-photo-update-port.md)과 [선택 입력](upstream/hok-mma-photo-update-20261205/README.md)을 읽는다. 기존35출력·과거핀을 보존한 뒤2파일만 정확한 후속으로 적용하며, 현재 사진은 옛 바닐라 행군 그림과 다르다.
+
+**2026-12-05 공산·파시즘 후속:** 보상·정신·소집·표시·그림과 생성 담당을 수정하거나 검증하기 전에 [후속 구현 기록](implementation/2026-12-05-hok-ideological-update-port.md)과 [선택 입력](upstream/hok-ideological-update-20261205/README.md)을 읽는다. 보상6개·기존정신4개·현지화16출력은 기존 조각에서 조립하며 원본의 분할 정신파일을 aggregate와 함께 복사하지 않는다. 신규14직접 파일과52정의를 소스 인덱스에 추가했다. `upstream_ideological_update.py`는 December 다음의 정확한 후속 출력·역변환·원장 소유자다. 과거 baseline과 source pin은 유지한다.
+
 **2026-12-05 콘텐츠 후속:** 병기창·시작 잠수함·변경된 중점 보상/이력/강대국 callback을 수정·재생성·검증하기 전에 [후속 구현 기록](implementation/2026-12-05-hok-december-update-port.md)과 [선택 입력](upstream/hok-december-update-20261205/README.md)을 읽는다. 공통 조립227출력·12,609조각은 유지하며,13개 신규 직접 파일과22개 정의의 대응을 소스 인덱스에 추가했다. 기존 `baseline_sha256`는 리팩터링 선조이므로 새 콘텐츠에 맞춰 갱신하지 않는다. 강대국 callback은 기존 writer와 `upstream_december_update.py`의 정확한 후속 변환 소유이며 직접 출력 편집 대상이 아니다.
 
 2026-12-03, Asia/Seoul. 원본 HOK와 편집 구조를 맞춘 뒤의 안내다. **런타임 텍스트·조각·도구·생성 담당을 수정하기 전에** 이 문서와 [구현·실제 검증 기록](implementation/2026-12-03-donor-aligned-refactoring.md)을 읽는다. [계획](plans/2026-12-03-project-refactoring-plan.md)의 원복 직후 상태와 후속 구현을 구분하며, 현재 요청의 작업 모드는 [AGENTS.md](../AGENTS.md)를 따른다.
@@ -82,3 +86,7 @@ python -B tools/build_integration_manifest.py --refactor-only --apply
 - 외부 입력·과거 자료를 다시 사용할 때는 [개발 자료 안내](HOK_DEVELOPMENT_ARTIFACT_ARCHIVE.md)를 읽는다. 활성 source cache는 고정 입력이며 시험 출력이 아니다.
 
 이번 기준 사본·검사·보고서는 `C:\hoi\test\hok-rt56-aligned-refactor-20261203-01\`에 있다. 원복 전 자료와 이번 소스·실행 결과를 구분한다. 기존 저장소 캐시는 미결 정리로 보존하며 릴리스가 별도로 승인되면 개발 원본·도구·시험 자료를 제외한 명시적 런타임 목록으로 패키지를 준비한다. manifest는 조립 목록이며 전체 공개 패키지 목록이 아니다.
+
+## 2026-12-05 영어 표현 정렬 후속
+
+일반판과 같은 원문을 쓰는 영어의 정렬123값을 수정·재생성·검증하기 전에는 [영어 정렬 구현](implementation/2026-12-05-english-alignment.md)과 [유지 입력](upstream/hok-english-alignment-20261205/README.md)을 읽는다. `tools/english_alignment.py`와 `tools/hok_english_alignment_lock.json`이 정확한 이전/최종 영어를 검사한다. 조립 대상10출력의21조각은 기존 경로에서 편집·조립하고 직접 출력5개도 같은 후속 계층으로 재현한다. 과거 lock·capsule과 manifest의 baseline은 보존한다. 출력만 수동 수정하거나 기존 source pin을 바꾸는 것으로 이 정렬을 우회하지 않는다. 실행 입구·언어·지리·gameplay 계약은 그대로이며 최신 UI 결과는 별도 미검증이다.

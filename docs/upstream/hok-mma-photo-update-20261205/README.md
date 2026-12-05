@@ -1,0 +1,19 @@
+# 2026-12-05 MMA enlistment-notice photo successor
+
+This capsule preserves a later, separately selected presentation update from read-only `C:\hoi\hearts_of_korea`, HEAD `c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c` plus its working tree. It changes only the shared event DDS and one explanatory GFX comment. The sprite `GFX_HOK_KOR_mma_callup_event_march`, texture path, event callers and all gameplay remain unchanged. Before modifying or validating this photo, read the [local implementation record](../../implementation/2026-12-05-mma-callup-photo-update-port.md), [asset source and credits](../../assets/mma-callup-update-20261205/README.md) and [development-artifact guide](../../HOK_DEVELOPMENT_ARTIFACT_ARCHIVE.md).
+
+| Location | Role |
+|---|---|
+| `source/gfx/` and `source/interface/` | Exact selected donor DDS/GFX outputs, SHA-256 `294a9e62ac518971c6d016bc8cead8171273d3b36ba3540a24e7d3c16100efe3` and `1b1291a64b474a782807b16ad93c6b443e480a68820f62a8a68e7c5b51f99c14` |
+| `compat_before/` | Exact original photo/GFX bytes from the preceding 35-output integration, SHA-256 `61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5` and `4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014` |
+| `documents/` | Exact current donor manifest, credits and incident record; their source-specific UI results are historical donor evidence, not RT56 observations |
+| [photo lock](../../../tools/hok_mma_photo_update_lock.json) | Seven input pins, the two-output allowlist, exact predecessor/current records, unchanged original-lock hash and pre-photo ledger hash |
+| [owning tool](../../../tools/upstream_ideological_update.py) | Original 35-output generation followed by the two-file photo overlay, full preflight and two-row provenance overlay |
+
+The selected central scene is AI-generated: three adult Korean men hold enlistment notices. It is not an authentic historical photograph. The inherited Paradox DDS frame, header and alpha retain their original credit and reuse basis. The original generated PNG, prompt and inactive conversion recipes are maintained in the [asset documentation](../../assets/mma-callup-update-20261205/README.md), rather than duplicated here. The earlier vanilla-march source and its provenance remain preserved in the [original ideological capsule](../hok-ideological-update-20261205/README.md) and asset history.
+
+The original `hok_ideological_update_lock.json`, its 35 output records, HOK donor pins, English translation pins and all original capsule bytes remain unchanged. `build_original_outputs()` still reproduces those original outputs. `build_outputs()` verifies that complete contract before applying only these two pinned successors. GFX non-comment tokens, DDS size/header and every alpha byte must remain identical. The separate asset review checks the retained frame and actual-size appearance.
+
+`--apply-photo` reads all 35 runtime files before writing. The two photo paths may contain only their exact original or revised bytes; the other 33 must already match. An unknown or missing file prevents all writes. A successful run writes only the pending photo paths and is idempotent. `--ledger-apply` remains a separate operation, changing only the two photo rows' output hashes and provenance notes on top of the preserved original ledger. The other 1,624 raw rows are retained byte-for-byte. No standard file reads, historical source pins or legacy writer guards are replaced.
+
+Temporary fixtures, backups and reports belong to `C:\hoi\test\hok-rt56-mma-photo-update-20261205-01\`. The compatibility base is `4578624bac41d8ae7db46aabb13e32ca5c38c27b`, RT56 manifest `5733458096425594575`, installed game metadata `Operation Postern v1.20.1.0.0fd1 (724a)`. These source/metadata checks do not establish in-game display or effect/save behavior.

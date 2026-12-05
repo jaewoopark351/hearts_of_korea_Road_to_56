@@ -19,6 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_COMPAT_REMOTE_FILE_ID = "3796816200"
 
 GENERATOR_CHECKS = (
+    #20261205_kpopmodder: Prove the current English alignment before exact historical ancestor checks.
+    ("Reviewed English alignment", "english_alignment.py", "--check"),
+    ("Reviewed English alignment provenance", "english_alignment.py", "--ledger-check"),
+    #20261205_kpopmodder: Check the exact ideological successor and its provenance before every unchanged historical gate.
+    ("Korean ideological rewards and callups", "upstream_ideological_update.py", "--check"),
+    ("Korean ideological update provenance", "upstream_ideological_update.py", "--ledger-check"),
     #20261205_kpopmodder: Check raw December outputs independently before any bounded ancestor reconstruction.
     ("Korean December arsenal and submarine update", "upstream_december_update.py", "--check"),
     ("Korean December update provenance", "upstream_december_update.py", "--ledger-check"),

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "source_root": "C:\\hoi\\hearts_of_korea",
+  "source_commit": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+  "source_kind": "reviewed-working-tree-snapshot",
+  "compatibility_base": "4578624bac41d8ae7db46aabb13e32ca5c38c27b",
+  "rt56_manifest": "5733458096425594575",
+  "game_metadata": "Operation Postern v1.20.1.0.0fd1 (724a)",
+  "snapshot": "docs/upstream/hok-mma-photo-update-20261205",
+  "original_lock": "tools/hok_ideological_update_lock.json",
+  "original_lock_sha256": "041d0199cd1f9fd248928d20065aa896c23885487516da4c33422bec23f09c75",
+  "input_files": {
+    "compat_before/gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds": {
+      "snapshot": "compat_before/gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+      "size": 147968,
+      "sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5"
+    },
+    "source/gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds": {
+      "snapshot": "source/gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+      "size": 147968,
+      "sha256": "294a9e62ac518971c6d016bc8cead8171273d3b36ba3540a24e7d3c16100efe3"
+    },
+    "compat_before/interface/HOK_KOR_mma_callup_event_pictures.gfx": {
+      "snapshot": "compat_before/interface/HOK_KOR_mma_callup_event_pictures.gfx",
+      "size": 298,
+      "sha256": "4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014"
+    },
+    "source/interface/HOK_KOR_mma_callup_event_pictures.gfx": {
+      "snapshot": "source/interface/HOK_KOR_mma_callup_event_pictures.gfx",
+      "size": 461,
+      "sha256": "1b1291a64b474a782807b16ad93c6b443e480a68820f62a8a68e7c5b51f99c14"
+    },
+    "documents/docs/data/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_MANIFEST.json": {
+      "snapshot": "documents/docs/data/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_MANIFEST.json",
+      "size": 50911,
+      "sha256": "a2044f3ffe9e141b262c97bb6ac7de453322fa239f4b18838d4f6c5005b3122e"
+    },
+    "documents/docs/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_CREDITS.md": {
+      "snapshot": "documents/docs/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_CREDITS.md",
+      "size": 18710,
+      "sha256": "bb18da9d39fea5d448ddea92e16561eb6d0a41cdf5ae129f3bb21489321e7743"
+    },
+    "documents/docs/incidents/2026-12-05-military-manpower-administration-callups.md": {
+      "snapshot": "documents/docs/incidents/2026-12-05-military-manpower-administration-callups.md",
+      "size": 38530,
+      "sha256": "7b257106f73c365fbad67de8750e2317ff8ecd6f30e2a8a217dfbc9521f90e5d"
+    }
+  },
+  "outputs": {
+    "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds": {
+      "before": {
+        "snapshot": "compat_before/gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+        "size": 147968,
+        "sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5"
+      },
+      "after": {
+        "snapshot": "source/gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+        "size": 147968,
+        "sha256": "294a9e62ac518971c6d016bc8cead8171273d3b36ba3540a24e7d3c16100efe3"
+      },
+      "classification": "ASSET_COPY",
+      "method": "Byte-identical selected donor photo/GFX successor; stable sprite and texture paths"
+    },
+    "interface/HOK_KOR_mma_callup_event_pictures.gfx": {
+      "before": {
+        "snapshot": "compat_before/interface/HOK_KOR_mma_callup_event_pictures.gfx",
+        "size": 298,
+        "sha256": "4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014"
+      },
+      "after": {
+        "snapshot": "source/interface/HOK_KOR_mma_callup_event_pictures.gfx",
+        "size": 461,
+        "sha256": "1b1291a64b474a782807b16ad93c6b443e480a68820f62a8a68e7c5b51f99c14"
+      },
+      "classification": "ADD",
+      "method": "Byte-identical selected donor photo/GFX successor; stable sprite and texture paths"
+    }
+  },
+  "ledger_before_sha256": "417d1a2d7123a309ba768bf562cb48d318fc0a92b7702f5bc5225db145823d92"
+}

@@ -21572,7 +21572,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "8f165f6197d85b488fdf9c5ff23eca6b92686b3476d19b48af8ffc5a508b67cb"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_cndp_state_development_l_english.yml",
@@ -21623,7 +21635,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "f5b2df9efe679f9fd7904c26fc6f76bb023e885ebcf26dcc67bd67d1df40f650"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_common_followup_l_english.yml",
@@ -22003,7 +22027,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "b98a8397c82ff9dad7151bcb0c36d7df347a5875314e08fd4143b4795204c914"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_democratic_intelligence_l_english.yml",
@@ -22054,7 +22090,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "c0b103778fe3bfda60cc6b473b3ddc33bdb9ae4a720cb4b87b8f32f6162fab76"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_democratic_support_l_english.yml",
@@ -22106,7 +22154,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "2b03755a3d4b7574197601b68163078450c12a8f6b8bcf408b717221ab3f461f"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_emergency_shipbuilding_l_english.yml",
@@ -22466,7 +22526,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "e9500c0d9798a3c1ad7feee6e9963e7fe1c1d4d99c3c28eac3cfa171edf4a899"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_manchurian_followup_l_english.yml",
@@ -22627,7 +22699,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "8af1ed3654fc686bac4b4d3f13d7603535133570b04eeb971969c7cbd290efb1"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_raids_l_english.yml",
@@ -22673,7 +22757,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "99a8347afae1dcf0202aef6169e7aa2ef3b53089bf71ed751b7cc3b3fd3c5499"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_royal_followup_l_english.yml",
@@ -22778,7 +22874,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "4218c684219cac36641baeb2d21b1c2832bb16d506cbc0a9a913e4cfcf188268"
+      }
     },
     {
       "path": "localisation/english/HOK_KOR_us_defense_l_english.yml",
@@ -23058,7 +23166,19 @@
           ]
         }
       },
-      "owner": "focus"
+      "owner": "focus",
+      "current_english_alignment": {
+        "date": "2026-12-05",
+        "update_id": "reviewed-english-alignment",
+        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-05-english-alignment.md",
+        "lock": "tools/hok_english_alignment_lock.json",
+        "entrypoint": "tools/english_alignment.py",
+        "historical_baseline_preserved": true,
+        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation",
+        "output_sha256": "b9df78286015ab895d066efc094b8c6cab6905fa1e3ecfc9103a10ab0172cef6"
+      }
     },
     {
       "path": "localisation/english/korea_ideas_l_english.yml",

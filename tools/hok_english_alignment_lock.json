@@ -1,0 +1,1608 @@
+{
+  "format": 1,
+  "revision": "2026-12-05-english-alignment-v1",
+  "snapshot": "docs/upstream/hok-english-alignment-20261205",
+  "rt56_manifest": "5733458096425594575",
+  "translation_source": {
+    "root": "C:\\hoi\\Hearts of Korea English Translation Anime Modder's Edition",
+    "head": "8f12d08001b99758dbb725fbf4476b6a61447909",
+    "source_kind": "reviewed-working-tree-snapshot",
+    "dirty": true
+  },
+  "rt56_source": {
+    "head": "4578624bac41d8ae7db46aabb13e32ca5c38c27b",
+    "source_kind": "reviewed-working-tree-snapshot"
+  },
+  "inputs": {
+    "translation/localisation/english/HOK_KOR_chinese_government_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_chinese_government_l_english.yml",
+      "sha256": "7542c073f1a5575ed67837d71f43a6b7ca6fda893092dca957f03f6011929ffd",
+      "size": 2524
+    },
+    "general-korean/localisation/korean/HOK_KOR_chinese_government_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_chinese_government_l_korean.yml",
+      "sha256": "130d6a779b4225dbb859dce002b4477eea8f8a89384a5caa6820f2f2ebe9639b",
+      "size": 2496
+    },
+    "translation/localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml",
+      "sha256": "8f165f6197d85b488fdf9c5ff23eca6b92686b3476d19b48af8ffc5a508b67cb",
+      "size": 1129
+    },
+    "general-korean/localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml",
+      "sha256": "1cfcfbcd3e49edffdbf54f5e58223b309c38d7e131d0d07ec2a0f9d7e4db9062",
+      "size": 1048
+    },
+    "translation/localisation/english/HOK_KOR_cndp_state_development_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_cndp_state_development_l_english.yml",
+      "sha256": "7b9cd8d1b8e23f574bc5458fa920ea65850fcb7ef1008d48300b2a3fc5e9b29e",
+      "size": 3940
+    },
+    "general-korean/localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml",
+      "sha256": "c6dd458ca87026e80fd4805806892de27f3f9f79dbbd2c70a57d9843a3941496",
+      "size": 4139
+    },
+    "translation/localisation/english/HOK_KOR_democratic_arsenal_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_arsenal_l_english.yml",
+      "sha256": "e14897ce52b1718316285b04780958bf63bdf18e74b65df00bacc06dd31a9ca2",
+      "size": 2572
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml",
+      "sha256": "5194b01f51b92c98a760ef8a86dae08194f915fbbfa10808f637633e9f2caf50",
+      "size": 2737
+    },
+    "translation/localisation/english/HOK_KOR_democratic_expansion_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_expansion_l_english.yml",
+      "sha256": "c044341e164410ecac67f7bfb6a13b8d242e3d59f340977c33775159345b63ef",
+      "size": 21617
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml",
+      "sha256": "68f132901e34dd4a5bd2fd3ccdaae3ebb60f0ae504dfb41dcaef843934f40d40",
+      "size": 20557
+    },
+    "translation/localisation/english/HOK_KOR_democratic_intelligence_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_intelligence_l_english.yml",
+      "sha256": "f2facb0b95a96cea17598049d2b8844f15ef29f7d5d5c5bfb29735afae5e6bff",
+      "size": 1453
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml",
+      "sha256": "6c1f3fdf3e40ad2a18a320c5e28b7a60a39b95412501320a80e5127888fa40a0",
+      "size": 1363
+    },
+    "translation/localisation/english/HOK_KOR_democratic_support_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_support_l_english.yml",
+      "sha256": "9a30aca53dbe8f3e0d002dc4ebf8a08c9dbd873e3bcf403084293ae05361b667",
+      "size": 3078
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_support_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_support_l_korean.yml",
+      "sha256": "19c940285e3976e46fb80d06723757099ce23748331011151ac5401935636189",
+      "size": 3128
+    },
+    "translation/localisation/english/HOK_KOR_industry_expansion_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_industry_expansion_l_english.yml",
+      "sha256": "884b849616397e3dcb48745b1d00c99ca71fb505b7bde4d01fbfc66152a5a2f9",
+      "size": 21248
+    },
+    "general-korean/localisation/korean/HOK_KOR_industry_expansion_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_industry_expansion_l_korean.yml",
+      "sha256": "fb2f94ce5740d00ce5e8201f6143c1957781cf216bd4cae8cc8f6f17e54f322a",
+      "size": 21075
+    },
+    "translation/localisation/english/HOK_KOR_mio_specializations_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_mio_specializations_l_english.yml",
+      "sha256": "8af1ed3654fc686bac4b4d3f13d7603535133570b04eeb971969c7cbd290efb1",
+      "size": 4163
+    },
+    "general-korean/localisation/korean/HOK_KOR_mio_specializations_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_mio_specializations_l_korean.yml",
+      "sha256": "40fbc5511406c29a787a7bd7d15e3ba1b04d5a4798f35d56c407b2b1baa56526",
+      "size": 3916
+    },
+    "translation/localisation/english/HOK_KOR_raids_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_raids_l_english.yml",
+      "sha256": "99a8347afae1dcf0202aef6169e7aa2ef3b53089bf71ed751b7cc3b3fd3c5499",
+      "size": 2569
+    },
+    "general-korean/localisation/korean/HOK_KOR_raids_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_raids_l_korean.yml",
+      "sha256": "d22d021c802464b85a0e65597fb6f06ca3855c47122c4234701c7de8d8fc7149",
+      "size": 2581
+    },
+    "translation/localisation/english/HOK_KOR_research_network_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_research_network_l_english.yml",
+      "sha256": "d933d18267345d01e0ab807e71c2b6f2e527fcbf4a05f7be6603e8bbd08777cb",
+      "size": 2719
+    },
+    "general-korean/localisation/korean/HOK_KOR_research_network_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_research_network_l_korean.yml",
+      "sha256": "b2dec32207278f22cf0ed2962359d34c4d2a613fb44b554acf90a7592074b17f",
+      "size": 2570
+    },
+    "translation/localisation/english/HOK_KOR_resource_prospecting_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_resource_prospecting_l_english.yml",
+      "sha256": "437f2ebf76414d10de0036e51e07ac9e7f9fb3017a55c4a719b5d4a8f1593861",
+      "size": 1320
+    },
+    "general-korean/localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml",
+      "sha256": "8a6c8dd889cf96d9dc58993a60bf86e549c46e05aaf871a7e307c0810a5ef89e",
+      "size": 1252
+    },
+    "translation/localisation/english/HOK_KOR_soyang_water_gates_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_soyang_water_gates_l_english.yml",
+      "sha256": "4218c684219cac36641baeb2d21b1c2832bb16d506cbc0a9a913e4cfcf188268",
+      "size": 3044
+    },
+    "general-korean/localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml",
+      "sha256": "70e24cddf22a25fdf2b44a413903008cdee769517a45d023f7c6628acd1ba7d5",
+      "size": 2946
+    },
+    "translation/localisation/english/HOK_KOR_state_split_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_state_split_l_english.yml",
+      "sha256": "3fd28c52a46da34c325c847d585ebe80e3527ebb22b183734277a163a244de29",
+      "size": 571
+    },
+    "general-korean/localisation/korean/HOK_KOR_state_split_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_state_split_l_korean.yml",
+      "sha256": "e17611595cee3d5cd0b3dcda2ec40f31b66f542baca4b7313842d8b2ab136b41",
+      "size": 573
+    },
+    "translation/localisation/english/korea_focus_l_english.yml": {
+      "snapshot": "translation/localisation/english/korea_focus_l_english.yml",
+      "sha256": "27e86495cacaa32676f7abdf7e4717f489daae6c75332aa63ed48f29d3ec9595",
+      "size": 109463
+    },
+    "general-korean/localisation/korean/korea_focus_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/korea_focus_l_korean.yml",
+      "sha256": "fabd8606551251937ebe5d9e3c73a03129abafa6e166bd5cd241bef739113deb",
+      "size": 120814
+    }
+  },
+  "outputs": {
+    "localisation/english/HOK_KOR_chinese_government_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_chinese_government_l_english.yml",
+        "sha256": "2330ce821cd2657a9af73851dc6ea4f1e7f4357322dfd4f4b723281448b460fd",
+        "size": 2598
+      },
+      "sha256": "c43d234dfbb3e5ab15a49afb2d21336d1ac4054f9987a0b901e95c00943f11b8",
+      "size": 2624,
+      "edits": {
+        "HOK_KOR_chinese_government_effect_tt": {
+          "version": "0",
+          "before": "Establish the §YFree Republic of Shandong§! in Shandong as §Ya Korean dominion§! and grant it cores on mainland China.\\nSecure eligible §Yfootholds in Shandong and Qingdao§! and §Yall eligible mainland territory owned by the Shandong warlord§! as founding territory, regardless of democratic support.\\nOther Chinese countries contribute additional states connected by land to the founding territory according to their democratic support when the focus completes, up to §Y90%§!. Existing Shandong and Qingdao footholds count against their original owner's territorial allocation.\\nFor each country that actually contributes territory, the same support-based defection share applies to its army, navy, air force, stockpiled equipment and fuel. Existing commanders are excluded from the defections. Equipment, convoys and fuel left behind by a Shandong warlord that disappears through full integration are discarded.\\nExisting airfields needed for air-force defections are secured first. If no usable airfield is available in the territory to be integrated, a level 1 airfield is established at the new government's foothold.\\n§YTerritory owned or controlled by Korea, Japan or Japanese subjects, and Manchuria§! will not be transferred.\\nKorea gains war goals against all existing designated targets: China, Communist China and 14 warlords. Declaring or joining wars follows the normal diplomatic rules.",
+          "after": "Establish the §YFree Republic of Shandong§! in Shandong as §Ya Korean dominion§! and grant it cores on mainland China.\\nSecure eligible §Yfootholds in Shandong and Qingdao§! and §Yall eligible mainland territory owned by the Shandong warlord§! as founding territory, regardless of democratic support.\\nOther Chinese countries contribute additional states connected by land to the founding territory according to their democratic support when the focus completes, up to §Y90%§!. Existing Shandong and Qingdao footholds count against their original owner's territorial allocation.\\nFor each country that actually contributes territory, the same support-based defection share applies to its army, navy, air force, stockpiled equipment and fuel. Existing commanders are excluded from the defections. Any remaining equipment, convoys and fuel belonging to the Shandong warlord state are discarded if it ceases to exist through full integration.\\nExisting airfields needed for air-force defections are secured first. If no usable airfield is available in the territory to be integrated, a level 1 airfield is established at the new government's foothold.\\n§YTerritory owned or controlled by Korea, Japan or Japanese subjects, and Manchuria§! will not be transferred.\\nKorea gains war goals against all existing designated targets: China, Communist China and 14 warlords. Declaring or joining wars follows the normal diplomatic rules.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml",
+        "sha256": "c1cc960404be1186a1346a6f5feac8b829f97b7a78054c5fcedcf3f916b14555",
+        "size": 1036
+      },
+      "sha256": "8f165f6197d85b488fdf9c5ff23eca6b92686b3476d19b48af8ffc5a508b67cb",
+      "size": 1129,
+      "edits": {
+        "HOK_KOR_civilian_nuclear_investment": {
+          "version": "0",
+          "before": "Civilian Reactor Investment",
+          "after": "Investment in Civilian Nuclear Reactors",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_civilian_nuclear_investment_desc": {
+          "version": "0",
+          "before": "Our growing factories and cities need a reliable supply of electricity. Long-term investment in reactor design and operator training will turn the results of nuclear research into civilian power stations.",
+          "after": "Our expanding factories and cities need a reliable supply of electricity. We will invest over the long term in reactor design and training operating personnel, so that the results of nuclear research lead to the construction of civilian power stations.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_civilian_nuclear_technology_tt": {
+          "version": "0",
+          "before": "§YReactor Construction Technology§! will be acquired, allowing us to construct §YCivilian Reactors§!.",
+          "after": "Gain §YCivilian Nuclear Reactor Construction Technology§!, allowing us to build §YCivilian Nuclear Reactors§!.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_fission_chain_reaction_experiments_desc": {
+          "version": "0",
+          "before": "University physicists are examining nuclear fission. We must assemble experimental equipment and research materials to test whether a chain reaction is possible, and establish the foundations for further atomic research.",
+          "after": "The university's physics researchers are examining nuclear fission. We must gather experimental equipment and research materials to establish whether a chain reaction is possible and lay the foundations for research into nuclear energy.",
+          "basis": "identical-current-Korean-source"
+        },
+        "commercial_nuclear_reactor_tech": {
+          "version": "0",
+          "before": "Civilian Reactor Construction Technology",
+          "after": "Civilian Nuclear Reactor Construction Technology",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_cndp_state_development_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_cndp_state_development_l_english.yml",
+        "sha256": "69a618b266361e4da6c77e53332b763fdef3c6daa48d8323aa4a42bfaeccaa83",
+        "size": 4124
+      },
+      "sha256": "f5b2df9efe679f9fd7904c26fc6f76bb023e885ebcf26dcc67bd67d1df40f650",
+      "size": 4164,
+      "edits": {
+        "HOK_KOR_cndp_develop_chungcheongbuk": {
+          "version": "0",
+          "before": "Develop North Chungcheong",
+          "after": "Develop Chungcheongbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_chungcheongbuk_desc": {
+          "version": "0",
+          "before": "Promote development around Cheongju to strengthen North Chungcheong's urban foundations.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Strengthen Chungcheongbuk's urban base through regional development centred on Cheongju.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_chungcheongnam": {
+          "version": "0",
+          "before": "Develop South Chungcheong",
+          "after": "Develop Chungcheongnam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_chungcheongnam_desc": {
+          "version": "0",
+          "before": "Support inland centres, including Jochiwon, to expand South Chungcheong's development capacity.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Expand Chungcheongnam's scope for development by supporting growth in inland centres, including Jochiwon.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_gangwon_desc": {
+          "version": "0",
+          "before": "Support east-coast towns and inland resource centres to expand Gangwon's development capacity.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Expand Gangwon's scope for development by supporting growth in east-coast cities and inland resource centres.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_gyeongsangbuk": {
+          "version": "0",
+          "before": "Develop North Gyeongsang",
+          "after": "Develop Gyeongsangbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_gyeongsangbuk_desc": {
+          "version": "0",
+          "before": "Support industrial centres, including Pohang, to expand North Gyeongsang's development capacity.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Expand Gyeongsangbuk's scope for development by supporting growth in industrial centres, including Pohang.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_gyeongsangnam": {
+          "version": "0",
+          "before": "Develop South Gyeongsang",
+          "after": "Develop Gyeongsangnam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_gyeongsangnam_desc": {
+          "version": "0",
+          "before": "Promote development around Masan and Ulsan to support South Gyeongsang's growing towns.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Support urban growth in Gyeongsangnam through regional development centred on Masan and Ulsan.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hamgyeongbuk": {
+          "version": "0",
+          "before": "Develop North Hamgyeong",
+          "after": "Develop Hamgyeongbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hamgyeongbuk_desc": {
+          "version": "0",
+          "before": "Support Najin and northern industrial centres to strengthen North Hamgyeong's development base.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Strengthen Hamgyeongbuk's urban base by supporting growth in Najin and northern industrial centres.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hamgyeongnam": {
+          "version": "0",
+          "before": "Develop South Hamgyeong",
+          "after": "Develop Hamgyeongnam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hamgyeongnam_desc": {
+          "version": "0",
+          "before": "Support industrial growth around Hamhung to strengthen South Hamgyeong's development base. This project cannot begin unless additional capacity can be demonstrated within the factory construction limits.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Strengthen Hamgyeongnam's development base by supporting industrial growth around Hamheung. The project cannot begin unless additional building space can be gained within the limits for each factory type.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hwanghaebuk": {
+          "version": "0",
+          "before": "Develop North Hwanghae",
+          "after": "Develop Hwanghaebuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hwanghaebuk_desc": {
+          "version": "0",
+          "before": "Promote development around Sariwon to strengthen North Hwanghae's urban foundations.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Strengthen Hwanghaebuk's urban base through development centred on Sariwon.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hwanghaenam": {
+          "version": "0",
+          "before": "Develop South Hwanghae",
+          "after": "Develop Hwanghaenam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_hwanghaenam_desc": {
+          "version": "0",
+          "before": "Expand development capacity around Haeju to support South Hwanghae's growth. This project cannot begin unless additional capacity can be demonstrated within the factory construction limits.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Support growth in Hwanghaenam by expanding the scope for development in Haeju and the surrounding area. The project cannot begin unless additional building space can be gained within the limits for each factory type.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_jeollabuk": {
+          "version": "0",
+          "before": "Develop North Jeolla",
+          "after": "Develop Jeollabuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_jeollabuk_desc": {
+          "version": "0",
+          "before": "Support the growth of Gunsan and inland centres to strengthen North Jeolla's development base.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Expand Jeollabuk's development base by supporting growth in Gunsan and inland centres.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_jeollanam": {
+          "version": "0",
+          "before": "Develop South Jeolla",
+          "after": "Develop Jeollanam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_jeollanam_desc": {
+          "version": "0",
+          "before": "Support coastal centres, including Mokpo, to lay the foundations for South Jeolla's growth.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Strengthen Jeollanam's development base by supporting growth in coastal centres, including Mokpo.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_pyeonganbuk": {
+          "version": "0",
+          "before": "Develop North Pyeongan",
+          "after": "Develop Pyeonganbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_pyeonganbuk_desc": {
+          "version": "0",
+          "before": "Develop Unsan and industrial centres in the northern interior to expand North Pyeongan's development capacity. This project cannot begin unless additional capacity can be demonstrated within the factory construction limits.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Expand Pyeonganbuk's scope for development by developing industrial centres in Unsan and the northern interior. The project cannot begin unless additional building space can be gained within the limits for each factory type.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_pyeongannam": {
+          "version": "0",
+          "before": "Develop South Pyeongan",
+          "after": "Develop Pyeongannam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_develop_pyeongannam_desc": {
+          "version": "0",
+          "before": "Support industrial centres, including Anju, to strengthen South Pyeongan's development base.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "after": "Expand Pyeongannam's development base by supporting growth in industrial centres, including Anju.\\n\\n$HOK_KOR_cndp_project_rules$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_developed_v1": {
+          "version": "0",
+          "before": "The state's national development project is complete",
+          "after": "This state's national development project is complete",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_cndp_meaningful_space": {
+          "version": "0",
+          "before": "There must be room to expand factory construction capacity.",
+          "after": "There must be demonstrable room to expand factory building space.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_democratic_arsenal_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_democratic_arsenal_l_english.yml",
+        "sha256": "6b49b778487f5e68b7c33c13eef8b14b5e5852fc6c9862b506b6a7bc4042ab51",
+        "size": 2726
+      },
+      "sha256": "1ff83330f718083f3be71177a4e0fcc3373c4f71d430005742f3b2647e53afd1",
+      "size": 2719,
+      "edits": {
+        "HOK_KOR_democratic_arsenal.1.a": {
+          "version": "0",
+          "before": "We shall become Asia's arsenal of democracy.",
+          "after": "We will become Asia's arsenal of democracy.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_arsenal.1.desc": {
+          "version": "0",
+          "before": "Freedom cannot be defended by declarations alone. If we have the will to defend democracy, we must also have the rifles and guns to sustain it.\\n\\nThe Republic of Korea can no longer simply wait for other countries' weapons and goodwill. We must equip factories across the country with new machinery and use our own skill and labour to forge the weapons that will defend our freedom.\\n\\nIf democracy in Asia must fight, the factories of the Republic of Korea will sustain their struggle.",
+          "after": "Freedom cannot be defended by declarations alone. If we have the will to defend democracy, we must also have the rifles and artillery to back that resolve.\\n\\nThe Republic of Korea can no longer simply wait for other countries' weapons and goodwill. We must equip factories across the country with new production machinery and use our own technology and labour to make the weapons that will defend freedom.\\n\\nIf democracy in Asia must fight, the factories of the Republic of Korea will sustain that struggle.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_arsenal.2.a": {
+          "version": "0",
+          "before": "Asia's freedom has found its steel.",
+          "after": "Freedom in Asia now has steel behind it.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_arsenal.2.desc": {
+          "version": "0",
+          "before": "The Republic of Korea has declared itself 'Asia's arsenal of democracy', announcing a major expansion of its armaments industry. Furnaces blaze in factories across the country as workers and engineers produce the rifles and guns that will defend freedom.\\n\\n'If dictatorship threatens peace by force of arms, democracy too must have the steel to defend itself.' The Korean government's declaration has echoed across an Asia burdened by imperial expansion. The republic's resolve to cease entrusting its fate to the goodwill of the great powers is now taking shape in steel and gunpowder.\\n\\nThe ringing hammers of the Republic of Korea's factories are a pledge to Asia's freedom. When democracy must fight, the weapons to sustain that struggle will be forged here.",
+          "after": "The Republic of Korea has declared itself ‘Asia's Arsenal of Democracy’, announcing a major arms industry expansion. In factories nationwide, furnaces blaze as workers and engineers make rifles and artillery to defend freedom.\\n\\n‘If dictatorship threatens peace by force of arms, democracy too needs steel to defend itself.’ The Korean government's declaration echoed across Asia, crushed by imperial expansion. The republic's resolve to stop entrusting its fate to the great powers' goodwill now takes shape in steel and gunpowder.\\n\\nThe ringing of hammers in Korean factories is a pledge to freedom in Asia. When democracy must fight, the weapons to sustain its struggle will be made here.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_arsenal_event_tt": {
+          "version": "0",
+          "before": "Add §Y4§! more military factories across several regions of our homeland.\\nOnce they have been placed, the §YAsia's Arsenal of Democracy§! news event will fire.\\n$HOK_KOR_democratic_arsenal_pending_tt$",
+          "after": "Adds §Y4§! additional military factories, spread across several regions of the country.\\nOnce they have all been placed, the news event §YAsia's Arsenal of Democracy§! will fire.\\n$HOK_KOR_democratic_arsenal_pending_tt$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_arsenal_focus_tt": {
+          "version": "0",
+          "before": "Add §Y6§! military factories across several regions of our homeland.\\nOnce they have been placed, the §YAsia's Arsenal of Democracy§! event will fire. Selecting its option grants §Y4§! additional military factories.\\n$HOK_KOR_democratic_arsenal_pending_tt$",
+          "after": "Adds §Y6§! military factories, spread across several regions of the country.\\nOnce they have all been placed, the event §YAsia's Arsenal of Democracy§! will fire. Select its option to receive §Y4§! additional military factories.\\n$HOK_KOR_democratic_arsenal_pending_tt$",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_arsenal_pending_tt": {
+          "version": "0",
+          "before": "Factories that cannot be placed will be added in turn once domestic territory and construction space are secured.",
+          "after": "Factories that cannot be placed will be added in stages as domestic regions and building space become available.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_democratic_expansion_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_democratic_expansion_l_english.yml",
+        "sha256": "dfb3afff3aa07b0309b2a60a65d0deaace7628643f06eb58f1c1af0555553b6f",
+        "size": 21587
+      },
+      "sha256": "b98a8397c82ff9dad7151bcb0c36d7df347a5875314e08fd4143b4795204c914",
+      "size": 21540,
+      "edits": {
+        "HOK_KOR_technical_civic_schools_desc": {
+          "version": "0",
+          "before": "We will teach people to read a machine's gauges and understand their rights as citizens.\\nRequires ownership and full control of Gyeonggi, both Jeolla states and both Chungcheong states. Gyeonggi, North Jeolla and South Chungcheong need building space; each gains two building slots and two civilian factories. Grants one 25% electronics research bonus.",
+          "after": "We will teach gauge reading alongside civic rights.\\nRequires ownership and full control of Gyeonggi, both Jeolla states and both Chungcheong states. Gyeonggi, Jeollabuk and Chungcheongnam need building space; each gains 2 building slots and 2 civilian factories. Grants one 25% electronics research bonus.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_democratic_intelligence_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_democratic_intelligence_l_english.yml",
+        "sha256": "2ae53e05575f767ba079cec3dcf381afcce88a8424d95ed21703a8415d0553ae",
+        "size": 1501
+      },
+      "sha256": "c0b103778fe3bfda60cc6b473b3ddc33bdb9ae4a720cb4b87b8f32f6162fab76",
+      "size": 1552,
+      "edits": {
+        "HOK_KOR_expand_secret_intelligence_service_desc": {
+          "version": "0",
+          "before": "Diplomatic reports and newspaper articles alone cannot tell us everything about events in Asia. We need contacts who understand local conditions and specialist departments for codebreaking, signals interception and covert operations. Our government will bring these scattered intelligence activities together in a secret intelligence service, identifying threats beyond our borders before they reach us and maintaining reliable networks overseas.",
+          "after": "We cannot understand the situation in Asia from diplomatic reports and newspaper articles alone. We must recruit contacts who know local conditions and establish specialist departments for codebreaking, communications interception and covert operations. Our government will consolidate its scattered intelligence activities in the Secret Intelligence Service, so that we can identify threats beyond our borders early and run a reliable overseas intelligence network.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_secret_intelligence_service_idea_desc": {
+          "version": "0",
+          "before": "Reports from overseas missions and local contacts pass through the desks of translators and analysts before informing the government's decisions. The Secret Intelligence Service brings together communications and cryptographic specialists, operatives who know local conditions, and the networks that carry their supplies. Dangerous operations can now be prepared more carefully, while reliable contact is maintained with those abroad who share our aims.",
+          "after": "Reports from diplomatic missions and contacts abroad pass across the desks of translators and analysts before informing government decisions. The Secret Intelligence Service brings together technicians working with codes and communications, operatives familiar with local conditions and a network of contacts transporting supplies within a single organisation. We can now prepare dangerous operations more carefully and maintain uninterrupted contact with like-minded people overseas.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_democratic_support_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_democratic_support_l_english.yml",
+        "sha256": "4458abacd00afc1f1e31583d695c36e56916434b0695fb8db6c50e656d93eeb8",
+        "size": 3024
+      },
+      "sha256": "2b03755a3d4b7574197601b68163078450c12a8f6b8bcf408b717221ab3f461f",
+      "size": 3178,
+      "edits": {
+        "HOK_KOR_democratic_support_category_desc": {
+          "version": "0",
+          "before": "Printing presses that produce a free newspaper and civic groups that meet in secret need funds as well as conviction. We will help democrats in China and Japan continue their work.",
+          "after": "Printing houses that publish independent newspapers and civic groups that meet in secret need funding as much as conviction. We will support democrats in China and Japan so that they can continue their work.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_support_china_effect_tt": {
+          "version": "0",
+          "before": "Grant §Y$KOR_democrat_sponsored_by_korea$§! for §Y180 days§! to all existing countries among China, Communist China and the 14 designated warlords.\\nRecipients:\\n$CHI$·$PRC_communism$·$SHX$·$GXC$\\n$YUN$·$XSM$·$SIK$·$GDC$\\n$SND$·$SIC$·$NXM$·$GSM$\\n$XIC_neutrality$·$KHM$·$KUM$·$HBC$\\nDaily democratic support in each recipient: §G+0.10§!\\nCan be repeated after the support expires.",
+          "after": "Grants all existing countries among China, Communist China and the 14 warlord states §Y$KOR_democrat_sponsored_by_korea$§! for §Y180 days§!.\\nRecipients:\\n$CHI$·$PRC_communism$·$SHX$·$GXC$\\n$YUN$·$XSM$·$SIK$·$GDC$\\n$SND$·$SIC$·$NXM$·$GSM$\\n$XIC_neutrality$·$KHM$·$KUM$·$HBC$\\nDaily democracy support in each recipient country: §G+0.10§!\\nCan be repeated after support ends.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_support_china_no_existing_support_tt": {
+          "version": "0",
+          "before": "No existing Chinese recipient has ongoing democratic support",
+          "after": "None of the existing Chinese recipient countries is currently receiving support for democrats",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_support_china_recipient_exists_tt": {
+          "version": "0",
+          "before": "At least one designated Chinese recipient exists",
+          "after": "At least one designated Chinese recipient country exists",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_support_japan_effect_tt": {
+          "version": "0",
+          "before": "Grant §Y$KOR_democrat_sponsored_by_korea$§! to [JAP.GetName] for §Y180 days§!.\\nDaily democratic support: §G+0.10§!\\nCan be repeated after the support expires.",
+          "after": "Grants [JAP.GetName] §Y$KOR_democrat_sponsored_by_korea$§! for §Y180 days§!.\\nDaily democracy support: §G+0.10§!\\nCan be repeated after support ends.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_democratic_support_japan_no_existing_support_tt": {
+          "version": "0",
+          "before": "Japan has no ongoing democratic support",
+          "after": "Japan is not currently receiving support for democrats",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_support_democracy_in_china_desc": {
+          "version": "0",
+          "before": "We will fund leaflets distributed beyond the reach of warlord censorship and support local democratic organisations. Even in a China divided among rival factions, the voices of those who want a free government must not be silenced.\\n\\nAll existing designated recipients are supported together. If any recipient still has earlier support, another payment must wait until that support expires. Countries that appear after support begins are included from the next payment onwards. Once granted, support lasts for its remaining duration despite changes of government or diplomatic relations; it cannot be cancelled or refunded.",
+          "after": "We will fund leaflets distributed beyond the reach of warlord censorship and local democratic organisations. Even in a China divided among rival factions, we must ensure that those who hope for a free government do not lose their voice.\\n\\nAll designated countries that currently exist receive support at the same time. If any recipient still has existing support, further support cannot be provided until that support expires. Countries that emerge while support is ongoing will be included from the next round of support. Once begun, support remains in place for its remaining duration even if governments or diplomatic relations change, and cannot be cancelled or refunded.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_support_democracy_in_japan_desc": {
+          "version": "0",
+          "before": "We will send funds to Japanese journalists and civic groups who resist censorship. Those seeking to restore a free parliament and the rights of citizens must not be left isolated.\\n\\nIf Japan still has earlier support, another payment must wait until that support expires. Once granted, support lasts for its remaining duration despite changes of government or diplomatic relations; it cannot be cancelled or refunded.",
+          "after": "We will provide funding for Japanese journalists and civic groups who oppose censorship. We must help those seeking to restore a free parliament and civil rights so that they do not become isolated.\\n\\nIf Japan still has existing support, further support cannot be provided until that support expires. Once begun, support remains in place for its remaining duration even if governments or diplomatic relations change, and cannot be cancelled or refunded.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_industry_expansion_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_industry_expansion_l_english.yml",
+        "sha256": "2987120f22ae649c8e08cd738579291a36f551e94cd3d81d8d6dc4047c41420e",
+        "size": 21418
+      },
+      "sha256": "e9500c0d9798a3c1ad7feee6e9963e7fe1c1d4d99c3c28eac3cfa171edf4a899",
+      "size": 21328,
+      "edits": {
+        "HOK_KOR_chungcheong_industry_project": {
+          "version": "0",
+          "before": "Invest in South Chungcheong Component Factories",
+          "after": "Invest in Chungcheongnam Component Factories",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_chungcheong_industry_project_desc": {
+          "version": "0",
+          "before": "Even a large factory's assembly line stops when one small component is late. We shall expand machining and delivery facilities in South Chungcheong, making the parts that must arrive before the finished products can.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of South Chungcheong and room to build a civilian factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! civilian factory in South Chungcheong.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a civilian factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "after": "Even a large factory's assembly line stops when one small component is late. We shall expand machining and delivery facilities in Chungcheongnam, making the parts that must arrive before the finished products can.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of Chungcheongnam and room to build a civilian factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! civilian factory in Chungcheongnam.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a civilian factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_chungcheong_supplier_network_desc": {
+          "version": "0",
+          "before": "Even a large factory waits for small components. We shall prepare Chungcheong's component supply network, then build civilian factories through separate investment projects in South Chungcheong and North Chungcheong to link production across the country.",
+          "after": "Even a large factory waits for small components. We shall prepare Chungcheong's component supply network, then build civilian factories through separate investment projects in Chungcheongnam and Chungcheongbuk to link production across the country.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_chungcheongbuk_industry_project": {
+          "version": "0",
+          "before": "Invest in North Chungcheong Component Factories",
+          "after": "Invest in Chungcheongbuk Component Factories",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_chungcheongbuk_industry_project_desc": {
+          "version": "0",
+          "before": "Even a large factory's assembly line stops when one small component is late. We shall expand machining and delivery facilities in North Chungcheong, making the parts that must arrive before the finished products can.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of North Chungcheong and room to build a civilian factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! civilian factory in North Chungcheong.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a civilian factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "after": "Even a large factory's assembly line stops when one small component is late. We shall expand machining and delivery facilities in Chungcheongbuk, making the parts that must arrive before the finished products can.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of Chungcheongbuk and room to build a civilian factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! civilian factory in Chungcheongbuk.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a civilian factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_gyeongsang_export_workshops_desc": {
+          "version": "0",
+          "before": "Alongside export cargo, we need ships to carry it. We shall link Gyeongsang's ports and industrial base, then expand construction capacity through separate dockyard investment projects in South Gyeongsang and North Gyeongsang.",
+          "after": "Alongside export cargo, we need ships to carry it. We shall link Gyeongsang's ports and industrial base, then expand construction capacity through separate dockyard investment projects in Gyeongsangnam and Gyeongsangbuk.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_gyeongsang_shipbuilding_project": {
+          "version": "0",
+          "before": "Invest in South Gyeongsang Export Dockyards",
+          "after": "Invest in Gyeongsangnam Export Dockyards",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_gyeongsang_shipbuilding_project_desc": {
+          "version": "0",
+          "before": "A shipbuilding contract remains merely paperwork awaiting delivery if there is no room to assemble the hull. We shall provide space in South Gyeongsang to build the ships described in those contracts.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of South Gyeongsang, a coastal state, and room to build a dockyard there. After §Y90 days§!, adds §G1§! building slot and §G1§! dockyard in South Gyeongsang.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a dockyard or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "after": "A shipbuilding contract remains merely paperwork awaiting delivery if there is no room to assemble the hull. We shall provide space in Gyeongsangnam to build the ships described in those contracts.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of Gyeongsangnam, a coastal state, and room to build a dockyard there. After §Y90 days§!, adds §G1§! building slot and §G1§! dockyard in Gyeongsangnam.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a dockyard or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_gyeongsangbuk_shipbuilding_project": {
+          "version": "0",
+          "before": "Invest in North Gyeongsang Export Dockyards",
+          "after": "Invest in Gyeongsangbuk Export Dockyards",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_gyeongsangbuk_shipbuilding_project_desc": {
+          "version": "0",
+          "before": "A shipbuilding contract remains merely paperwork awaiting delivery if there is no room to assemble the hull. We shall provide space in North Gyeongsang to build the ships described in those contracts.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of North Gyeongsang, a coastal state, and room to build a dockyard there. After §Y90 days§!, adds §G1§! building slot and §G1§! dockyard in North Gyeongsang.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a dockyard or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "after": "A shipbuilding contract remains merely paperwork awaiting delivery if there is no room to assemble the hull. We shall provide space in Gyeongsangbuk to build the ships described in those contracts.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of Gyeongsangbuk, a coastal state, and room to build a dockyard there. After §Y90 days§!, adds §G1§! building slot and §G1§! dockyard in Gyeongsangbuk.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a dockyard or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_pyeongan_industry_project": {
+          "version": "0",
+          "before": "Invest in South Pyeongan Machine Factories",
+          "after": "Invest in Pyeongannam Machine Factories",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_pyeongan_industry_project_desc": {
+          "version": "0",
+          "before": "Growing arms orders will not turn drawings into deliveries without enough machine tools and workshops. We shall expand machining facilities and workshops in South Pyeongan, turning designs into arms production.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of South Pyeongan and room to build a military factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! military factory in South Pyeongan.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a military factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "after": "Growing arms orders will not turn drawings into deliveries without enough machine tools and workshops. We shall expand machining facilities and workshops in Pyeongannam, turning designs into arms production.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of Pyeongannam and room to build a military factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! military factory in Pyeongannam.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a military factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_pyeongan_machine_workshops_desc": {
+          "version": "0",
+          "before": "We shall put Pyeongan's machining skills to work in arms production. Separate investment projects in South Pyeongan and North Pyeongan each build a military factory. Each project costs 150 Political Power and occupies no civilian factories.",
+          "after": "We shall put Pyeongan's machining skills to work in arms production. Separate investment projects in Pyeongannam and Pyeonganbuk each build a military factory. Each project costs 150 Political Power and occupies no civilian factories.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_pyeonganbuk_industry_project": {
+          "version": "0",
+          "before": "Invest in North Pyeongan Machine Factories",
+          "after": "Invest in Pyeonganbuk Machine Factories",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_pyeonganbuk_industry_project_desc": {
+          "version": "0",
+          "before": "Growing arms orders will not turn drawings into deliveries without enough machine tools and workshops. We shall expand machining facilities and workshops in North Pyeongan, turning designs into arms production.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of North Pyeongan and room to build a military factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! military factory in North Pyeongan.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a military factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "after": "Growing arms orders will not turn drawings into deliveries without enough machine tools and workshops. We shall expand machining facilities and workshops in Pyeonganbuk, turning designs into arms production.\\n\\nCosts §Y150§! Political Power and occupies no civilian factories. Requires ownership and full control of Pyeonganbuk and room to build a military factory there. After §Y90 days§!, adds §G1§! building slot and §G1§! military factory in Pyeonganbuk.\\n\\nCancelled if ownership or full control of the project state is lost, if there is no longer room for a military factory or if Korea capitulates. Costs are not refunded. Can be repeated after completion or cancellation if the conditions are met and the cost is paid again.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "THREE_WAY_MERGE"
+    },
+    "localisation/english/HOK_KOR_mio_specializations_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_mio_specializations_l_english.yml",
+        "sha256": "60f8011efbd5ff9c5a220ac01af97076a1fda76ba64c53fa0bd6e69a36df4735",
+        "size": 3965
+      },
+      "sha256": "8af1ed3654fc686bac4b4d3f13d7603535133570b04eeb971969c7cbd290efb1",
+      "size": 4163,
+      "edits": {
+        "HOK_KOR_mio_specialization_purchase_tt": {
+          "version": "0",
+          "before": "This military industrial organisation trait becomes available for selection. Once its prerequisite traits have been acquired, it must be purchased separately using the organisation's trait points.",
+          "after": "This Military Industrial Organisation trait becomes available for selection. After acquiring the prerequisite traits, you must select it separately by spending the organisation's trait points.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_daehan_escort_sonar": {
+          "version": "0",
+          "before": "Escort Sonar System",
+          "after": "Sonar Systems for Escorts",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_daehan_escort_sonar_desc": {
+          "version": "0",
+          "before": "Design escort sonar equipment and depth charge coverage together to find and attack submarines.",
+          "after": "Design escort ships' underwater detection equipment and depth-charge deployment areas together so they can locate and attack submarines.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_daewoo_heavy_gun_mounts": {
+          "version": "0",
+          "before": "Heavy Gun Turret Supports",
+          "after": "Large-Calibre Turret Supports",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_daewoo_heavy_gun_mounts_desc": {
+          "version": "0",
+          "before": "Reinforce the supporting structures and ammunition feeds of heavy main guns to improve capital ship firepower.",
+          "after": "Reinforce the supporting structures and ammunition feed mechanisms of large-calibre main guns to increase the firepower of capital ships.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_daewoo_standardized_parts_desc": {
+          "version": "0",
+          "before": "Standardise chassis and drivetrain components to simplify assembly and make replacement parts more reliable in the field.",
+          "after": "Standardise the specifications of chassis and drivetrain components to streamline assembly and improve the reliability of replacement parts in the field.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_doosan_mobile_powertrain": {
+          "version": "0",
+          "before": "Mobile Warfare Powertrain",
+          "after": "Powertrains for Mobile Warfare",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_doosan_mobile_powertrain_desc": {
+          "version": "0",
+          "before": "Improve the transfer of power through engines and transmissions so that vehicles can maintain their speed during mobile warfare.",
+          "after": "Improve power transmission through the gearbox and engine to sustain speed in mobile warfare.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_gms_torpedo_fire_control_desc": {
+          "version": "0",
+          "before": "Improve fire control systems so that torpedo firing solutions can be calculated quickly during both long-range cruising and high-speed raids.",
+          "after": "Improve fire-control systems to calculate torpedo firing solutions rapidly during both long-range cruising and high-speed raids.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_gukgun_rifle_tooling": {
+          "version": "0",
+          "before": "Precision Rifle Tooling",
+          "after": "Precision Rifle Machining",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_gukgun_rifle_tooling_desc": {
+          "version": "0",
+          "before": "Improve barrel and action machining standards to increase infantry sustained firepower.",
+          "after": "Improve machining standards for barrels and actions to increase the infantry's ability to sustain fire.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_hanhwa_artillery_ammunition_desc": {
+          "version": "0",
+          "before": "Reduce manufacturing variation in shells and propellant charges to improve effective field artillery firepower.",
+          "after": "Reduce manufacturing variations in shells and propellant charges to improve the effective firepower of field artillery.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_hanjin_long_range_navigation_desc": {
+          "version": "0",
+          "before": "Standardise navigation equipment and fuel allocation for long-distance flights to extend operational range.",
+          "after": "Standardise navigation equipment and fuel allocation for long-distance flights to extend the operational radius.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_hyundai_carrier_assembly": {
+          "version": "0",
+          "before": "Modular Carrier Construction",
+          "after": "Carrier Block Construction",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_hyundai_carrier_assembly_desc": {
+          "version": "0",
+          "before": "Pre-assemble flight deck and hangar sections to reduce aircraft carrier construction costs.",
+          "after": "Preassemble flight deck and hangar sections to reduce the construction cost of aircraft carriers.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_jinhae_torpedo_sights": {
+          "version": "0",
+          "before": "Naval Torpedo Sights",
+          "after": "Aerial Torpedo Sights",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_jinhae_torpedo_sights_desc": {
+          "version": "0",
+          "before": "Use naval air arm release data to improve torpedo bomber accuracy and striking power.",
+          "after": "Incorporate naval aviation torpedo-release data into the design to improve torpedo bombers' accuracy and striking power.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_kai_agile_airframes_desc": {
+          "version": "0",
+          "before": "Establish domestic fighter design standards that consider both handling response and turning performance.",
+          "after": "Establish design standards for domestically produced fighters that address both control response and turning performance.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_kia_economical_drivetrain": {
+          "version": "0",
+          "before": "Economical Transport Drivetrain",
+          "after": "Economical Transport Drivetrains",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_kia_economical_drivetrain_desc": {
+          "version": "0",
+          "before": "Adjust transport drivetrains and engine settings to reduce the fuel needed for each supply mission.",
+          "after": "Adjust transport vehicles' drivetrains and engine settings to reduce fuel consumption for the same supply tasks.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_mmaa_support_standardization_desc": {
+          "version": "0",
+          "before": "Unify common components and procurement standards for support equipment to reduce production costs.",
+          "after": "Standardise shared components and procurement specifications for support equipment to reduce production costs.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_rotem_reinforced_armor_desc": {
+          "version": "0",
+          "before": "Design the joints between thick armour plates together with their structural supports to improve heavy tank protection.",
+          "after": "Design the joints between thick armour plates together with the supporting structure to improve the protection of heavy tanks.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_rygyeong_infantry_breakthrough": {
+          "version": "0",
+          "before": "Infantry Covering Fire Design",
+          "after": "Design for Infantry Support Fire",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_mio_trait_rygyeong_infantry_breakthrough_desc": {
+          "version": "0",
+          "before": "Improve gun placement and observation equipment on infantry support tanks to help them break through defensive positions.",
+          "after": "Improve gun layouts and observation equipment on tanks advancing alongside the infantry so they can break through defensive positions.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_raids_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_raids_l_english.yml",
+        "sha256": "c6ae0d0529fb39513816acd3d056d6bd34e683776256d8c648d3431c11d5b826",
+        "size": 2517
+      },
+      "sha256": "99a8347afae1dcf0202aef6169e7aa2ef3b53089bf71ed751b7cc3b3fd3c5499",
+      "size": 2569,
+      "edits": {
+        "HOK_KOR_nagasaki_port_raid": {
+          "version": "0",
+          "before": "Strait of Korea Naval Base Raid",
+          "after": "Korea Strait Naval Base Raid",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_nagasaki_port_raid_desc": {
+          "version": "0",
+          "before": "Before meeting the Japanese fleet in open battle, we should strike enemy ships tied to their berths. A marine raiding force will cross the Strait of Korea, attack the docks and moored ships at Nagasaki, and withdraw. Preparation will be lengthy and casualties severe, but we have only one chance to strike before the enemy fleet sails.",
+          "after": "Before meeting the Japanese fleet in open battle, we must strike enemy ships tied to their berths. A marine raiding force will cross the Korea Strait, attack the berthing facilities and moored ships at Nagasaki, and withdraw. Preparation will be lengthy and casualties severe, but we have only one chance to inflict damage before the enemy fleet sails.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_unlock_nagasaki_port_raid_tt": {
+          "version": "0",
+          "before": "Unlocks the §YStrait of Korea Naval Base Raid§! naval commando operation.\\nRequires a division with at least 3 marine battalions, 40 convoys and a departure naval base. Nagasaki Naval Base may be raided once while at war with Japan.",
+          "after": "Unlocks the §YKorea Strait Naval Base Raid§! naval commando operation.\\nRequires a division with at least 3 marine battalions, 40 convoys and a departure naval base. Nagasaki Naval Base may be raided once while at war with Japan.",
+          "basis": "identical-current-Korean-source"
+        },
+        "raid_type_HOK_KOR_nagasaki_port_raid_desc": {
+          "version": "0",
+          "before": "$HOK_KOR_nagasaki_port_raid_desc$\\n\\n§YPreparation and Launch:§!\\nRequires a division with at least 3 marine battalions, a departure naval base and 40 convoys. Assigns 40 Command Power and takes 120 days to prepare. Japan must own and control Nagasaki state and control the target port for preparation to begin. The raid can only launch while at war with Japan and can only be carried out once.\\n\\n§YResults - Limited Success / Success / Critical Success:§!\\nDamages the target naval base at Nagasaki by 1 / 2 / 3 levels, and deals 25% / 50% / 75% damage to the organisation and strength of enemy ships moored there. Target damage is not applied if peace is made with Japan or ownership or control of the target state or port changes before the operation ends.\\n\\n§RRisks to the Assigned Division:§!\\nEvery result costs 65% of its current organisation and 60% of its current strength. The division gains 10 percentage points of experience, and its divisional commander gains 50 experience on a limited success or better.",
+          "after": "$HOK_KOR_nagasaki_port_raid_desc$\\n\\n§YPreparation and Launch:§!\\nRequires a division with at least 3 marine battalions, a departure naval base and 40 convoys. Allocates 40 Command Power and takes 120 days to prepare. Japan must own and control Nagasaki state and control the target port for preparation to begin. The raid can only launch while at war with Japan. This operation can only be carried out once.\\n\\n§YResults - Limited Success / Success / Critical Success:§!\\nDamages the target naval base at Nagasaki by 1 / 2 / 3 levels, and deals 25% / 50% / 75% damage to both the organisation and strength of enemy ships moored there. Target damage is not applied if peace is made with Japan or ownership or control of the target state or control of the target port changes before the operation ends.\\n\\n§RRisks to the Assigned Division:§!\\nEvery result costs 65% of its current organisation and 60% of its current strength. The division gains 10 percentage points of experience, and its divisional commander gains 50 experience on a limited success or better.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_research_network_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_research_network_l_english.yml",
+        "sha256": "19a3f7547811e2945c5b69a563b67f627fb0ecfa6973d7c4106950df07098c06",
+        "size": 2254
+      },
+      "sha256": "3416c5b44bd56da47ed3f8ecbe04246a72c6900fa9646382517605dc9cc3d195",
+      "size": 2489,
+      "edits": {
+        "HOK_KOR_land_research_network_tt": {
+          "version": "0",
+          "before": "If we do not own a §YLand Experimental Facility§!, construct §Y1§! in a fully controlled owned core state, prioritising §Y$STATE_525$§!. No facility is constructed in a state that already has another experimental facility, or if no eligible state is available.\\nIndependently of facility placement, if §Y$KOR_yonggwan_kim$§! is in our country, their land specialisation level increases by §G1§!. This scientist training reward is granted only once.",
+          "after": "If we do not have a §YLand Warfare Facility§!, build §Y1§! facility in an owned core state that we fully control, giving priority to §Y$STATE_525$§!. No facility will be built in a state that already has another experimental facility, and none will be added if no eligible state is available.\\nRegardless of whether a facility is added, if §Y$KOR_yonggwan_kim$§! is in our country, their Land Warfare specialisation level increases by §G1§!. This scientist development reward is granted only once.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_naval_research_network_tt": {
+          "version": "0",
+          "before": "If we do not own a §YNaval Experimental Facility§!, construct §Y1§! in a fully controlled owned core coastal state, prioritising §Y$HOK_KOR_STATE_1086$§!. No facility is constructed in a state that already has another experimental facility, or if no eligible state is available.\\nIndependently of facility placement, if §Y$KOR_bugil_hwang$§! is in our country, their naval specialisation level increases by §G1§!. This scientist training reward is granted only once.",
+          "after": "If we do not have a §YNaval Engineering Facility§!, build §Y1§! facility in an owned coastal core state that we fully control, giving priority to §Y$HOK_KOR_STATE_1086$§!. No facility will be built in a state that already has another experimental facility, and none will be added if no eligible state is available.\\nRegardless of whether a facility is added, if §Y$KOR_bugil_hwang$§! is in our country, their Naval Engineering specialisation level increases by §G1§!. This scientist development reward is granted only once.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_nuclear_research_network_tt": {
+          "version": "0",
+          "before": "If we do not own a §YNuclear Experimental Facility§!, construct §Y1§! in a fully controlled owned core state, prioritising §Y$HOK_KOR_STATE_1028$§!. No facility is constructed in a state that already has another experimental facility, or if no eligible state is available.\\nIndependently of facility placement, if §Y$KOR_sanglok_do$§! is in our country, their nuclear specialisation level increases by §G1§!. This scientist training reward is granted only once.",
+          "after": "If we do not have a §YNuclear Research Facility§!, build §Y1§! facility in an owned core state that we fully control, giving priority to §Y$HOK_KOR_STATE_1028$§!. No facility will be built in a state that already has another experimental facility, and none will be added if no eligible state is available.\\nRegardless of whether a facility is added, if §Y$KOR_sanglok_do$§! is in our country, their Nuclear Research specialisation level increases by §G1§!. This scientist development reward is granted only once.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_air_research_network_tt": {
+          "version": "0",
+          "before": "If we do not own a §YAir Experimental Facility§!, construct §Y1§! in a fully controlled owned core state, prioritising §Y$STATE_1144$§!. No facility is constructed in a state that already has another experimental facility, or if no eligible state is available.\\nIndependently of facility placement, if §Y$KOR_gyeongyeon_jo$§! is in our country, their air specialisation level increases by §G1§!. This scientist training reward is granted only once.",
+          "after": "If we do not have an §YAerodynamics and Avionics Facility§!, build §Y1§! facility in an owned core state that we fully control, giving priority to §Y$STATE_1144$§!. No facility will be built in a state that already has another experimental facility, and none will be added if no eligible state is available.\\nRegardless of whether a facility is added, if §Y$KOR_gyeongyeon_jo$§! is in our country, their Aerodynamics and Avionics specialisation level increases by §G1§!. This scientist development reward is granted only once.",
+          "basis": "reviewed-RT56-Gangwon-STATE_1144-adaptation"
+        }
+      },
+      "classification": "THREE_WAY_MERGE"
+    },
+    "localisation/english/HOK_KOR_resource_prospecting_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_resource_prospecting_l_english.yml",
+        "sha256": "1c9a1afaccef8e8bc7a4fafebd45d8e2ea07485fd79311528f19b8ca95263340",
+        "size": 1313
+      },
+      "sha256": "0aa9b260ac2183ece753b5e6f998e359a911a34554bc6b940df1753fd7a6c555",
+      "size": 1430,
+      "edits": {
+        "HOK_KOR_expand_gangwon_coal_mines_desc": {
+          "version": "0",
+          "before": "Even where we have found coal seams, miners' pickaxes alone cannot raise output without the equipment to bring the coal to the surface. We will widen the workings and improve drainage, ventilation and haulage to increase output across the Gangwon coalfield.",
+          "after": "Even where coal seams have been identified, miners' pickaxes alone cannot increase output if there is insufficient equipment to bring the coal to the surface. We will widen the mine workings and improve drainage, ventilation and haulage equipment to expand the Gangwon coalfield's extraction capacity.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_expand_pohang_steelworks_desc": {
+          "version": "0",
+          "before": "Founding the Pohang Iron and Steel Company gave us a foundation for producing our own steel. To meet growing industrial demand, we must expand the blast furnaces, steelmaking and rolling facilities, and improve the docks and transport links that bring in raw materials. Expanding the works will give our factories and shipyards a reliable supply of steel.",
+          "after": "The establishment of the Pohang Iron and Steel Company has laid the foundations for producing our own steel. To meet growing industrial demand, we must now add blast furnaces and expand steelmaking and rolling facilities, while also improving the docks where raw materials are unloaded and the transport network. We will expand Pohang's production capacity to provide our factories and shipyards with a reliable supply of steel.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_soyang_water_gates_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_soyang_water_gates_l_english.yml",
+        "sha256": "c014978eb99ffa8e3bdc0431c986343c1f861e398260f2fb26bf04edb35b061c",
+        "size": 2690
+      },
+      "sha256": "4218c684219cac36641baeb2d21b1c2832bb16d506cbc0a9a913e4cfcf188268",
+      "size": 3044,
+      "edits": {
+        "HOK_KOR_soyang_cancelled_tt": {
+          "version": "0",
+          "before": "Cancel the floodgate operation and remove only its emergency-release effect. Political power already spent is not refunded.",
+          "after": "Cancel the floodgate operation and remove only its emergency release effects. Political Power already spent is not refunded.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_soyang_draining_started_tt": {
+          "version": "0",
+          "before": "Normalise the floodgates over 14 days. The emergency release remains active until work finishes.",
+          "after": "Restore normal floodgate operation over 14 days. The emergency release effects remain in place until the work is complete.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_soyang_flood_effect_tt": {
+          "version": "0",
+          "before": "Apply §YSoyang Emergency Release§! only to the §YSeoul and Chuncheon§! provinces: defence §G+50%§!, movement speed §R-50%§!, entrenchment speed §R-20%§! and supply §R-40%§!, with increased organisation loss while moving and truck attrition.\\nIn each of the §YGyeonggi and Gangwon§! states, damage §R1 level§! of infrastructure and §R0.5 levels each§! of civilian and military factories. Every subsequent opening causes the same damage again.",
+          "after": "In the two provinces of §YSeoul and Chuncheon§!, apply §YSoyanggang Dam Emergency Release§!: defence §G+50%§!, movement speed §R-50%§!, entrenchment speed §R-20%§! and supply §R-40%§!, with increased organisation loss while moving and truck attrition.\\nIn each of the two states of §YGyeonggi and Gangwon§!, damage §R1 level§! of infrastructure and §R0.5 levels each§! of civilian and military factories. Every subsequent opening causes the same damage again.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_soyang_flooded": {
+          "version": "0",
+          "before": "Soyang Emergency Release",
+          "after": "Soyanggang Dam Emergency Release",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_soyang_flooded_desc": {
+          "version": "0",
+          "before": "An emergency release from Soyang Dam has disrupted movement and supply along the Han River. Ending the release removes its flooding effect; damaged facilities still require repairs.",
+          "after": "An emergency release from Soyanggang Dam has disrupted movement and supply through the Han River system. Ending the release removes its flooding effects, but damaged facilities must be repaired separately.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_soyang_normalized_tt": {
+          "version": "0",
+          "before": "Remove only this operation's emergency-release effect from Seoul and Chuncheon. Existing building damage and flooding from other causes remain.",
+          "after": "Remove the emergency release effects caused by this floodgate operation in Seoul and Chuncheon. Damage to factories and infrastructure, and flooding from other causes, remain.",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_soyang_opening_started_tt": {
+          "version": "0",
+          "before": "Prepare the floodgates for 14 days. The emergency release will then affect Seoul and Chuncheon.",
+          "after": "Prepare to open the floodgates for 14 days. Once preparation is complete, the emergency release effects will apply to Seoul and Chuncheon.",
+          "basis": "identical-current-Korean-source"
+        },
+        "KOR_drain_the_water_lines_desc": {
+          "version": "0",
+          "before": "The water must recede before roads and factory entrances can be used again. We will end the emergency release and return the floodgates to normal operation.\\n\\nSpend 25 political power to remove this operation's flooding from Seoul and Chuncheon after 14 days. Existing factory and infrastructure damage must be repaired separately. If the war ends or ownership, control or dam requirements are lost, flooding ends automatically without a refund.",
+          "after": "To use submerged roads again and gain access to factories, we must first lower the water level. We will lift the emergency measures taken for defence and return the floodgates to normal operation.\\n\\nSpend 25 Political Power to remove this floodgate operation's flooding effects from Seoul and Chuncheon after 14 days. Existing factory and infrastructure damage must be repaired separately. If the war ends or ownership, control or dam requirements are lost during the operation, the floodgates automatically return to normal operation without a refund.",
+          "basis": "identical-current-Korean-source"
+        },
+        "KOR_inundate_the_water_lines_desc": {
+          "version": "0",
+          "before": "Opening the floodgates can obstruct the Han River corridor and slow an advance on the capital. The water will not distinguish between enemy troops, our own soldiers and the people living downstream. Turning Seoul and Chuncheon into defensive barriers also means accepting damage to roads and factories.\\n\\nSpend 25 political power and prepare for 14 days. Flooding affects only the Seoul and Chuncheon provinces; building damage applies separately to the Gyeonggi and Gangwon states. Preparation is cancelled without a refund if the war ends or ownership, control or dam requirements are lost. The same conditions automatically end active flooding.",
+          "after": "Opening the floodgates to hinder movement through the Han River system can slow an advance towards the capital. Yet the water does not distinguish between enemy troops, civilians and our own soldiers. If we are to use Seoul and Chuncheon as a defensive line, we must accept damage to roads and factories as well.\\n\\nSpend 25 Political Power and prepare for 14 days. Flooding affects only the two provinces of Seoul and Chuncheon; building damage applies to each of the two states of Gyeonggi and Gangwon. Preparation is cancelled without a refund if the war ends or ownership, control or dam requirements are lost. If the same safety conditions cease to be met while flooding is active, the floodgates automatically return to normal operation.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/HOK_KOR_state_split_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/HOK_KOR_state_split_l_english.yml",
+        "sha256": "29fea1084e1dac5bb7795e240b946f85d26ca574b7b2b868d2ed01d6e7592149",
+        "size": 606
+      },
+      "sha256": "b8eea1f802bf67272777411d0dfb76ceaaec97184695fbae507e442c6d7c8a38",
+      "size": 570,
+      "edits": {
+        "HOK_KOR_STATE_1028": {
+          "version": "0",
+          "before": "South Hamgyeong",
+          "after": "Hamgyeongnam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1030": {
+          "version": "0",
+          "before": "North Gyeongsang",
+          "after": "Gyeongsangbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1031": {
+          "version": "0",
+          "before": "South Chungcheong",
+          "after": "Chungcheongnam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1082": {
+          "version": "0",
+          "before": "North Jeolla",
+          "after": "Jeollabuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1083": {
+          "version": "0",
+          "before": "South Hwanghae",
+          "after": "Hwanghaenam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1086": {
+          "version": "0",
+          "before": "South Gyeongsang",
+          "after": "Gyeongsangnam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1087": {
+          "version": "0",
+          "before": "North Chungcheong",
+          "after": "Chungcheongbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1088": {
+          "version": "0",
+          "before": "South Jeolla",
+          "after": "Jeollanam",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1089": {
+          "version": "0",
+          "before": "North Pyeongan",
+          "after": "Pyeonganbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1090": {
+          "version": "0",
+          "before": "North Hamgyeong",
+          "after": "Hamgyeongbuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_1091": {
+          "version": "0",
+          "before": "North Hwanghae",
+          "after": "Hwanghaebuk",
+          "basis": "identical-current-Korean-source"
+        },
+        "HOK_KOR_STATE_527": {
+          "version": "0",
+          "before": "South Pyeongan",
+          "after": "Pyeongannam",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    },
+    "localisation/english/korea_focus_l_english.yml": {
+      "before": {
+        "snapshot": "before/localisation/english/korea_focus_l_english.yml",
+        "sha256": "213f5b9c25eb6fa4ba09429bf85f3f9b682654f21edba246c657eee68e87c37e",
+        "size": 110696
+      },
+      "sha256": "b9df78286015ab895d066efc094b8c6cab6905fa1e3ecfc9103a10ab0172cef6",
+      "size": 110733,
+      "edits": {
+        "KOR_minshu_ikki_tt": {
+          "version": "0",
+          "before": "Japanese democrats begin a civil war. Democratic support immediately before the uprising determines the territorial share and the proportions of the army, navy, air force and stockpiles allocated to it (minimum 10%, maximum 90%). Territory is divided by whole states. We welcome the democratic government into our faction and automatically join the war on its side.",
+          "after": "Japanese democrats begin a civil war. Democratic support immediately before the uprising determines the territorial share and the proportions of the army, navy, air force and stockpiles allocated to the democrats (minimum 10%, maximum 90%). Territory is divided by whole states. We welcome the democratic government into our faction and automatically join the war on its side.",
+          "basis": "identical-current-Korean-source"
+        },
+        "KOR_overthrow_the_chinese_dictators_tt": {
+          "version": "0",
+          "before": "Establish the §YFree Republic of Shandong§! in Shandong as §Ya Korean dominion§! and grant it cores on mainland China.\\nSecure eligible §Yfootholds in Shandong and Qingdao§! and §Yall eligible mainland territory owned by the Shandong warlord§! as founding territory, regardless of democratic support.\\nOther Chinese countries contribute additional states connected by land to the founding territory according to their democratic support when the focus completes, up to §Y90%§!. Existing Shandong and Qingdao footholds count against their original owner's territorial allocation.\\nFor each country that actually contributes territory, the same support-based defection share applies to its army, navy, air force, stockpiled equipment and fuel. Existing commanders are excluded from the defections. Equipment, convoys and fuel left behind by a Shandong warlord that disappears through full integration are discarded.\\nExisting airfields needed for air-force defections are secured first. If no usable airfield is available in the territory to be integrated, a level 1 airfield is established at the new government's foothold.\\n§YTerritory owned or controlled by Korea, Japan or Japanese subjects, and Manchuria§! will not be transferred.\\nKorea gains war goals against all existing designated targets: China, Communist China and 14 warlords. Declaring or joining wars follows the normal diplomatic rules.",
+          "after": "Establish the §YFree Republic of Shandong§! in Shandong as §Ya Korean dominion§! and grant it cores on mainland China.\\nSecure eligible §Yfootholds in Shandong and Qingdao§! and §Yall eligible mainland territory owned by the Shandong warlord§! as founding territory, regardless of democratic support.\\nOther Chinese countries contribute additional states connected by land to the founding territory according to their democratic support when the focus completes, up to §Y90%§!. Existing Shandong and Qingdao footholds count against their original owner's territorial allocation.\\nFor each country that actually contributes territory, the same support-based defection share applies to its army, navy, air force, stockpiled equipment and fuel. Existing commanders are excluded from the defections. Any remaining equipment, convoys and fuel belonging to the Shandong warlord state are discarded if it ceases to exist through full integration.\\nExisting airfields needed for air-force defections are secured first. If no usable airfield is available in the territory to be integrated, a level 1 airfield is established at the new government's foothold.\\n§YTerritory owned or controlled by Korea, Japan or Japanese subjects, and Manchuria§! will not be transferred.\\nKorea gains war goals against all existing designated targets: China, Communist China and 14 warlords. Declaring or joining wars follows the normal diplomatic rules.",
+          "basis": "identical-current-Korean-source"
+        }
+      },
+      "classification": "ADD"
+    }
+  },
+  "parts": {
+    "src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/focus_text/001.part": {
+      "output": "localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/focus_text/001.part",
+        "sha256": "6ba2424f0056b25fa0bb92a1e81001d793f3d98144902f151e1f33a58bf4f19f",
+        "size": 681
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/focus_text/001.part",
+        "sha256": "659c76efbae00bee039c7d3d8bbb50392979074f0129572af9c794a68bf7a96e",
+        "size": 757
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/policy_tooltips/002.part": {
+      "output": "localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/policy_tooltips/002.part",
+        "sha256": "47b32e0b8614932f55c02c3165ecbf076c6659f4cf369b7102730922f101399e",
+        "size": 151
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/policy_tooltips/002.part",
+        "sha256": "d96fa1840f1e18eb0f62430fb639dd0ef00d5ca1ec322db7b4b7087b2c6de3a7",
+        "size": 160
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/shared_display_text/003.part": {
+      "output": "localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/shared_display_text/003.part",
+        "sha256": "5b9bfadd58934d64256963133a409429559d9df2d06b6a5509e5a9bdbccf96f6",
+        "size": 79
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_civil_nuclear_research_l_english/shared_display_text/003.part",
+        "sha256": "40f36d4c1156a60e4d0545d95c79b7eb8a13598b207dfa8dda625e5f79573068",
+        "size": 87
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_cndp_state_development_l_english/shared_display_text/001.part": {
+      "output": "localisation/english/HOK_KOR_cndp_state_development_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_cndp_state_development_l_english/shared_display_text/001.part",
+        "sha256": "54f3c356649afa24cdc4ee3b5270aa07235c18e7fcf4fb9b21056f75a02e2ad5",
+        "size": 337
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_cndp_state_development_l_english/shared_display_text/001.part",
+        "sha256": "a9fcf2aa11091847da05f8bcd07669df04b4987c1c9f503958b0e93e883c664f",
+        "size": 344
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_cndp_state_development_l_english/decision_text/002.part": {
+      "output": "localisation/english/HOK_KOR_cndp_state_development_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_cndp_state_development_l_english/decision_text/002.part",
+        "sha256": "3e0024ee866aea177fbbcbc25ecaaaf6ca9f844e7a3f45607a76c671660b99c7",
+        "size": 3347
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_cndp_state_development_l_english/decision_text/002.part",
+        "sha256": "6513969b52452a3a3347fead13ba34a59668af157cec02888b8934fcddae6d54",
+        "size": 3380
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_democratic_expansion_l_english/focus_text/001.part": {
+      "output": "localisation/english/HOK_KOR_democratic_expansion_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_democratic_expansion_l_english/focus_text/001.part",
+        "sha256": "9ecae88047b11d318c997b75373e385e40747a7ad845b39ab6951503d54b4de2",
+        "size": 4965
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_democratic_expansion_l_english/focus_text/001.part",
+        "sha256": "4157829d0aef349a211d77fc07b8df8863b2955c9e817cf39cacce8ac38addbd",
+        "size": 4918
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_democratic_intelligence_l_english/focus_text/001.part": {
+      "output": "localisation/english/HOK_KOR_democratic_intelligence_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_democratic_intelligence_l_english/focus_text/001.part",
+        "sha256": "17c0fcf7fc8430e447e58372483e8b1a0bc003061b13a65b996d99cc6b3907f5",
+        "size": 587
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_democratic_intelligence_l_english/focus_text/001.part",
+        "sha256": "e5783642a0c738c9b510819fae087038618f5ecef532c35d9318a270d9a5a502",
+        "size": 607
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_democratic_intelligence_l_english/national_spirit_text/002.part": {
+      "output": "localisation/english/HOK_KOR_democratic_intelligence_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_democratic_intelligence_l_english/national_spirit_text/002.part",
+        "sha256": "46d90c8a5d986966470901057cd911b7367a3e3411404abe7c794767c0eed687",
+        "size": 579
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_democratic_intelligence_l_english/national_spirit_text/002.part",
+        "sha256": "5d1ab4f45fe413374b7bb5e09d022a1cfc6fec6b10a7cbc12c9b044ab1f90f40",
+        "size": 610
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/decision_category_text/001.part": {
+      "output": "localisation/english/HOK_KOR_democratic_support_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/decision_category_text/001.part",
+        "sha256": "631c0ac36a6a3e1b993cd937b94b5a680ecbafc3558c0727a8e9bf84244ad2ae",
+        "size": 294
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/decision_category_text/001.part",
+        "sha256": "6e28fb498915c0129b84a6c0d43d74eb38cae9d931ad229f69cb701c09afd164",
+        "size": 321
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/decision_text/002.part": {
+      "output": "localisation/english/HOK_KOR_democratic_support_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/decision_text/002.part",
+        "sha256": "610998f86a26eba2a0e5cfd2af45b9853d465f4d7bbebadd8f32a61acec9aa37",
+        "size": 1271
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/decision_text/002.part",
+        "sha256": "3c6b097241646ae2950a0ab8254c8df33f119b8d594d169bc08a0efa90fa9b61",
+        "size": 1359
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/policy_tooltips/003.part": {
+      "output": "localisation/english/HOK_KOR_democratic_support_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/policy_tooltips/003.part",
+        "sha256": "e4a339e4109094b7b71fe2cbdbc0b9a9764925be7a648578d33554ea34e1e74c",
+        "size": 996
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_democratic_support_l_english/policy_tooltips/003.part",
+        "sha256": "271c3ea8efc23bc9e9838a6140ab9bc37661f1ecb00a9740c500216837a7a2d4",
+        "size": 1035
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_industry_expansion_l_english/focus_text/001.part": {
+      "output": "localisation/english/HOK_KOR_industry_expansion_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_industry_expansion_l_english/focus_text/001.part",
+        "sha256": "f8c7b5cc55082a6a1aefbec2c59fb44f454947066e28805da3f844cd4ef1342a",
+        "size": 6686
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_industry_expansion_l_english/focus_text/001.part",
+        "sha256": "071764d66271216dd4ad06d79d2e8ae5b19a4d1a2c6678bf7d2616853b04e598",
+        "size": 6668
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_industry_expansion_l_english/decision_text/005.part": {
+      "output": "localisation/english/HOK_KOR_industry_expansion_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_industry_expansion_l_english/decision_text/005.part",
+        "sha256": "88fb27f09b5632e50329f0fdaf4203273f411e44590aab6d596ed622e0e79642",
+        "size": 6139
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_industry_expansion_l_english/decision_text/005.part",
+        "sha256": "a36749e1cb3ddb2a679f23b1a89af12e95faf6080a07f38fd5557da62f0bbcf5",
+        "size": 6067
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_mio_specializations_l_english/shared_display_text/001.part": {
+      "output": "localisation/english/HOK_KOR_mio_specializations_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_mio_specializations_l_english/shared_display_text/001.part",
+        "sha256": "6bf2fedc145fc2fb9dddf989e84d081473b2dc3bc02fb2fbb7e8d8cd08303e58",
+        "size": 3591
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_mio_specializations_l_english/shared_display_text/001.part",
+        "sha256": "38863139217a0bea04f7c81a77dcdb198bcbec3edea1d3fae06339d2581ca4b5",
+        "size": 3793
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_mio_specializations_l_english/policy_tooltips/002.part": {
+      "output": "localisation/english/HOK_KOR_mio_specializations_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_mio_specializations_l_english/policy_tooltips/002.part",
+        "sha256": "9dbac746a673e27905dde5aa9e526d0c1bce6e66495ff709882363401a9c83e1",
+        "size": 242
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_mio_specializations_l_english/policy_tooltips/002.part",
+        "sha256": "c4bed035216447a720bbe778f2d6c7ea57b640ff4e242787d81ef79f055ef2ce",
+        "size": 238
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_raids_l_english/shared_display_text/001.part": {
+      "output": "localisation/english/HOK_KOR_raids_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_raids_l_english/shared_display_text/001.part",
+        "sha256": "f25e04220729171dd0fd10294cc71642b5128f5eaa3d8ca217409c9ef8f2a2e8",
+        "size": 2099
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_raids_l_english/shared_display_text/001.part",
+        "sha256": "5b27fcaf00ea0084b724b9a2c5cb818903e134435b535f4151e5bc6acdecff1d",
+        "size": 2154
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_raids_l_english/policy_tooltips/002.part": {
+      "output": "localisation/english/HOK_KOR_raids_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_raids_l_english/policy_tooltips/002.part",
+        "sha256": "868e6404f01bd84b86896dd257cbf301e9e8778ba906608ce19ce9dff422a851",
+        "size": 278
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_raids_l_english/policy_tooltips/002.part",
+        "sha256": "93cf574f46c79c1686fa637d23978f95a5ca2a36780e6a0e0e596c6464f86cc6",
+        "size": 275
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/decision_text/001.part": {
+      "output": "localisation/english/HOK_KOR_soyang_water_gates_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/decision_text/001.part",
+        "sha256": "5688ee3c16047fb50a2feceb88efe14a498c43837de83798ef3855890e42583f",
+        "size": 1173
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/decision_text/001.part",
+        "sha256": "d76e280cf6ce6f4feba4b6c3bb08b377b1b879c637df6943c6f5ad8711e20c93",
+        "size": 1375
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/shared_display_text/002.part": {
+      "output": "localisation/english/HOK_KOR_soyang_water_gates_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/shared_display_text/002.part",
+        "sha256": "853bf71528ac6ca80a161552c4cf9869e1ee8c5dcb1624fb804113ab4beb9e25",
+        "size": 270
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/shared_display_text/002.part",
+        "sha256": "4d3aadfa94f41f0420c6f4a905797a80c38794964d66be8b5ccb596929c9778b",
+        "size": 302
+      }
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/policy_tooltips/003.part": {
+      "output": "localisation/english/HOK_KOR_soyang_water_gates_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/policy_tooltips/003.part",
+        "sha256": "72b8c94368f621dd4ffb2a766c3ce6bee9870967fe4eb361c60c6f0cb1802f5c",
+        "size": 1108
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/HOK_KOR_soyang_water_gates_l_english/policy_tooltips/003.part",
+        "sha256": "8a67d482497af426d5c7e25e0145426d8805904fd52685d4048a3ef728966cbb",
+        "size": 1228
+      }
+    },
+    "src/runtime/presentation/localisation/english/korea_focus_l_english/democratic/006.part": {
+      "output": "localisation/english/korea_focus_l_english.yml",
+      "before": {
+        "snapshot": "parts-before/src/runtime/presentation/localisation/english/korea_focus_l_english/democratic/006.part",
+        "sha256": "f28992a21dab27026ad228068c25c668ff0b3e34953d41985c99b4ab5906df40",
+        "size": 29290
+      },
+      "after": {
+        "snapshot": "parts-after/src/runtime/presentation/localisation/english/korea_focus_l_english/democratic/006.part",
+        "sha256": "d12c3789dc41b9b1cb4aeee33bb7d7a541619d8895c035cbb45f7ebb89d610d9",
+        "size": 29327
+      }
+    }
+  },
+  "preserved_korean": {
+    "localisation/korean/HOK_KOR_chinese_government_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_chinese_government_l_korean.yml",
+      "sha256": "8bfbb679de0619c2dcde08cceee514ee01de3385f704b703bb4ebaa4c9040cc0",
+      "size": 2596
+    },
+    "localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml",
+      "sha256": "1cfcfbcd3e49edffdbf54f5e58223b309c38d7e131d0d07ec2a0f9d7e4db9062",
+      "size": 1048
+    },
+    "localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml",
+      "sha256": "ea57b83977895cd820f8f53012a2b5e153da30aae04712f1a2cb2c85535373ee",
+      "size": 4248
+    },
+    "localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml",
+      "sha256": "60509973551076bae994c75d6db1cd1089d4f51d3133403087c58eb7a2af698a",
+      "size": 2860
+    },
+    "localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml",
+      "sha256": "68f132901e34dd4a5bd2fd3ccdaae3ebb60f0ae504dfb41dcaef843934f40d40",
+      "size": 20557
+    },
+    "localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml",
+      "sha256": "2fc119e0d90d6364d26abe148809090d3115fbac9196a6aae1803218d0419fad",
+      "size": 1462
+    },
+    "localisation/korean/HOK_KOR_democratic_support_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_support_l_korean.yml",
+      "sha256": "09d4488d07dadc94099e5f17ac8d397ba3d3487c76e87a37cfec216db3c6c243",
+      "size": 3228
+    },
+    "localisation/korean/HOK_KOR_industry_expansion_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_industry_expansion_l_korean.yml",
+      "sha256": "fb2f94ce5740d00ce5e8201f6143c1957781cf216bd4cae8cc8f6f17e54f322a",
+      "size": 21075
+    },
+    "localisation/korean/HOK_KOR_mio_specializations_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_mio_specializations_l_korean.yml",
+      "sha256": "40fbc5511406c29a787a7bd7d15e3ba1b04d5a4798f35d56c407b2b1baa56526",
+      "size": 3916
+    },
+    "localisation/korean/HOK_KOR_raids_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_raids_l_korean.yml",
+      "sha256": "d22d021c802464b85a0e65597fb6f06ca3855c47122c4234701c7de8d8fc7149",
+      "size": 2581
+    },
+    "localisation/korean/HOK_KOR_research_network_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_research_network_l_korean.yml",
+      "sha256": "722645b04632e29c7ed1a4a8c6a3225573e9ed9acd68b08d112f1c4849d79dce",
+      "size": 2432
+    },
+    "localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml",
+      "sha256": "9532e449ab9d712c52efdbed153602a49433b8e8adcd6a7bd7dc9ab536f62aec",
+      "size": 1362
+    },
+    "localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml",
+      "sha256": "70e24cddf22a25fdf2b44a413903008cdee769517a45d023f7c6628acd1ba7d5",
+      "size": 2946
+    },
+    "localisation/korean/HOK_KOR_state_split_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_state_split_l_korean.yml",
+      "sha256": "e17611595cee3d5cd0b3dcda2ec40f31b66f542baca4b7313842d8b2ab136b41",
+      "size": 573
+    },
+    "localisation/korean/korea_focus_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/korea_focus_l_korean.yml",
+      "sha256": "844e5c721f429e1bd4a53f1f8be1eb8a0d7a274f90963a55098aa70bfa887ea0",
+      "size": 120362
+    }
+  },
+  "preserved_locks": {
+    "tools/hok_capture_news_update_lock.json": "a40d45f6387f155f2be514334c8fd000565d832b5129731ec4a340d4778a9fd8",
+    "tools/hok_civic_update_lock.json": "ed693575051d42f209497003fb637e0dd8382992238c9ff9cd4b1fc907e2b725",
+    "tools/hok_commander_unlock_lock.json": "f8efb1c28ae3a583bee4b4bca2418e6da0b2d18aa51c853b5109aef6119a52ff",
+    "tools/hok_december_update_lock.json": "d82e3a0989a7ec7330f87a9b6d57ed2bfbf11d99665c6529ce2b40b8cb6bdfee",
+    "tools/hok_democratic_layout_lock.json": "071539f65989daadb541b1dcb10e209fcbe59542e8564e165d8a7731880acf62",
+    "tools/hok_democratic_support_lock.json": "fbefd48163c16e46f3cf4bcfd4be123c0887a7e8be64ee626afdbadae61cef84",
+    "tools/hok_english_comment_translation_lock.json": "be59896ae84939ba0e1d36437bcd87c04680f7b52baea42c2f432dfa12acb2b3",
+    "tools/hok_english_terminology_lock.json": "c5dddf3c1191e6d898fd6a75f8f8dbf3e65708a95800ca48f4c9b54ecec1aeaf",
+    "tools/hok_english_translation_lock.json": "0a6e2fa9b49531a503a7845bbcd729d35658f74da3dc3b1fbdc3414355587bc3",
+    "tools/hok_equipment_localisation_lock.json": "770a1865d49c3dc8ddef356dca6068542788f0ce8486d8268c884c739dfce7b0",
+    "tools/hok_feature_update_lock.json": "368869d7cd1d23c873716df8c34fe34774173dbe2f1dadf70f561c1a0fdd2cc7",
+    "tools/hok_fission_update_lock.json": "a697a8ee3099d1a2d47dd535161953d3e66f0efc13db203c24d002b9508c9250",
+    "tools/hok_focus_prerequisite_update_lock.json": "d389ad58c1a164b7500b8f33e6e295f8a99c95a519401aad372e95732501c242",
+    "tools/hok_focus_tooltip_update_lock.json": "f517e2bf2d469a216928279eff35cb71f7b5d5c84c05c968d3e53736f7c6c680",
+    "tools/hok_icon_lock.json": "dbb2a37cae0db55171c393cdfda3f24e9b09b65cef224e81593310a9620c59a3",
+    "tools/hok_ideological_update_lock.json": "041d0199cd1f9fd248928d20065aa896c23885487516da4c33422bec23f09c75",
+    "tools/hok_industry_update_lock.json": "900dd0a1fc9bc5eba574ccc6b1871f8eb884fb2680bb0bcbc8b194aae255798a",
+    "tools/hok_localisation_update_lock.json": "4f6084926ce5b9888b436d8a028d4f15f8dceda5186ebf3c5858fd22947d1e0a",
+    "tools/hok_material_cycle_lock.json": "3952bbee107b7293282378739338636afa77deb54473d3df56379a42f308b13b",
+    "tools/hok_mma_photo_update_lock.json": "cbdc70e5aab32024b8a80da8ed0082731af6da2e6df476bc44d039800703fb70",
+    "tools/hok_policy_update_lock.json": "57746f8e23cd9edbf00089805f63969f6d7ef433689073a2b3ae6bae7bdcab20",
+    "tools/hok_prose_update_lock.json": "fa480e4921f3d97cb7b2380a9a17d6d2a0e3c847d23ee0943a18c4fb001d3809",
+    "tools/hok_resource_prospecting_lock.json": "5edd14f92781be4250f332c775dedbbb235b52330741fa08f1eba391780ea7ac",
+    "tools/hok_review_followup_lock.json": "4e9a9741021e66115e7015309488755d69f6c9bca7a61ed36777297a11abf7f3",
+    "tools/hok_royal_update_lock.json": "51d24c03f63f3c0b01d88efe606d0c620a6682449370309250f6822651ed4dc5",
+    "tools/hok_scientist_update_lock.json": "37263a2e2a1c9643b36fe627f992e5b50fe184572002450f2e04cc42fbb94370",
+    "tools/hok_second_wave_lock.json": "fcbf178914f5d88894a3cdfb686e45d7e63dffa6081113b58e0d415d152de48d",
+    "tools/hok_shipbuilding_update_lock.json": "07cf8395caf840239b88a6e8ed0e18ffc139e43b4c29b28a3107423bbeb405b4",
+    "tools/hok_source_lock.json": "436b730e92d58a33fbbbb913e064c3a0d6a904d069f61d8cdbe38dccb28fc94b",
+    "tools/hok_state_split_lock.json": "521d8a8ca637aeaedf014e094317a2b8f25ef7e5b1b175053c221eef9e0fe8a9",
+    "tools/hok_upstream_content_lock.json": "de2481b566098c171c978ad795aea5966f3c08f3b71083acf6d47d00d82fe370",
+    "tools/hok_us_defense_update_lock.json": "937568286e9a6dba9ffaa49add219df2b0abb263c527c9131f238728a759a2e9",
+    "tools/rt56_host_update_lock.json": "421a4babc417776e6aa528d53392c4af43912d7e861249ee9cf858ac731675a1"
+  },
+  "ledger_path": "docs/audits/2026-09-06-production-file-classification.csv",
+  "ledger_before": {
+    "snapshot": "before/production-file-classification.csv",
+    "sha256": "71c2061782d07bf6a08a389bfbd299e8d247e4181afee01706fcf40f388e546f",
+    "size": 1035671
+  },
+  "retained_variant_keys": [
+    {
+      "key": "HOK_KOR_mc_community_mediation_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "People must still have somewhere to ask for help after receiving assistance. Community Support will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_community_services_project_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "Residents should not have to explain the same circumstances again at every office. We will align intake and handover procedures between multilingual offices and local institutions so that guidance from the office that verified a resident's address is also recognised by schools and clinics. Settlement support will help people with a new address find the assistance they need for daily life as well.\\n\\nCosts 150 Political Power and provides an intensive settlement support effect for 90 days from the start. Restores Manchurian Community Support II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Requires a democratic government and ownership and full control of the target territory. Cancelled if these conditions are lost, or in the event of capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_county_dossiers_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "People must not have to explain their circumstances afresh at every office. We will survey administrative districts in Manchuria. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_dispute_records_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "Two offices are responsible for the supplies, yet neither delivers them where they are needed. Combining public services and communications will see requests from residents and requisitions through to completion. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_foundry_batches_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "Smelting workers who have used recovered materials will compare their records with the technicians conducting sorting trials. The two will pool their findings, sharing successful mixtures and failed processes alike. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_housing_repairs_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "If the same roof leaks again, sending more materials is not enough. Research will support repair techniques and the operation of facilities. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_integrated_recovery_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "Recovered materials must not pile up in warehouses once more. Materials Recovery will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_interpreter_desks_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "We will listen to residents before asking for their seals. Multilingual offices will open. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_local_services_project_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "\\\"It is not that the goods are missing. No one has decided where to receive them.\\\"\\nOffices send requisitions back to warehouses, warehouses send them on to other offices, and supplies wait for transport. We will assign receiving officials and destinations, and coordinate warehouse and railway schedules so that administrative requests lead to actual deliveries.\\n\\nCosts 150 Political Power and provides an intensive administration and transport effect for 90 days from the start. Restores Manchurian Public Services II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Cancelled if continuing requirements, including ownership and full control of the target territory, are lost, or in the event of capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_market_inspections_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "Someone must take responsibility for the problems between homes and markets as well. We will combine urban management and repair experience to improve sanitation on the streets residents use every day. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_material_recovery_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "What a mineral can be used for matters more than its name. Research will support sorting trials and the practical use of technology. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_material_recovery_project_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "We will connect shortages of raw materials with stocks of recovered goods. If recovered materials remain mixed together in warehouses, smelters can do little but wait for fresh supplies. Sorting records will be matched to smelters' requirements, with intensive support for handovers and transport to get reusable materials to the processes that need them.\\n\\nCosts 150 Political Power and provides an intensive materials recovery effect for 90 days from the start. Restores Manchurian Materials Recovery II in the relevant states if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Losing ownership or full control of even one target state cancels the entire project, as does loss of other continuing requirements, capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_metallurgical_trials_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "Before discarding anything, we will see whether it can serve as raw material again. We will establish Manchurian Materials Recovery I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_municipal_consultation_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "We will ask whom clinic guidance and school notices actually reach. Research will support the operation of health and education facilities. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_municipal_routine_project_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "We will begin by reducing the need to dig up the road just after repairing a house. When deliveries of housing repair materials clash with road and drainage work, residents and workers are left waiting at the same blocked street. We will review Gungnae's housing and construction records together, coordinating material deliveries with infrastructure maintenance so that work across the city does not get in its own way.\\n\\nCosts 150 Political Power and provides an intensive housing and facilities repair effect for 90 days from the start. Restores Gungnae Urban Management II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Cancelled if continuing requirements, including ownership and full control of the target territory, are lost, or in the event of capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_payroll_registers_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "The office must be open when residents arrive. We will establish Manchurian Public Services I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_residence_certificates_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "A new address does not mean that someone has settled in. We will establish Manchurian Community Support I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_sanitation_rounds_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "The roads and drains outside a home are part of daily life as well. We will establish Gungnae Urban Management I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_service_calendar_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "The office's promises must survive a change of officials. Public Services will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_service_counters_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "We will bridge the gap between documents said to have been sent and offices that say they never arrived. Research will support communications and the operation of facilities. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_settled_municipality_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "We will build a city that works without special instructions. Urban Management will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_shared_service_manuals_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "People should receive the same guidance at every office. We will bring together working standards for settlement support, health and education in an established joint administration agreement. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_tenancy_records_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "An address on record does not make a house habitable. We will survey housing and repair needs in Gungnae. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "HOK_KOR_mc_workshop_inventory_desc",
+      "reason": "The shared narrative and lifecycle wording already exactly matches the reviewed general English translation. Retain the RT56-only target-state list and the requirement to own and fully control every target state.",
+      "value": "We will check whether the machinery listed in the accounts actually works. Manchuria's equipment and raw materials will be surveyed. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled."
+    },
+    {
+      "key": "RAGNAROK_ENABLED_TEXT_DESC",
+      "reason": "Retain the existing RT56-specific sentence: the common wording already matches the general English, while the RT56 Korean omits Super-China, Super-Finland and Improved East Siberian Supply options. Preserve 1 January 1938, the democratic Kim Gu restriction, the worldwide faction/war, Elite difficulty and strengthening every country except Korea.",
+      "value": "Korea is locked into the democratic Kim Gu route to prevent early conquests of France or Italy. On 1 January 1938, every other country in the world will unite in a single faction and declare war on Korea.\\n\\n§RWarning!§! Hearts of Korea Extreme: RagnaROK is intended for experienced players seeking a tougher challenge. For an even harder game, select Elite difficulty and strengthen every country except Korea.\\n\\n"
+    }
+  ]
+}

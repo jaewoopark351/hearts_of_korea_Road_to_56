@@ -6895,5 +6895,82 @@
         "current_bytes": 12221
       }
     ]
+  },
+  "ideological_update_20261205": {
+    "role": "Exact terminal ideological rewards/prose/callup successor; previous refactoring and December hashes remain historical evidence.",
+    "lock": "tools/hok_ideological_update_lock.json",
+    "implementation": "docs/implementation/2026-12-05-hok-ideological-update-port.md",
+    "standalone_entry": "tools/upstream_ideological_update.py",
+    "sources": [
+      {
+        "path": "tools/upstream_ideological_update.py",
+        "current_sha256": "baa48b4cba3f9530dc4df31fa0fbe912cb78088c5ddf2116a572eeb0d1c4e80d",
+        "current_bytes": 12789
+      },
+      {
+        "path": "tools/upstream_december_update.py",
+        "current_sha256": "48ac3fa37efb941714ef14f329ffa383bfe6279d278cd5a0abcfdd050b6e47c7",
+        "current_bytes": 13650
+      },
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "842671ae2ac4a1cab7ab2e31c06f125f5ee32490c321ed27c3f7e18924db6a00",
+        "current_bytes": 11945
+      },
+      {
+        "path": "tools/hok_rt56/checks/check_korean_second_wave/asset_contract.py",
+        "current_sha256": "db9499eeaeb2826893cf8531b63062f501239d2662934347e2cf0cd9a0c17a5d",
+        "current_bytes": 5256
+      },
+      {
+        "path": "tools/hok_rt56/ledger/build_integration_manifest/refactor_transition.py",
+        "current_sha256": "a4c1eb4e010ee607dc9ebda1214f53f964dc0d2cdc41cb93f4d64929cc3d1d05",
+        "current_bytes": 4781
+      }
+    ],
+    "translation_inputs": "docs/upstream/hok-ideological-update-20261205/translation-manifest.json"
+  },
+  "mma_photo_update_20261205": {
+    "role": "Two-file selected MMA enlistment-notice photo successor; original ideological sources, output pins and prior source records remain historical evidence.",
+    "lock": "tools/hok_mma_photo_update_lock.json",
+    "implementation": "docs/implementation/2026-12-05-mma-callup-photo-update-port.md",
+    "source_capsule": "docs/upstream/hok-mma-photo-update-20261205",
+    "standalone_entry": "tools/upstream_ideological_update.py",
+    "sources": [
+      {
+        "path": "tools/upstream_ideological_update.py",
+        "current_sha256": "d8824ca1a1e62b31b6a4df47aa0fec247e3627654ddcf4f989fb3174172dcc60",
+        "current_bytes": 19496
+      }
+    ]
+  },
+  "english_alignment_20261205": {
+    "role": "Exact terminal English wording successor; preceding import, terminology, content and photo pins and source records remain historical evidence.",
+    "lock": "tools/hok_english_alignment_lock.json",
+    "implementation": "docs/implementation/2026-12-05-english-alignment.md",
+    "source_capsule": "docs/upstream/hok-english-alignment-20261205",
+    "standalone_entry": "tools/english_alignment.py",
+    "sources": [
+      {
+        "path": "tools/english_alignment.py",
+        "current_sha256": "8d6893db62d95724aacce23a779b353dc802dbc360204ff4b4599e8d9056f71a",
+        "current_bytes": 13049
+      },
+      {
+        "path": "tools/upstream_ideological_update.py",
+        "current_sha256": "14add21b347347a1a35c97723e4c1c3101080896dfa150ae0e87f96c9ab20861",
+        "current_bytes": 20477
+      },
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "46d66e69fea51111a8b807b8300894a761773fa841838193efae713d4417b221",
+        "current_bytes": 12218
+      },
+      {
+        "path": "tools/hok_rt56/sources/source_snapshot/english_sources.py",
+        "current_sha256": "0427aa1e55157415f6da2563064f4d6f57d92ab47d76b44c5ebc8b4fff5635db",
+        "current_bytes": 20051
+      }
+    ]
   }
 }

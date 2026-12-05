@@ -1,0 +1,21 @@
+﻿l_english:
+#20261205_kpopmodder: Give fascist policy names and prose a national-declaration voice and explicit call-up imagery while preserving IDs and rules.
+#20261003_kpopmodder: Apply varied HOI4 fascist and communist voices to description narrative; preserve effects and explicit rules.
+#20261003_kpopmodder: Explain new decision and spirit policies through concrete circumstances; preserve gameplay and lifecycle rules.
+#20260926_kpopmodder: Use escaped ASCII dialogue quotes and compact decision UI text; preserve gameplay and explicit lifecycle warnings.
+#20260926_kpopmodder: Compact new focus descriptions for the fixed-height UI; preserve gameplay and non-focus localisation.
+#20260926_kpopmodder: Restore fictional NRSC command and conscription black comedy while preserving all gameplay rules.
+#20260925_kpopmodder: Rewrite focus, decision and event prose with grounded voices; preserve keys, gameplay rules and paired Korean text.
+#20260922_kpopmodder: Describe parallel fascist staff policies and their matching national-spirit upgrades.
+ HOK_KOR_nrsc_staff_registry:0 "승리를 이끌 참모진"
+ HOK_KOR_nrsc_staff_registry_desc:0 "조국의 운명을 맡을 참모에게는 열의만큼 분명한 책무가 필요하다. 구국군의 참모 명부에 전문 분야와 인수인계 책임을 새겨, 국가의 결단을 실행할 인재를 제자리에 세우자!"
+ HOK_KOR_nrsc_operations_directorate:0 "승리를 설계하라"
+ HOK_KOR_nrsc_operations_directorate_desc:0 "승리를 향한 국가의 의지를 정교한 작전으로 바꾸자. 작전기획국에서 부대의 준비와 임무를 검토하고, 기존 참모 체계에 계획의 깊이와 준비 속도를 더할 것이다. 진군의 날에는 모든 부대가 자신의 길을 알고 있어야 한다!"
+ HOK_KOR_nrsc_field_report_system:0 "전군의 눈과 귀"
+ HOK_KOR_nrsc_field_report_system_desc:0 "국군의 위엄은 하나의 명령에 함께 움직이는 데 있다. 통신과 야전보고를 통일하여 지휘부의 눈과 귀가 전군에 닿게 하자. 「승리를 설계하라」 중점과 독립적으로 추진할 수 있다."
+ HOK_KOR_nrsc_staff_regulations:0 "하나의 명령으로 진군하라"
+ HOK_KOR_nrsc_staff_regulations_desc:0 "국가의 의지를 실행하는 참모의 책무는 사람의 교체와 함께 사라져서는 안 된다. 작전기획과 야전보고를 공통 규정으로 묶어 계획의 힘을 강화하자. 하나로 움직이는 전군이 대한의 결단을 전장에 새길 것이다!"
+ HOK_KOR_nrsc_staff_administration_1:0 "승리의 참모체계 I"
+ HOK_KOR_nrsc_staff_administration_1_desc:0 "대한은 승리를 원하며 참모에게는 그 승리를 준비할 의무가 있다. 작전기획국은 부대의 임무와 준비 일정을 검토하고, 지휘관이 바뀌어도 이어질 책임을 정한다. 국가의 결단을 구호로 남겨 둘 수 없기에, 구국군은 진군을 뒷받침할 계획을 쌓아 간다.\n\n기존 군 지휘기관 및 다른 참모 정책과 함께 적용됩니다. 파시즘 정부를 잃으면 제거됩니다."
+ HOK_KOR_nrsc_staff_administration_2:0 "승리의 참모체계 II"
+ HOK_KOR_nrsc_staff_administration_2_desc:0 "국가의 명령이 전군의 움직임이 되려면 지도 위의 구상과 야전의 보고가 맞물려야 한다. 통일된 참모 규정은 부대의 위치와 준비 상태를 작전에 반영하고 검토와 인계를 이어 간다. 대한의 승리를 향한 의지는 이제 더 깊은 계획과 신속한 준비로 뒷받침된다.\n\n승리의 참모체계 I을 대체하여 기존 계획 혜택을 강화합니다. 파시즘 정부를 잃으면 제거됩니다."

@@ -1,5 +1,11 @@
 # 고정 입력과 생성 출력의 소유권
 
+**병무청 사진 후속:** 기존 ideological35출력은 `build_original_outputs()`로 과거핀 그대로 확인하고, `hok_mma_photo_update_lock.json`의2파일만 마지막 사진 계층으로 적용한다. `--apply-photo`는35현재 파일의 정확한 선조/최종 바이트를 전부 확인한 뒤 사진/GFX만 쓴다. 원장도 기존35계층 위2행의 최종 해시·출처만 갱신한다. 일반 읽기·원래35잠금·과거 capsule은 바꾸지 않는다. D08/D20/D22의 정확한 후속/역변환 관계는 같아 그림을 유지하며 [후속 기록](../implementation/2026-12-05-mma-callup-photo-update-port.md)을 현재 사진 기준으로 읽는다.
+
+**2026-12-05 공산·파시즘 후속:** `upstream_ideological_update.py`·`hok_ideological_update_lock.json`은 공산·파시즘 보상·문구와 병무청 소집의35출력(기존21·신규14)을 소유한다. 기존19텍스트는 현재 조각에서 조립하고 DDS2개·신규직접14파일을 선택한다. 원본의 split정신을 aggregate와 함께 적재하지 않는다. 현재 raw 출력·출처 capsule을 먼저 검사하고 정확히 일치하는 후속 바이트만 December→이전 계층의 역사 검사로 역변환한다. 과거핀·일반파일읽기·legacy writer거부를 유지한다. scoped원장은21기존행의 최종출처·해시와14신규행만 갱신한다.
+
+D08/D20/D22의 snapshot·후속 finalizer·raw 검사·정확한 역변환·원장 관계는 같아 Mermaid와 항상다크 파생물을 유지한다. 구체 경로와 확인 한계는 [현재 구현 기록](../implementation/2026-12-05-hok-ideological-update-port.md), [선택 입력](../upstream/hok-ideological-update-20261205/README.md)을 따른다. 아래 December핀은 별도 선행 이력이다.
+
 <a id="december-generation-20261205"></a>
 
 **2026-12-05 후속:** `upstream_december_update.py`·`hok_december_update_lock.json`은 선택한 원본 working-tree 입력과 기존 포트3출력의 정확한 선조/최종 바이트를 고정한다. 중점·이력은 기존 조각을 공통 조립하고, 강대국 callback은 기존 포트의 해군 로드 직후만 후속 변환한다.13개 신규 직접 출력도 정확한 출처·한국 지도/영어 적응을 검사한다. 기존 source pins·raw 검사·legacy 쓰기 guard는 유지하며 확인된 후속 바이트만 해당 역사 검사에 전달한다. scoped 원장 overlay는 이16출력의 기존 행/추가 provenance만 갱신한다.
@@ -245,3 +251,9 @@ sequenceDiagram
 실선은 개발 데이터 전달·호출, 점선은 제한·정책·별도 검증 연결이다. 새 writer/후속 계층/경로 소유권이 바뀌면 D08/D20/D22와 이 표를 함께 대조한다.
 
 
+
+## 2026-12-05 영어 정렬 후속 계층
+
+[영어 정렬 생성기](../../tools/english_alignment.py)는 [고정 입력](../upstream/hok-english-alignment-20261205/README.md)과 새 잠금으로15영어출력·123값을 재현한다. 기존 ideological 최종화 뒤에 연결하고 입증한 최종 바이트만 이전 바이트로 역투영한다. 기존 lock·capsule·baseline을 변경하지 않으며 통합 원장은 해당15행의 최종 해시·근거만 갱신한다. 조립 대상10출력의21조각과 직접5출력을 구별한다.
+
+D08/D20/D22의 고정 입력→등록된 후속 계층→최종 바이트 검사·정확한 역투영·원장이라는 관계는 유지된다. 해당 도표와 파생물은 유지하고 이번 구체 계층·검증은 [구현 기록](../implementation/2026-12-05-english-alignment.md)에 남긴다. 새 game call·표시 경로·지도·ID 관계를 도입한 변경은 아니다.

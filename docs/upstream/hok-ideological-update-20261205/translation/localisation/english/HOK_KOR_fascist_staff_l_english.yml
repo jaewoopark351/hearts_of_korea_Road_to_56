@@ -1,0 +1,21 @@
+﻿l_english:
+#20261205_kpopmodder: Translate revised fascist policy names and national-declaration prose into British English while preserving IDs and gameplay rules.
+#20261003_kpopmodder: Apply varied HOI4 fascist and communist voices to description narrative; preserve effects and explicit rules.
+#20261003_kpopmodder: Explain new decision and spirit policies through concrete circumstances; preserve gameplay and lifecycle rules.
+#20260926_kpopmodder: Use escaped ASCII dialogue quotes and compact decision UI text; preserve gameplay and explicit lifecycle warnings.
+#20260926_kpopmodder: Compact new focus descriptions for the fixed-height UI; preserve gameplay and non-focus localisation.
+#20260926_kpopmodder: Restore fictional NRSC command and conscription black comedy while preserving all gameplay rules.
+#20260925_kpopmodder: Rewrite focus, decision and event prose with grounded voices; preserve keys, gameplay rules and paired Korean text.
+#20260922_kpopmodder: Describe parallel fascist staff policies and their matching national-spirit upgrades.
+ HOK_KOR_nrsc_staff_registry:0 "The Staff Who Will Lead Us to Victory"
+ HOK_KOR_nrsc_staff_registry_desc:0 "Those entrusted with our homeland's fate need duties as clear as their enthusiasm. Let us record each officer's expertise and handover responsibilities in the National Salvation Army's staff register, putting the people who will execute the state's decisions in their proper positions!"
+ HOK_KOR_nrsc_operations_directorate:0 "Plan for Victory"
+ HOK_KOR_nrsc_operations_directorate_desc:0 "Let us turn the state's will to victory into precise operations. The Operations Planning Bureau will review units' preparations and tasks, adding greater depth of planning and speed of preparation to the existing staff system. On the day of the advance, every unit must know its path!"
+ HOK_KOR_nrsc_field_report_system:0 "The Eyes and Ears of the Army"
+ HOK_KOR_nrsc_field_report_system_desc:0 "The armed forces' strength lies in moving together under a single command. Let us unify communications and field reporting, extending headquarters' eyes and ears throughout the army. This can be pursued independently of the Plan for Victory focus."
+ HOK_KOR_nrsc_staff_regulations:0 "March under a Single Command"
+ HOK_KOR_nrsc_staff_regulations_desc:0 "The staff's duty to execute the state's will must not disappear when its personnel change. Let us bring operational planning and field reporting under common regulations, strengthening our planning. Moving as one, the armed forces will carry Korea's decisions onto the battlefield!"
+ HOK_KOR_nrsc_staff_administration_1:0 "The Staff System for Victory I"
+ HOK_KOR_nrsc_staff_administration_1_desc:0 "Korea demands victory, and its staff have a duty to prepare it. The Operations Planning Bureau reviews units' tasks and preparation schedules and assigns responsibilities that endure through changes of command. The National Salvation Army builds the plans that will support its advance: the state's decisions cannot remain mere slogans.\n\nApplies alongside existing military command institutions and other staff policies. Removed if the government ceases to be fascist."
+ HOK_KOR_nrsc_staff_administration_2:0 "The Staff System for Victory II"
+ HOK_KOR_nrsc_staff_administration_2_desc:0 "For the state's orders to become the movement of the entire armed forces, plans on the map must align with reports from the field. Unified staff regulations incorporate units' positions and readiness into operations and maintain reviews and handovers. Korea's will to victory is now sustained by deeper planning and swifter preparation.\n\nReplaces The Staff System for Victory I and strengthens its existing planning benefits. Removed if the government ceases to be fascist."

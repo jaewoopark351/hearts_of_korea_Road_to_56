@@ -1,0 +1,8 @@
+spriteTypes = {
+	#20261205_kpopmodder: Use a project-local unchanged vanilla infantry march image for the Korean MMA call-up notices.
+	#20261205_kpopmodder: Replace the earlier march photo with the approved generated Korean enlistment-notice artwork while retaining this sprite and texture path.
+	spriteType = {
+		name = "GFX_HOK_KOR_mma_callup_event_march"
+		texturefile = "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds"
+	}
+}

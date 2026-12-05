@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-05 Asia/Seoul",
+  "source_commit": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+  "source_kind": "reviewed-working-tree-snapshot",
+  "method": "Byte-identical selected donor runtime outputs. Initial photograph integration and later AI-centre photo revision are separate records. No artwork generation, editing or conversion recipe execution by compatibility port.",
+  "assets": [
+    {
+      "path": "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_1.dds",
+      "classification": "ASSET_COPY",
+      "donor_sha256": "977180f50479ed6b60c95ad77a1db620cf8aa6e71411266939cfa778889ae133",
+      "previous_sha256": "4d4c7a53d4a1794c1aaf89bf5c55e151851e331ca13ff404a1deac5794553b11",
+      "size": 16448,
+      "dimensions": [
+        60,
+        68
+      ],
+      "changed_pixel_count": 1513,
+      "outside_central_motif_changed_pixels": 0,
+      "header_exact": true,
+      "sprite": "GFX_idea_HOK_KOR_icon_nrsc_manpower_administration_1",
+      "existing_gfx": "interface/HOK_KOR_fascist_mobilization_icons.gfx"
+    },
+    {
+      "path": "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_2.dds",
+      "classification": "ASSET_COPY",
+      "donor_sha256": "cf9b197f85a3fc1c7ea7575229531ada5ea586fe0471224267a2f13b1762db8d",
+      "previous_sha256": "67a00c5b2c051082033576302810f2070d0aa1b3bfdd87eee7a3c0ace592f73c",
+      "size": 16448,
+      "dimensions": [
+        60,
+        68
+      ],
+      "changed_pixel_count": 1513,
+      "outside_central_motif_changed_pixels": 0,
+      "header_exact": true,
+      "sprite": "GFX_idea_HOK_KOR_icon_nrsc_manpower_administration_2",
+      "existing_gfx": "interface/HOK_KOR_fascist_mobilization_icons.gfx"
+    },
+    {
+      "path": "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+      "classification": "ASSET_COPY",
+      "donor_sha256": "294a9e62ac518971c6d016bc8cead8171273d3b36ba3540a24e7d3c16100efe3",
+      "size": 147968,
+      "dimensions": [
+        210,
+        176
+      ],
+      "vanilla_source_identical": false,
+      "sprite": "GFX_HOK_KOR_mma_callup_event_march",
+      "gfx": "interface/HOK_KOR_mma_callup_event_pictures.gfx",
+      "previous_sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5",
+      "source_method": "Byte-identical selected new donor DDS; AI-generated central scene plus inherited Paradox frame/header/alpha",
+      "protected_frame_rgba_pixels": 9772,
+      "protected_frame_rgba_changes": 0,
+      "alpha_changes": 0,
+      "header_exact": true
+    },
+    {
+      "path": "interface/HOK_KOR_mma_callup_event_pictures.gfx",
+      "classification": "ADD",
+      "donor_sha256": "1b1291a64b474a782807b16ad93c6b443e480a68820f62a8a68e7c5b51f99c14",
+      "size": 461,
+      "previous_sha256": "4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014",
+      "change": "Contributor provenance note only; same sprite and relative texture path"
+    }
+  ],
+  "retained_inputs": [
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\rda-ci-original-10.png",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/rda-ci-original.png",
+      "role": "Selected official source PNG; RDA lettering excluded by crop",
+      "size": 5090,
+      "sha256": "419ffced47603b09795fd4620daf200d82159e071ffac82f9e61c38b3d7c22e0"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\inputs\\government-common-taegeuk.png",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/government-common-taegeuk.png",
+      "role": "Selected crop used by donor compositor",
+      "size": 2172,
+      "sha256": "5fbc073dbb7e7a8dca246aa8000d9b59361aa45fe86e70193c0257ba8be3966e"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\inputs\\ideas-fascism.png",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/ideas-fascism.png",
+      "role": "Permitted original Globvs frame derived in donor prior work",
+      "size": 8574,
+      "sha256": "8a3c505e6c99d6999f94f417486a37c4e1d999964a2bbd87de2f68903135779d"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\NanumGothic-Bold.ttf",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/NanumGothic-Bold.ttf",
+      "role": "Selected original OFL font input, retained development source only",
+      "size": 2073868,
+      "sha256": "f96298f9fb18e364d2370f4c3ce948ac67a2b61af992d7234bc15c42b033c674"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\NanumGothic-OFL.txt",
+      "retained": "docs/assets/mma-callup-update-20261205/licences/NanumGothic-OFL.txt",
+      "role": "Original required font copyright and OFL text",
+      "size": 4534,
+      "sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\rda-government-symbol-kogl1.html",
+      "retained": "docs/assets/mma-callup-update-20261205/permissions/rda-government-symbol-kogl1.html",
+      "role": "Original donor permission capture, not freshly browsed",
+      "size": 176962,
+      "sha256": "95e9fb23e0e19a59ccb437904801a66f0e8752284568be00ea0d97e1d28be847"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\kogl-license-type1.html",
+      "retained": "docs/assets/mma-callup-update-20261205/permissions/kogl-license-type1.html",
+      "role": "Original donor KOGL Type1 terms capture",
+      "size": 7729,
+      "sha256": "6b40c3874cf8866f61d8d1bab95e5d4bbedae4dd11347288883a1e83cfd425a6"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\event-picture\\paradox-user-agreement.html",
+      "retained": "docs/assets/mma-callup-update-20261205/permissions/paradox-user-agreement.html",
+      "role": "Original donor game-UGC permission capture",
+      "size": 29353,
+      "sha256": "449c887cf62124486da7a11e569017511b1f99f2f30b4c97b8bdc323b7985033"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\recipe\\IconRenderer.cs",
+      "retained": "docs/assets/mma-callup-update-20261205/recipes/IconRenderer.cs",
+      "role": "Original donor artwork compositor source, not executed by port",
+      "size": 4732,
+      "sha256": "5ce539624fc427fce2d0f4a553b970be1a53e159ce7550b89f5178d1071c0d16"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\recipe\\MmaGovernmentMark.cs",
+      "retained": "docs/assets/mma-callup-update-20261205/recipes/MmaGovernmentMark.cs",
+      "role": "Original donor selected composition source, not executed by port",
+      "size": 2433,
+      "sha256": "836cbbaa5097994d4723f75a69985b8921eb4431420e5b8ae98032c5c30b088a"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\recipe\\compose-icons.ps1",
+      "retained": "docs/assets/mma-callup-update-20261205/recipes/compose-icons.ps1",
+      "role": "Original donor artwork recipe with historical absolute paths; not active CLI",
+      "size": 1344,
+      "sha256": "ab65b49513c05b028e0ccff37ef819f64183389dc49c713fb0ed143a8283873d"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\before\\nrsc_manpower_administration_1.dds",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/original-frame-and-badge-I.dds",
+      "role": "Selected previous donor frame and stage-badge image used by compositor",
+      "size": 16448,
+      "sha256": "4d4c7a53d4a1794c1aaf89bf5c55e151851e331ca13ff404a1deac5794553b11"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-20261205-01\\agent-assets\\before\\nrsc_manpower_administration_2.dds",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/original-frame-and-badge-II.dds",
+      "role": "Selected previous donor frame and stage-badge image used by compositor",
+      "size": 16448,
+      "sha256": "67a00c5b2c051082033576302810f2070d0aa1b3bfdd87eee7a3c0ace592f73c"
+    },
+    {
+      "source": "C:\\hoi\\hearts_of_korea\\src\\artwork\\HOK_KOR\\mma_callup\\korean_youth_enlistment_notice.png",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/korean_youth_enlistment_notice.png",
+      "role": "Selected AI-generated artwork master, byte-identical to donor master and original generated PNG; maintained art source, not a test output",
+      "size": 2550631,
+      "sha256": "3265f8dff3017c3ac4020160ecb65f294044723e3186fa420e701258ab378e43"
+    },
+    {
+      "source": "C:\\hoi\\hearts_of_korea\\src\\artwork\\HOK_KOR\\mma_callup\\korean_youth_enlistment_notice.prompt.txt",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/korean_youth_enlistment_notice.prompt.txt",
+      "role": "Actual original generation prompt, preserved verbatim; no reconstructed prompt",
+      "size": 1964,
+      "sha256": "e036b18785bef10f9a1b1fdcece4def622df36749d84f48921b32262ac2c3b88"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-art-20261205-01\\recipe\\ConvertCallup.cs",
+      "retained": "docs/assets/mma-callup-update-20261205/recipes/ConvertCallup.cs",
+      "role": "Original donor conversion source with historical paths, inactive provenance; not executed by compatibility port",
+      "size": 6278,
+      "sha256": "afb35fbced98d0463bfd23bb8c48f56f9cf19b0a37fc28bd0dcf79655885a7a4"
+    },
+    {
+      "source": "C:\\hoi\\test\\mma-callup-art-20261205-01\\recipe\\convert-callup.ps1",
+      "retained": "docs/assets/mma-callup-update-20261205/recipes/convert-callup.ps1",
+      "role": "Original donor conversion invocation with historical paths, inactive provenance; not executed by compatibility port",
+      "size": 909,
+      "sha256": "de8d743f185f1f6fcfbaea5656ba521721c1da607262f7c22ae17114ef2f196c"
+    }
+  ],
+  "permission_source_record": "docs/assets/mma-callup-update-20261205/donor-selected-artwork-record.json",
+  "verification_directory": "C:\\hoi\\test\\hok-rt56-ideological-update-20261205-01\\localisation-artwork",
+  "runtime_ui": "Not run; donor UI evidence is not compatibility UI evidence",
+  "palette": "Existing branch charcoal/brown RGB(70,60,48), border and stage badges retained; central mark changed only",
+  "attribution": "HOK original and kpopmodder donor integration; selected current central photo-style artwork AI-generated at user request, tool image_gen.imagegen/model not exposed; inherited frame/header/alpha Paradox Interactive/HOI4; unchanged spirit icons retain RDA common Taegeuk KOGL Type1, NHN NanumGothic OFL1.1 and Globvs/Ultimate HOI4 GFX contributor credits",
+  "excluded": "Permission-unconfirmed MMA signature graphics and all candidate previews/test reports not copied",
+  "history_event_picture_vanilla_march_20261205": {
+    "status": "Superseded runtime central scene; exact earlier selected runtime hashes preserved as history",
+    "assets": [
+      {
+        "path": "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+        "classification": "ASSET_COPY",
+        "donor_sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5",
+        "size": 147968,
+        "dimensions": [
+          210,
+          176
+        ],
+        "vanilla_source_identical": true,
+        "sprite": "GFX_HOK_KOR_mma_callup_event_march",
+        "gfx": "interface/HOK_KOR_mma_callup_event_pictures.gfx"
+      },
+      {
+        "path": "interface/HOK_KOR_mma_callup_event_pictures.gfx",
+        "classification": "ADD",
+        "donor_sha256": "4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014",
+        "size": 298
+      }
+    ],
+    "source_record": "docs/assets/mma-callup-update-20261205/donor-selected-artwork-record.json",
+    "source_permission": "docs/assets/mma-callup-update-20261205/permissions/paradox-user-agreement.html",
+    "verification_directory": "C:\\hoi\\test\\hok-rt56-ideological-update-20261205-01\\localisation-artwork",
+    "note": "The earlier report applies to old61d915 vanilla photograph. Only inherited frame/header/alpha in the current image retain this source; do not call the current central scene an unchanged vanilla photograph."
+  },
+  "current_event_picture_revision": "photo_revision_20261205_korean_notice",
+  "photo_revision_20261205_korean_notice": {
+    "date": "2026-12-05 Asia/Seoul",
+    "status": "Selected new donor picture source retained and static checks passed; compatibility runtime applied by checked successor contract, UI not run by artwork subtask",
+    "supersedes": "history_event_picture_vanilla_march_20261205",
+    "runtime_path": "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+    "runtime_sha256": "294a9e62ac518971c6d016bc8cead8171273d3b36ba3540a24e7d3c16100efe3",
+    "gfx_path": "interface/HOK_KOR_mma_callup_event_pictures.gfx",
+    "gfx_sha256": "1b1291a64b474a782807b16ad93c6b443e480a68820f62a8a68e7c5b51f99c14",
+    "selected_donor_record": "docs/assets/mma-callup-update-20261205/donor-selected-korean-notice-record.json",
+    "generation_tool": "image_gen.imagegen",
+    "actual_model": null,
+    "model_note": "The built-in tool did not expose a model identifier; no model name inferred.",
+    "generation_date": "2026-12-05",
+    "reference_images": [],
+    "original_generated_path": "C:\\Users\\jaewo\\.codex\\generated_images\\01a24505-a8fa-7771-a902-b67295612b35\\exec-6eb7aaa3-79db-4b01-ba64-b46596798ddc.png",
+    "original_generated_sha256": "3265f8dff3017c3ac4020160ecb65f294044723e3186fa420e701258ab378e43",
+    "master": {
+      "source": "C:\\hoi\\hearts_of_korea\\src\\artwork\\HOK_KOR\\mma_callup\\korean_youth_enlistment_notice.png",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/korean_youth_enlistment_notice.png",
+      "role": "Selected AI-generated artwork master, byte-identical to donor master and original generated PNG; maintained art source, not a test output",
+      "size": 2550631,
+      "sha256": "3265f8dff3017c3ac4020160ecb65f294044723e3186fa420e701258ab378e43"
+    },
+    "actual_prompt": {
+      "source": "C:\\hoi\\hearts_of_korea\\src\\artwork\\HOK_KOR\\mma_callup\\korean_youth_enlistment_notice.prompt.txt",
+      "retained": "docs/assets/mma-callup-update-20261205/sources/korean_youth_enlistment_notice.prompt.txt",
+      "role": "Actual original generation prompt, preserved verbatim; no reconstructed prompt",
+      "size": 1964,
+      "sha256": "e036b18785bef10f9a1b1fdcece4def622df36749d84f48921b32262ac2c3b88"
+    },
+    "source_dimensions": [
+      1374,
+      1145
+    ],
+    "authorship": "AI-generated central scene requested and selected by the user; continuation integration/conversion by kpopmodder. Unchanged inherited frame/alpha/header retain Paradox Interactive / HOI4 source credit and the earlier recorded UGC reuse basis.",
+    "method_in_donor": "Full 1374x1145 source rectangle resampled to 210x176 using HighQualityBicubic, HighQuality pixel offset and TileFlipXY edge sampling. No explicit source crop, redraw, replacement lettering, contrast/grayscale filter or sharpening. The retained original photograph mask clips the outer resized image.",
+    "method_in_compatibility_port": "Copy selected donor DDS/GFX byte-for-byte and preserve art master/prompt/recipes; no generation, source-image alteration or conversion recipe execution",
+    "retained_frame": {
+      "source_revision": "event_picture_revision_20261205",
+      "before_dds_sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5",
+      "frame_rule": "Only replace RGB at originally alpha=255 pixels whose 8 neighbours are also alpha=255. All other 9772 pixels retain original RGBA. Every alpha byte across all 36960 pixels and all original DDS header bytes are identical.",
+      "protected_RGBA_pixels": 9772,
+      "changed_protected_RGBA_pixels": 0,
+      "alpha_bytes_changed": 0,
+      "header_128_bytes_identical": true
+    },
+    "callers": [
+      "HOK_KOR_MMA.1",
+      "HOK_KOR_MMA.2",
+      "HOK_KOR_MMA.3",
+      "HOK_KOR_MMA.4",
+      "HOK_KOR_MMA.5"
+    ],
+    "hidden_events_without_picture": [
+      "HOK_KOR_MMA.11",
+      "HOK_KOR_MMA.12",
+      "HOK_KOR_MMA.13",
+      "HOK_KOR_MMA.14",
+      "HOK_KOR_MMA.15"
+    ],
+    "legacy_filename_note": "Stable filename and sprite retained; the new central scene is not a Korean War archival photograph.",
+    "donor_runtime_UI": {
+      "source_only": true,
+      "observation": "Fresh process PID4708, HOI4 1.20.1.0.0fd1 checksum3003 DLC38, main HOK plus actual English translation, l_korean. Existing owned open-notice save loaded in paused 1936.4.13.24; three Korean men and central 입영통지서 visibly correct. Representative round1 UI only; rounds2-5 share the unchanged sprite/path. No choices, time advancement or new saves. Evidence C:/hoi/test/mma-callup-art-20261205-01/ui-evidence/korean-callup-new-art.png; logs log-review.md/json. Settings8 restored byte-identically, existing216 saves unchanged, no new saves, owned game/helpers exited and Steam Play verified."
+    },
+    "compatibility_runtime_UI": "Not run; actual game load/appearance requires a separate full-restart compatibility observation",
+    "actual_size_preview": "C:\\hoi\\test\\hok-rt56-mma-photo-update-20261205-01\\artwork\\report_event_korean_war_march.png",
+    "actual_size_preview_sha256": "76165cb729f397e548c5ddc346ec4566d4b3d23b77522e0ae9e91f3aa8c2ef3f",
+    "verification_directory": "C:\\hoi\\test\\hok-rt56-mma-photo-update-20261205-01\\artwork",
+    "diagram_retention": "Same five event callers, existing sprite, same project texture path; no relationship change, diagrams retained"
+  }
+}

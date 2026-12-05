@@ -629,3 +629,31 @@ common/scripted_effects/HOK_KOR_starting_submarines_effects.txt text eol=crlf
 common/on_actions/HOK_KOR_starting_navy_on_actions.txt text eol=crlf
 history/units/HOK_KOR_starting_submarines_mtg.txt text eol=crlf
 history/units/HOK_KOR_starting_submarines_legacy.txt text eol=crlf
+
+#20261205_kpopmodder: Keep the reviewed ideological successor capsule and new direct runtime bytes reproducible.
+docs/upstream/hok-ideological-update-20261205/** -text
+docs/assets/mma-callup-update-20261205/** -text
+tools/upstream_ideological_update.py text eol=lf
+tools/hok_ideological_update_lock.json text eol=lf
+#20261205_kpopmodder: Preserve the separate selected MMA photo successor without changing the original content capsule.
+docs/upstream/hok-mma-photo-update-20261205/** -text
+tools/hok_mma_photo_update_lock.json text eol=lf
+"common/ideas/HOK_KOR_political_mobilization__001_HOK_KOR_yeo_worker_peasant_mandate.txt" -text
+"common/ideas/HOK_KOR_political_mobilization__002_HOK_KOR_yeo_cooperative_confidence.txt" -text
+"common/ideas/HOK_KOR_political_mobilization__003_HOK_KOR_pak_production_mobilization.txt" -text
+"common/ideas/HOK_KOR_political_mobilization__004_HOK_KOR_pak_central_plan_authority.txt" -text
+"common/on_actions/HOK_KOR_mma_callup_on_actions.txt" -text
+"common/scripted_effects/HOK_KOR_mma_callup_effects.txt" -text
+"common/scripted_triggers/HOK_KOR_mma_callup_triggers.txt" -text
+"events/HOK_KOR_mma_callup.txt" -text
+"gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds" -text
+"interface/HOK_KOR_mma_callup_event_pictures.gfx" -text
+"localisation/english/HOK_KOR_mma_callup_l_english.yml" -text
+"localisation/english/HOK_KOR_political_mobilization_l_english.yml" -text
+"localisation/korean/HOK_KOR_mma_callup_l_korean.yml" -text
+"localisation/korean/HOK_KOR_political_mobilization_l_korean.yml" -text
+
+#20261205_kpopmodder: Preserve reviewed English alignment predecessors, language inputs and exact editable successors.
+docs/upstream/hok-english-alignment-20261205/** -text
+tools/english_alignment.py text eol=lf
+tools/hok_english_alignment_lock.json text eol=lf

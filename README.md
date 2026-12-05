@@ -1,5 +1,11 @@
 # Hearts of Korea × The Road to 56 Compatibility
 
+**2026-12-05 영어 정렬:** 일반판의 검토된 영어와 같은 한국어를 쓰는 공통 **2,917키의 영어 값을 모두 일치**시켰다. 실제 수정은 **15파일·123값**이며 RT56 전용 조건·주 참조는 보존한다. 별도 영어 서브모드 대신 이 포트의 내장 영어를 사용한다. 생성 원본·후속 계층과 정적 검증은 [영어 정렬 기록](docs/implementation/2026-12-05-english-alignment.md)을 따르며, 이번 변경의 실제 게임 UI는 미검증이다.
+
+**병무청 소집 사진 후속:** 원본의 새 입영통지서 그림을 기존 사건1~5회차에 연결했다. 사건 동작·ID·경로·테두리를 유지한다. [사진 이식·출처·검증 범위](docs/implementation/2026-12-05-mma-callup-photo-update-port.md)를 따른다.
+
+**2026-12-05 원본 후속 업데이트:** 공산·파시즘 중점 보상과 연결 설명·영어 번역, 병무청 II의90일 간격·최대5회 소집 및 관련 그림을 반영했다. 생성 원본과 기존 RT56 병합·지도·중점 배치를 유지하며 실제 호환판 UI·소집 실행·저장은 검증 대기다. 수정·재생성·검증 전 [구현·검증 범위](docs/implementation/2026-12-05-hok-ideological-update-port.md)와 [편집 안내](docs/HOK_RUNTIME_SOURCE_LAYOUT.md)를 읽는다. 앞선 [병기창·잠수함 업데이트](docs/implementation/2026-12-05-hok-december-update-port.md)는 이미 반영된 별도 계층이다.
+
 **2026-12-03–04 원본 정렬 리팩터링:** 공통 HOK의 폴더명·역할명·분할 기준에 맞춰 소스를 이관했다. 필요한 RT56 전용 차이와 기존 생성 계약은 유지하고, 원본·현재 편집 위치·출력을 파일1,534행과 기능2,133개 정의 위치로 연결했다. 소스·도구와 R0/C0/C1 짧은 실행을 확인했으며 기존 정적88오류·저장 최종화 제한은 남는다. 편집·재생성 전 [편집 안내](docs/HOK_RUNTIME_SOURCE_LAYOUT.md)와 [구현·실제 검증 범위](docs/implementation/2026-12-03-donor-aligned-refactoring.md)를 읽는다. [최초 계획](docs/plans/2026-12-03-project-refactoring-plan.md)의 문서화 전용 상태와 후속 적용을 구분한다.
 
 > **2026-11-20 선택 업데이트:** 민주인사 반복 지원·정보국·RT56 64주 산둥 정부·일본 봉기와 생성 절차를 반영했다. RT56 대조군·한영 UI, 조건별 효과·새 저장 재로드와 지원 만료/직접 재구매를 확인하고 일본 비맹주 초대를 수선했다. 자동 진단 실패와 수동 증거는 [구현·검증 기록](docs/implementation/2026-11-20-korean-democratic-support-intelligence-port.md)에서 구분한다. 전체 정적 검사의 기존 오류86건과 장기·멀티·구 저장·릴리즈 검증은 별도다.

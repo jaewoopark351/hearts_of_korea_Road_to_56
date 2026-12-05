@@ -1,0 +1,79 @@
+{
+  "source": {
+    "source_root": "C:\\hoi\\Hearts of Korea English Translation Anime Modder's Edition",
+    "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+    "source_kind": "reviewed-working-tree-snapshot",
+    "dirty": true,
+    "status_short": [
+      " M README.md",
+      " M docs/README.md",
+      " M localisation/english/HOK_KOR_communist_development_l_english.yml",
+      " M localisation/english/HOK_KOR_communist_governance_l_english.yml",
+      " M localisation/english/HOK_KOR_communist_policy_l_english.yml",
+      " M localisation/english/HOK_KOR_fascist_followup_l_english.yml",
+      " M localisation/english/HOK_KOR_fascist_mobilization_l_english.yml",
+      " M localisation/english/HOK_KOR_fascist_procurement_l_english.yml",
+      " M localisation/english/HOK_KOR_fascist_staff_l_english.yml",
+      " M localisation/english/korea_focus_l_english.yml",
+      "?? docs/2026-12-05-ideological-focus-update.md",
+      "?? docs/2026-12-05-mma-callup-update.md",
+      "?? localisation/english/HOK_KOR_mma_callup_l_english.yml",
+      "?? localisation/english/HOK_KOR_political_mobilization_l_english.yml"
+    ],
+    "role": "Read-only English wording source, selectively adapted to compatibility-owned keys and RT56 meaning; not a runtime dependency.",
+    "captured_date": "2026-12-05",
+    "timezone": "Asia/Seoul"
+  },
+  "files": {
+    "localisation/english/HOK_KOR_communist_development_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_communist_development_l_english.yml",
+      "size": 11074,
+      "sha256": "976b74151ba46351fb2a0a30bbf6b4ba100a9c30d08f3504071826d8e18ac5fb"
+    },
+    "localisation/english/HOK_KOR_communist_governance_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_communist_governance_l_english.yml",
+      "size": 12758,
+      "sha256": "e2c40634feadffa578997f9777a4b3ef6d95231b468143762e429053729060f2"
+    },
+    "localisation/english/HOK_KOR_communist_policy_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_communist_policy_l_english.yml",
+      "size": 16205,
+      "sha256": "e8efc9550cc60442782f9588c22d61ba0fc50f54f7afe750f9674f603c32ad4c"
+    },
+    "localisation/english/HOK_KOR_fascist_followup_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_fascist_followup_l_english.yml",
+      "size": 11284,
+      "sha256": "b9fbf552294d09b2004c450ad0e932892c95a38a442912b95b9025238adbf646"
+    },
+    "localisation/english/HOK_KOR_fascist_mobilization_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_fascist_mobilization_l_english.yml",
+      "size": 4999,
+      "sha256": "9eda7f4f2a48fb13f529974ecb5140068c6a86f4633f7f1bfcfe00a3f5e26c18"
+    },
+    "localisation/english/HOK_KOR_fascist_procurement_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_fascist_procurement_l_english.yml",
+      "size": 7377,
+      "sha256": "bd2eedba93efd4e28a87f7371daef9a6818af4a221e61195d8f1d1c416cacc46"
+    },
+    "localisation/english/HOK_KOR_fascist_staff_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_fascist_staff_l_english.yml",
+      "size": 3797,
+      "sha256": "3b84f0222b6273ce86215e0a0a2240bb6203300f3f344ebdfdaecb5f51db2a7e"
+    },
+    "localisation/english/HOK_KOR_mma_callup_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_mma_callup_l_english.yml",
+      "size": 4424,
+      "sha256": "8caa4dea988f1670a0fb529269f194c6b48b95eb62b7d9cde67f4e730c9e74e8"
+    },
+    "localisation/english/HOK_KOR_political_mobilization_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_political_mobilization_l_english.yml",
+      "size": 2635,
+      "sha256": "d4cdf3e8fc715b69580927ff3672c951fba906d309f27cae2694dbe04c451296"
+    },
+    "localisation/english/korea_focus_l_english.yml": {
+      "snapshot": "translation/localisation/english/korea_focus_l_english.yml",
+      "size": 109463,
+      "sha256": "27e86495cacaa32676f7abdf7e4717f489daae6c75332aa63ed48f29d3ec9595"
+    }
+  }
+}

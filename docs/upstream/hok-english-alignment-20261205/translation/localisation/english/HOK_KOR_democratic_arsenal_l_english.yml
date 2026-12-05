@@ -1,0 +1,12 @@
+﻿l_english:
+#20261205_kpopmodder: Rename the arsenal world news and strengthen its democratic resolve in both Korean-text channels.
+#20261204_kpopmodder: Present the democratic arsenal focus, single-option event and world news in both Korean-text channels.
+ HOK_KOR_democratic_arsenal.1.t:0 "Asia's Arsenal of Democracy"
+ HOK_KOR_democratic_arsenal.1.desc:0 "Freedom cannot be defended by declarations alone. If we have the will to defend democracy, we must also have the rifles and artillery to back that resolve.\n\nThe Republic of Korea can no longer simply wait for other countries' weapons and goodwill. We must equip factories across the country with new production machinery and use our own technology and labour to make the weapons that will defend freedom.\n\nIf democracy in Asia must fight, the factories of the Republic of Korea will sustain that struggle."
+ HOK_KOR_democratic_arsenal.1.a:0 "We will become Asia's arsenal of democracy."
+ HOK_KOR_democratic_arsenal.2.t:0 "Asia's Arsenal of Democracy"
+ HOK_KOR_democratic_arsenal.2.desc:0 "The Republic of Korea has declared itself ‘Asia's Arsenal of Democracy’, announcing a major arms industry expansion. In factories nationwide, furnaces blaze as workers and engineers make rifles and artillery to defend freedom.\n\n‘If dictatorship threatens peace by force of arms, democracy too needs steel to defend itself.’ The Korean government's declaration echoed across Asia, crushed by imperial expansion. The republic's resolve to stop entrusting its fate to the great powers' goodwill now takes shape in steel and gunpowder.\n\nThe ringing of hammers in Korean factories is a pledge to freedom in Asia. When democracy must fight, the weapons to sustain its struggle will be made here."
+ HOK_KOR_democratic_arsenal.2.a:0 "Freedom in Asia now has steel behind it."
+ HOK_KOR_democratic_arsenal_focus_tt:0 "Adds §Y6§! military factories, spread across several regions of the country.\nOnce they have all been placed, the event §YAsia's Arsenal of Democracy§! will fire. Select its option to receive §Y4§! additional military factories.\n$HOK_KOR_democratic_arsenal_pending_tt$"
+ HOK_KOR_democratic_arsenal_event_tt:0 "Adds §Y4§! additional military factories, spread across several regions of the country.\nOnce they have all been placed, the news event §YAsia's Arsenal of Democracy§! will fire.\n$HOK_KOR_democratic_arsenal_pending_tt$"
+ HOK_KOR_democratic_arsenal_pending_tt:0 "Factories that cannot be placed will be added in stages as domestic regions and building space become available."

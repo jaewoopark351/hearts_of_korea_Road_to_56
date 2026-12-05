@@ -1,0 +1,81 @@
+{
+  "record_role": "Exact selected new donor artwork revision; all runtime/UI statements here are donor observations, not compatibility results",
+  "donor_root": "C:\\hoi\\hearts_of_korea",
+  "donor_head": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+  "donor_manifest_path": "docs/data/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_MANIFEST.json",
+  "donor_manifest_sha256": "a2044f3ffe9e141b262c97bb6ac7de453322fa239f4b18838d4f6c5005b3122e",
+  "revision": {
+    "date": "2026-12-05",
+    "status": "Approved artwork integrated; static and fresh Korean first-round UI verified.",
+    "scope": "Only the shared picture for HOK_KOR_MMA.1 through .5; gameplay, event IDs, spirit icons and localisation preserved.",
+    "supersedes": "event_picture_revision_20261205",
+    "source": {
+      "generation_tool": "image_gen.imagegen",
+      "actual_model": null,
+      "model_note": "The built-in tool did not expose a model identifier; no model name inferred.",
+      "generation_date": "2026-12-05",
+      "reference_images": [],
+      "original_generated_path": "C:\\Users\\jaewo\\.codex\\generated_images\\01a24505-a8fa-7771-a902-b67295612b35\\exec-6eb7aaa3-79db-4b01-ba64-b46596798ddc.png",
+      "project_master": "src/artwork/HOK_KOR/mma_callup/korean_youth_enlistment_notice.png",
+      "project_master_sha256": "3265f8dff3017c3ac4020160ecb65f294044723e3186fa420e701258ab378e43",
+      "project_master_bytes": 2550631,
+      "dimensions": [
+        1374,
+        1145
+      ],
+      "prompt_file": "src/artwork/HOK_KOR/mma_callup/korean_youth_enlistment_notice.prompt.txt",
+      "prompt_sha256": "e036b18785bef10f9a1b1fdcece4def622df36749d84f48921b32262ac2c3b88",
+      "external_unchanged_copy": "C:\\hoi\\test\\mma-callup-art-20261205-01\\input\\generated_callup_notice.png",
+      "original_preserved": true,
+      "description": "Fictional AI-generated monochrome photo-style scene of three adult Korean men holding papers headed 입영통지서. It is not an authentic historical photograph or an open-source archival download."
+    },
+    "authorship": "AI-generated central scene requested and selected by the user; continuation integration/conversion by kpopmodder. Unchanged inherited frame/alpha/header retain Paradox Interactive / HOI4 source credit and the earlier recorded UGC reuse basis.",
+    "method": "Full 1374x1145 source rectangle resampled to 210x176 using HighQualityBicubic, HighQuality pixel offset and TileFlipXY edge sampling. No explicit source crop, redraw, replacement lettering, contrast/grayscale filter or sharpening. The retained original photograph mask clips the outer resized image.",
+    "retained_frame": {
+      "source_revision": "event_picture_revision_20261205",
+      "before_dds_sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5",
+      "frame_rule": "Only replace RGB at originally alpha=255 pixels whose 8 neighbours are also alpha=255. All other 9772 pixels retain original RGBA. Every alpha byte across all 36960 pixels and all original DDS header bytes are identical.",
+      "protected_RGBA_pixels": 9772,
+      "changed_protected_RGBA_pixels": 0,
+      "alpha_bytes_changed": 0,
+      "header_128_bytes_identical": true
+    },
+    "runtime": {
+      "texture": "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+      "sprite": "GFX_HOK_KOR_mma_callup_event_march",
+      "gfx": "interface/HOK_KOR_mma_callup_event_pictures.gfx",
+      "gfx_sha256": "1b1291a64b474a782807b16ad93c6b443e480a68820f62a8a68e7c5b51f99c14",
+      "sha256": "294a9e62ac518971c6d016bc8cead8171273d3b36ba3540a24e7d3c16100efe3",
+      "bytes": 147968,
+      "width": 210,
+      "height": 176,
+      "format": "BGRA32 uncompressed",
+      "frames": 1,
+      "mipmap_count": 0,
+      "legacy_filename_note": "Stable filename and sprite retained; the new central scene is not a Korean War archival photograph."
+    },
+    "callers": [
+      "HOK_KOR_MMA.1",
+      "HOK_KOR_MMA.2",
+      "HOK_KOR_MMA.3",
+      "HOK_KOR_MMA.4",
+      "HOK_KOR_MMA.5"
+    ],
+    "hidden_events_without_picture": [
+      "HOK_KOR_MMA.11",
+      "HOK_KOR_MMA.12",
+      "HOK_KOR_MMA.13",
+      "HOK_KOR_MMA.14",
+      "HOK_KOR_MMA.15"
+    ],
+    "external_work_root": "C:\\hoi\\test\\mma-callup-art-20261205-01",
+    "recipe_CSharp": "C:\\hoi\\test\\mma-callup-art-20261205-01\\recipe\\ConvertCallup.cs",
+    "recipe_PowerShell": "C:\\hoi\\test\\mma-callup-art-20261205-01\\recipe\\convert-callup.ps1",
+    "validation": "C:\\hoi\\test\\mma-callup-art-20261205-01\\validation.json",
+    "actual_size_preview": "C:\\hoi\\test\\mma-callup-art-20261205-01\\preview\\generated-callup-210x176.png",
+    "actual_size_review": "Root and asset agent inspected 210x176: three faces visible and central 입영통지서 readable.",
+    "runtime_UI": "Fresh process PID4708, HOI4 1.20.1.0.0fd1 checksum3003 DLC38, main HOK plus actual English translation, l_korean. Existing owned open-notice save loaded in paused 1936.4.13.24; three Korean men and central 입영통지서 visibly correct. Representative round1 UI only; rounds2-5 share the unchanged sprite/path. No choices, time advancement or new saves. Evidence C:/hoi/test/mma-callup-art-20261205-01/ui-evidence/korean-callup-new-art.png; logs log-review.md/json. Settings8 restored byte-identically, existing216 saves unchanged, no new saves, owned game/helpers exited and Steam Play verified.",
+    "diagram_retention": "Event -> existing project sprite -> same local texture relationships unchanged; D13 and D20 intentionally retained.",
+    "translation_override": "Active external English translation has no DDS/GFX or matching sprite/texture override; see external english-review/review.md."
+  }
+}

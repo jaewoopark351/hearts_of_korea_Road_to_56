@@ -1,0 +1,12 @@
+﻿l_korean:
+#20261205_kpopmodder: Rename the arsenal world news and strengthen its democratic resolve in both Korean-text channels.
+#20261204_kpopmodder: Present the democratic arsenal focus, single-option event and world news in both Korean-text channels.
+ HOK_KOR_democratic_arsenal.1.t:0 "아시아의 민주주의 병기창"
+ HOK_KOR_democratic_arsenal.1.desc:0 "자유는 선언만으로 지켜지지 않는다. 민주주의를 지킬 의지가 있다면, 그 의지를 뒷받침할 소총과 대포도 있어야 한다.\n\n대한민국은 더 이상 다른 나라의 무기와 호의만을 기다릴 수 없다. 전국의 공장에 새로운 생산설비를 들이고, 우리의 기술과 노동으로 자유를 지킬 무기를 만들어야 한다.\n\n아시아의 민주주의가 싸워야 한다면, 대한민국의 공장은 그 싸움을 뒷받침할 것이다."
+ HOK_KOR_democratic_arsenal.1.a:0 "우리가 아시아의 민주주의 병기창이 될 것이다."
+ HOK_KOR_democratic_arsenal.2.t:0 "아시아의 민주주의 병기창"
+ HOK_KOR_democratic_arsenal.2.desc:0 "대한민국이 ‘아시아의 민주주의 병기창’을 자임하며 대규모 군수산업 확충을 선언했다. 전국의 공장에서는 용광로가 불을 밝히고, 노동자와 기술자들이 자유를 지킬 소총과 대포를 만들어 내고 있다.\n\n‘독재가 총칼로 평화를 위협한다면, 민주주의에도 스스로를 지킬 강철이 있어야 한다.’ 한국 정부의 선언은 제국의 팽창에 짓눌린 아시아에 울려 퍼졌다. 더 이상 열강의 호의에 운명을 맡기지 않겠다는 공화국의 결의가 이제 강철과 화약의 형태를 갖추고 있다.\n\n대한민국의 공장에서 울리는 망치 소리는 아시아의 자유를 향한 약속이다. 민주주의가 싸워야 할 때, 그 싸움을 버텨 낼 무기가 이곳에서 만들어질 것이다."
+ HOK_KOR_democratic_arsenal.2.a:0 "아시아의 자유가 강철을 얻었다."
+ HOK_KOR_democratic_arsenal_focus_tt:0 "국내 여러 지역에 군수공장 §Y6개§!를 분산 배치합니다.\n배치가 끝나면 §Y아시아의 민주주의 병기창§! 사건이 발생하며, 사건의 선택지를 누르면 군수공장 §Y4개§!를 추가로 받습니다.\n$HOK_KOR_democratic_arsenal_pending_tt$"
+ HOK_KOR_democratic_arsenal_event_tt:0 "국내 여러 지역에 군수공장 §Y4개§!를 추가로 분산 배치합니다.\n배치가 끝나면 §Y아시아의 민주주의 병기창§! 뉴스가 발생합니다.\n$HOK_KOR_democratic_arsenal_pending_tt$"
+ HOK_KOR_democratic_arsenal_pending_tt:0 "배치할 수 없는 공장은 국내 지역과 건설 공간을 확보하면 순차적으로 배치됩니다."

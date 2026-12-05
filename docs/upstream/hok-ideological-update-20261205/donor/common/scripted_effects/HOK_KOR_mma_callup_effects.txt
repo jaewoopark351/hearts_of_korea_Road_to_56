@@ -1,0 +1,322 @@
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_clear_pending = {
+	clr_country_flag = HOK_KOR_mma_callup_awaiting_choice
+	clr_country_flag = HOK_KOR_mma_callup_scheduled_1
+	clr_country_flag = HOK_KOR_mma_callup_popup_1
+	clr_country_flag = HOK_KOR_mma_callup_scheduled_2
+	clr_country_flag = HOK_KOR_mma_callup_popup_2
+	clr_country_flag = HOK_KOR_mma_callup_scheduled_3
+	clr_country_flag = HOK_KOR_mma_callup_popup_3
+	clr_country_flag = HOK_KOR_mma_callup_scheduled_4
+	clr_country_flag = HOK_KOR_mma_callup_popup_4
+	clr_country_flag = HOK_KOR_mma_callup_scheduled_5
+	clr_country_flag = HOK_KOR_mma_callup_popup_5
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_on_government_change = {
+	hidden_effect = {
+		if = {
+			limit = { has_country_flag = HOK_KOR_mma_callup_started NOT = { has_country_flag = HOK_KOR_mma_callup_ended } NOT = { has_government = fascism } }
+			set_country_flag = HOK_KOR_mma_callup_ended
+			set_country_flag = HOK_KOR_mma_callup_stopped_government
+			HOK_KOR_mma_callup_clear_pending = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_on_idea_removed = {
+	hidden_effect = {
+		if = {
+			limit = { has_country_flag = HOK_KOR_mma_callup_started NOT = { has_country_flag = HOK_KOR_mma_callup_ended } }
+			set_country_flag = HOK_KOR_mma_callup_ended
+			set_country_flag = HOK_KOR_mma_callup_stopped_idea
+			HOK_KOR_mma_callup_clear_pending = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_recheck = {
+	if = {
+		limit = { has_country_flag = HOK_KOR_mma_callup_started NOT = { has_country_flag = HOK_KOR_mma_callup_ended } }
+		if = {
+			limit = { NOT = { has_government = fascism } }
+			HOK_KOR_mma_callup_on_government_change = yes
+		}
+		else_if = {
+			limit = { NOT = { has_idea = HOK_KOR_nrsc_manpower_administration_2 } }
+			HOK_KOR_mma_callup_on_idea_removed = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_begin = {
+	hidden_effect = {
+		if = {
+			limit = { original_tag = KOR NOT = { has_country_flag = HOK_KOR_mma_callup_started } NOT = { has_country_flag = HOK_KOR_mma_callup_ended } }
+			set_country_flag = HOK_KOR_mma_callup_started
+			set_variable = { var = HOK_KOR_mma_callup_round value = 1 }
+			set_variable = { var = HOK_KOR_mma_callup_resolved_count value = 0 }
+			set_variable = { var = HOK_KOR_mma_callup_accepted_count value = 0 }
+			HOK_KOR_mma_callup_recheck = yes
+			if = {
+				limit = { HOK_KOR_mma_callup_is_active = yes }
+				set_country_flag = HOK_KOR_mma_callup_scheduled_1
+				country_event = { id = HOK_KOR_MMA.11 days = 90 }
+			}
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_dispatch_1 = {
+	HOK_KOR_mma_callup_recheck = yes
+	if = {
+		limit = { HOK_KOR_mma_callup_can_dispatch_1 = yes HOK_KOR_mma_callup_is_active = yes }
+		clr_country_flag = HOK_KOR_mma_callup_scheduled_1
+		set_country_flag = HOK_KOR_mma_callup_shown_1
+		country_event = { id = HOK_KOR_MMA.1 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_finish_1 = {
+	if = {
+		limit = { HOK_KOR_mma_callup_is_active = yes check_variable = { var = HOK_KOR_mma_callup_round value = 1 compare = equals } has_country_flag = HOK_KOR_mma_callup_resolved_1 has_country_flag = HOK_KOR_mma_callup_awaiting_choice }
+		clr_country_flag = HOK_KOR_mma_callup_awaiting_choice
+		clr_country_flag = HOK_KOR_mma_callup_popup_1
+		add_to_variable = { var = HOK_KOR_mma_callup_resolved_count value = 1 }
+		set_variable = { var = HOK_KOR_mma_callup_round value = 2 }
+		set_country_flag = HOK_KOR_mma_callup_scheduled_2
+		country_event = { id = HOK_KOR_MMA.12 days = 90 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_accept_1 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_1 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_1
+			add_manpower = 100000
+			add_to_variable = { var = HOK_KOR_mma_callup_accepted_count value = 1 }
+			HOK_KOR_mma_callup_finish_1 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_defer_1 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_1 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_1
+			HOK_KOR_mma_callup_finish_1 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_dispatch_2 = {
+	HOK_KOR_mma_callup_recheck = yes
+	if = {
+		limit = { HOK_KOR_mma_callup_can_dispatch_2 = yes HOK_KOR_mma_callup_is_active = yes }
+		clr_country_flag = HOK_KOR_mma_callup_scheduled_2
+		set_country_flag = HOK_KOR_mma_callup_shown_2
+		country_event = { id = HOK_KOR_MMA.2 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_finish_2 = {
+	if = {
+		limit = { HOK_KOR_mma_callup_is_active = yes check_variable = { var = HOK_KOR_mma_callup_round value = 2 compare = equals } has_country_flag = HOK_KOR_mma_callup_resolved_2 has_country_flag = HOK_KOR_mma_callup_awaiting_choice }
+		clr_country_flag = HOK_KOR_mma_callup_awaiting_choice
+		clr_country_flag = HOK_KOR_mma_callup_popup_2
+		add_to_variable = { var = HOK_KOR_mma_callup_resolved_count value = 1 }
+		set_variable = { var = HOK_KOR_mma_callup_round value = 3 }
+		set_country_flag = HOK_KOR_mma_callup_scheduled_3
+		country_event = { id = HOK_KOR_MMA.13 days = 90 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_accept_2 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_2 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_2
+			add_manpower = 100000
+			add_to_variable = { var = HOK_KOR_mma_callup_accepted_count value = 1 }
+			HOK_KOR_mma_callup_finish_2 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_defer_2 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_2 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_2
+			HOK_KOR_mma_callup_finish_2 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_dispatch_3 = {
+	HOK_KOR_mma_callup_recheck = yes
+	if = {
+		limit = { HOK_KOR_mma_callup_can_dispatch_3 = yes HOK_KOR_mma_callup_is_active = yes }
+		clr_country_flag = HOK_KOR_mma_callup_scheduled_3
+		set_country_flag = HOK_KOR_mma_callup_shown_3
+		country_event = { id = HOK_KOR_MMA.3 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_finish_3 = {
+	if = {
+		limit = { HOK_KOR_mma_callup_is_active = yes check_variable = { var = HOK_KOR_mma_callup_round value = 3 compare = equals } has_country_flag = HOK_KOR_mma_callup_resolved_3 has_country_flag = HOK_KOR_mma_callup_awaiting_choice }
+		clr_country_flag = HOK_KOR_mma_callup_awaiting_choice
+		clr_country_flag = HOK_KOR_mma_callup_popup_3
+		add_to_variable = { var = HOK_KOR_mma_callup_resolved_count value = 1 }
+		set_variable = { var = HOK_KOR_mma_callup_round value = 4 }
+		set_country_flag = HOK_KOR_mma_callup_scheduled_4
+		country_event = { id = HOK_KOR_MMA.14 days = 90 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_accept_3 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_3 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_3
+			add_manpower = 100000
+			add_to_variable = { var = HOK_KOR_mma_callup_accepted_count value = 1 }
+			HOK_KOR_mma_callup_finish_3 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_defer_3 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_3 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_3
+			HOK_KOR_mma_callup_finish_3 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_dispatch_4 = {
+	HOK_KOR_mma_callup_recheck = yes
+	if = {
+		limit = { HOK_KOR_mma_callup_can_dispatch_4 = yes HOK_KOR_mma_callup_is_active = yes }
+		clr_country_flag = HOK_KOR_mma_callup_scheduled_4
+		set_country_flag = HOK_KOR_mma_callup_shown_4
+		country_event = { id = HOK_KOR_MMA.4 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_finish_4 = {
+	if = {
+		limit = { HOK_KOR_mma_callup_is_active = yes check_variable = { var = HOK_KOR_mma_callup_round value = 4 compare = equals } has_country_flag = HOK_KOR_mma_callup_resolved_4 has_country_flag = HOK_KOR_mma_callup_awaiting_choice }
+		clr_country_flag = HOK_KOR_mma_callup_awaiting_choice
+		clr_country_flag = HOK_KOR_mma_callup_popup_4
+		add_to_variable = { var = HOK_KOR_mma_callup_resolved_count value = 1 }
+		set_variable = { var = HOK_KOR_mma_callup_round value = 5 }
+		set_country_flag = HOK_KOR_mma_callup_scheduled_5
+		country_event = { id = HOK_KOR_MMA.15 days = 90 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_accept_4 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_4 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_4
+			add_manpower = 100000
+			add_to_variable = { var = HOK_KOR_mma_callup_accepted_count value = 1 }
+			HOK_KOR_mma_callup_finish_4 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_defer_4 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_4 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_4
+			HOK_KOR_mma_callup_finish_4 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_dispatch_5 = {
+	HOK_KOR_mma_callup_recheck = yes
+	if = {
+		limit = { HOK_KOR_mma_callup_can_dispatch_5 = yes HOK_KOR_mma_callup_is_active = yes }
+		clr_country_flag = HOK_KOR_mma_callup_scheduled_5
+		set_country_flag = HOK_KOR_mma_callup_shown_5
+		country_event = { id = HOK_KOR_MMA.5 }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_finish_5 = {
+	if = {
+		limit = { HOK_KOR_mma_callup_is_active = yes check_variable = { var = HOK_KOR_mma_callup_round value = 5 compare = equals } has_country_flag = HOK_KOR_mma_callup_resolved_5 has_country_flag = HOK_KOR_mma_callup_awaiting_choice }
+		clr_country_flag = HOK_KOR_mma_callup_awaiting_choice
+		clr_country_flag = HOK_KOR_mma_callup_popup_5
+		add_to_variable = { var = HOK_KOR_mma_callup_resolved_count value = 1 }
+		set_country_flag = HOK_KOR_mma_callup_completed
+		set_country_flag = HOK_KOR_mma_callup_ended
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_accept_5 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_5 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_5
+			add_manpower = 100000
+			add_to_variable = { var = HOK_KOR_mma_callup_accepted_count value = 1 }
+			HOK_KOR_mma_callup_finish_5 = yes
+		}
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+HOK_KOR_mma_callup_defer_5 = {
+	hidden_effect = {
+		HOK_KOR_mma_callup_recheck = yes
+		if = {
+			limit = { HOK_KOR_mma_callup_can_answer_5 = yes }
+			set_country_flag = HOK_KOR_mma_callup_resolved_5
+			HOK_KOR_mma_callup_finish_5 = yes
+		}
+	}
+}
+

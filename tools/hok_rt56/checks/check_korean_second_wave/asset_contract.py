@@ -17,6 +17,9 @@ def check_assets(groups: dict[str, dict[str, Block]], added: set[str], payloads:
     records = {**second_wave_lock()["runtime_assets"], **material_cycle_lock()["runtime_assets"]}
     category_textures = {scalar(groups["sprite"][scalar(block, "icon")], "texturefile") for block in groups["category"].values()}
     for relative, data in supplied.items():
+        #20261205_kpopmodder: Retain the original icon contract after proving the exact selected manpower-art successor.
+        from upstream_ideological_update import historical_bytes as ideological_historical
+        data = ideological_historical(relative, data)
         exact_case(relative, disk_paths)
         require(hashlib.sha256(data).hexdigest().upper() == records[relative]["sha256"].upper(), f"DDS source hash changed: {relative}")
         dimensions = ((100, 88) if "/goals/" in relative else (60, 68) if "/ideas/" in relative

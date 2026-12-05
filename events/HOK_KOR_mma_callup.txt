@@ -1,0 +1,258 @@
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+add_namespace = HOK_KOR_MMA
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.11
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { HOK_KOR_mma_callup_can_dispatch_1 = yes }
+	immediate = { HOK_KOR_mma_callup_dispatch_1 = yes }
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.1
+	title = HOK_KOR_MMA.1.t
+	desc = HOK_KOR_MMA.1.d
+	picture = GFX_HOK_KOR_mma_callup_event_march
+	is_triggered_only = yes
+	fire_only_once = yes
+	timeout_days = 365000
+	trigger = { HOK_KOR_mma_callup_can_show_1 = yes }
+	immediate = {
+		set_country_flag = HOK_KOR_mma_callup_popup_1
+		set_country_flag = HOK_KOR_mma_callup_awaiting_choice
+	}
+	option = {
+		name = HOK_KOR_MMA.accept
+		trigger = { HOK_KOR_mma_callup_can_answer_1 = yes }
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_1_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_accept_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_accept_1 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.defer
+		trigger = { HOK_KOR_mma_callup_can_answer_1 = yes }
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_1_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_defer_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_defer_1 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.cancelled
+		trigger = { NOT = { HOK_KOR_mma_callup_can_answer_1 = yes } }
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_cancelled_tt
+		hidden_effect = { HOK_KOR_mma_callup_recheck = yes }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.12
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { HOK_KOR_mma_callup_can_dispatch_2 = yes }
+	immediate = { HOK_KOR_mma_callup_dispatch_2 = yes }
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.2
+	title = HOK_KOR_MMA.2.t
+	desc = HOK_KOR_MMA.2.d
+	picture = GFX_HOK_KOR_mma_callup_event_march
+	is_triggered_only = yes
+	fire_only_once = yes
+	timeout_days = 365000
+	trigger = { HOK_KOR_mma_callup_can_show_2 = yes }
+	immediate = {
+		set_country_flag = HOK_KOR_mma_callup_popup_2
+		set_country_flag = HOK_KOR_mma_callup_awaiting_choice
+	}
+	option = {
+		name = HOK_KOR_MMA.accept
+		trigger = { HOK_KOR_mma_callup_can_answer_2 = yes }
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_2_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_accept_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_accept_2 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.defer
+		trigger = { HOK_KOR_mma_callup_can_answer_2 = yes }
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_2_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_defer_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_defer_2 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.cancelled
+		trigger = { NOT = { HOK_KOR_mma_callup_can_answer_2 = yes } }
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_cancelled_tt
+		hidden_effect = { HOK_KOR_mma_callup_recheck = yes }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.13
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { HOK_KOR_mma_callup_can_dispatch_3 = yes }
+	immediate = { HOK_KOR_mma_callup_dispatch_3 = yes }
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.3
+	title = HOK_KOR_MMA.3.t
+	desc = HOK_KOR_MMA.3.d
+	picture = GFX_HOK_KOR_mma_callup_event_march
+	is_triggered_only = yes
+	fire_only_once = yes
+	timeout_days = 365000
+	trigger = { HOK_KOR_mma_callup_can_show_3 = yes }
+	immediate = {
+		set_country_flag = HOK_KOR_mma_callup_popup_3
+		set_country_flag = HOK_KOR_mma_callup_awaiting_choice
+	}
+	option = {
+		name = HOK_KOR_MMA.accept
+		trigger = { HOK_KOR_mma_callup_can_answer_3 = yes }
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_3_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_accept_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_accept_3 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.defer
+		trigger = { HOK_KOR_mma_callup_can_answer_3 = yes }
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_3_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_defer_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_defer_3 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.cancelled
+		trigger = { NOT = { HOK_KOR_mma_callup_can_answer_3 = yes } }
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_cancelled_tt
+		hidden_effect = { HOK_KOR_mma_callup_recheck = yes }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.14
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { HOK_KOR_mma_callup_can_dispatch_4 = yes }
+	immediate = { HOK_KOR_mma_callup_dispatch_4 = yes }
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.4
+	title = HOK_KOR_MMA.4.t
+	desc = HOK_KOR_MMA.4.d
+	picture = GFX_HOK_KOR_mma_callup_event_march
+	is_triggered_only = yes
+	fire_only_once = yes
+	timeout_days = 365000
+	trigger = { HOK_KOR_mma_callup_can_show_4 = yes }
+	immediate = {
+		set_country_flag = HOK_KOR_mma_callup_popup_4
+		set_country_flag = HOK_KOR_mma_callup_awaiting_choice
+	}
+	option = {
+		name = HOK_KOR_MMA.accept
+		trigger = { HOK_KOR_mma_callup_can_answer_4 = yes }
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_4_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_accept_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_accept_4 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.defer
+		trigger = { HOK_KOR_mma_callup_can_answer_4 = yes }
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_4_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_defer_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_next_tt
+		HOK_KOR_mma_callup_defer_4 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.cancelled
+		trigger = { NOT = { HOK_KOR_mma_callup_can_answer_4 = yes } }
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_cancelled_tt
+		hidden_effect = { HOK_KOR_mma_callup_recheck = yes }
+	}
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.15
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { HOK_KOR_mma_callup_can_dispatch_5 = yes }
+	immediate = { HOK_KOR_mma_callup_dispatch_5 = yes }
+}
+
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+country_event = {
+	id = HOK_KOR_MMA.5
+	title = HOK_KOR_MMA.5.t
+	desc = HOK_KOR_MMA.5.d
+	picture = GFX_HOK_KOR_mma_callup_event_march
+	is_triggered_only = yes
+	fire_only_once = yes
+	timeout_days = 365000
+	trigger = { HOK_KOR_mma_callup_can_show_5 = yes }
+	immediate = {
+		set_country_flag = HOK_KOR_mma_callup_popup_5
+		set_country_flag = HOK_KOR_mma_callup_awaiting_choice
+	}
+	option = {
+		name = HOK_KOR_MMA.accept
+		trigger = { HOK_KOR_mma_callup_can_answer_5 = yes }
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_5_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_accept_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_complete_tt
+		HOK_KOR_mma_callup_accept_5 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.defer
+		trigger = { HOK_KOR_mma_callup_can_answer_5 = yes }
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_round_5_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_defer_tt
+		custom_effect_tooltip = HOK_KOR_mma_callup_complete_tt
+		HOK_KOR_mma_callup_defer_5 = yes
+	}
+	option = {
+		name = HOK_KOR_MMA.cancelled
+		trigger = { NOT = { HOK_KOR_mma_callup_can_answer_5 = yes } }
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = HOK_KOR_mma_callup_cancelled_tt
+		hidden_effect = { HOK_KOR_mma_callup_recheck = yes }
+	}
+}
+

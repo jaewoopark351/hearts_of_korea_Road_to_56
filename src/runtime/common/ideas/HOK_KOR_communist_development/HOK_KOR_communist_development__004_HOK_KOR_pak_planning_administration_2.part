@@ -7,5 +7,6 @@
 			picture = HOK_KOR_icon_pak_planning_administration_2
 			removal_cost = -1
 			cancel = { NOT = { has_government = communism } }
-			modifier = { production_factory_start_efficiency_factor = 0.10 line_change_production_efficiency_factor = 0.25 }
+			#20261205_kpopmodder: Apply the requested ideological rewards while preserving other benefits.
+			modifier = { production_factory_start_efficiency_factor = 0.10 line_change_production_efficiency_factor = 0.25 political_power_gain = 1.0 }
 		}

@@ -1,0 +1,456 @@
+{
+  "translation_source": {
+    "root": "C:\\hoi\\Hearts of Korea English Translation Anime Modder's Edition",
+    "head": "8f12d08001b99758dbb725fbf4476b6a61447909",
+    "source_kind": "reviewed-working-tree-snapshot",
+    "dirty": true
+  },
+  "rt56_source": {
+    "head": "4578624bac41d8ae7db46aabb13e32ca5c38c27b",
+    "source_kind": "reviewed-working-tree-snapshot"
+  },
+  "inputs": {
+    "translation/localisation/english/HOK_KOR_chinese_government_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_chinese_government_l_english.yml",
+      "sha256": "7542c073f1a5575ed67837d71f43a6b7ca6fda893092dca957f03f6011929ffd",
+      "size": 2524
+    },
+    "general-korean/localisation/korean/HOK_KOR_chinese_government_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_chinese_government_l_korean.yml",
+      "sha256": "130d6a779b4225dbb859dce002b4477eea8f8a89384a5caa6820f2f2ebe9639b",
+      "size": 2496
+    },
+    "translation/localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml",
+      "sha256": "8f165f6197d85b488fdf9c5ff23eca6b92686b3476d19b48af8ffc5a508b67cb",
+      "size": 1129
+    },
+    "general-korean/localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml",
+      "sha256": "1cfcfbcd3e49edffdbf54f5e58223b309c38d7e131d0d07ec2a0f9d7e4db9062",
+      "size": 1048
+    },
+    "translation/localisation/english/HOK_KOR_cndp_state_development_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_cndp_state_development_l_english.yml",
+      "sha256": "7b9cd8d1b8e23f574bc5458fa920ea65850fcb7ef1008d48300b2a3fc5e9b29e",
+      "size": 3940
+    },
+    "general-korean/localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml",
+      "sha256": "c6dd458ca87026e80fd4805806892de27f3f9f79dbbd2c70a57d9843a3941496",
+      "size": 4139
+    },
+    "translation/localisation/english/HOK_KOR_democratic_arsenal_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_arsenal_l_english.yml",
+      "sha256": "e14897ce52b1718316285b04780958bf63bdf18e74b65df00bacc06dd31a9ca2",
+      "size": 2572
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml",
+      "sha256": "5194b01f51b92c98a760ef8a86dae08194f915fbbfa10808f637633e9f2caf50",
+      "size": 2737
+    },
+    "translation/localisation/english/HOK_KOR_democratic_expansion_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_expansion_l_english.yml",
+      "sha256": "c044341e164410ecac67f7bfb6a13b8d242e3d59f340977c33775159345b63ef",
+      "size": 21617
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml",
+      "sha256": "68f132901e34dd4a5bd2fd3ccdaae3ebb60f0ae504dfb41dcaef843934f40d40",
+      "size": 20557
+    },
+    "translation/localisation/english/HOK_KOR_democratic_intelligence_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_intelligence_l_english.yml",
+      "sha256": "f2facb0b95a96cea17598049d2b8844f15ef29f7d5d5c5bfb29735afae5e6bff",
+      "size": 1453
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml",
+      "sha256": "6c1f3fdf3e40ad2a18a320c5e28b7a60a39b95412501320a80e5127888fa40a0",
+      "size": 1363
+    },
+    "translation/localisation/english/HOK_KOR_democratic_support_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_democratic_support_l_english.yml",
+      "sha256": "9a30aca53dbe8f3e0d002dc4ebf8a08c9dbd873e3bcf403084293ae05361b667",
+      "size": 3078
+    },
+    "general-korean/localisation/korean/HOK_KOR_democratic_support_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_democratic_support_l_korean.yml",
+      "sha256": "19c940285e3976e46fb80d06723757099ce23748331011151ac5401935636189",
+      "size": 3128
+    },
+    "translation/localisation/english/HOK_KOR_industry_expansion_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_industry_expansion_l_english.yml",
+      "sha256": "884b849616397e3dcb48745b1d00c99ca71fb505b7bde4d01fbfc66152a5a2f9",
+      "size": 21248
+    },
+    "general-korean/localisation/korean/HOK_KOR_industry_expansion_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_industry_expansion_l_korean.yml",
+      "sha256": "fb2f94ce5740d00ce5e8201f6143c1957781cf216bd4cae8cc8f6f17e54f322a",
+      "size": 21075
+    },
+    "translation/localisation/english/HOK_KOR_mio_specializations_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_mio_specializations_l_english.yml",
+      "sha256": "8af1ed3654fc686bac4b4d3f13d7603535133570b04eeb971969c7cbd290efb1",
+      "size": 4163
+    },
+    "general-korean/localisation/korean/HOK_KOR_mio_specializations_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_mio_specializations_l_korean.yml",
+      "sha256": "40fbc5511406c29a787a7bd7d15e3ba1b04d5a4798f35d56c407b2b1baa56526",
+      "size": 3916
+    },
+    "translation/localisation/english/HOK_KOR_raids_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_raids_l_english.yml",
+      "sha256": "99a8347afae1dcf0202aef6169e7aa2ef3b53089bf71ed751b7cc3b3fd3c5499",
+      "size": 2569
+    },
+    "general-korean/localisation/korean/HOK_KOR_raids_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_raids_l_korean.yml",
+      "sha256": "d22d021c802464b85a0e65597fb6f06ca3855c47122c4234701c7de8d8fc7149",
+      "size": 2581
+    },
+    "translation/localisation/english/HOK_KOR_research_network_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_research_network_l_english.yml",
+      "sha256": "d933d18267345d01e0ab807e71c2b6f2e527fcbf4a05f7be6603e8bbd08777cb",
+      "size": 2719
+    },
+    "general-korean/localisation/korean/HOK_KOR_research_network_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_research_network_l_korean.yml",
+      "sha256": "b2dec32207278f22cf0ed2962359d34c4d2a613fb44b554acf90a7592074b17f",
+      "size": 2570
+    },
+    "translation/localisation/english/HOK_KOR_resource_prospecting_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_resource_prospecting_l_english.yml",
+      "sha256": "437f2ebf76414d10de0036e51e07ac9e7f9fb3017a55c4a719b5d4a8f1593861",
+      "size": 1320
+    },
+    "general-korean/localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml",
+      "sha256": "8a6c8dd889cf96d9dc58993a60bf86e549c46e05aaf871a7e307c0810a5ef89e",
+      "size": 1252
+    },
+    "translation/localisation/english/HOK_KOR_soyang_water_gates_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_soyang_water_gates_l_english.yml",
+      "sha256": "4218c684219cac36641baeb2d21b1c2832bb16d506cbc0a9a913e4cfcf188268",
+      "size": 3044
+    },
+    "general-korean/localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml",
+      "sha256": "70e24cddf22a25fdf2b44a413903008cdee769517a45d023f7c6628acd1ba7d5",
+      "size": 2946
+    },
+    "translation/localisation/english/HOK_KOR_state_split_l_english.yml": {
+      "snapshot": "translation/localisation/english/HOK_KOR_state_split_l_english.yml",
+      "sha256": "3fd28c52a46da34c325c847d585ebe80e3527ebb22b183734277a163a244de29",
+      "size": 571
+    },
+    "general-korean/localisation/korean/HOK_KOR_state_split_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/HOK_KOR_state_split_l_korean.yml",
+      "sha256": "e17611595cee3d5cd0b3dcda2ec40f31b66f542baca4b7313842d8b2ab136b41",
+      "size": 573
+    },
+    "translation/localisation/english/korea_focus_l_english.yml": {
+      "snapshot": "translation/localisation/english/korea_focus_l_english.yml",
+      "sha256": "27e86495cacaa32676f7abdf7e4717f489daae6c75332aa63ed48f29d3ec9595",
+      "size": 109463
+    },
+    "general-korean/localisation/korean/korea_focus_l_korean.yml": {
+      "snapshot": "general-korean/localisation/korean/korea_focus_l_korean.yml",
+      "sha256": "fabd8606551251937ebe5d9e3c73a03129abafa6e166bd5cd241bef739113deb",
+      "size": 120814
+    }
+  },
+  "preserved_korean": {
+    "localisation/korean/HOK_KOR_chinese_government_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_chinese_government_l_korean.yml",
+      "sha256": "8bfbb679de0619c2dcde08cceee514ee01de3385f704b703bb4ebaa4c9040cc0",
+      "size": 2596
+    },
+    "localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_civil_nuclear_research_l_korean.yml",
+      "sha256": "1cfcfbcd3e49edffdbf54f5e58223b309c38d7e131d0d07ec2a0f9d7e4db9062",
+      "size": 1048
+    },
+    "localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_cndp_state_development_l_korean.yml",
+      "sha256": "ea57b83977895cd820f8f53012a2b5e153da30aae04712f1a2cb2c85535373ee",
+      "size": 4248
+    },
+    "localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_arsenal_l_korean.yml",
+      "sha256": "60509973551076bae994c75d6db1cd1089d4f51d3133403087c58eb7a2af698a",
+      "size": 2860
+    },
+    "localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_expansion_l_korean.yml",
+      "sha256": "68f132901e34dd4a5bd2fd3ccdaae3ebb60f0ae504dfb41dcaef843934f40d40",
+      "size": 20557
+    },
+    "localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_intelligence_l_korean.yml",
+      "sha256": "2fc119e0d90d6364d26abe148809090d3115fbac9196a6aae1803218d0419fad",
+      "size": 1462
+    },
+    "localisation/korean/HOK_KOR_democratic_support_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_democratic_support_l_korean.yml",
+      "sha256": "09d4488d07dadc94099e5f17ac8d397ba3d3487c76e87a37cfec216db3c6c243",
+      "size": 3228
+    },
+    "localisation/korean/HOK_KOR_industry_expansion_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_industry_expansion_l_korean.yml",
+      "sha256": "fb2f94ce5740d00ce5e8201f6143c1957781cf216bd4cae8cc8f6f17e54f322a",
+      "size": 21075
+    },
+    "localisation/korean/HOK_KOR_mio_specializations_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_mio_specializations_l_korean.yml",
+      "sha256": "40fbc5511406c29a787a7bd7d15e3ba1b04d5a4798f35d56c407b2b1baa56526",
+      "size": 3916
+    },
+    "localisation/korean/HOK_KOR_raids_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_raids_l_korean.yml",
+      "sha256": "d22d021c802464b85a0e65597fb6f06ca3855c47122c4234701c7de8d8fc7149",
+      "size": 2581
+    },
+    "localisation/korean/HOK_KOR_research_network_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_research_network_l_korean.yml",
+      "sha256": "722645b04632e29c7ed1a4a8c6a3225573e9ed9acd68b08d112f1c4849d79dce",
+      "size": 2432
+    },
+    "localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_resource_prospecting_l_korean.yml",
+      "sha256": "9532e449ab9d712c52efdbed153602a49433b8e8adcd6a7bd7dc9ab536f62aec",
+      "size": 1362
+    },
+    "localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml",
+      "sha256": "70e24cddf22a25fdf2b44a413903008cdee769517a45d023f7c6628acd1ba7d5",
+      "size": 2946
+    },
+    "localisation/korean/HOK_KOR_state_split_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/HOK_KOR_state_split_l_korean.yml",
+      "sha256": "e17611595cee3d5cd0b3dcda2ec40f31b66f542baca4b7313842d8b2ab136b41",
+      "size": 573
+    },
+    "localisation/korean/korea_focus_l_korean.yml": {
+      "snapshot": "rt56-korean/localisation/korean/korea_focus_l_korean.yml",
+      "sha256": "844e5c721f429e1bd4a53f1f8be1eb8a0d7a274f90963a55098aa70bfa887ea0",
+      "size": 120362
+    }
+  },
+  "outputs": {
+    "localisation/english/HOK_KOR_chinese_government_l_english.yml": {
+      "sha256": "c43d234dfbb3e5ab15a49afb2d21336d1ac4054f9987a0b901e95c00943f11b8",
+      "size": 2624,
+      "keys": [
+        "HOK_KOR_chinese_government_effect_tt"
+      ]
+    },
+    "localisation/english/HOK_KOR_civil_nuclear_research_l_english.yml": {
+      "sha256": "8f165f6197d85b488fdf9c5ff23eca6b92686b3476d19b48af8ffc5a508b67cb",
+      "size": 1129,
+      "keys": [
+        "HOK_KOR_civilian_nuclear_investment",
+        "HOK_KOR_civilian_nuclear_investment_desc",
+        "HOK_KOR_civilian_nuclear_technology_tt",
+        "HOK_KOR_fission_chain_reaction_experiments_desc",
+        "commercial_nuclear_reactor_tech"
+      ]
+    },
+    "localisation/english/HOK_KOR_cndp_state_development_l_english.yml": {
+      "sha256": "f5b2df9efe679f9fd7904c26fc6f76bb023e885ebcf26dcc67bd67d1df40f650",
+      "size": 4164,
+      "keys": [
+        "HOK_KOR_cndp_develop_chungcheongbuk",
+        "HOK_KOR_cndp_develop_chungcheongbuk_desc",
+        "HOK_KOR_cndp_develop_chungcheongnam",
+        "HOK_KOR_cndp_develop_chungcheongnam_desc",
+        "HOK_KOR_cndp_develop_gangwon_desc",
+        "HOK_KOR_cndp_develop_gyeongsangbuk",
+        "HOK_KOR_cndp_develop_gyeongsangbuk_desc",
+        "HOK_KOR_cndp_develop_gyeongsangnam",
+        "HOK_KOR_cndp_develop_gyeongsangnam_desc",
+        "HOK_KOR_cndp_develop_hamgyeongbuk",
+        "HOK_KOR_cndp_develop_hamgyeongbuk_desc",
+        "HOK_KOR_cndp_develop_hamgyeongnam",
+        "HOK_KOR_cndp_develop_hamgyeongnam_desc",
+        "HOK_KOR_cndp_develop_hwanghaebuk",
+        "HOK_KOR_cndp_develop_hwanghaebuk_desc",
+        "HOK_KOR_cndp_develop_hwanghaenam",
+        "HOK_KOR_cndp_develop_hwanghaenam_desc",
+        "HOK_KOR_cndp_develop_jeollabuk",
+        "HOK_KOR_cndp_develop_jeollabuk_desc",
+        "HOK_KOR_cndp_develop_jeollanam",
+        "HOK_KOR_cndp_develop_jeollanam_desc",
+        "HOK_KOR_cndp_develop_pyeonganbuk",
+        "HOK_KOR_cndp_develop_pyeonganbuk_desc",
+        "HOK_KOR_cndp_develop_pyeongannam",
+        "HOK_KOR_cndp_develop_pyeongannam_desc",
+        "HOK_KOR_cndp_developed_v1",
+        "HOK_KOR_cndp_meaningful_space"
+      ]
+    },
+    "localisation/english/HOK_KOR_democratic_arsenal_l_english.yml": {
+      "sha256": "1ff83330f718083f3be71177a4e0fcc3373c4f71d430005742f3b2647e53afd1",
+      "size": 2719,
+      "keys": [
+        "HOK_KOR_democratic_arsenal.1.a",
+        "HOK_KOR_democratic_arsenal.1.desc",
+        "HOK_KOR_democratic_arsenal.2.a",
+        "HOK_KOR_democratic_arsenal.2.desc",
+        "HOK_KOR_democratic_arsenal_event_tt",
+        "HOK_KOR_democratic_arsenal_focus_tt",
+        "HOK_KOR_democratic_arsenal_pending_tt"
+      ]
+    },
+    "localisation/english/HOK_KOR_democratic_expansion_l_english.yml": {
+      "sha256": "b98a8397c82ff9dad7151bcb0c36d7df347a5875314e08fd4143b4795204c914",
+      "size": 21540,
+      "keys": [
+        "HOK_KOR_technical_civic_schools_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_democratic_intelligence_l_english.yml": {
+      "sha256": "c0b103778fe3bfda60cc6b473b3ddc33bdb9ae4a720cb4b87b8f32f6162fab76",
+      "size": 1552,
+      "keys": [
+        "HOK_KOR_expand_secret_intelligence_service_desc",
+        "HOK_KOR_secret_intelligence_service_idea_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_democratic_support_l_english.yml": {
+      "sha256": "2b03755a3d4b7574197601b68163078450c12a8f6b8bcf408b717221ab3f461f",
+      "size": 3178,
+      "keys": [
+        "HOK_KOR_democratic_support_category_desc",
+        "HOK_KOR_democratic_support_china_effect_tt",
+        "HOK_KOR_democratic_support_china_no_existing_support_tt",
+        "HOK_KOR_democratic_support_china_recipient_exists_tt",
+        "HOK_KOR_democratic_support_japan_effect_tt",
+        "HOK_KOR_democratic_support_japan_no_existing_support_tt",
+        "HOK_KOR_support_democracy_in_china_desc",
+        "HOK_KOR_support_democracy_in_japan_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_industry_expansion_l_english.yml": {
+      "sha256": "e9500c0d9798a3c1ad7feee6e9963e7fe1c1d4d99c3c28eac3cfa171edf4a899",
+      "size": 21328,
+      "keys": [
+        "HOK_KOR_chungcheong_industry_project",
+        "HOK_KOR_chungcheong_industry_project_desc",
+        "HOK_KOR_chungcheong_supplier_network_desc",
+        "HOK_KOR_chungcheongbuk_industry_project",
+        "HOK_KOR_chungcheongbuk_industry_project_desc",
+        "HOK_KOR_gyeongsang_export_workshops_desc",
+        "HOK_KOR_gyeongsang_shipbuilding_project",
+        "HOK_KOR_gyeongsang_shipbuilding_project_desc",
+        "HOK_KOR_gyeongsangbuk_shipbuilding_project",
+        "HOK_KOR_gyeongsangbuk_shipbuilding_project_desc",
+        "HOK_KOR_pyeongan_industry_project",
+        "HOK_KOR_pyeongan_industry_project_desc",
+        "HOK_KOR_pyeongan_machine_workshops_desc",
+        "HOK_KOR_pyeonganbuk_industry_project",
+        "HOK_KOR_pyeonganbuk_industry_project_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_mio_specializations_l_english.yml": {
+      "sha256": "8af1ed3654fc686bac4b4d3f13d7603535133570b04eeb971969c7cbd290efb1",
+      "size": 4163,
+      "keys": [
+        "HOK_KOR_mio_specialization_purchase_tt",
+        "HOK_KOR_mio_trait_daehan_escort_sonar",
+        "HOK_KOR_mio_trait_daehan_escort_sonar_desc",
+        "HOK_KOR_mio_trait_daewoo_heavy_gun_mounts",
+        "HOK_KOR_mio_trait_daewoo_heavy_gun_mounts_desc",
+        "HOK_KOR_mio_trait_daewoo_standardized_parts_desc",
+        "HOK_KOR_mio_trait_doosan_mobile_powertrain",
+        "HOK_KOR_mio_trait_doosan_mobile_powertrain_desc",
+        "HOK_KOR_mio_trait_gms_torpedo_fire_control_desc",
+        "HOK_KOR_mio_trait_gukgun_rifle_tooling",
+        "HOK_KOR_mio_trait_gukgun_rifle_tooling_desc",
+        "HOK_KOR_mio_trait_hanhwa_artillery_ammunition_desc",
+        "HOK_KOR_mio_trait_hanjin_long_range_navigation_desc",
+        "HOK_KOR_mio_trait_hyundai_carrier_assembly",
+        "HOK_KOR_mio_trait_hyundai_carrier_assembly_desc",
+        "HOK_KOR_mio_trait_jinhae_torpedo_sights",
+        "HOK_KOR_mio_trait_jinhae_torpedo_sights_desc",
+        "HOK_KOR_mio_trait_kai_agile_airframes_desc",
+        "HOK_KOR_mio_trait_kia_economical_drivetrain",
+        "HOK_KOR_mio_trait_kia_economical_drivetrain_desc",
+        "HOK_KOR_mio_trait_mmaa_support_standardization_desc",
+        "HOK_KOR_mio_trait_rotem_reinforced_armor_desc",
+        "HOK_KOR_mio_trait_rygyeong_infantry_breakthrough",
+        "HOK_KOR_mio_trait_rygyeong_infantry_breakthrough_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_raids_l_english.yml": {
+      "sha256": "99a8347afae1dcf0202aef6169e7aa2ef3b53089bf71ed751b7cc3b3fd3c5499",
+      "size": 2569,
+      "keys": [
+        "HOK_KOR_nagasaki_port_raid",
+        "HOK_KOR_nagasaki_port_raid_desc",
+        "HOK_KOR_unlock_nagasaki_port_raid_tt",
+        "raid_type_HOK_KOR_nagasaki_port_raid_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_research_network_l_english.yml": {
+      "sha256": "3416c5b44bd56da47ed3f8ecbe04246a72c6900fa9646382517605dc9cc3d195",
+      "size": 2489,
+      "keys": [
+        "HOK_KOR_land_research_network_tt",
+        "HOK_KOR_naval_research_network_tt",
+        "HOK_KOR_nuclear_research_network_tt",
+        "HOK_KOR_air_research_network_tt"
+      ]
+    },
+    "localisation/english/HOK_KOR_resource_prospecting_l_english.yml": {
+      "sha256": "0aa9b260ac2183ece753b5e6f998e359a911a34554bc6b940df1753fd7a6c555",
+      "size": 1430,
+      "keys": [
+        "HOK_KOR_expand_gangwon_coal_mines_desc",
+        "HOK_KOR_expand_pohang_steelworks_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_soyang_water_gates_l_english.yml": {
+      "sha256": "4218c684219cac36641baeb2d21b1c2832bb16d506cbc0a9a913e4cfcf188268",
+      "size": 3044,
+      "keys": [
+        "HOK_KOR_soyang_cancelled_tt",
+        "HOK_KOR_soyang_draining_started_tt",
+        "HOK_KOR_soyang_flood_effect_tt",
+        "HOK_KOR_soyang_flooded",
+        "HOK_KOR_soyang_flooded_desc",
+        "HOK_KOR_soyang_normalized_tt",
+        "HOK_KOR_soyang_opening_started_tt",
+        "KOR_drain_the_water_lines_desc",
+        "KOR_inundate_the_water_lines_desc"
+      ]
+    },
+    "localisation/english/HOK_KOR_state_split_l_english.yml": {
+      "sha256": "b8eea1f802bf67272777411d0dfb76ceaaec97184695fbae507e442c6d7c8a38",
+      "size": 570,
+      "keys": [
+        "HOK_KOR_STATE_1028",
+        "HOK_KOR_STATE_1030",
+        "HOK_KOR_STATE_1031",
+        "HOK_KOR_STATE_1082",
+        "HOK_KOR_STATE_1083",
+        "HOK_KOR_STATE_1086",
+        "HOK_KOR_STATE_1087",
+        "HOK_KOR_STATE_1088",
+        "HOK_KOR_STATE_1089",
+        "HOK_KOR_STATE_1090",
+        "HOK_KOR_STATE_1091",
+        "HOK_KOR_STATE_527"
+      ]
+    },
+    "localisation/english/korea_focus_l_english.yml": {
+      "sha256": "b9df78286015ab895d066efc094b8c6cab6905fa1e3ecfc9103a10ab0172cef6",
+      "size": 110733,
+      "keys": [
+        "KOR_minshu_ikki_tt",
+        "KOR_overthrow_the_chinese_dictators_tt"
+      ]
+    }
+  }
+}

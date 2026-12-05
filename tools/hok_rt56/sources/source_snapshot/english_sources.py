@@ -119,6 +119,7 @@ def remove_english_translation(relative: str, data: bytes) -> bytes:
 
 def verify_english_translation() -> None:
     from collections import Counter
+    from english_alignment import historical_bytes as alignment_historical
     lock = english_translation_lock()
     source = _english_source_values()
     expected_paths = set(lock["runtime_text"])
@@ -260,7 +261,7 @@ def verify_english_translation() -> None:
     #20261107_kpopmodder: Check the separately scoped new names without changing the historical key totals.
     for relative in split_english:
         korean_path = relative.replace("/english/", "/korean/").replace("_l_english.yml", "_l_korean.yml")
-        data, korean = (REPO_ROOT / relative).read_bytes(), (REPO_ROOT / korean_path).read_bytes()
+        data, korean = alignment_historical(relative, (REPO_ROOT / relative).read_bytes()), (REPO_ROOT / korean_path).read_bytes()
         if data != split_locales[relative] or korean != split_locales[korean_path]:
             raise ValueError("state-split bilingual state-name output drift")
         en_rows, ko_rows = english_entries(data), english_entries(korean)
@@ -274,7 +275,7 @@ def verify_english_translation() -> None:
     from korean_state_split_content import port_localisation_outputs
     research_locales = port_localisation_outputs(split_compat_before)
     for relative, expected in research_locales.items():
-        if (REPO_ROOT / relative).read_bytes() != expected:
+        if alignment_historical(relative, (REPO_ROOT / relative).read_bytes()) != expected:
             raise ValueError(f"state-split research-location locale drift: {relative}")
     print("PASS Korean research-location tooltips: two locale files; naval South Gyeongsang and nuclear South Hamgyeong; historical feature bytes preserved")
 

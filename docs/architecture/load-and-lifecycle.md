@@ -1,5 +1,9 @@
 # 물리 소스·정의 등록·게임 수명주기
 
+**2026-12-05 병무청 소집 후속:** 계획은 정신II를 부여하는 실제 중점381완료 때만 시작하며 기존 기완료 저장에 startup/load 소급을 추가하지 않는다. `on_government_change`는 시작·미종료 국가만 검사하고 정신II의 `on_remove`도 같은 국가 소유 계획을 영구 종료한다. 일일 전세계 순회가 없다. 숨은 예약사건11..15와 표시사건1..5를 구분하며 열린 통지에는 응답 전 다음 예약이 없고 완료/상실 후 재시작도 없다. 캐시된 선택문구의 자동 교체를 전제하지 않고 종료된 수락·보류도 무보상으로 닫는다.
+
+새 flag·집계·예약의 소스 계약과 합성 해석은 [현재 구현 기록](../implementation/2026-12-05-hok-ideological-update-port.md)의 범위다. 실제 엔진 callback순서·시간 경과·저장/복원은 미검증이다. D14/D21의 event·callback·국가 상태·저장 구분은 유지되므로 그림을 재생성하지 않는다. 아래 시작잠수함 자격과 별도 시스템이다.
+
 <a id="december-startup-20261205"></a>
 
 **2026-12-05 후속:** 새 KOR history의 `HOK_KOR_starting_submarines_v1_eligible`를 받은 시작만 잠수함50척의 대상이다. 일반/중견국은 새 `HOK_KOR_starting_navy_on_actions.txt`의 startup에서, 강대국은 기존 `gookppong_on_actions.txt`가 MTG/legacy 해군을 불러온 직후 `HOK_KOR_add_starting_submarines`를 호출한다. helper의 granted guard는 반복 지급을 차단하고 DLC에 맞는 설계와20/20/10 전대 OOB를 선택한다. 변경 전 저장에 history나 eligible을 소급하지 않는다.

@@ -107,6 +107,9 @@ def previous_bytes(name: str) -> bytes:
 
 def historical_bytes(relative: str | Path, data: bytes) -> bytes:
     """Reverse only the independently checked exact December successor."""
+    #20261205_kpopmodder: Remove only the exact subsequent ideological layer before checking the unchanged December ancestry.
+    from upstream_ideological_update import historical_bytes as ideological_historical
+    data = ideological_historical(relative, data)
     name = name_of(relative)
     if name in OLD and sha(data) == lock()['outputs'][name]['sha256']:
         if data != build_outputs()[name]:
@@ -116,12 +119,16 @@ def historical_bytes(relative: str | Path, data: bytes) -> bytes:
 
 
 def finalize_one(relative: str | Path, data: bytes) -> bytes:
+    #20261205_kpopmodder: Keep the ideological successor terminal while preserving every December source/output pin.
+    from upstream_ideological_update import finalize_one as ideological_finalize
+    from upstream_ideological_update import historical_bytes as ideological_historical
     name = name_of(relative)
     if name not in OLD:
-        return data
+        return ideological_finalize(relative, data)
+    data = ideological_historical(relative, data)
     if data not in (previous_bytes(name), build_outputs()[name]):
         raise ValueError('Unreviewed December predecessor: ' + name)
-    return build_outputs()[name]
+    return ideological_finalize(relative, build_outputs()[name])
 
 
 def finalize_outputs(outputs: dict, *, owner: str) -> dict:
@@ -130,12 +137,16 @@ def finalize_outputs(outputs: dict, *, owner: str) -> dict:
         path_keys = bool(result) and isinstance(next(iter(result)), Path)
         for name in sorted(NEW):
             result[Path(name) if path_keys else name] = build_outputs()[name]
-    return result
+    #20261205_kpopmodder: Include the selected direct ideological/callup definitions only in the Korean focus output family.
+    from upstream_ideological_update import finalize_outputs as ideological_finalize_outputs
+    return ideological_finalize_outputs(result, owner=owner)
 
 
 def verify_runtime(*, callback_predecessor: bool = False) -> None:
+    #20261205_kpopmodder: Verify December bytes independently beneath the exact reviewed ideological successor.
+    from upstream_ideological_update import historical_bytes as ideological_historical
     for name, data in build_outputs().items():
-        current = (ROOT / name).read_bytes()
+        current = ideological_historical(name, (ROOT / name).read_bytes())
         if current != data and not (callback_predecessor and name == CALLBACK and current == previous_bytes(name)):
             raise ValueError('December runtime mismatch: ' + name)
     verify_semantics()
@@ -239,10 +250,12 @@ def main() -> int:
             print('PASS December checked callback successor written')
         if args.ledger_apply or args.ledger_check:
             path = ROOT / lock()['ledger_path']
-            current = path.read_bytes()
+            #20261205_kpopmodder: Preserve the later scoped ledger when checking or explicitly replaying this ancestor.
+            from upstream_ideological_update import historical_ledger_bytes, ledger_bytes as ideological_ledger
+            current = historical_ledger_bytes(path.read_bytes())
             expected = ledger_bytes(current)
             if args.ledger_apply:
-                path.write_bytes(expected)
+                path.write_bytes(ideological_ledger(expected))
             elif current != expected:
                 raise ValueError('December scoped ledger is stale')
             print('PASS December scoped provenance: three updates and thirteen additions')

@@ -1,0 +1,11 @@
+#20261205_kpopmodder: Bound the five-round MMA call-up plan and preserve its country-owned lifecycle and duplicate guards.
+on_actions = {
+	on_government_change = {
+		effect = {
+			if = {
+				limit = { has_country_flag = HOK_KOR_mma_callup_started NOT = { has_country_flag = HOK_KOR_mma_callup_ended } }
+				HOK_KOR_mma_callup_on_government_change = yes
+			}
+		}
+	}
+}

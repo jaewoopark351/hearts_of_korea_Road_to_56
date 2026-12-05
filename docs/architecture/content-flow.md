@@ -1,5 +1,9 @@
 # 콘텐츠 호출·진행·배치와 기능별 시퀀스
 
+**2026-12-05 공산·파시즘 후속:** 여운형/박헌영 보상4개는 독립 정신으로 일일 정치력을 지급하고 기존 해금/생산 효과를 유지한다. 병역 통지서 중점은 인력175,000을 지급한다. `HOK_KOR_nrsc_manpower_coordination`의 I→II 교체/직접II 두 경로 뒤 `HOK_KOR_mma_callup_begin`을 호출한다. 국가 소유 started/ended·회차와 pending/response guard를 두고90일 뒤 숨은사건11→dispatch→표시사건1, 수락/보류→finish→90일 뒤 숨은12의 순서로 최대5회 진행한다. 수락100,000·보류0 모두 회차를 소비하고 미응답에는 다음 예약이 없다. II제거·정부변경 callback→영구종료가 같은 공용 helper를 사용한다. 종료된 창의 선택은 무지급으로 닫힌다.
+
+중점 선행·배치·AI·지도는 같고 D05의 기존 대표 기능 목록과 D06/D07·D23–D25의 관계도 바뀌지 않아 그림을 유지한다. 이번 전체 호출·중단/중복 분기와 검증 한계는 [구현 기록](../implementation/2026-12-05-hok-ideological-update-port.md)을 따른다. 이 설명은 아래 병기창 경로를 대체하지 않는다.
+
 <a id="december-update-20261205"></a>
 
 **2026-12-05 후속:** `KOR_the_vanguard_of_asian_democracy` 완료 보상은 공개 tooltip과 숨은 `HOK_KOR_democratic_arsenal_start` 호출이다. start는 최초6개 pending을 설정하고 continue → distribute_pending → 네 우선순위 pass → state scope의 place_factory를 호출한다. 실제 지급한 수량만 KOR pending에서 뺀다.6개가 끝나면 국내 사건1, 단일 선택 → confirm의 추가4개가 끝나면 세계 뉴스2를 보낸다. 공간이 부족하면 단일 queued flag와7일 뒤 숨은 사건3 → retry → continue로 남은 지급을 재시도한다. 전체15주는 기존 호환 지도 대응을 사용하며 해외 fallback이 없다. 기존150정치력은 이 보상으로 교체한다.

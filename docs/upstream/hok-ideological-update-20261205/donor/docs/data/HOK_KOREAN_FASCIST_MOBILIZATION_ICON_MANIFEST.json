@@ -1,0 +1,1040 @@
+{
+  "source_baseline": {
+    "branch": "feat/korean-focus-expansion-ai",
+    "commit": "691ffa37740237feddf0b44fc68cfa47b10d76bf",
+    "date": "2026-09-22",
+    "working_tree_at_artwork_start": "Existing uncommitted F1 procurement, F2 staff and political compaction; all existing artwork preserved during F3"
+  },
+  "status": "artwork_integrated_static_pass_runtime_not_run",
+  "scope": "Fascist mobilization F3:4 focuses+3 spirits;no decisions or categories",
+  "method": "Original permitted PNG/geometry compositions; the 2026-12-05 administration pair uses the KOGL1 common-government Taegeuk with independently typeset NanumGothic agency name. No AI generation.",
+  "upstream_commit": "3626dc83c8573d6603fa497138090b04b64a15ba",
+  "permission": "CREDITS.txt declares contributor consent and all free to use; applies only to selected pack files, not entire contributing mods. No MIT/CC license inferred.",
+  "credits_path": "docs/assets/korean-focus-icons/UPSTREAM_CREDITS.txt",
+  "source_working_directory": ".local-artifacts/korean-focus-icons/sources/Ultimate-HOI4-GFX",
+  "pipeline": {
+    "renderer": ".local-artifacts/korean-focus-icons/IconRenderer.cs",
+    "renderer_sha256": "5ce539624fc427fce2d0f4a553b970be1a53e159ce7550b89f5178d1071c0d16",
+    "background_renderer": ".local-artifacts/korean-focus-icon-colors/BackgroundColors.cs",
+    "background_renderer_sha256": "2f258e5a0f1cf2ba30c227d80d79d98bd5f2795e34eff38f6fc3a7dbb1a6b234",
+    "marks": ".local-artifacts/korean-fascist-mobilization-icons/ManpowerMarks.cs",
+    "marks_sha256": "093d645eab2907b3577658a57bd17ba78d7bebafe6b17c625f6a72b2186b9bf6",
+    "entrypoint": ".local-artifacts/korean-fascist-mobilization-icons/build-icons.ps1"
+  },
+  "palette": {
+    "id": "fascism",
+    "reference_rgb": [
+      70,
+      60,
+      48
+    ],
+    "luminance_reference": 60,
+    "mask_rule": "A > 0 and R-G > 6 and R-B > 3 and B-G >= -4",
+    "shading": "pow((0.2126R+0.7152G+0.0722B)/60,0.9), clamp rounded reference RGB times shade; original alpha",
+    "scope": "Background alone; central source pieces and metallic border unfiltered"
+  },
+  "shared_runtime_assets": [
+    {
+      "texture": "gfx/interface/goals/HOK_KOR/shine_overlay.dds",
+      "sha256": "bb416649358c73d34aacd46bad61bc44211fac8111627b56e25f385ad98f4448",
+      "source": "HOI4 1.19.3 gfx/interface/goals/shine_overlay.dds",
+      "attribution": "Paradox Interactive",
+      "reuse_basis": "Existing internal byte-identical vanilla copy; not covered by pack CREDITS",
+      "modifications": "None"
+    }
+  ],
+  "backgrounds": [
+    {
+      "kind": "focuses",
+      "source": "Focus Backgrounds/Circle with Ribbon2.png",
+      "source_sha256": "5bcf53259a04276b1586f6c83f7a35a14ba9d22742ea75fb4802911978db2f95",
+      "derived_png": ".local-artifacts/korean-fascist-mobilization-icons/backgrounds/focuses-fascism.png",
+      "sha256": "dcd497563971e6e8d7425c008b0efd586a2c00bd692ef5f84f97ebf9e5d6a521",
+      "mask_png": ".local-artifacts/korean-fascist-mobilization-icons/backgrounds/focuses-fascism-mask.png",
+      "mask_sha256": "396e2460eab7f0bd3978535a8db68b2967233b72b7dad23d201e944ceb273f58",
+      "selected_pixels": 2847
+    },
+    {
+      "kind": "ideas",
+      "source": "National Spirit Backgrounds/Circle.png",
+      "source_sha256": "11004efa4f5cafa05524bd1293d6fc464b42c0e33f0dd740a67de4c52bf17804",
+      "derived_png": ".local-artifacts/korean-fascist-mobilization-icons/backgrounds/ideas-fascism.png",
+      "sha256": "8a3c505e6c99d6999f94f417486a37c4e1d999964a2bbd87de2f68903135779d",
+      "mask_png": ".local-artifacts/korean-fascist-mobilization-icons/backgrounds/ideas-fascism-mask.png",
+      "mask_sha256": "c2a39f32716b08dd1edace34401105f5ebfde6d6635cb7ab77dd408968c0706c",
+      "selected_pixels": 1695
+    }
+  ],
+  "focuses": [
+    {
+      "id": "HOK_KOR_nrsc_manpower_register",
+      "name": "병역행정 명부",
+      "new_reference": "GFX_HOK_KOR_focus_nrsc_manpower_register",
+      "sprite": "GFX_HOK_KOR_focus_nrsc_manpower_register",
+      "texture": "gfx/interface/goals/HOK_KOR/fascist_mobilization/nrsc_manpower_register.dds",
+      "width": 100,
+      "height": 88,
+      "format": "BGRA32 DDS; single frame; explicit alpha",
+      "stage": 0,
+      "family": "registry",
+      "motif": "Personnel roster and identification tags",
+      "color_palette": "fascism",
+      "background_box": [
+        2,
+        2,
+        96,
+        84
+      ],
+      "composition_box": [
+        16,
+        10,
+        68,
+        58
+      ],
+      "recipe": [
+        [
+          "Paper",
+          0.16,
+          0,
+          0.51,
+          0.94
+        ]
+      ],
+      "geometry_recipe": "ManpowerMarks.DogTags at(55,29),scale0.86: paired rounded metal tags, chain, holes and embossed lines",
+      "asset_sources": [
+        "Focus Backgrounds/Circle with Ribbon2.png",
+        "Focus & National Spirits Pieces/Paper.png"
+      ],
+      "header_template": "gfx/interface/goals/HOK_KOR/link_power_grids.dds",
+      "modifications": [
+        "Original aspect ratios maintained",
+        "Native-size component composition",
+        "Isolated charcoal-brown background recolor",
+        "Metal border/foreground colors preserved",
+        "BGRA32 export"
+      ],
+      "sha256": "add693c290aec232397afacaa423c4968fe2655d58a24e22e501e6a57bef64cb",
+      "preview": ".local-artifacts/korean-fascist-mobilization-icons/rendered/focuses_nrsc_manpower_register.png"
+    },
+    {
+      "id": "HOK_KOR_nrsc_reserve_rotations",
+      "name": "예비인력 소집계획",
+      "new_reference": "GFX_HOK_KOR_focus_nrsc_reserve_rotations",
+      "sprite": "GFX_HOK_KOR_focus_nrsc_reserve_rotations",
+      "texture": "gfx/interface/goals/HOK_KOR/fascist_mobilization/nrsc_reserve_rotations.dds",
+      "width": 100,
+      "height": 88,
+      "format": "BGRA32 DDS; single frame; explicit alpha",
+      "stage": 0,
+      "family": "rotations",
+      "motif": "Reserve helmet and call-up calendar",
+      "color_palette": "fascism",
+      "background_box": [
+        2,
+        2,
+        96,
+        84
+      ],
+      "composition_box": [
+        16,
+        10,
+        68,
+        58
+      ],
+      "recipe": [],
+      "geometry_recipe": "ManpowerMarks.Calendar at(53,14),26x35 with binding rings, grid and selected day; generic unmarked olive-bronze Helmet at(22,34),43x29",
+      "asset_sources": [
+        "Focus Backgrounds/Circle with Ribbon2.png"
+      ],
+      "header_template": "gfx/interface/goals/HOK_KOR/link_power_grids.dds",
+      "modifications": [
+        "Original aspect ratios maintained",
+        "Native-size component composition",
+        "Isolated charcoal-brown background recolor",
+        "Metal border/foreground colors preserved",
+        "BGRA32 export"
+      ],
+      "sha256": "5fac0515a2828a370e15b0a19576d8af72cddb574b3d96e8d8a594ea820475a3",
+      "preview": ".local-artifacts/korean-fascist-mobilization-icons/rendered/focuses_nrsc_reserve_rotations.png"
+    },
+    {
+      "id": "HOK_KOR_nrsc_skilled_worker_exemptions",
+      "name": "필수인력 배치기준",
+      "new_reference": "GFX_HOK_KOR_focus_nrsc_skilled_worker_exemptions",
+      "sprite": "GFX_HOK_KOR_focus_nrsc_skilled_worker_exemptions",
+      "texture": "gfx/interface/goals/HOK_KOR/fascist_mobilization/nrsc_skilled_worker_exemptions.dds",
+      "width": 100,
+      "height": 88,
+      "format": "BGRA32 DDS; single frame; explicit alpha",
+      "stage": 0,
+      "family": "workforce",
+      "motif": "Skilled factory worker, factory and personnel ledger",
+      "color_palette": "fascism",
+      "background_box": [
+        2,
+        2,
+        96,
+        84
+      ],
+      "composition_box": [
+        16,
+        10,
+        68,
+        58
+      ],
+      "recipe": [
+        [
+          "Factories2",
+          0.42,
+          0.05,
+          0.58,
+          0.52
+        ],
+        [
+          "Paper",
+          0.51,
+          0.5,
+          0.4,
+          0.46
+        ],
+        [
+          "Worker",
+          0.03,
+          0,
+          0.4,
+          0.98
+        ]
+      ],
+      "geometry_recipe": null,
+      "asset_sources": [
+        "Focus Backgrounds/Circle with Ribbon2.png",
+        "Focus & National Spirits Pieces/Factories2.png",
+        "Focus & National Spirits Pieces/Paper.png",
+        "Focus & National Spirits Pieces/Worker.png"
+      ],
+      "header_template": "gfx/interface/goals/HOK_KOR/link_power_grids.dds",
+      "modifications": [
+        "Original aspect ratios maintained",
+        "Native-size component composition",
+        "Isolated charcoal-brown background recolor",
+        "Metal border/foreground colors preserved",
+        "BGRA32 export"
+      ],
+      "sha256": "67a141d95df31f45b107c86c804ba33164117b96800adba922c54ff837edfe3e",
+      "preview": ".local-artifacts/korean-fascist-mobilization-icons/rendered/focuses_nrsc_skilled_worker_exemptions.png"
+    },
+    {
+      "id": "HOK_KOR_nrsc_manpower_coordination",
+      "name": "병역행정 일원화",
+      "new_reference": "GFX_HOK_KOR_focus_nrsc_manpower_coordination",
+      "sprite": "GFX_HOK_KOR_focus_nrsc_manpower_coordination",
+      "texture": "gfx/interface/goals/HOK_KOR/fascist_mobilization/nrsc_manpower_coordination.dds",
+      "width": 100,
+      "height": 88,
+      "format": "BGRA32 DDS; single frame; explicit alpha",
+      "stage": 0,
+      "family": "coordination",
+      "motif": "Unified personnel roster with military helmet and factory symbols",
+      "color_palette": "fascism",
+      "background_box": [
+        2,
+        2,
+        96,
+        84
+      ],
+      "composition_box": [
+        16,
+        10,
+        68,
+        58
+      ],
+      "recipe": [
+        [
+          "Paper",
+          0.27,
+          0,
+          0.47,
+          0.92
+        ],
+        [
+          "Factories2",
+          0.54,
+          0.48,
+          0.46,
+          0.45
+        ]
+      ],
+      "geometry_recipe": "ManpowerMarks.Helmet: focus at(20,39),33x23; idea at(8,33),25x17; original generic dome, brim, glint and rivet geometry",
+      "asset_sources": [
+        "Focus Backgrounds/Circle with Ribbon2.png",
+        "Focus & National Spirits Pieces/Paper.png",
+        "Focus & National Spirits Pieces/Factories2.png"
+      ],
+      "header_template": "gfx/interface/goals/HOK_KOR/link_power_grids.dds",
+      "modifications": [
+        "Original aspect ratios maintained",
+        "Native-size component composition",
+        "Isolated charcoal-brown background recolor",
+        "Metal border/foreground colors preserved",
+        "BGRA32 export"
+      ],
+      "sha256": "80e912c901971a634edea6f4f75fdc9dd332cb86cc6240de9bbe5783d1274aa3",
+      "preview": ".local-artifacts/korean-fascist-mobilization-icons/rendered/focuses_nrsc_manpower_coordination.png"
+    }
+  ],
+  "ideas": [
+    {
+      "id": "HOK_KOR_nrsc_manpower_administration_1",
+      "name": "병무청 I",
+      "new_reference": "HOK_KOR_icon_nrsc_manpower_administration_1",
+      "sprite": "GFX_idea_HOK_KOR_icon_nrsc_manpower_administration_1",
+      "texture": "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_1.dds",
+      "width": 60,
+      "height": 68,
+      "format": "BGRA32 DDS; single frame; explicit alpha",
+      "stage": 1,
+      "family": "mma_common_government_mark",
+      "motif": "Authentic common-government Taegeuk with independently typeset 병무청 name and retained original tier badge",
+      "color_palette": "fascism",
+      "background_box": [
+        3,
+        4,
+        54,
+        56
+      ],
+      "composition_box": [
+        6,
+        10,
+        48,
+        42
+      ],
+      "recipe": {
+        "common_mark_crop": [
+          118,
+          35,
+          104,
+          100
+        ],
+        "common_mark_fit_box": [
+          15,
+          14,
+          30,
+          29
+        ],
+        "white_inset_ellipse": [
+          10,
+          11,
+          40,
+          41
+        ],
+        "name": {
+          "text": "병무청",
+          "font_size_pixels": 9,
+          "style": "Bold",
+          "colour_rgb": [
+            87,
+            87,
+            87
+          ],
+          "box": [
+            13,
+            42,
+            34,
+            11
+          ],
+          "text_rendering": "System.Drawing AntiAliasGridFit; centered GenericTypographic"
+        },
+        "preserved_runtime_pixels": "outside x6..53/y10..51 copied from before DDS"
+      },
+      "geometry_recipe": "No helmet/factory/paper layers in current pair. Authentic source pixels for Taegeuk; independent white inset/name; original runtime frame and tier badge retained.",
+      "asset_sources": [
+        "National Spirit Backgrounds/Circle.png",
+        "RDA official jpg_down.zip -> png/농촌진흥청_국_상하.png (common colored mark only)",
+        "Google Fonts NanumGothic-Bold.ttf, revision 4662aa00aa3cbe69de11428b65ead922c2ab9683"
+      ],
+      "header_template": "gfx/interface/ideas/HOK_KOR/energy_coordination_1.dds",
+      "modifications": [
+        "Replace central motif only",
+        "Retain common-government mark colour and aspect ratio",
+        "Independent NanumGothic 병무청 label; no MMA original wordmark copied",
+        "Preserve actual before DDS pixels outside x6..53/y10..51",
+        "Preserve 60x68 dimensions, exact 128-byte header and BGRA32 alpha"
+      ],
+      "sha256": "977180f50479ed6b60c95ad77a1db620cf8aa6e71411266939cfa778889ae133",
+      "preview": "C:/hoi/test/mma-callup-20261205-01/agent-assets/preview/nrsc_manpower_administration_1.png",
+      "history_20260922": {
+        "id": "HOK_KOR_nrsc_manpower_administration_1",
+        "name": "병역행정 체계 I",
+        "new_reference": "HOK_KOR_icon_nrsc_manpower_administration_1",
+        "sprite": "GFX_idea_HOK_KOR_icon_nrsc_manpower_administration_1",
+        "texture": "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_1.dds",
+        "width": 60,
+        "height": 68,
+        "format": "BGRA32 DDS; single frame; explicit alpha",
+        "stage": 1,
+        "family": "coordination",
+        "motif": "Unified personnel roster with military helmet and factory symbols",
+        "color_palette": "fascism",
+        "background_box": [
+          3,
+          4,
+          54,
+          56
+        ],
+        "composition_box": [
+          6,
+          10,
+          48,
+          42
+        ],
+        "recipe": [
+          [
+            "Paper",
+            0.26,
+            0,
+            0.5,
+            0.9
+          ],
+          [
+            "Factories2",
+            0.51,
+            0.48,
+            0.49,
+            0.46
+          ]
+        ],
+        "geometry_recipe": "ManpowerMarks.Helmet: focus at(20,39),33x23; idea at(8,33),25x17; original generic dome, brim, glint and rivet geometry",
+        "asset_sources": [
+          "National Spirit Backgrounds/Circle.png",
+          "Focus & National Spirits Pieces/Paper.png",
+          "Focus & National Spirits Pieces/Factories2.png"
+        ],
+        "header_template": "gfx/interface/ideas/HOK_KOR/energy_coordination_1.dds",
+        "modifications": [
+          "Original aspect ratios maintained",
+          "Native-size component composition",
+          "Isolated charcoal-brown background recolor",
+          "Metal border/foreground colors preserved",
+          "BGRA32 export"
+        ],
+        "sha256": "4d4c7a53d4a1794c1aaf89bf5c55e151851e331ca13ff404a1deac5794553b11",
+        "preview": ".local-artifacts/korean-fascist-mobilization-icons/rendered/ideas_nrsc_manpower_administration_1.png"
+      },
+      "revision": "2026-12-05",
+      "before_backup": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/before/nrsc_manpower_administration_1.dds",
+        "bytes": 16448,
+        "sha256": "4d4c7a53d4a1794c1aaf89bf5c55e151851e331ca13ff404a1deac5794553b11"
+      }
+    },
+    {
+      "id": "HOK_KOR_nrsc_manpower_administration_2",
+      "name": "병무청 II",
+      "new_reference": "HOK_KOR_icon_nrsc_manpower_administration_2",
+      "sprite": "GFX_idea_HOK_KOR_icon_nrsc_manpower_administration_2",
+      "texture": "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_2.dds",
+      "width": 60,
+      "height": 68,
+      "format": "BGRA32 DDS; single frame; explicit alpha",
+      "stage": 2,
+      "family": "mma_common_government_mark",
+      "motif": "Authentic common-government Taegeuk with independently typeset 병무청 name and retained original tier badge",
+      "color_palette": "fascism",
+      "background_box": [
+        3,
+        4,
+        54,
+        56
+      ],
+      "composition_box": [
+        6,
+        10,
+        48,
+        42
+      ],
+      "recipe": {
+        "common_mark_crop": [
+          118,
+          35,
+          104,
+          100
+        ],
+        "common_mark_fit_box": [
+          15,
+          14,
+          30,
+          29
+        ],
+        "white_inset_ellipse": [
+          10,
+          11,
+          40,
+          41
+        ],
+        "name": {
+          "text": "병무청",
+          "font_size_pixels": 9,
+          "style": "Bold",
+          "colour_rgb": [
+            87,
+            87,
+            87
+          ],
+          "box": [
+            13,
+            42,
+            34,
+            11
+          ],
+          "text_rendering": "System.Drawing AntiAliasGridFit; centered GenericTypographic"
+        },
+        "preserved_runtime_pixels": "outside x6..53/y10..51 copied from before DDS"
+      },
+      "geometry_recipe": "No helmet/factory/paper layers in current pair. Authentic source pixels for Taegeuk; independent white inset/name; original runtime frame and tier badge retained.",
+      "asset_sources": [
+        "National Spirit Backgrounds/Circle.png",
+        "RDA official jpg_down.zip -> png/농촌진흥청_국_상하.png (common colored mark only)",
+        "Google Fonts NanumGothic-Bold.ttf, revision 4662aa00aa3cbe69de11428b65ead922c2ab9683"
+      ],
+      "header_template": "gfx/interface/ideas/HOK_KOR/energy_coordination_1.dds",
+      "modifications": [
+        "Replace central motif only",
+        "Retain common-government mark colour and aspect ratio",
+        "Independent NanumGothic 병무청 label; no MMA original wordmark copied",
+        "Preserve actual before DDS pixels outside x6..53/y10..51",
+        "Preserve 60x68 dimensions, exact 128-byte header and BGRA32 alpha"
+      ],
+      "sha256": "cf9b197f85a3fc1c7ea7575229531ada5ea586fe0471224267a2f13b1762db8d",
+      "preview": "C:/hoi/test/mma-callup-20261205-01/agent-assets/preview/nrsc_manpower_administration_2.png",
+      "history_20260922": {
+        "id": "HOK_KOR_nrsc_manpower_administration_2",
+        "name": "병역행정 체계 II",
+        "new_reference": "HOK_KOR_icon_nrsc_manpower_administration_2",
+        "sprite": "GFX_idea_HOK_KOR_icon_nrsc_manpower_administration_2",
+        "texture": "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_2.dds",
+        "width": 60,
+        "height": 68,
+        "format": "BGRA32 DDS; single frame; explicit alpha",
+        "stage": 2,
+        "family": "coordination",
+        "motif": "Unified personnel roster with military helmet and factory symbols",
+        "color_palette": "fascism",
+        "background_box": [
+          3,
+          4,
+          54,
+          56
+        ],
+        "composition_box": [
+          6,
+          10,
+          48,
+          42
+        ],
+        "recipe": [
+          [
+            "Paper",
+            0.26,
+            0,
+            0.5,
+            0.9
+          ],
+          [
+            "Factories2",
+            0.51,
+            0.48,
+            0.49,
+            0.46
+          ]
+        ],
+        "geometry_recipe": "ManpowerMarks.Helmet: focus at(20,39),33x23; idea at(8,33),25x17; original generic dome, brim, glint and rivet geometry",
+        "asset_sources": [
+          "National Spirit Backgrounds/Circle.png",
+          "Focus & National Spirits Pieces/Paper.png",
+          "Focus & National Spirits Pieces/Factories2.png"
+        ],
+        "header_template": "gfx/interface/ideas/HOK_KOR/energy_coordination_1.dds",
+        "modifications": [
+          "Original aspect ratios maintained",
+          "Native-size component composition",
+          "Isolated charcoal-brown background recolor",
+          "Metal border/foreground colors preserved",
+          "BGRA32 export"
+        ],
+        "sha256": "67a00c5b2c051082033576302810f2070d0aa1b3bfdd87eee7a3c0ace592f73c",
+        "preview": ".local-artifacts/korean-fascist-mobilization-icons/rendered/ideas_nrsc_manpower_administration_2.png"
+      },
+      "revision": "2026-12-05",
+      "before_backup": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/before/nrsc_manpower_administration_2.dds",
+        "bytes": 16448,
+        "sha256": "67a00c5b2c051082033576302810f2070d0aa1b3bfdd87eee7a3c0ace592f73c"
+      }
+    },
+    {
+      "id": "HOK_KOR_nrsc_essential_workforce",
+      "name": "필수인력 배치정책",
+      "new_reference": "HOK_KOR_icon_nrsc_essential_workforce",
+      "sprite": "GFX_idea_HOK_KOR_icon_nrsc_essential_workforce",
+      "texture": "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_essential_workforce.dds",
+      "width": 60,
+      "height": 68,
+      "format": "BGRA32 DDS; single frame; explicit alpha",
+      "stage": 0,
+      "family": "workforce",
+      "motif": "Skilled factory worker, factory and personnel ledger",
+      "color_palette": "fascism",
+      "background_box": [
+        3,
+        4,
+        54,
+        56
+      ],
+      "composition_box": [
+        6,
+        10,
+        48,
+        42
+      ],
+      "recipe": [
+        [
+          "Factories2",
+          0.44,
+          0.02,
+          0.55,
+          0.48
+        ],
+        [
+          "Paper",
+          0.54,
+          0.47,
+          0.4,
+          0.48
+        ],
+        [
+          "Worker",
+          0.02,
+          0.02,
+          0.38,
+          0.92
+        ]
+      ],
+      "geometry_recipe": null,
+      "asset_sources": [
+        "National Spirit Backgrounds/Circle.png",
+        "Focus & National Spirits Pieces/Factories2.png",
+        "Focus & National Spirits Pieces/Paper.png",
+        "Focus & National Spirits Pieces/Worker.png"
+      ],
+      "header_template": "gfx/interface/ideas/HOK_KOR/energy_coordination_1.dds",
+      "modifications": [
+        "Original aspect ratios maintained",
+        "Native-size component composition",
+        "Isolated charcoal-brown background recolor",
+        "Metal border/foreground colors preserved",
+        "BGRA32 export"
+      ],
+      "sha256": "2502ff54fc9e5976273c97136b2253e8a7f9b16886ebc5fbfcf6e7c99c2fab32",
+      "preview": ".local-artifacts/korean-fascist-mobilization-icons/rendered/ideas_nrsc_essential_workforce.png"
+    }
+  ],
+  "asset_sources": [
+    {
+      "path": "CREDITS.txt",
+      "source_url": "https://raw.githubusercontent.com/Globvs/Ultimate-HOI4-GFX/3626dc83c8573d6603fa497138090b04b64a15ba/CREDITS.txt",
+      "upstream_commit": "3626dc83c8573d6603fa497138090b04b64a15ba",
+      "sha256": "cf220dc66463d75163f7690ad77b02b662d0c05ca5d53dc62d33ed504512a7f5",
+      "bytes": 1029,
+      "git_blob_sha": "83efbe5261113f933a16698783d6803dfd593152",
+      "attribution": "Globvs / Ultimate HOI4 GFX contributors (individual artist not mapped per file in upstream CREDITS)"
+    },
+    {
+      "path": "Focus Backgrounds/Circle with Ribbon2.png",
+      "source_url": "https://raw.githubusercontent.com/Globvs/Ultimate-HOI4-GFX/3626dc83c8573d6603fa497138090b04b64a15ba/Focus%20Backgrounds/Circle%20with%20Ribbon2.png",
+      "upstream_commit": "3626dc83c8573d6603fa497138090b04b64a15ba",
+      "sha256": "5bcf53259a04276b1586f6c83f7a35a14ba9d22742ea75fb4802911978db2f95",
+      "bytes": 33322,
+      "git_blob_sha": "6f0ebeed856a2fdc3f25f1ea0c82418b60c3d605",
+      "attribution": "Globvs / Ultimate HOI4 GFX contributors (individual artist not mapped per file in upstream CREDITS)",
+      "width": 100,
+      "height": 88,
+      "pixel_format": "Format32bppArgb"
+    },
+    {
+      "path": "National Spirit Backgrounds/Circle.png",
+      "source_url": "https://raw.githubusercontent.com/Globvs/Ultimate-HOI4-GFX/3626dc83c8573d6603fa497138090b04b64a15ba/National%20Spirit%20Backgrounds/Circle.png",
+      "upstream_commit": "3626dc83c8573d6603fa497138090b04b64a15ba",
+      "sha256": "11004efa4f5cafa05524bd1293d6fc464b42c0e33f0dd740a67de4c52bf17804",
+      "bytes": 25055,
+      "git_blob_sha": "ab1fa7b4a3a783fb528c496fcca2370001df1b52",
+      "attribution": "Globvs / Ultimate HOI4 GFX contributors (individual artist not mapped per file in upstream CREDITS)",
+      "width": 64,
+      "height": 64,
+      "pixel_format": "Format32bppArgb"
+    },
+    {
+      "path": "Focus & National Spirits Pieces/Paper.png",
+      "source_url": "https://raw.githubusercontent.com/Globvs/Ultimate-HOI4-GFX/3626dc83c8573d6603fa497138090b04b64a15ba/Focus%20%26%20National%20Spirits%20Pieces/Paper.png",
+      "upstream_commit": "3626dc83c8573d6603fa497138090b04b64a15ba",
+      "sha256": "f702a6971726ba0608f75cb71a90fc8f0ac0cc0474a2cd5ca172330dbf3c803c",
+      "bytes": 19520,
+      "git_blob_sha": "61aae5d0b991ce881d97ba30af39093332b61fd9",
+      "attribution": "Globvs / Ultimate HOI4 GFX contributors (individual artist not mapped per file in upstream CREDITS)",
+      "width": 47,
+      "height": 51,
+      "pixel_format": "Format32bppArgb"
+    },
+    {
+      "path": "Focus & National Spirits Pieces/Factories2.png",
+      "source_url": "https://raw.githubusercontent.com/Globvs/Ultimate-HOI4-GFX/3626dc83c8573d6603fa497138090b04b64a15ba/Focus%20%26%20National%20Spirits%20Pieces/Factories2.png",
+      "upstream_commit": "3626dc83c8573d6603fa497138090b04b64a15ba",
+      "sha256": "10898f9e4600558cd329d8bcb601cb453d89d8b46d90d079ce328294a96a31a7",
+      "bytes": 19363,
+      "git_blob_sha": "05d83d5cb1839e5409fed48834321595d168aa43",
+      "attribution": "Globvs / Ultimate HOI4 GFX contributors (individual artist not mapped per file in upstream CREDITS)",
+      "width": 49,
+      "height": 37,
+      "pixel_format": "Format32bppArgb"
+    },
+    {
+      "path": "Focus & National Spirits Pieces/Worker.png",
+      "source_url": "https://raw.githubusercontent.com/Globvs/Ultimate-HOI4-GFX/3626dc83c8573d6603fa497138090b04b64a15ba/Focus%20%26%20National%20Spirits%20Pieces/Worker.png",
+      "upstream_commit": "3626dc83c8573d6603fa497138090b04b64a15ba",
+      "sha256": "ce24044539a35f6355c012450c02910e5957281391ff85ca9d88f017ea0d87ff",
+      "bytes": 17412,
+      "git_blob_sha": "8c01080c7fda2ec13aa7ebbaacf5039d6ea1badf",
+      "attribution": "Globvs / Ultimate HOI4 GFX contributors (individual artist not mapped per file in upstream CREDITS)",
+      "width": 30,
+      "height": 46,
+      "pixel_format": "Format32bppArgb"
+    }
+  ],
+  "focus_recipes": {
+    "registry": [
+      [
+        "Paper",
+        0.16,
+        0,
+        0.51,
+        0.94
+      ]
+    ],
+    "rotations": [],
+    "workforce": [
+      [
+        "Factories2",
+        0.42,
+        0.05,
+        0.58,
+        0.52
+      ],
+      [
+        "Paper",
+        0.51,
+        0.5,
+        0.4,
+        0.46
+      ],
+      [
+        "Worker",
+        0.03,
+        0,
+        0.4,
+        0.98
+      ]
+    ],
+    "coordination": [
+      [
+        "Paper",
+        0.27,
+        0,
+        0.47,
+        0.92
+      ],
+      [
+        "Factories2",
+        0.54,
+        0.48,
+        0.46,
+        0.45
+      ]
+    ]
+  },
+  "idea_recipes": {
+    "coordination": [
+      [
+        "Paper",
+        0.26,
+        0,
+        0.5,
+        0.9
+      ],
+      [
+        "Factories2",
+        0.51,
+        0.48,
+        0.49,
+        0.46
+      ]
+    ],
+    "workforce": [
+      [
+        "Factories2",
+        0.44,
+        0.02,
+        0.55,
+        0.48
+      ],
+      [
+        "Paper",
+        0.54,
+        0.47,
+        0.4,
+        0.48
+      ],
+      [
+        "Worker",
+        0.02,
+        0.02,
+        0.38,
+        0.92
+      ]
+    ]
+  },
+  "geometry_recipes": {
+    "registry": "ManpowerMarks.DogTags at(55,29),scale0.86: paired rounded metal tags, chain, holes and embossed lines",
+    "rotations": "ManpowerMarks.Calendar at(53,14),26x35 with binding rings, grid and selected day; generic unmarked olive-bronze Helmet at(22,34),43x29",
+    "coordination": "ManpowerMarks.Helmet: focus at(20,39),33x23; idea at(8,33),25x17; original generic dome, brim, glint and rivet geometry"
+  },
+  "validation": {
+    "contact_sheet": "docs/assets/korean-fascist-mobilization-icons/contact-sheet.png",
+    "static": "PASS: staged DDS/header/alpha/source and pipeline hashes, sprite uniqueness/local paths, isolated background, tier badge, previous DDS preservation",
+    "runtime": "Not run by artwork subtask; actual in-game locked/active/completed/shine/spirit display pending",
+    "visual": "Actual-size contact sheet inspected. Four distinct motifs; I/II administration pair; essential workforce without badge.",
+    "static_report": ".local-artifacts/korean-fascist-mobilization-icons/validation.json",
+    "contact_sheet_role": "Historical 2026-09-22 seven-icon sheet; updated administration pair uses the separate revision_20261205 native-size previews",
+    "latest_pair_static": "PASS; see revision_20261205.static_report",
+    "latest_pair_runtime": "Not run by asset subtask; use the follow-up implementation incident for later game observations"
+  },
+  "historical_method_20260922": "Mixed permitted PNG pieces and continuation-authored generic helmet, identification-tag and call-up-calendar geometry. No AI generation/download.",
+  "revision_20261205": {
+    "date": "2026-12-05",
+    "source_branch": "feat/korean-focus-expansion-ai",
+    "source_head": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+    "status": "two DDS integrated; native-size visual and static checks passed; in-game display not run by asset subtask",
+    "scope": "Only nrsc_manpower_administration_1.dds and _2.dds; all other F3 icons, sprite IDs, texture paths and gameplay retained",
+    "method": "Native System.Drawing composition. Replace only the central motif; preserve existing runtime pixels outside x6..53/y10..51 including metal frame, charcoal ring and I/II badge. Exact original 128-byte DDS header retained.",
+    "meaning": "Current 병무청 I/II policy identity. Common-government mark is an authentic supplied component; the 병무청 name is independently typeset and is not the downloaded MMA signature.",
+    "working_directory": "C:/hoi/test/mma-callup-20261205-01/agent-assets",
+    "source_record": "C:/hoi/test/mma-callup-20261205-01/agent-assets/asset-source-provenance.json",
+    "common_mark": {
+      "author": "Republic of Korea common government-symbol design; supplied by Rural Development Administration (농촌진흥청)",
+      "page_url": "https://www.rda.go.kr/board/board.do?mode=html&prgId=ogi_ciintrQuery",
+      "download_url": "https://www.rda.go.kr/fileDownLoadDwC.do?fileNo=103",
+      "download_original_name": "jpg_down.zip",
+      "download": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/rda-jpg-png-official-download.zip",
+        "bytes": 980237,
+        "sha256": "13698b8c705f28851d33d00671840d1befd8d7d8baa1d78ca90f6e8e124fb0e6"
+      },
+      "member": "png/농촌진흥청_국_상하.png",
+      "selected_original": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/rda-ci-original-10.png",
+        "bytes": 5090,
+        "sha256": "419ffced47603b09795fd4620daf200d82159e071ffac82f9e61c38b3d7c22e0"
+      },
+      "page_capture": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/rda-government-symbol-kogl1.html",
+        "bytes": 176962,
+        "sha256": "95e9fb23e0e19a59ccb437904801a66f0e8752284568be00ea0d97e1d28be847"
+      },
+      "permission": "The official CI page explicitly marks this work KOGL Type 1 (attribution). The linked Type 1 terms permit sharing and modification, require source attribution, respect for moral rights and no misleading endorsement. No additional outside-agency use restriction was found on the inspected CI page or in the supplied raster archive.",
+      "permission_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "permission_capture": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/kogl-license-type1.html",
+        "bytes": 7729,
+        "sha256": "6b40c3874cf8866f61d8d1bab95e5d4bbedae4dd11347288883a1e83cfd425a6"
+      },
+      "modifications": "Extract the common-government colored Taegeuk only at source rectangle x118,y35,w104,h100; exclude the RDA agency lettering. Original RGBA colors and aspect ratio retained, then downsampled to fit 30x29. A white inset is a separate component. Not a redraw.",
+      "selected_crop": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/inputs/government-common-taegeuk.png",
+        "bytes": 2172,
+        "sha256": "5fbc073dbb7e7a8dca246aa8000d9b59361aa45fe86e70193c0257ba8be3966e"
+      },
+      "readme": "This is the common government mark seen in the current MMA official signature, not reuse of the permission-unconfirmed MMA signature GIF or ZIP. The independent agency name is typeset below; no government sponsorship is claimed."
+    },
+    "font": {
+      "author": "Copyright (c) 2010, NHN Corporation",
+      "name": "NanumGothic Bold",
+      "source_revision": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/nanumgothic/NanumGothic-Bold.ttf",
+      "license_url": "https://github.com/google/fonts/blob/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/nanumgothic/OFL.txt",
+      "font": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/NanumGothic-Bold.ttf",
+        "bytes": 2073868,
+        "sha256": "f96298f9fb18e364d2370f4c3ce948ac67a2b61af992d7234bc15c42b033c674"
+      },
+      "license": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/NanumGothic-OFL.txt",
+        "bytes": 4534,
+        "sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f"
+      },
+      "permission": "SIL Open Font License 1.1. Use to rasterize the independently typeset agency name 병무청; the font binary is not distributed in the runtime mod. The OFL font-distribution conditions do not apply to a document produced using the font.",
+      "typesetting": {
+        "text": "병무청",
+        "font_size_pixels": 9,
+        "style": "Bold",
+        "colour_rgb": [
+          87,
+          87,
+          87
+        ],
+        "box": [
+          13,
+          42,
+          34,
+          11
+        ],
+        "text_rendering": "System.Drawing AntiAliasGridFit; centered GenericTypographic"
+      }
+    },
+    "excluded_mma_signature": {
+      "status": "excluded from final composition inputs and runtime distribution; source/appearance comparison only",
+      "page_url": "https://www.mma.go.kr/contents.do?mc=usr0000248",
+      "policy_url": "https://www.mma.go.kr/minwon/contents.do?mc=usr0000284",
+      "policy_finding": "No KOGL mark was found on the inspected symbol page. MMA policy instructs prior consultation for unmarked material; free distribution of the downloaded MMA signature is not established.",
+      "page_capture": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/mma-symbol-page.html",
+        "bytes": 161745,
+        "sha256": "d1297a02809250678633917ad67e5e2673d083ccec5f54782d5823a591984ac6"
+      },
+      "policy_capture": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/mma-copyright-policy-curl.html",
+        "bytes": 123963,
+        "sha256": "6e69d9fb9e293cc1d7af684bc7b430c73fd033010a3b502789391281cf03593a"
+      },
+      "official_download_url": "https://www.mma.go.kr/cmfileDown.do?gtfile_no=156",
+      "official_download": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/mma-official-logo-download.zip",
+        "bytes": 5461027,
+        "sha256": "75f761fa7b7a0f79655396344722f448c3bb14f95419c98d94d24f92ceb427a5"
+      },
+      "download_note": "The original local .ai filename was selected before inspecting the payload. The payload is a valid ZIP with 8 AI/JPG members; the .zip copy is byte-identical. The earlier partial curl retry is not an accepted source.",
+      "comparison_gif": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/mma-official-signature-vertical-candidate.gif",
+        "bytes": 4125,
+        "sha256": "6d7c0965f80dda1225b55cef0f7b5fb8ea02dc55dd6a00a0fceebab767395ee5"
+      },
+      "comparison_gif_url": "https://www.mma.go.kr/download/content/usr0000248/img6.gif",
+      "other_research": "The MCST government-symbol release and RDA CI page both have explicit KOGL1 marks. Permission for another agency signature is not inferred from them; only the RDA-supplied common Taegeuk component is adopted."
+    },
+    "archive_provenance": {
+      "guide": "docs/HOK_DEVELOPMENT_ARTIFACT_ARCHIVE.md",
+      "guide_recorded_current_root": "C:/hoi/test/archive-local-artifacts-20261106/original/.local-artifacts/",
+      "actually_read_root": "C:/hoi/test/archive-local-artifacts-20261105/original/.local-artifacts/",
+      "note": "The guide-recorded 20261106 root is absent in this environment. The actually present 20261105 archive was read-only input for the existing renderer and permitted charcoal-brown frame. No historical archive or mapping was modified.",
+      "renderer_original": "korean-focus-icons/IconRenderer.cs",
+      "background_original": "korean-fascist-mobilization-icons/backgrounds/ideas-fascism.png",
+      "working_renderer": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/recipe/IconRenderer.cs",
+        "bytes": 4732,
+        "sha256": "5ce539624fc427fce2d0f4a553b970be1a53e159ce7550b89f5178d1071c0d16"
+      },
+      "working_background": {
+        "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/inputs/ideas-fascism.png",
+        "bytes": 8574,
+        "sha256": "8a3c505e6c99d6999f94f417486a37c4e1d999964a2bbd87de2f68903135779d"
+      }
+    },
+    "static_report": "C:/hoi/test/mma-callup-20261205-01/agent-assets/icon-static-validation.json",
+    "static_result": "PASS: two native 60x68 BGRA32 single-frame DDS, original headers, local sprite mappings, exact RGBA outside central motif (0 changed pixels), pair identical outside existing I/II badges",
+    "source_ui_limit": "Official source and native-size previews inspected; new in-game spirit display requires full process restart and separate observation. No licence or endorsement is inferred for the excluded MMA assets.",
+    "historical_contact_sheet": "docs/assets/korean-fascist-mobilization-icons/contact-sheet.png retains the 2026-09-22 originals and does not depict the updated pair",
+    "diagram_retention": "Existing idea -> sprite -> texture paths are unchanged; presentation-asset relationship diagrams intentionally retained.",
+    "integration_report": "C:/hoi/test/mma-callup-20261205-01/agent-assets/icon-integration-verification.json"
+  },
+  "event_picture_revision_20261205": {
+    "date": "2026-12-05",
+    "status": "local DDS and dedicated sprite integrated; event caller replacement handled by root",
+    "scope": "One additional infantry-march picture for the five visible MMA call-up events. The two spirit marks are a separate preceding revision.",
+    "source_installation": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV",
+    "source_version": "HOI4 Operation Postern v1.20.1.0.0fd1",
+    "source_path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/event_pictures/report_event_korean_war_march.dds",
+    "source_vanilla_sprite": "GFX_report_event_korean_war_march",
+    "source_mapping": "interface/eventpictures.gfx:1007-1010",
+    "source_sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5",
+    "source_bytes": 147968,
+    "attribution": "Paradox Interactive / Hearts of Iron IV. Underlying archival photographer is not identified in the supplied texture metadata; no authorship transfer is claimed.",
+    "reuse_basis": "Unchanged base-game image reused only within an HOI4 user mod under the Paradox User Agreement, section 5 non-commercial UGC permission; original game/third-party rights remain reserved. Not a public-domain, KOGL, CC or standalone image licence. The selected file is in the base-game gfx/event_pictures tree, not a DLC archive or another game.",
+    "reuse_reference": "https://legal.paradoxplaza.com/eula?locale=en",
+    "reuse_reference_date": "2026-12-05; displayed agreement last update January 21, 2026",
+    "reuse_reference_capture": {
+      "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/event-picture/paradox-user-agreement.html",
+      "sha256": "449c887cf62124486da7a11e569017511b1f99f2f30b4c97b8bdc323b7985033"
+    },
+    "method": "Byte-for-byte copy of one selected DDS. No AI generation, raster edits, crop, resize, recolour, format conversion or DDS re-encoding. Only external inspection PNGs were decoded with the existing read-only renderer.",
+    "subject": "Soldiers carrying rifles and packs along a road. Source filename describes a Korean War march; this is representative call-up artwork, not evidence of a photographed 1936 Korean agency or unit.",
+    "selected_preview": {
+      "path": "C:/hoi/test/mma-callup-20261205-01/agent-assets/event-picture/preview/report_event_korean_war_march.png",
+      "sha256": "68df13fe326688d2d86991e734b85f4d60e011a4d24b42f93d27cc326ff91e51"
+    },
+    "inspected_candidates": [
+      "report_event_korean_war_march.dds: selected; visible infantry carrying equipment on the march",
+      "report_event_soldiers_marching.dds: retained outside runtime; lined-up soldiers",
+      "report_event_SWI_enlisting_recruitment.dds: retained outside runtime; portrait/close-up officers, less direct mobilization image"
+    ],
+    "runtime": {
+      "texture": "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+      "sprite": "GFX_HOK_KOR_mma_callup_event_march",
+      "gfx": "interface/HOK_KOR_mma_callup_event_pictures.gfx",
+      "sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5",
+      "bytes": 147968,
+      "gfx_sha256": "4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014",
+      "format": {
+        "width": 210,
+        "height": 176,
+        "mipmap_count": 0,
+        "fourCC": "00000000",
+        "bits_per_pixel": 32,
+        "channel_masks_hex": [
+          "0xff0000",
+          "0xff00",
+          "0xff",
+          "0xff000000"
+        ],
+        "frame_count": 1,
+        "frame_note": "Single vanilla report-event texture; source and local sprite declarations have no animation or multi-frame setting. Original transparent tilted-photo border is part of the texture."
+      }
+    },
+    "callers_expected": [
+      "HOK_KOR_MMA.1",
+      "HOK_KOR_MMA.2",
+      "HOK_KOR_MMA.3",
+      "HOK_KOR_MMA.4",
+      "HOK_KOR_MMA.5"
+    ],
+    "hidden_events_no_picture": [
+      "HOK_KOR_MMA.11",
+      "HOK_KOR_MMA.12",
+      "HOK_KOR_MMA.13",
+      "HOK_KOR_MMA.14",
+      "HOK_KOR_MMA.15"
+    ],
+    "caller_picture_references_observed": 5,
+    "caller_edit_owner": "root; this asset subtask never edits events/HOK_KOR_mma_callup.txt",
+    "existing_fighters": "gfx/event_pictures/HOK_KOR/civic/report_event_fighters.dds and interface/HOK_KOR_civic_events.gfx retained for their other callers",
+    "verification": {
+      "source_copy_byte_identical": true,
+      "DDS_magic": true,
+      "format_210x176_BGRA32": true,
+      "payload_one_native_frame": true,
+      "sprite_unique_exactly_one": true,
+      "texture_relative_path_exact": true,
+      "contributor_note": true,
+      "new_GFX_direct_definition_not_generated": true
+    },
+    "all_asset_checks_pass": true,
+    "runtime_UI": "Not run by asset subtask; previously open process cannot prove this new sprite is loaded. Full restart and actual event-picture observation are separate root evidence.",
+    "diagram_retention": "Existing event -> project sprite -> local texture relation retained; concrete new source/target recorded here without redrawing generic presentation diagrams."
+  }
+}

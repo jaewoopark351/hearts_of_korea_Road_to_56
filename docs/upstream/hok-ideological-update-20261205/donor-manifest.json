@@ -1,0 +1,446 @@
+{
+  "source_commit": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+  "source_kind": "reviewed-working-tree-snapshot",
+  "files": {
+    "common/ideas/HOK_KOR_communist_development__003_HOK_KOR_pak_planning_administration_1.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_communist_development__003_HOK_KOR_pak_planning_administration_1.txt",
+      "size": 712,
+      "sha256": "252b1935af2728f2c4f0cd40558f9da882a45149fff3ee960865261ae17181a0"
+    },
+    "common/ideas/HOK_KOR_communist_development__004_HOK_KOR_pak_planning_administration_2.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_communist_development__004_HOK_KOR_pak_planning_administration_2.txt",
+      "size": 762,
+      "sha256": "d4ed72f1fd213fa8762bb1832cfa583e5958b4ed526660e36bacbec1f10dd40e"
+    },
+    "common/ideas/HOK_KOR_fascist_mobilization__001_HOK_KOR_nrsc_manpower_administration_1.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_fascist_mobilization__001_HOK_KOR_nrsc_manpower_administration_1.txt",
+      "size": 722,
+      "sha256": "a8cfec73bd40ce69461b08df5b711156a560d4d9641f29a0ed1f447a26ebfbbf"
+    },
+    "common/ideas/HOK_KOR_fascist_mobilization__002_HOK_KOR_nrsc_manpower_administration_2.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_fascist_mobilization__002_HOK_KOR_nrsc_manpower_administration_2.txt",
+      "size": 868,
+      "sha256": "81bdc54e245abf31a67e7d41df1ea1569b51d955ddc6d817c1fd6af343edd643"
+    },
+    "common/ideas/HOK_KOR_political_mobilization__001_HOK_KOR_yeo_worker_peasant_mandate.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_political_mobilization__001_HOK_KOR_yeo_worker_peasant_mandate.txt",
+      "size": 425,
+      "sha256": "415a7d9c13bf1a5f4d0294c71414b9bab4ecd2b3fd58cff532d0e596f3423a64"
+    },
+    "common/ideas/HOK_KOR_political_mobilization__002_HOK_KOR_yeo_cooperative_confidence.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_political_mobilization__002_HOK_KOR_yeo_cooperative_confidence.txt",
+      "size": 430,
+      "sha256": "787533868d2c00a18ee2ba34b8a9d1ce8821398c0aeb2893a28901c1e9656ad3"
+    },
+    "common/ideas/HOK_KOR_political_mobilization__003_HOK_KOR_pak_production_mobilization.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_political_mobilization__003_HOK_KOR_pak_production_mobilization.txt",
+      "size": 423,
+      "sha256": "e1a5b5bf8a5b4de5b1a0217b707496cfa91d43b92119bfd391bac646bc3385cc"
+    },
+    "common/ideas/HOK_KOR_political_mobilization__004_HOK_KOR_pak_central_plan_authority.txt": {
+      "snapshot": "donor/common/ideas/HOK_KOR_political_mobilization__004_HOK_KOR_pak_central_plan_authority.txt",
+      "size": 434,
+      "sha256": "ea3bac37cea2ebaf4491ee1f6c0f1f9f130ec3d05edf6273b76c106b7a8e0dbd"
+    },
+    "common/national_focus/korea.txt": {
+      "snapshot": "donor/common/national_focus/korea.txt",
+      "size": 490467,
+      "sha256": "52554319ab8b4c77651d5cda4e8e1abb399bc5c1bcb8362dff0c457b13a933e8"
+    },
+    "common/on_actions/HOK_KOR_mma_callup_on_actions.txt": {
+      "snapshot": "donor/common/on_actions/HOK_KOR_mma_callup_on_actions.txt",
+      "size": 378,
+      "sha256": "50f997ee316430075bc5e9c4f091bf4a23cbb2d4449ea93dc2d11d9f89d31a47"
+    },
+    "common/scripted_effects/HOK_KOR_mma_callup_effects.txt": {
+      "snapshot": "donor/common/scripted_effects/HOK_KOR_mma_callup_effects.txt",
+      "size": 13343,
+      "sha256": "87c53419190a84091cdf004da6e9eec4004fd21f0d86c4fa1bc27734a34d5915"
+    },
+    "common/scripted_triggers/HOK_KOR_mma_callup_triggers.txt": {
+      "snapshot": "donor/common/scripted_triggers/HOK_KOR_mma_callup_triggers.txt",
+      "size": 8911,
+      "sha256": "c575d479e416a5de0fd4d5f3c067d19fb2549aed66a49b253eeadb429ec68c37"
+    },
+    "docs/HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md": {
+      "snapshot": "donor/docs/HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md",
+      "size": 58513,
+      "sha256": "90bbfb20e3d23a6454f492022dec0633810ba84fd032f0edc32ea1ea39a3ee83"
+    },
+    "docs/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_CREDITS.md": {
+      "snapshot": "donor/docs/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_CREDITS.md",
+      "size": 15176,
+      "sha256": "8216edab81d0e2b23505d87b27a191ef86f7dd20e41240af2bafa37cb35c0b18"
+    },
+    "docs/data/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_MANIFEST.json": {
+      "snapshot": "donor/docs/data/HOK_KOREAN_FASCIST_MOBILIZATION_ICON_MANIFEST.json",
+      "size": 45261,
+      "sha256": "3bdd380d825079feef5afbc8f7f73c88bc00daae248b07943bdaf08a7e7d5080"
+    },
+    "docs/incidents/2026-12-05-korean-ideological-focus-rewards-prose.md": {
+      "snapshot": "donor/docs/incidents/2026-12-05-korean-ideological-focus-rewards-prose.md",
+      "size": 28285,
+      "sha256": "a014ac9b5ad4759e44aaf01b2443b829962fcfba0591e0531b14366ea21b6a3f"
+    },
+    "docs/incidents/2026-12-05-military-manpower-administration-callups.md": {
+      "snapshot": "donor/docs/incidents/2026-12-05-military-manpower-administration-callups.md",
+      "size": 32004,
+      "sha256": "292bbd9228d10a73ac865bc0c0ac9bcc95a3687d5acadd8de07379760a0d1dd1"
+    },
+    "events/HOK_KOR_mma_callup.txt": {
+      "snapshot": "donor/events/HOK_KOR_mma_callup.txt",
+      "size": 9083,
+      "sha256": "1fccc8b0d143b595d7ea90804c49789791adeefdd784d07d75aad3bbf89027c3"
+    },
+    "gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds": {
+      "snapshot": "donor/gfx/event_pictures/HOK_KOR/mma_callup/report_event_korean_war_march.dds",
+      "size": 147968,
+      "sha256": "61d915e8aa0f55b1bf7196aae368a4f7d9aad4c017608e3b4c10df20247e7ee5"
+    },
+    "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_1.dds": {
+      "snapshot": "donor/gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_1.dds",
+      "size": 16448,
+      "sha256": "977180f50479ed6b60c95ad77a1db620cf8aa6e71411266939cfa778889ae133"
+    },
+    "gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_2.dds": {
+      "snapshot": "donor/gfx/interface/ideas/HOK_KOR/fascist_mobilization/nrsc_manpower_administration_2.dds",
+      "size": 16448,
+      "sha256": "cf9b197f85a3fc1c7ea7575229531ada5ea586fe0471224267a2f13b1762db8d"
+    },
+    "interface/HOK_KOR_mma_callup_event_pictures.gfx": {
+      "snapshot": "donor/interface/HOK_KOR_mma_callup_event_pictures.gfx",
+      "size": 298,
+      "sha256": "4028ed5ded83019a7e6ac0b06838e79ffe5f1b8dfc1684fe1337905b733a2014"
+    },
+    "localisation/english/HOK_KOR_communist_development_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_communist_development_l_english.yml",
+      "size": 10579,
+      "sha256": "3acda178bdcbe2f7894c9c3e012fca1b9ed01476658a97e59e8c202bcefe0752"
+    },
+    "localisation/english/HOK_KOR_communist_governance_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_communist_governance_l_english.yml",
+      "size": 12160,
+      "sha256": "cea74d65e8f91e2203e48633d3765e2efd6ad9682ced33ccc4e7dd5b3b2a2711"
+    },
+    "localisation/english/HOK_KOR_communist_policy_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_communist_policy_l_english.yml",
+      "size": 15401,
+      "sha256": "2c60fa959a73c4d9e09865d7c3e0eb734e78c941825a0c10b924763435d683a7"
+    },
+    "localisation/english/HOK_KOR_fascist_followup_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_fascist_followup_l_english.yml",
+      "size": 10453,
+      "sha256": "3e421224603017f960f36c0a33145271731c7b66bb1fc3bb2fb1f6f64cfd7a93"
+    },
+    "localisation/english/HOK_KOR_fascist_mobilization_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_fascist_mobilization_l_english.yml",
+      "size": 4682,
+      "sha256": "655054530a6cbcb69036ae703922baecbead3bda1bb6623feb940dd2b36e4c86"
+    },
+    "localisation/english/HOK_KOR_fascist_procurement_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_fascist_procurement_l_english.yml",
+      "size": 6944,
+      "sha256": "8cddf99d4fe890e3baf75863f1b6d7ead0520422935f2c4cbe4d96dfc4239c91"
+    },
+    "localisation/english/HOK_KOR_fascist_staff_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_fascist_staff_l_english.yml",
+      "size": 3702,
+      "sha256": "3406df0e8d139b618c075b92f7100e224d81462d4947da74c6fabe88e1abd2f3"
+    },
+    "localisation/english/HOK_KOR_mma_callup_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_mma_callup_l_english.yml",
+      "size": 4295,
+      "sha256": "9a869a1deff4061f6824ebe6c2ff3919ad7fac3c0acd7a7c8ea3d15c70bd711b"
+    },
+    "localisation/english/HOK_KOR_political_mobilization_l_english.yml": {
+      "snapshot": "donor/localisation/english/HOK_KOR_political_mobilization_l_english.yml",
+      "size": 2388,
+      "sha256": "cca346273160cc448c95d8ae9b69171c5c6ff095e12d1bc0ba11b9981a68cea8"
+    },
+    "localisation/english/korea_focus_l_english.yml": {
+      "snapshot": "donor/localisation/english/korea_focus_l_english.yml",
+      "size": 120815,
+      "sha256": "2c4a1d4b6bf08994c11a43e17537c8531b9c442521a0bbb2ef57da56fc722560"
+    },
+    "localisation/korean/HOK_KOR_communist_development_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_communist_development_l_korean.yml",
+      "size": 10578,
+      "sha256": "904566820584a9023db288df185598f5866f7e15eba6dd1e796a37e254fd3231"
+    },
+    "localisation/korean/HOK_KOR_communist_governance_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_communist_governance_l_korean.yml",
+      "size": 12159,
+      "sha256": "8d90a5c5156936f57244edc4c65a899236cc80f241e7b9ad39242fe8ccb2352a"
+    },
+    "localisation/korean/HOK_KOR_communist_policy_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_communist_policy_l_korean.yml",
+      "size": 15400,
+      "sha256": "1a79258580159c4a3475bfb4d8d1f9dc48f73c94cbcc1a9794d397d240c7767d"
+    },
+    "localisation/korean/HOK_KOR_fascist_followup_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_fascist_followup_l_korean.yml",
+      "size": 10452,
+      "sha256": "83b893fea072016b0e71c00b3ef6214e9ed8fc2d8b2a6145d558c13606668126"
+    },
+    "localisation/korean/HOK_KOR_fascist_mobilization_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_fascist_mobilization_l_korean.yml",
+      "size": 4681,
+      "sha256": "60e86eade35c96921c67657caefa0248412be98df2fe038c23aa0aaddd981601"
+    },
+    "localisation/korean/HOK_KOR_fascist_procurement_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_fascist_procurement_l_korean.yml",
+      "size": 6943,
+      "sha256": "ac031a3c8c7a09709cfe80a115165db4f46e441ae7a4151ecb2bf64714e383ad"
+    },
+    "localisation/korean/HOK_KOR_fascist_staff_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_fascist_staff_l_korean.yml",
+      "size": 3701,
+      "sha256": "dabe5badfdaddbc6513b1722c310f0ec08f31ecb282d53946b6b29af211f62a4"
+    },
+    "localisation/korean/HOK_KOR_mma_callup_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_mma_callup_l_korean.yml",
+      "size": 4294,
+      "sha256": "b23d06b4bd32bbc9eb2af7059da36f5347f2b5adce5fdf47a8d36881fb021fad"
+    },
+    "localisation/korean/HOK_KOR_political_mobilization_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/HOK_KOR_political_mobilization_l_korean.yml",
+      "size": 2387,
+      "sha256": "ba059a9eba845f45e8a1f8f7073ffb22a370c226c3912cec0d34267cdab0ae71"
+    },
+    "localisation/korean/korea_focus_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/korea_focus_l_korean.yml",
+      "size": 120814,
+      "sha256": "fabd8606551251937ebe5d9e3c73a03129abafa6e166bd5cd241bef739113deb"
+    },
+    "src/runtime/common/national_focus/korea/352_focus_HOK_KOR_yeo_worker_peasant_congress/07_completion_reward.part": {
+      "snapshot": "donor/src/runtime/common/national_focus/korea/352_focus_HOK_KOR_yeo_worker_peasant_congress/07_completion_reward.part",
+      "size": 205,
+      "sha256": "84eb8e463e8900211ac6b5c81aff41ccbf2da8c374e2559cc7c92d0545217bd4"
+    },
+    "src/runtime/common/national_focus/korea/359_focus_HOK_KOR_pak_capacity_reviews/07_completion_reward.part": {
+      "snapshot": "donor/src/runtime/common/national_focus/korea/359_focus_HOK_KOR_pak_capacity_reviews/07_completion_reward.part",
+      "size": 401,
+      "sha256": "b15229738b7d771de831cc4a46b643558b527ee79f5933a4648b191aac7e26e5"
+    },
+    "src/runtime/common/national_focus/korea/364_focus_HOK_KOR_yeo_joint_service_accounts/07_completion_reward.part": {
+      "snapshot": "donor/src/runtime/common/national_focus/korea/364_focus_HOK_KOR_yeo_joint_service_accounts/07_completion_reward.part",
+      "size": 508,
+      "sha256": "28db5188848dc0c068b6446bb3f26c209df57f7d1a904af8251289603b15f9df"
+    },
+    "src/runtime/common/national_focus/korea/366_focus_HOK_KOR_pak_planning_secretariat/07_completion_reward.part": {
+      "snapshot": "donor/src/runtime/common/national_focus/korea/366_focus_HOK_KOR_pak_planning_secretariat/07_completion_reward.part",
+      "size": 180,
+      "sha256": "cb96401ef32a7dc71b7706521f562e1f7ed7501ec081ef052f2e4d56c8ba91df"
+    },
+    "src/runtime/common/national_focus/korea/378_focus_HOK_KOR_nrsc_manpower_register/07_completion_reward.part": {
+      "snapshot": "donor/src/runtime/common/national_focus/korea/378_focus_HOK_KOR_nrsc_manpower_register/07_completion_reward.part",
+      "size": 155,
+      "sha256": "9e95aa831647246ce02d7e20a8e94d0a514278bc883030cf2429bcdd915cbf7a"
+    },
+    "src/runtime/common/national_focus/korea/381_focus_HOK_KOR_nrsc_manpower_coordination/07_completion_reward.part": {
+      "snapshot": "donor/src/runtime/common/national_focus/korea/381_focus_HOK_KOR_nrsc_manpower_coordination/07_completion_reward.part",
+      "size": 527,
+      "sha256": "6991bc319b7a10b2cb9246e415f006a2bbce6c5b0cfec6925b730ba4cf4f6de8"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_communist_development_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/HOK_KOR_communist_development_l_english/header_and_provenance/000.part",
+      "size": 1056,
+      "sha256": "fcaaa4ac1142f0b3928b1b8690004eab36916bce21d604b772c7c74705d6a6b4"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_communist_governance_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/HOK_KOR_communist_governance_l_english/header_and_provenance/000.part",
+      "size": 1181,
+      "sha256": "4e12c0fbdc0765a358a8903f4031fee40a298dcd0e9fe3692f74f78adf402457"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_communist_policy_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/HOK_KOR_communist_policy_l_english/header_and_provenance/000.part",
+      "size": 1301,
+      "sha256": "ecaa956134dce1b99c619656ecefa43b09e2791a6c9e895a35aaf481cd6474f2"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_fascist_followup_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/HOK_KOR_fascist_followup_l_english/header_and_provenance/000.part",
+      "size": 1086,
+      "sha256": "804afd881a0a7038ef3a5038bdcaef931c5f393e9935c6099f7982d0e56fff22"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_fascist_mobilization_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/HOK_KOR_fascist_mobilization_l_english/header_and_provenance/000.part",
+      "size": 1219,
+      "sha256": "89f476d3a06d6747ded9038fa00c8c81b86b19509ad71017730357d212a8a128"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_fascist_procurement_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/HOK_KOR_fascist_procurement_l_english/header_and_provenance/000.part",
+      "size": 1080,
+      "sha256": "2a851f4373368431e6e060bde5e229e2b1d08d8c62ec8bef0854dd133bc2a57e"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_fascist_staff_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/HOK_KOR_fascist_staff_l_english/header_and_provenance/000.part",
+      "size": 1064,
+      "sha256": "015f6f99ef86bbdc7a016d3c7e0c75b9dfbeeec70be0ea2ef7c0aa6919613cf4"
+    },
+    "src/runtime/presentation/localisation/english/korea_focus_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/korea_focus_l_english/header_and_provenance/000.part",
+      "size": 712,
+      "sha256": "b5e5960dd3aff2c59fc78221bc652c90971295fba30127baaf99762f0cde6811"
+    },
+    "src/runtime/presentation/localisation/korean/HOK_KOR_communist_development_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/HOK_KOR_communist_development_l_korean/header_and_provenance/000.part",
+      "size": 1055,
+      "sha256": "9178758ce67265e94489d5f9e7b624e33a2bb5d9a4b3ca59e0385b1b387e780f"
+    },
+    "src/runtime/presentation/localisation/korean/HOK_KOR_communist_governance_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/HOK_KOR_communist_governance_l_korean/header_and_provenance/000.part",
+      "size": 1180,
+      "sha256": "5c63b30603569264d90ce200bdca46001e8227eb3ad0e9d7322f724900d28a10"
+    },
+    "src/runtime/presentation/localisation/korean/HOK_KOR_communist_policy_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/HOK_KOR_communist_policy_l_korean/header_and_provenance/000.part",
+      "size": 1300,
+      "sha256": "951d247d7669affbad78f345eec65e60c26b3b7c8b756b986d19128b81e3d152"
+    },
+    "src/runtime/presentation/localisation/korean/HOK_KOR_fascist_followup_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/HOK_KOR_fascist_followup_l_korean/header_and_provenance/000.part",
+      "size": 1085,
+      "sha256": "6872a24f37a0cabe0f0f5e6494e03b2a9ef25060cb721ecaa4b3d9d8746ad11a"
+    },
+    "src/runtime/presentation/localisation/korean/HOK_KOR_fascist_mobilization_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/HOK_KOR_fascist_mobilization_l_korean/header_and_provenance/000.part",
+      "size": 1218,
+      "sha256": "6e11ff95e99921703445420cc48dfe530d2ee8a05051d3923d4b0a0846745c9e"
+    },
+    "src/runtime/presentation/localisation/korean/HOK_KOR_fascist_procurement_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/HOK_KOR_fascist_procurement_l_korean/header_and_provenance/000.part",
+      "size": 1079,
+      "sha256": "b3eaeb3b8d57410b327274ce92e050d886cc0ee2ab8d5d65fe9363357ee0541d"
+    },
+    "src/runtime/presentation/localisation/korean/HOK_KOR_fascist_staff_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/HOK_KOR_fascist_staff_l_korean/header_and_provenance/000.part",
+      "size": 1063,
+      "sha256": "fe7d49e85802f4fc6e9a4d449dd1395726e02291fd327b81f9ff1b839e14dd86"
+    },
+    "src/runtime/presentation/localisation/korean/korea_focus_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/korea_focus_l_korean/header_and_provenance/000.part",
+      "size": 711,
+      "sha256": "d31ba9da2461b6aaad8cf51f5ea9b1717be04220d0e658f30dbe389ec7baa59a"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_development/decision_text/003.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_development/decision_text/003.part",
+      "size": 3643,
+      "sha256": "951ace3ef3bd105a2cf5b63eae292809899b845a989f7c65cb9524cb14e34959"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_development/focus_text/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_development/focus_text/001.part",
+      "size": 3505,
+      "sha256": "105e8b55b281e904dea176524ae147cdbd8eda01536901e7f113ddeac954cb9e"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_development/national_spirit_text/002.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_development/national_spirit_text/002.part",
+      "size": 2375,
+      "sha256": "506952c13fe6647d21152cbf818c53aa24e25bc8cfdaed83c032bdb11dc07190"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/decision_category_text/003.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/decision_category_text/003.part",
+      "size": 873,
+      "sha256": "90f2c1b2508e01f9ba4e531d9d6ce1bdce127553410ca1a0ac74d829f7bbfc52"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/decision_text/005.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/decision_text/005.part",
+      "size": 3535,
+      "sha256": "3c1fa7e4d52b9c36577fcb59ee747fbeec343314951340e91da2a6cf0a7f216c"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/focus_text/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/focus_text/001.part",
+      "size": 3461,
+      "sha256": "92f3044fd537643032ff8f4ee33b97d9379d90c5c5d2e2333991451692c2a114"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/national_spirit_text/002.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_governance/national_spirit_text/002.part",
+      "size": 2181,
+      "sha256": "d3a5a76d89bf5bd2f1114d840d23dff362022f60f73336a84194221f43c6777a"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/decision_category_text/003.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/decision_category_text/003.part",
+      "size": 871,
+      "sha256": "cf2d7fb12b3ab7d80756807d46568b921460d61bf5684b4eb8dfe28051abe268"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/decision_text/005.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/decision_text/005.part",
+      "size": 3456,
+      "sha256": "5c462093aaaf16cad28893be89b41f6af89f25d5f19a2ffa5298492167de6593"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/focus_text/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/focus_text/001.part",
+      "size": 3786,
+      "sha256": "b45091b32bc12716acbe5f3748cbc4dedf499870d5d7a7315d92b0bf7280dbfa"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/national_spirit_text/002.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/national_spirit_text/002.part",
+      "size": 4519,
+      "sha256": "1e8c613813af0ea03a9833704fe29b9082230b1bddd36e927bbd199e9d2b1436"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/shared_display_text/006.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_communist_policy/shared_display_text/006.part",
+      "size": 112,
+      "sha256": "9f784cdca6bfe84fad117753c7932d73c0019728b74456c970935e5be002c301"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_followup/focus_text/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_followup/focus_text/001.part",
+      "size": 4411,
+      "sha256": "224d97ae30a84e3095938311e0f8ee0ad713594f7e37e2e7171e6e720a14453f"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_followup/national_spirit_text/002.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_followup/national_spirit_text/002.part",
+      "size": 4956,
+      "sha256": "245de143a3752ad96df3702d986352e3c30bd3a17f09cdc8b6dd43ae7831d4e4"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_mobilization/focus_text/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_mobilization/focus_text/001.part",
+      "size": 1493,
+      "sha256": "973e901b77528a5c3ec314b3d4d9875c382312a002e7dc5f165fbc1ed64245d0"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_mobilization/national_spirit_text/002.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_mobilization/national_spirit_text/002.part",
+      "size": 1970,
+      "sha256": "793384cc53ee3d0448c728025e6fdf64d5cbc0017b787d13983b29d07c3f0595"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/decision_category_text/004.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/decision_category_text/004.part",
+      "size": 767,
+      "sha256": "a2ff620c0dd64df96dac40676dac7f362adc147ee890b95b24ad1599a485adfb"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/decision_text/003.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/decision_text/003.part",
+      "size": 1764,
+      "sha256": "ebe20305fb2d03685b3263b1a55a1728ac94212018d331ca2b56e7eb7376756a"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/focus_text/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/focus_text/001.part",
+      "size": 1476,
+      "sha256": "7a2ceef9b77758c158198249785f5193397a35172854fcd0bc3970be87e1d588"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/national_spirit_text/002.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_procurement/national_spirit_text/002.part",
+      "size": 1056,
+      "sha256": "0153db7c656a206d9808921bc325853617ce5a5606e045731ab76ef21fef6a78"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_staff/focus_text/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_staff/focus_text/001.part",
+      "size": 1477,
+      "sha256": "ba9541c7d730b33a88d7c62ec14015ed06dde5ef87491a58144e51d28db432a8"
+    },
+    "src/runtime/presentation/localisation/shared/HOK_KOR_fascist_staff/national_spirit_text/002.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/HOK_KOR_fascist_staff/national_spirit_text/002.part",
+      "size": 1161,
+      "sha256": "0056196c21be0d906b3e3b9b53683ac16ff8165d21c3c6af014da69088a784f3"
+    },
+    "src/runtime/presentation/localisation/shared/korea_focus/communism/005.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/korea_focus/communism/005.part",
+      "size": 11489,
+      "sha256": "875e7aed8da87e141d4117b0b3ce959cb11b30a97f8b4a2ad79b8d07fc500553"
+    },
+    "src/runtime/presentation/localisation/shared/korea_focus/fascism/007.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/korea_focus/fascism/007.part",
+      "size": 11813,
+      "sha256": "a85de7994b4b24978add3b5a676a3a2ddb24efe985912d553cd296585e1632be"
+    }
+  }
+}

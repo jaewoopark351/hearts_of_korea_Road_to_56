@@ -1,5 +1,6 @@
 
 		completion_reward = {
-			add_political_power = 150
+			#20261205_kpopmodder: Apply the requested ideological rewards while preserving other benefits.
+			add_ideas = HOK_KOR_yeo_worker_peasant_mandate
 			add_stability = 0.10
 		}

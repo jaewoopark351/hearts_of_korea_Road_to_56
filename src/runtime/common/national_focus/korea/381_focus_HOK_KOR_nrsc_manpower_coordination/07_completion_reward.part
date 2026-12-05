@@ -2,4 +2,7 @@
 		completion_reward = {
 			if = { limit = { has_idea = HOK_KOR_nrsc_manpower_administration_1 } swap_ideas = { remove_idea = HOK_KOR_nrsc_manpower_administration_1 add_idea = HOK_KOR_nrsc_manpower_administration_2 } }
 			else = { add_ideas = HOK_KOR_nrsc_manpower_administration_2 }
+			#20261205_kpopmodder: Start the bounded MMA plan after either tier-II grant path without replaying completed old saves.
+			custom_effect_tooltip = HOK_KOR_mma_callup_unlock_tt
+			hidden_effect = { HOK_KOR_mma_callup_begin = yes }
 		}

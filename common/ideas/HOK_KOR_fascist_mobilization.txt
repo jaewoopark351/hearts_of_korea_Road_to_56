@@ -7,7 +7,8 @@ ideas = {
 			picture = HOK_KOR_icon_nrsc_manpower_administration_1
 			removal_cost = -1
 			cancel = { NOT = { has_government = fascism } }
-			modifier = { conscription_factor = 0.20 mobilization_speed = 0.20 }
+			#20261205_kpopmodder: Apply the requested ideological rewards while preserving other benefits.
+			modifier = { conscription_factor = 0.20 mobilization_speed = 0.20 conscription = 0.05 }
 		}
 
 		#20260922_kpopmodder: Strengthen both manpower administration benefits without stacking obsolete stages.
@@ -17,7 +18,10 @@ ideas = {
 			picture = HOK_KOR_icon_nrsc_manpower_administration_2
 			removal_cost = -1
 			cancel = { NOT = { has_government = fascism } }
-			modifier = { conscription_factor = 0.30 mobilization_speed = 0.30 }
+			#20261205_kpopmodder: Permanently end the additional call-up series when its required spirit is removed.
+			on_remove = { HOK_KOR_mma_callup_on_idea_removed = yes }
+			#20261205_kpopmodder: Apply the requested ideological rewards while preserving other benefits.
+			modifier = { conscription_factor = 0.30 mobilization_speed = 0.30 conscription = 0.10 }
 		}
 
 		#20260922_kpopmodder: Retain essential industrial workers as an independent production-efficiency policy within the fascist route.
