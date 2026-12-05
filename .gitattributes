@@ -657,3 +657,12 @@ tools/hok_mma_photo_update_lock.json text eol=lf
 docs/upstream/hok-english-alignment-20261205/** -text
 tools/english_alignment.py text eol=lf
 tools/hok_english_alignment_lock.json text eol=lf
+
+#20261206_kpopmodder: Reproduce immutable source-lock byte pins when checking out the repository.
+tools/hok_democratic_layout_lock.json text eol=crlf
+tools/hok_democratic_support_lock.json text eol=crlf
+tools/hok_english_terminology_lock.json text eol=crlf
+tools/hok_english_translation_lock.json text eol=crlf
+tools/hok_industry_update_lock.json text eol=crlf
+tools/hok_us_defense_update_lock.json text eol=crlf
+tools/hok_english_comment_translation_lock.json text eol=lf
