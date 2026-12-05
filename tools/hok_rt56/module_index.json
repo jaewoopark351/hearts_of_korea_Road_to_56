@@ -6972,5 +6972,77 @@
         "current_bytes": 20051
       }
     ]
+  },
+  "narrative_prose_update_20261206": {
+    "role": "Four-output narrative prose successor, terminal after English alignment. Earlier source/lock and module-index records remain historical evidence.",
+    "lock": "tools/hok_prose_refresh_lock.json",
+    "implementation": "docs/implementation/2026-12-06-hok-prose-update-port.md",
+    "source_capsule": "docs/upstream/hok-prose-update-20261206",
+    "standalone_entry": "tools/upstream_prose_update.py",
+    "sources": [
+      {
+        "path": "tools/upstream_prose_update.py",
+        "current_sha256": "2777743ad2baf4c19880557205cab63355367944c6d07b2d134751780d64e1ad",
+        "current_bytes": 11716
+      },
+      {
+        "path": "tools/english_alignment.py",
+        "current_sha256": "a8b90b7f58799827ea0cbdf1e734b24fffbbfa909ba6a92617967853f7b8d807",
+        "current_bytes": 14626
+      },
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "480571adb4449b72f1696f178019a7fcbe443db20a3d331e01200a25f35c6f62",
+        "current_bytes": 12525
+      }
+    ]
+  },
+  "english_prose_review_20261206": {
+    "role": "Exact one-key semantic review after the selected prose layer; historical English source snapshots and locks remain unchanged.",
+    "lock": "tools/hok_english_prose_review_lock.json",
+    "implementation": "docs/implementation/2026-12-06-yamato-english-review.md",
+    "source_capsule": "docs/upstream/hok-english-prose-review-20261206",
+    "standalone_entry": "tools/english_prose_review.py",
+    "sources": [
+      {
+        "path": "tools/english_prose_review.py",
+        "current_sha256": "67e53b18f951556ef348613956bef58615b7d36a2039b2a5f10becf5100bef78",
+        "current_bytes": 9207
+      },
+      {
+        "path": "tools/upstream_prose_update.py",
+        "current_sha256": "2777743ad2baf4c19880557205cab63355367944c6d07b2d134751780d64e1ad",
+        "current_bytes": 11716
+      }
+    ]
+  },
+  "manchurian_english_alignment_20261206": {
+    "role": "Explicitly authorised terminal 24-description English-only successor; earlier source contracts and real territorial conditions retained.",
+    "implementation": "docs/implementation/2026-12-06-manchurian-english-alignment.md",
+    "lock": "tools/hok_english_manchurian_alignment_lock.json",
+    "source_capsule": "docs/upstream/hok-english-manchurian-alignment-20261206",
+    "standalone_entry": "tools/english_manchurian_alignment.py",
+    "sources": [
+      {
+        "path": "tools/english_manchurian_alignment.py",
+        "current_sha256": "cf3889027c25f0e878f5ab68b2eac95f7b714990e632c5d40dd6cd0dae637d63",
+        "current_bytes": 9531
+      },
+      {
+        "path": "tools/english_prose_review.py",
+        "current_sha256": "365f1721a984d023331a73fef236775eea66161275b704709126050e187c1016",
+        "current_bytes": 10216
+      },
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "90571712cd69edda6b74be0d63ec730d9f48ab4a08023d339256515a7abb7b74",
+        "current_bytes": 12850
+      },
+      {
+        "path": "tools/upstream_prose_update.py",
+        "current_sha256": "9f8e6d575edd058e71b904232f18a92cf08e3472461b87e4849305c2453d27aa",
+        "current_bytes": 11743
+      }
+    ]
   }
 }

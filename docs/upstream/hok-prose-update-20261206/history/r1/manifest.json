@@ -1,0 +1,35 @@
+{
+  "revision": "2026-12-06-narrative-prose-v1",
+  "role": "Exact r1 input archives and checker at archive capture; active r1 inputs remain unchanged and the separate English review owns the one-key correction",
+  "r2_reseal_performed": false,
+  "files": {
+    "tools/hok_prose_refresh_lock.json": {
+      "original_path": "C:\\hoi\\hearts_of_korea_Road_to_56\\tools\\hok_prose_refresh_lock.json",
+      "snapshot": "history/r1/tools/hok_prose_refresh_lock.json",
+      "size": 138930,
+      "sha256": "052117a7d1252ba726ff9f51445ef16c760272241f5b2bedc8bd6fb508318eb5",
+      "role": "Exact initial sealed r1 lock, still identical to the active r1 lock"
+    },
+    "source-manifest.json": {
+      "original_path": "C:\\hoi\\hearts_of_korea_Road_to_56\\docs\\upstream\\hok-prose-update-20261206\\source-manifest.json",
+      "snapshot": "history/r1/source-manifest.json",
+      "size": 12183,
+      "sha256": "926e1e309a44d153ee6690111bad5c419504948c37c034ad6cf750e4d80143a7",
+      "role": "Initial sealed source metadata, old English source pin and provenance"
+    },
+    "translation/localisation/english/korea_focus_l_english.yml": {
+      "original_path": "C:\\hoi\\hearts_of_korea_Road_to_56\\docs\\upstream\\hok-prose-update-20261206\\translation\\localisation\\english\\korea_focus_l_english.yml",
+      "snapshot": "history/r1/translation/localisation/english/korea_focus_l_english.yml",
+      "size": 110848,
+      "sha256": "9f7a50709322b970d5f8f8ff561560609fd9c5814e209995ab784eed4126cf5a",
+      "role": "Exact selected English source before the one-key Yamato wording followup"
+    },
+    "tools/upstream_prose_update.py": {
+      "original_path": "C:\\hoi\\hearts_of_korea_Road_to_56\\tools\\upstream_prose_update.py",
+      "snapshot": "history/r1/tools/upstream_prose_update.py",
+      "size": 11716,
+      "sha256": "2777743ad2baf4c19880557205cab63355367944c6d07b2d134751780d64e1ad",
+      "role": "Checker at archive capture, already including concurrent English review hooks; inactive source history, not the initial r1 checker"
+    }
+  }
+}

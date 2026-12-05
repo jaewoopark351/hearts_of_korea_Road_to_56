@@ -1,5 +1,11 @@
 # 런타임 소스와 편집 원본 안내
 
+**2026-12-06 만주 영어 설명 후속:** 만주 후속24설명이나 생성·역변환·원장을 수정/검증하기 전에 [명시 승인 범위와 소유권 기록](implementation/2026-12-06-manchurian-english-alignment.md) 및 [선택 입력](upstream/hok-english-manchurian-alignment-20261206/README.md)을 읽는다. `english_manchurian_alignment.py`·별도 lock은 영어 대상 주 suffix만 제거하는 정확한 말단 후속이며 기존2조각→1출력·원장1행을 소유한다. 과거 source/lock·한국어·실제 주 조건은 유지한다.
+
+**Yamato 한 키 후속:** `KOR_revenge_yimjin_desc`를 수정·재생성·검증하기 전에 [별도 영어 의미 검토](implementation/2026-12-06-yamato-english-review.md)를 함께 읽는다. 기존 r1 prose 잠금/영어 source를 교체하지 않고 `english_prose_review.py`·`hok_english_prose_review_lock.json`이 최종 한 키와 같은 편집 조각의 후속을 소유한다.
+
+**2026-12-06 문구 후속:** 공산·파시즘 제목/왕정 설명의4현지화 출력을 수정·재생성·검증하기 전에 [후속 기록](implementation/2026-12-06-hok-prose-update-port.md)과 [선택 입력](upstream/hok-prose-update-20261206/README.md)을 읽는다. 기존14조각에서 조립하며 `upstream_prose_update.py`·`hok_prose_refresh_lock.json`이 영어 정렬 다음의 정확한 후속/역변환·원장4행을 소유한다. 기존2026-10-03의 prose lock·과거 baseline과 구분하고 보존한다.
+
 **병무청 사진 후속:** 사건 사진 DDS와 출처 GFX를 수정·재생성·검증하기 전에 [입영통지서 그림 이식](implementation/2026-12-05-mma-callup-photo-update-port.md)과 [선택 입력](upstream/hok-mma-photo-update-20261205/README.md)을 읽는다. 기존35출력·과거핀을 보존한 뒤2파일만 정확한 후속으로 적용하며, 현재 사진은 옛 바닐라 행군 그림과 다르다.
 
 **2026-12-05 공산·파시즘 후속:** 보상·정신·소집·표시·그림과 생성 담당을 수정하거나 검증하기 전에 [후속 구현 기록](implementation/2026-12-05-hok-ideological-update-port.md)과 [선택 입력](upstream/hok-ideological-update-20261205/README.md)을 읽는다. 보상6개·기존정신4개·현지화16출력은 기존 조각에서 조립하며 원본의 분할 정신파일을 aggregate와 함께 복사하지 않는다. 신규14직접 파일과52정의를 소스 인덱스에 추가했다. `upstream_ideological_update.py`는 December 다음의 정확한 후속 출력·역변환·원장 소유자다. 과거 baseline과 source pin은 유지한다.

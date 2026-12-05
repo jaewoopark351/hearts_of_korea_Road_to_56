@@ -1,0 +1,394 @@
+{
+  "format": 1,
+  "revision": "2026-12-06-manchurian-english-alignment-v1",
+  "snapshot": "docs/upstream/hok-english-manchurian-alignment-20261206",
+  "authorised_scope": "remove-rt56-target-state-guidance-only",
+  "authorisation_record": "User selected: RT56 추가 안내를 삭제해 맞추기; retain Korean/gameplay/state conditions, air STATE_1144 and unsupported-option differences.",
+  "output": "localisation/english/HOK_KOR_manchurian_followup_l_english.yml",
+  "before": {
+    "snapshot": "before/localisation/english/HOK_KOR_manchurian_followup_l_english.yml",
+    "sha256": "0360b6eb30620c30861288f9fd4b931e4578e9f119a10774c2ec27833d2bd13f",
+    "size": 20068
+  },
+  "english_source": {
+    "snapshot": "general-english/localisation/english/HOK_KOR_manchurian_followup_l_english.yml",
+    "sha256": "4ac1fb80e92f4897d18dc6fda02f6611b6f758de2fb2799f3ffd28dcdcfe841e",
+    "size": 17214
+  },
+  "korean_path": "localisation/korean/HOK_KOR_manchurian_followup_l_korean.yml",
+  "korean_source": {
+    "snapshot": "korean-source/localisation/korean/HOK_KOR_manchurian_followup_l_korean.yml",
+    "sha256": "cdd7a7b91246babf540d62120c0777777f96e9e53c43f6f59fb91ac60e8e49db",
+    "size": 18996
+  },
+  "edits": {
+    "HOK_KOR_mc_county_dossiers_desc": {
+      "version": "0",
+      "before": "People must not have to explain their circumstances afresh at every office. We will survey administrative districts in Manchuria. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "People must not have to explain their circumstances afresh at every office. We will survey administrative districts in Manchuria. Ownership and full control of the relevant territory are required; losing either cancels the focus.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_payroll_registers_desc": {
+      "version": "0",
+      "before": "The office must be open when residents arrive. We will establish Manchurian Public Services I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "The office must be open when residents arrive. We will establish Manchurian Public Services I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_service_counters_desc": {
+      "version": "0",
+      "before": "We will bridge the gap between documents said to have been sent and offices that say they never arrived. Research will support communications and the operation of facilities. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "We will bridge the gap between documents said to have been sent and offices that say they never arrived. Research will support communications and the operation of facilities. This can be pursued before or after the other parallel policy.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_dispute_records_desc": {
+      "version": "0",
+      "before": "Two offices are responsible for the supplies, yet neither delivers them where they are needed. Combining public services and communications will see requests from residents and requisitions through to completion. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "Two offices are responsible for the supplies, yet neither delivers them where they are needed. Combining public services and communications will see requests from residents and requisitions through to completion.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_service_calendar_desc": {
+      "version": "0",
+      "before": "The office's promises must survive a change of officials. Public Services will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "The office's promises must survive a change of officials. Public Services will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_interpreter_desks_desc": {
+      "version": "0",
+      "before": "We will listen to residents before asking for their seals. Multilingual offices will open. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "We will listen to residents before asking for their seals. Multilingual offices will open. Ownership and full control of the relevant territory are required; losing either cancels the focus.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_residence_certificates_desc": {
+      "version": "0",
+      "before": "A new address does not mean that someone has settled in. We will establish Manchurian Community Support I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "A new address does not mean that someone has settled in. We will establish Manchurian Community Support I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_municipal_consultation_desc": {
+      "version": "0",
+      "before": "We will ask whom clinic guidance and school notices actually reach. Research will support the operation of health and education facilities. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "We will ask whom clinic guidance and school notices actually reach. Research will support the operation of health and education facilities. This can be pursued before or after the other parallel policy.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_shared_service_manuals_desc": {
+      "version": "0",
+      "before": "People should receive the same guidance at every office. We will bring together working standards for settlement support, health and education in an established joint administration agreement. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "People should receive the same guidance at every office. We will bring together working standards for settlement support, health and education in an established joint administration agreement.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_community_mediation_desc": {
+      "version": "0",
+      "before": "People must still have somewhere to ask for help after receiving assistance. Community Support will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "People must still have somewhere to ask for help after receiving assistance. Community Support will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_workshop_inventory_desc": {
+      "version": "0",
+      "before": "We will check whether the machinery listed in the accounts actually works. Manchuria's equipment and raw materials will be surveyed. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "after": "We will check whether the machinery listed in the accounts actually works. Manchuria's equipment and raw materials will be surveyed. Ownership and full control of the relevant territory are required; losing either cancels the focus.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$",
+        "$STATE_714$",
+        "$STATE_944$",
+        "$STATE_945$",
+        "$STATE_717$",
+        "$STATE_942$",
+        "$STATE_943$"
+      ]
+    },
+    "HOK_KOR_mc_metallurgical_trials_desc": {
+      "version": "0",
+      "before": "Before discarding anything, we will see whether it can serve as raw material again. We will establish Manchurian Materials Recovery I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "after": "Before discarding anything, we will see whether it can serve as raw material again. We will establish Manchurian Materials Recovery I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$",
+        "$STATE_714$",
+        "$STATE_944$",
+        "$STATE_945$",
+        "$STATE_717$",
+        "$STATE_942$",
+        "$STATE_943$"
+      ]
+    },
+    "HOK_KOR_mc_material_recovery_desc": {
+      "version": "0",
+      "before": "What a mineral can be used for matters more than its name. Research will support sorting trials and the practical use of technology. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "after": "What a mineral can be used for matters more than its name. Research will support sorting trials and the practical use of technology. This can be pursued before or after the other parallel policy.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$",
+        "$STATE_714$",
+        "$STATE_944$",
+        "$STATE_945$",
+        "$STATE_717$",
+        "$STATE_942$",
+        "$STATE_943$"
+      ]
+    },
+    "HOK_KOR_mc_foundry_batches_desc": {
+      "version": "0",
+      "before": "Smelting workers who have used recovered materials will compare their records with the technicians conducting sorting trials. The two will pool their findings, sharing successful mixtures and failed processes alike. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "after": "Smelting workers who have used recovered materials will compare their records with the technicians conducting sorting trials. The two will pool their findings, sharing successful mixtures and failed processes alike.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$",
+        "$STATE_714$",
+        "$STATE_944$",
+        "$STATE_945$",
+        "$STATE_717$",
+        "$STATE_942$",
+        "$STATE_943$"
+      ]
+    },
+    "HOK_KOR_mc_integrated_recovery_desc": {
+      "version": "0",
+      "before": "Recovered materials must not pile up in warehouses once more. Materials Recovery will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "after": "Recovered materials must not pile up in warehouses once more. Materials Recovery will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$",
+        "$STATE_714$",
+        "$STATE_944$",
+        "$STATE_945$",
+        "$STATE_717$",
+        "$STATE_942$",
+        "$STATE_943$"
+      ]
+    },
+    "HOK_KOR_mc_tenancy_records_desc": {
+      "version": "0",
+      "before": "An address on record does not make a house habitable. We will survey housing and repair needs in Gungnae. Ownership and full control of the relevant territory are required; losing either cancels the focus. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "An address on record does not make a house habitable. We will survey housing and repair needs in Gungnae. Ownership and full control of the relevant territory are required; losing either cancels the focus.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_sanitation_rounds_desc": {
+      "version": "0",
+      "before": "The roads and drains outside a home are part of daily life as well. We will establish Gungnae Urban Management I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "The roads and drains outside a home are part of daily life as well. We will establish Gungnae Urban Management I. It applies only while we own and fully control the territory, and does not transfer to other regions or owners.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_housing_repairs_desc": {
+      "version": "0",
+      "before": "If the same roof leaks again, sending more materials is not enough. Research will support repair techniques and the operation of facilities. This can be pursued before or after the other parallel policy. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "If the same roof leaks again, sending more materials is not enough. Research will support repair techniques and the operation of facilities. This can be pursued before or after the other parallel policy.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_market_inspections_desc": {
+      "version": "0",
+      "before": "Someone must take responsibility for the problems between homes and markets as well. We will combine urban management and repair experience to improve sanitation on the streets residents use every day. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "Someone must take responsibility for the problems between homes and markets as well. We will combine urban management and repair experience to improve sanitation on the streets residents use every day.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_settled_municipality_desc": {
+      "version": "0",
+      "before": "We will build a city that works without special instructions. Urban Management will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "We will build a city that works without special instructions. Urban Management will advance to tier II, unlocking a 90-day project costing 150 Political Power. Restarting the project after regaining the territory restores the higher-tier institution.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_local_services_project_desc": {
+      "version": "0",
+      "before": "\\\"It is not that the goods are missing. No one has decided where to receive them.\\\"\\nOffices send requisitions back to warehouses, warehouses send them on to other offices, and supplies wait for transport. We will assign receiving officials and destinations, and coordinate warehouse and railway schedules so that administrative requests lead to actual deliveries.\\n\\nCosts 150 Political Power and provides an intensive administration and transport effect for 90 days from the start. Restores Manchurian Public Services II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Cancelled if continuing requirements, including ownership and full control of the target territory, are lost, or in the event of capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "\\\"It is not that the goods are missing. No one has decided where to receive them.\\\"\\nOffices send requisitions back to warehouses, warehouses send them on to other offices, and supplies wait for transport. We will assign receiving officials and destinations, and coordinate warehouse and railway schedules so that administrative requests lead to actual deliveries.\\n\\nCosts 150 Political Power and provides an intensive administration and transport effect for 90 days from the start. Restores Manchurian Public Services II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Cancelled if continuing requirements, including ownership and full control of the target territory, are lost, or in the event of capitulation or civil war. Costs are not refunded.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_community_services_project_desc": {
+      "version": "0",
+      "before": "Residents should not have to explain the same circumstances again at every office. We will align intake and handover procedures between multilingual offices and local institutions so that guidance from the office that verified a resident's address is also recognised by schools and clinics. Settlement support will help people with a new address find the assistance they need for daily life as well.\\n\\nCosts 150 Political Power and provides an intensive settlement support effect for 90 days from the start. Restores Manchurian Community Support II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Requires a democratic government and ownership and full control of the target territory. Cancelled if these conditions are lost, or in the event of capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "Residents should not have to explain the same circumstances again at every office. We will align intake and handover procedures between multilingual offices and local institutions so that guidance from the office that verified a resident's address is also recognised by schools and clinics. Settlement support will help people with a new address find the assistance they need for daily life as well.\\n\\nCosts 150 Political Power and provides an intensive settlement support effect for 90 days from the start. Restores Manchurian Community Support II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Requires a democratic government and ownership and full control of the target territory. Cancelled if these conditions are lost, or in the event of capitulation or civil war. Costs are not refunded.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    },
+    "HOK_KOR_mc_material_recovery_project_desc": {
+      "version": "0",
+      "before": "We will connect shortages of raw materials with stocks of recovered goods. If recovered materials remain mixed together in warehouses, smelters can do little but wait for fresh supplies. Sorting records will be matched to smelters' requirements, with intensive support for handovers and transport to get reusable materials to the processes that need them.\\n\\nCosts 150 Political Power and provides an intensive materials recovery effect for 90 days from the start. Restores Manchurian Materials Recovery II in the relevant states if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Losing ownership or full control of even one target state cancels the entire project, as does loss of other continuing requirements, capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "after": "We will connect shortages of raw materials with stocks of recovered goods. If recovered materials remain mixed together in warehouses, smelters can do little but wait for fresh supplies. Sorting records will be matched to smelters' requirements, with intensive support for handovers and transport to get reusable materials to the processes that need them.\\n\\nCosts 150 Political Power and provides an intensive materials recovery effect for 90 days from the start. Restores Manchurian Materials Recovery II in the relevant states if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Losing ownership or full control of even one target state cancels the entire project, as does loss of other continuing requirements, capitulation or civil war. Costs are not refunded.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$, $STATE_714$, $STATE_944$, $STATE_945$, $STATE_717$, $STATE_942$, $STATE_943$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$",
+        "$STATE_714$",
+        "$STATE_944$",
+        "$STATE_945$",
+        "$STATE_717$",
+        "$STATE_942$",
+        "$STATE_943$"
+      ]
+    },
+    "HOK_KOR_mc_municipal_routine_project_desc": {
+      "version": "0",
+      "before": "We will begin by reducing the need to dig up the road just after repairing a house. When deliveries of housing repair materials clash with road and drainage work, residents and workers are left waiting at the same blocked street. We will review Gungnae's housing and construction records together, coordinating material deliveries with infrastructure maintenance so that work across the city does not get in its own way.\\n\\nCosts 150 Political Power and provides an intensive housing and facilities repair effect for 90 days from the start. Restores Gungnae Urban Management II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Cancelled if continuing requirements, including ownership and full control of the target territory, are lost, or in the event of capitulation or civil war. Costs are not refunded. Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "after": "We will begin by reducing the need to dig up the road just after repairing a house. When deliveries of housing repair materials clash with road and drainage work, residents and workers are left waiting at the same blocked street. We will review Gungnae's housing and construction records together, coordinating material deliveries with infrastructure maintenance so that work across the city does not get in its own way.\\n\\nCosts 150 Political Power and provides an intensive housing and facilities repair effect for 90 days from the start. Restores Gungnae Urban Management II if previously acquired and subsequently removed. The tier II institution remains after the 90-day project ends if its own conditions are still met. Occupies no civilian factories. Only one Manchurian administrative project may run at a time; all four share a 90-day waiting period after completion or cancellation. Cancelled if continuing requirements, including ownership and full control of the target territory, are lost, or in the event of capitulation or civil war. Costs are not refunded.",
+      "suffix": " Target states: $STATE_328$, $STATE_941$. All target states must be owned and fully controlled.",
+      "removed_state_tokens": [
+        "$STATE_328$",
+        "$STATE_941$"
+      ]
+    }
+  },
+  "parts": {
+    "src/runtime/presentation/localisation/english/HOK_KOR_manchurian_followup_l_english/focus_text/001.part": {
+      "before": {
+        "snapshot": "before/src/runtime/presentation/localisation/english/HOK_KOR_manchurian_followup_l_english/focus_text/001.part",
+        "sha256": "28015da6b640278a0294ecde2a97e43b2ac5216cd74b31d30b4c45402fc2d57b",
+        "size": 8857
+      },
+      "keys": [
+        "HOK_KOR_mc_community_mediation_desc",
+        "HOK_KOR_mc_county_dossiers_desc",
+        "HOK_KOR_mc_dispute_records_desc",
+        "HOK_KOR_mc_foundry_batches_desc",
+        "HOK_KOR_mc_housing_repairs_desc",
+        "HOK_KOR_mc_integrated_recovery_desc",
+        "HOK_KOR_mc_interpreter_desks_desc",
+        "HOK_KOR_mc_market_inspections_desc",
+        "HOK_KOR_mc_material_recovery_desc",
+        "HOK_KOR_mc_metallurgical_trials_desc",
+        "HOK_KOR_mc_municipal_consultation_desc",
+        "HOK_KOR_mc_payroll_registers_desc",
+        "HOK_KOR_mc_residence_certificates_desc",
+        "HOK_KOR_mc_sanitation_rounds_desc",
+        "HOK_KOR_mc_service_calendar_desc",
+        "HOK_KOR_mc_service_counters_desc",
+        "HOK_KOR_mc_settled_municipality_desc",
+        "HOK_KOR_mc_shared_service_manuals_desc",
+        "HOK_KOR_mc_tenancy_records_desc",
+        "HOK_KOR_mc_workshop_inventory_desc"
+      ],
+      "after_sha256": "c98cf857234a91b5e3e547c6641b9cb293944c76b37cdb03b73b1fe0792231cf"
+    },
+    "src/runtime/presentation/localisation/english/HOK_KOR_manchurian_followup_l_english/decision_text/004.part": {
+      "before": {
+        "snapshot": "before/src/runtime/presentation/localisation/english/HOK_KOR_manchurian_followup_l_english/decision_text/004.part",
+        "sha256": "b8ba6c6015a0c97607bb419c539884cc4ef00f0536db58ef8d1be0738fc6c92d",
+        "size": 5192
+      },
+      "keys": [
+        "HOK_KOR_mc_community_services_project_desc",
+        "HOK_KOR_mc_local_services_project_desc",
+        "HOK_KOR_mc_material_recovery_project_desc",
+        "HOK_KOR_mc_municipal_routine_project_desc"
+      ],
+      "after_sha256": "13db999e32c378658853124ee5fa97ecc8848e0f798d8f4e09f802776afe954f"
+    }
+  },
+  "ledger_path": "docs/audits/2026-09-06-production-file-classification.csv",
+  "ledger_before": {
+    "snapshot": "before/docs/audits/2026-09-06-production-file-classification.csv",
+    "sha256": "559fe99004590edfb143147662d1b7c8dfc2786f129b9a7e4b70f650ec32cf1d",
+    "size": 1039061
+  },
+  "preserved_locks": {
+    "tools/hok_capture_news_update_lock.json": "a40d45f6387f155f2be514334c8fd000565d832b5129731ec4a340d4778a9fd8",
+    "tools/hok_civic_update_lock.json": "ed693575051d42f209497003fb637e0dd8382992238c9ff9cd4b1fc907e2b725",
+    "tools/hok_commander_unlock_lock.json": "f8efb1c28ae3a583bee4b4bca2418e6da0b2d18aa51c853b5109aef6119a52ff",
+    "tools/hok_december_update_lock.json": "d82e3a0989a7ec7330f87a9b6d57ed2bfbf11d99665c6529ce2b40b8cb6bdfee",
+    "tools/hok_democratic_layout_lock.json": "071539f65989daadb541b1dcb10e209fcbe59542e8564e165d8a7731880acf62",
+    "tools/hok_democratic_support_lock.json": "fbefd48163c16e46f3cf4bcfd4be123c0887a7e8be64ee626afdbadae61cef84",
+    "tools/hok_english_alignment_lock.json": "51768fb527af9982f9afcf22ebe679cddc6a7fab5579c597ef92d4b6244d90dd",
+    "tools/hok_english_comment_translation_lock.json": "be59896ae84939ba0e1d36437bcd87c04680f7b52baea42c2f432dfa12acb2b3",
+    "tools/hok_english_prose_review_lock.json": "726f42a9b4df10a1efe40704a1b0ec300bfdff5e82094a179d0171f22c07f8fd",
+    "tools/hok_english_terminology_lock.json": "c5dddf3c1191e6d898fd6a75f8f8dbf3e65708a95800ca48f4c9b54ecec1aeaf",
+    "tools/hok_english_translation_lock.json": "0a6e2fa9b49531a503a7845bbcd729d35658f74da3dc3b1fbdc3414355587bc3",
+    "tools/hok_equipment_localisation_lock.json": "770a1865d49c3dc8ddef356dca6068542788f0ce8486d8268c884c739dfce7b0",
+    "tools/hok_feature_update_lock.json": "368869d7cd1d23c873716df8c34fe34774173dbe2f1dadf70f561c1a0fdd2cc7",
+    "tools/hok_fission_update_lock.json": "a697a8ee3099d1a2d47dd535161953d3e66f0efc13db203c24d002b9508c9250",
+    "tools/hok_focus_prerequisite_update_lock.json": "d389ad58c1a164b7500b8f33e6e295f8a99c95a519401aad372e95732501c242",
+    "tools/hok_focus_tooltip_update_lock.json": "f517e2bf2d469a216928279eff35cb71f7b5d5c84c05c968d3e53736f7c6c680",
+    "tools/hok_icon_lock.json": "dbb2a37cae0db55171c393cdfda3f24e9b09b65cef224e81593310a9620c59a3",
+    "tools/hok_ideological_update_lock.json": "041d0199cd1f9fd248928d20065aa896c23885487516da4c33422bec23f09c75",
+    "tools/hok_industry_update_lock.json": "900dd0a1fc9bc5eba574ccc6b1871f8eb884fb2680bb0bcbc8b194aae255798a",
+    "tools/hok_localisation_update_lock.json": "4f6084926ce5b9888b436d8a028d4f15f8dceda5186ebf3c5858fd22947d1e0a",
+    "tools/hok_material_cycle_lock.json": "3952bbee107b7293282378739338636afa77deb54473d3df56379a42f308b13b",
+    "tools/hok_mma_photo_update_lock.json": "cbdc70e5aab32024b8a80da8ed0082731af6da2e6df476bc44d039800703fb70",
+    "tools/hok_policy_update_lock.json": "57746f8e23cd9edbf00089805f63969f6d7ef433689073a2b3ae6bae7bdcab20",
+    "tools/hok_prose_refresh_lock.json": "052117a7d1252ba726ff9f51445ef16c760272241f5b2bedc8bd6fb508318eb5",
+    "tools/hok_prose_update_lock.json": "fa480e4921f3d97cb7b2380a9a17d6d2a0e3c847d23ee0943a18c4fb001d3809",
+    "tools/hok_resource_prospecting_lock.json": "5edd14f92781be4250f332c775dedbbb235b52330741fa08f1eba391780ea7ac",
+    "tools/hok_review_followup_lock.json": "4e9a9741021e66115e7015309488755d69f6c9bca7a61ed36777297a11abf7f3",
+    "tools/hok_royal_update_lock.json": "51d24c03f63f3c0b01d88efe606d0c620a6682449370309250f6822651ed4dc5",
+    "tools/hok_scientist_update_lock.json": "37263a2e2a1c9643b36fe627f992e5b50fe184572002450f2e04cc42fbb94370",
+    "tools/hok_second_wave_lock.json": "fcbf178914f5d88894a3cdfb686e45d7e63dffa6081113b58e0d415d152de48d",
+    "tools/hok_shipbuilding_update_lock.json": "07cf8395caf840239b88a6e8ed0e18ffc139e43b4c29b28a3107423bbeb405b4",
+    "tools/hok_source_lock.json": "436b730e92d58a33fbbbb913e064c3a0d6a904d069f61d8cdbe38dccb28fc94b",
+    "tools/hok_state_split_lock.json": "521d8a8ca637aeaedf014e094317a2b8f25ef7e5b1b175053c221eef9e0fe8a9",
+    "tools/hok_upstream_content_lock.json": "de2481b566098c171c978ad795aea5966f3c08f3b71083acf6d47d00d82fe370",
+    "tools/hok_us_defense_update_lock.json": "937568286e9a6dba9ffaa49add219df2b0abb263c527c9131f238728a759a2e9",
+    "tools/rt56_host_update_lock.json": "421a4babc417776e6aa528d53392c4af43912d7e861249ee9cf858ac731675a1"
+  },
+  "after_sha256": "7350924ae6000d7fa3fb0d66a6979108312b145f88e2a52381379fd283e116a4",
+  "after_size": 17320
+}

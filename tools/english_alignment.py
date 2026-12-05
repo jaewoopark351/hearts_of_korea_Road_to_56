@@ -146,6 +146,9 @@ def build_outputs() -> dict[str, bytes]:
 
 def historical_bytes(relative: str | Path, data: bytes) -> bytes:
     """Reverse only the complete, hash-proven final English file, never unknown edits."""
+    #20261206_kpopmodder: Reverse only the checked later prose file before preserving the unchanged English alignment ancestor.
+    from upstream_prose_update import historical_bytes as prose_historical
+    data = prose_historical(relative, data)
     name = name_of(relative)
     if name in PATHS and sha(data) == lock()['outputs'][name]['sha256']:
         if data != build_outputs()[name]:
@@ -155,27 +158,34 @@ def historical_bytes(relative: str | Path, data: bytes) -> bytes:
 
 
 def finalize_one(relative: str | Path, data: bytes) -> bytes:
+    #20261206_kpopmodder: Keep narrative prose terminal for its four paths, including Korean and royal files outside this alignment family.
+    from upstream_prose_update import finalize_one as prose_finalize, historical_bytes as prose_historical
+    data = prose_historical(relative, data)
     name = name_of(relative)
     if name not in PATHS:
-        return data
+        return prose_finalize(relative, data)
     expected = build_outputs()[name]
     if data not in (previous_bytes(name), expected):
         raise ValueError('Unreviewed English alignment predecessor: ' + name)
-    return expected
+    return prose_finalize(relative, expected)
 
 
 def verify_korean() -> None:
+    #20261206_kpopmodder: Retain the historical Korean preservation proof beneath the separately checked selected prose update.
+    from upstream_prose_update import historical_bytes as prose_historical
     for name, record in lock()['preserved_korean'].items():
-        if (ROOT / name).read_bytes() != frozen(record):
+        if prose_historical(name, (ROOT / name).read_bytes()) != frozen(record):
             raise ValueError('English alignment changed its Korean source: ' + name)
 
 
 def preflight() -> list[tuple[Path, bytes]]:
     verify_korean()
+    #20261206_kpopmodder: Treat only exact prose successors as the recorded alignment bytes during this ancestor's read-only check.
+    from upstream_prose_update import historical_bytes as prose_historical
     pending = []
     for name, expected in build_outputs().items():
         path = output_path(name)
-        current = path.read_bytes()
+        current = prose_historical(name, path.read_bytes())
         if current not in (previous_bytes(name), expected):
             raise ValueError('Independently changed English alignment output: ' + name)
         if current != expected:
@@ -218,14 +228,20 @@ def expected_ledger() -> bytes:
 
 
 def historical_ledger_bytes(data: bytes) -> bytes:
+    #20261206_kpopmodder: Remove the exact later four-row overlay before tracing alignment/photo provenance.
+    from upstream_prose_update import historical_ledger_bytes as prose_historical_ledger
+    data = prose_historical_ledger(data)
     return frozen(lock()['ledger_before']) if data == expected_ledger() else data
 
 
 def ledger_bytes(data: bytes) -> bytes:
+    #20261206_kpopmodder: Replay only the checked prose overlay after preserving this alignment's original 15 rows.
+    from upstream_prose_update import historical_ledger_bytes as prose_historical_ledger, ledger_bytes as prose_ledger
+    data = prose_historical_ledger(data)
     expected = expected_ledger()
     if data not in (frozen(lock()['ledger_before']), expected):
         raise ValueError('English alignment ledger refuses unrelated row changes')
-    return expected
+    return prose_ledger(expected)
 
 
 def apply_sources() -> int:

@@ -1,5 +1,11 @@
 # 고정 입력과 생성 출력의 소유권
 
+**2026-12-06 만주 영어 정렬:** `english_manchurian_alignment.py`·`hok_english_manchurian_alignment_lock.json`은 기존 prose/review 뒤에서 승인된24suffix 제거만 최종화하고 정확한 후속 바이트를 역사 검사로 역변환한다. 기존2조각을 공통 조립하고 원장1행의 해시·근거만 갱신한다. 과거핀·일반파일읽기·실제지리조건은 유지한다. D08/D20/D22의 기존 후속/역변환/원장 관계가 같아 다크 그림·파생물을 유지하며, 수정·재생성 전 [현재 소유권과 확인 범위](../implementation/2026-12-06-manchurian-english-alignment.md)를 읽는다.
+
+**같은 날 한 키 의미 검토:** `KOR_revenge_yimjin_desc`는 아래 r1 prose 다음의 `english_prose_review.py`가 국가 환유 `Yamato`를 최종화한다. 현재 역변환은 review→prose→alignment이며, 원래 r1 lock·영어 사본은 유지한다. 이 한 키와 도구를 수정·검증할 때 [의미 검토 기록](../implementation/2026-12-06-yamato-english-review.md)과 [최종 통합 기록](../implementation/2026-12-06-hok-prose-update-port.md#동시-의미-검토와-최종-통합)을 읽는다. 일반 후속/역변환 관계는 같아 기존 다크 도표를 유지한다.
+
+**2026-12-06 문구 후속:** 현재14조각→4현지화 출력은 공통 조립을 유지한다. `upstream_prose_update.py`·`hok_prose_refresh_lock.json`이 원본15입력·실제 영어2파일·정확한4선조/최종 바이트를 별도 고정한다. 말단 적용은 alignment→prose, 역사 검사는 확인된 현재 바이트만 prose→alignment→기존 계층 순서다. 원장4행만 갱신하고 기존34lock·원래 source·baseline과 일반 파일 읽기는 보존한다. D08/D20/D22의 기존 후속/역변환/원장 관계는 같아 그림을 유지하며 [후속 기록](../implementation/2026-12-06-hok-prose-update-port.md)을 현재 기준으로 읽는다.
+
 **병무청 사진 후속:** 기존 ideological35출력은 `build_original_outputs()`로 과거핀 그대로 확인하고, `hok_mma_photo_update_lock.json`의2파일만 마지막 사진 계층으로 적용한다. `--apply-photo`는35현재 파일의 정확한 선조/최종 바이트를 전부 확인한 뒤 사진/GFX만 쓴다. 원장도 기존35계층 위2행의 최종 해시·출처만 갱신한다. 일반 읽기·원래35잠금·과거 capsule은 바꾸지 않는다. D08/D20/D22의 정확한 후속/역변환 관계는 같아 그림을 유지하며 [후속 기록](../implementation/2026-12-05-mma-callup-photo-update-port.md)을 현재 사진 기준으로 읽는다.
 
 **2026-12-05 공산·파시즘 후속:** `upstream_ideological_update.py`·`hok_ideological_update_lock.json`은 공산·파시즘 보상·문구와 병무청 소집의35출력(기존21·신규14)을 소유한다. 기존19텍스트는 현재 조각에서 조립하고 DDS2개·신규직접14파일을 선택한다. 원본의 split정신을 aggregate와 함께 적재하지 않는다. 현재 raw 출력·출처 capsule을 먼저 검사하고 정확히 일치하는 후속 바이트만 December→이전 계층의 역사 검사로 역변환한다. 과거핀·일반파일읽기·legacy writer거부를 유지한다. scoped원장은21기존행의 최종출처·해시와14신규행만 갱신한다.

@@ -666,3 +666,18 @@ tools/hok_english_translation_lock.json text eol=crlf
 tools/hok_industry_update_lock.json text eol=crlf
 tools/hok_us_defense_update_lock.json text eol=crlf
 tools/hok_english_comment_translation_lock.json text eol=lf
+
+#20261206_kpopmodder: Preserve the selected four-file narrative prose inputs and successor without altering earlier lock encodings.
+docs/upstream/hok-prose-update-20261206/** -text
+tools/upstream_prose_update.py text eol=lf
+tools/hok_prose_refresh_lock.json text eol=lf
+
+#20261206_kpopmodder: Preserve the separately reviewed Yamato-metonym successor and unchanged selected-source evidence.
+docs/upstream/hok-english-prose-review-20261206/** -text
+tools/english_prose_review.py text eol=lf
+tools/hok_english_prose_review_lock.json text eol=crlf
+
+#20261206_kpopmodder: Preserve the explicitly authorised 24-description English-only successor and its exact source inputs.
+docs/upstream/hok-english-manchurian-alignment-20261206/** -text
+tools/english_manchurian_alignment.py text eol=lf
+tools/hok_english_manchurian_alignment_lock.json text eol=crlf

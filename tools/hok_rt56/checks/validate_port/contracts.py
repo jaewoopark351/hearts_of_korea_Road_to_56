@@ -19,6 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_COMPAT_REMOTE_FILE_ID = "3796816200"
 
 GENERATOR_CHECKS = (
+    #20261206_kpopmodder: Check the explicitly authorised 24-description English successor independently of earlier language contracts.
+    ("Manchurian English text alignment", "english_manchurian_alignment.py", "--check"),
+    ("Manchurian English text provenance", "english_manchurian_alignment.py", "--ledger-check"),
+    #20261206_kpopmodder: Prove current four-file prose and scoped provenance before reversing them for unchanged historical checks.
+    ("Selected Korean narrative prose", "upstream_prose_update.py", "--check"),
+    ("Selected narrative prose provenance", "upstream_prose_update.py", "--ledger-check"),
     #20261205_kpopmodder: Prove the current English alignment before exact historical ancestor checks.
     ("Reviewed English alignment", "english_alignment.py", "--check"),
     ("Reviewed English alignment provenance", "english_alignment.py", "--ledger-check"),

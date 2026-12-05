@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "revision": "2026-12-06-yamato-metonym-v1",
+  "snapshot": "docs/upstream/hok-english-prose-review-20261206",
+  "output": "localisation/english/korea_focus_l_english.yml",
+  "part": "src/runtime/presentation/localisation/english/korea_focus_l_english/neutral_diplomacy/010.part",
+  "key": "KOR_revenge_yimjin_desc",
+  "version": "0",
+  "before_value": "From the Japanese pirates of late Goryeo to the Imjin invasion and the Korean-Japanese-Russian War, the islands have threatened the imperial family and our country for generations. We will not allow that sea to become a barrier to Korea's security once again. We will conquer the islands in the Empire's name, so that the Yamato people can never again insult Korea's imperial family.",
+  "after_value": "From the Japanese pirates of late Goryeo to the Imjin invasion and the Korean-Japanese-Russian War, the islands have threatened the imperial family and our country for generations. We will not allow that sea to become a barrier to Korea's security once again. We will conquer the islands in the Empire's name, so that Yamato can never again insult Korea's imperial family.",
+  "before": {
+    "snapshot": "before/localisation/english/korea_focus_l_english.yml",
+    "sha256": "de255d71823ba8bb308519900b7f331e3a1ed608317325a26eda750d8c1e66da",
+    "size": 111876
+  },
+  "part_before": {
+    "snapshot": "before/src/runtime/presentation/localisation/english/korea_focus_l_english/neutral_diplomacy/010.part",
+    "sha256": "05eb50bab113525da1146bea319fc2a21c7d3c3f85fef285a313ad3f4ccd77de",
+    "size": 13966
+  },
+  "english_source": {
+    "snapshot": "corrected-translation/localisation/english/korea_focus_l_english.yml",
+    "sha256": "89a90adbb913e3a450deacf8e1c8edd68211db2f18e38e2cd588c4c35005781d",
+    "size": 110837
+  },
+  "korean_path": "localisation/korean/korea_focus_l_korean.yml",
+  "korean_source": {
+    "snapshot": "korean-source/localisation/korean/korea_focus_l_korean.yml",
+    "sha256": "8922e0541884662a2dd8d89d27d0cb767ebc967c0a58c80a5f1865f9736658e4",
+    "size": 119479
+  },
+  "preceding_lock": "tools/hok_prose_refresh_lock.json",
+  "preceding_lock_sha256": "052117a7d1252ba726ff9f51445ef16c760272241f5b2bedc8bd6fb508318eb5",
+  "after_sha256": "bcc722476f51510864f89601d9e280931563746bcba55231090a2eb109b3a918",
+  "after_size": 111865,
+  "ledger_path": "docs/audits/2026-09-06-production-file-classification.csv",
+  "ledger_before": {
+    "snapshot": "before/docs/audits/2026-09-06-production-file-classification.csv",
+    "sha256": "0e74e46f62a91802b092ea792c11769fadb6a228164a9470e16dffe3115b1349",
+    "size": 1038905
+  },
+  "reason": "The latest Korean uses Yamato as a country metonym rather than explicitly referring to the Yamato people. Preserve the source target; do not add an ethnic-population target.",
+  "related_source_evidence": [
+    "localisation/korean/korea_focus_l_korean.yml:KOR_revenge_yimjin_desc",
+    "localisation/korean/HOK_JAP_democratic_l_korean.yml:HOK_JAP_democratic.22.d"
+  ],
+  "historical_selected_english_unchanged": true
+}

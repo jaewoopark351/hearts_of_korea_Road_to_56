@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "purpose": "Donor-aligned editing correspondence for every pre-refactor runtime file; not a gameplay or release verification report.",
   "baseline": {
     "head": "9eac565f9bc8b9be2a79aec4dafc014c5ca90288",
@@ -78282,9 +78282,19 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating decision_category_text, decision_text, dynamic_modifier_text, focus_text, policy_tooltips",
+      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating decision_category_text, decision_text, dynamic_modifier_text, focus_text, policy_tooltips; 2026-12-06 explicit user-selected English alignment removes only the 24 target-state suffixes; Korean source and gameplay conditions retained.",
       "donor_edit_mode": "generated",
-      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path."
+      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path.",
+      "current_english_alignment": {
+        "date": "2026-12-06",
+        "update_id": "authorised-manchurian-english-guidance-removal",
+        "record": "docs/implementation/2026-12-06-manchurian-english-alignment.md",
+        "entrypoint": "tools/english_manchurian_alignment.py",
+        "lock": "tools/hok_english_manchurian_alignment_lock.json",
+        "scope": "Explicitly authorised removal of target-state guidance from 24 English descriptions only; Korean and actual regional conditions retained.",
+        "historical_sources_preserved": true
+      },
+      "output_sha256": "7350924ae6000d7fa3fb0d66a6979108312b145f88e2a52381379fd283e116a4"
     },
     {
       "original_path": "localisation/english/HOK_KOR_military_expansion_l_english.yml",
@@ -78671,7 +78681,9 @@
       "editable_source": {
         "kind": "manifest_parts",
         "manifest": "src/runtime_manifest.json",
-        "output": "localisation/english/HOK_KOR_royal_followup_l_english.yml"
+        "output": "localisation/english/HOK_KOR_royal_followup_l_english.yml",
+        "successor_entrypoint": "tools/upstream_prose_update.py",
+        "successor_lock": "tools/hok_prose_refresh_lock.json"
       },
       "prior_writer": {
         "owner": "focus",
@@ -78730,9 +78742,21 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating focus_text, national_spirit_text",
+      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating focus_text, national_spirit_text; 2026-12-06 restored ideological focus titles and revised royal prose; original keys, gameplay and historical baselines retained.",
       "donor_edit_mode": "generated",
-      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path."
+      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path.",
+      "current_content_update": {
+        "date": "2026-12-06",
+        "update_id": "ideological-titles-and-royal-prose",
+        "source_commit": "4399eb29f71babcb74b777f79db587d1e229d892",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-06-hok-prose-update-port.md",
+        "lock": "tools/hok_prose_refresh_lock.json",
+        "entrypoint": "tools/upstream_prose_update.py",
+        "historical_baseline_preserved": true,
+        "scope": "78 existing values per language in four locale outputs"
+      },
+      "output_sha256": "01f719b7a3846cb181ecbbeb3853b7314e8ae07f3c2af104d1eb5a244c644d77"
     },
     {
       "original_path": "localisation/english/HOK_KOR_soyang_water_gates_l_english.yml",
@@ -79363,7 +79387,9 @@
       "editable_source": {
         "kind": "manifest_parts",
         "manifest": "src/runtime_manifest.json",
-        "output": "localisation/english/korea_focus_l_english.yml"
+        "output": "localisation/english/korea_focus_l_english.yml",
+        "successor_entrypoint": "tools/upstream_prose_update.py",
+        "successor_lock": "tools/hok_prose_refresh_lock.json"
       },
       "prior_writer": {
         "owner": "focus",
@@ -79423,21 +79449,21 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating communism, democratic, economy, fascism, hwan_empire, manchuria, military, neutral_diplomacy, political_entry, royal_entry; 2026-12-05 selected ideological rewards/prose and bounded MMA call-ups; historical baselines retained.; 2026-12-05 reviewed English alignment; unchanged Korean, keys, technical/geographic IDs and historical sources.",
+      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating communism, democratic, economy, fascism, hwan_empire, manchuria, military, neutral_diplomacy, political_entry, royal_entry; 2026-12-05 selected ideological rewards/prose and bounded MMA call-ups; historical baselines retained.; 2026-12-05 reviewed English alignment; unchanged Korean, keys, technical/geographic IDs and historical sources.; 2026-12-06 restored ideological focus titles and revised royal prose; original keys, gameplay and historical baselines retained.; 2026-12-06 one-key English review retains Yamato as a country metonym without changing the selected narrative source.",
       "donor_edit_mode": "generated",
       "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path.",
       "current_content_update": {
-        "date": "2026-12-05",
-        "update_id": "reviewed-english-alignment",
-        "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+        "date": "2026-12-06",
+        "update_id": "ideological-titles-and-royal-prose",
+        "source_commit": "4399eb29f71babcb74b777f79db587d1e229d892",
         "includes_uncommitted_sources": true,
-        "record": "docs/implementation/2026-12-05-english-alignment.md",
-        "lock": "tools/hok_english_alignment_lock.json",
-        "entrypoint": "tools/english_alignment.py",
+        "record": "docs/implementation/2026-12-06-hok-prose-update-port.md",
+        "lock": "tools/hok_prose_refresh_lock.json",
+        "entrypoint": "tools/upstream_prose_update.py",
         "historical_baseline_preserved": true,
-        "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation"
+        "scope": "78 existing values per language in four locale outputs"
       },
-      "output_sha256": "b9df78286015ab895d066efc094b8c6cab6905fa1e3ecfc9103a10ab0172cef6",
+      "output_sha256": "bcc722476f51510864f89601d9e280931563746bcba55231090a2eb109b3a918",
       "content_update_history": [
         {
           "date": "2026-12-05",
@@ -79447,8 +79473,28 @@
           "lock": "tools/hok_ideological_update_lock.json",
           "entrypoint": "tools/upstream_ideological_update.py",
           "historical_baseline_preserved": true
+        },
+        {
+          "date": "2026-12-05",
+          "update_id": "reviewed-english-alignment",
+          "source_commit": "8f12d08001b99758dbb725fbf4476b6a61447909",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-05-english-alignment.md",
+          "lock": "tools/hok_english_alignment_lock.json",
+          "entrypoint": "tools/english_alignment.py",
+          "historical_baseline_preserved": true,
+          "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation"
         }
-      ]
+      ],
+      "current_english_review": {
+        "date": "2026-12-06",
+        "update_id": "yamato-country-metonym-english-review",
+        "record": "docs/implementation/2026-12-06-yamato-english-review.md",
+        "lock": "tools/hok_english_prose_review_lock.json",
+        "entrypoint": "tools/english_prose_review.py",
+        "historical_selected_sources_preserved": true,
+        "scope": "One English value only: KOR_revenge_yimjin_desc; Yamato country metonym preserved."
+      }
     },
     {
       "original_path": "localisation/english/korea_ideas_l_english.yml",
@@ -82191,7 +82237,9 @@
       "editable_source": {
         "kind": "manifest_parts",
         "manifest": "src/runtime_manifest.json",
-        "output": "localisation/korean/HOK_KOR_royal_followup_l_korean.yml"
+        "output": "localisation/korean/HOK_KOR_royal_followup_l_korean.yml",
+        "successor_entrypoint": "tools/upstream_prose_update.py",
+        "successor_lock": "tools/hok_prose_refresh_lock.json"
       },
       "prior_writer": {
         "owner": "focus",
@@ -82246,9 +82294,21 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating focus_text, national_spirit_text",
+      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating focus_text, national_spirit_text; 2026-12-06 restored ideological focus titles and revised royal prose; original keys, gameplay and historical baselines retained.",
       "donor_edit_mode": "generated",
-      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path."
+      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path.",
+      "current_content_update": {
+        "date": "2026-12-06",
+        "update_id": "ideological-titles-and-royal-prose",
+        "source_commit": "4399eb29f71babcb74b777f79db587d1e229d892",
+        "includes_uncommitted_sources": true,
+        "record": "docs/implementation/2026-12-06-hok-prose-update-port.md",
+        "lock": "tools/hok_prose_refresh_lock.json",
+        "entrypoint": "tools/upstream_prose_update.py",
+        "historical_baseline_preserved": true,
+        "scope": "78 existing values per language in four locale outputs"
+      },
+      "output_sha256": "e4eb291be33f3792bd1d44289e92019472ede13956b1f8eb9ba2925529d7147d"
     },
     {
       "original_path": "localisation/korean/HOK_KOR_soyang_water_gates_l_korean.yml",
@@ -82761,7 +82821,9 @@
       "editable_source": {
         "kind": "manifest_parts",
         "manifest": "src/runtime_manifest.json",
-        "output": "localisation/korean/korea_focus_l_korean.yml"
+        "output": "localisation/korean/korea_focus_l_korean.yml",
+        "successor_entrypoint": "tools/upstream_prose_update.py",
+        "successor_lock": "tools/hok_prose_refresh_lock.json"
       },
       "prior_writer": {
         "owner": "democracy",
@@ -82808,19 +82870,32 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating communism, democratic, economy, fascism, hwan_empire, manchuria, military, neutral_diplomacy, political_entry, royal_entry; 2026-12-05 selected ideological rewards/prose and bounded MMA call-ups; historical baselines retained.",
+      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating communism, democratic, economy, fascism, hwan_empire, manchuria, military, neutral_diplomacy, political_entry, royal_entry; 2026-12-05 selected ideological rewards/prose and bounded MMA call-ups; historical baselines retained.; 2026-12-06 restored ideological focus titles and revised royal prose; original keys, gameplay and historical baselines retained.",
       "donor_edit_mode": "generated",
       "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path.",
       "current_content_update": {
-        "date": "2026-12-05",
-        "source_commit": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+        "date": "2026-12-06",
+        "update_id": "ideological-titles-and-royal-prose",
+        "source_commit": "4399eb29f71babcb74b777f79db587d1e229d892",
         "includes_uncommitted_sources": true,
-        "record": "docs/implementation/2026-12-05-hok-ideological-update-port.md",
-        "lock": "tools/hok_ideological_update_lock.json",
-        "entrypoint": "tools/upstream_ideological_update.py",
-        "historical_baseline_preserved": true
+        "record": "docs/implementation/2026-12-06-hok-prose-update-port.md",
+        "lock": "tools/hok_prose_refresh_lock.json",
+        "entrypoint": "tools/upstream_prose_update.py",
+        "historical_baseline_preserved": true,
+        "scope": "78 existing values per language in four locale outputs"
       },
-      "output_sha256": "844e5c721f429e1bd4a53f1f8be1eb8a0d7a274f90963a55098aa70bfa887ea0"
+      "output_sha256": "8922e0541884662a2dd8d89d27d0cb767ebc967c0a58c80a5f1865f9736658e4",
+      "content_update_history": [
+        {
+          "date": "2026-12-05",
+          "source_commit": "c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-05-hok-ideological-update-port.md",
+          "lock": "tools/hok_ideological_update_lock.json",
+          "entrypoint": "tools/upstream_ideological_update.py",
+          "historical_baseline_preserved": true
+        }
+      ]
     },
     {
       "original_path": "localisation/korean/korea_ideas_l_korean.yml",
@@ -167186,6 +167261,35 @@
       "entrypoint": "tools/english_alignment.py",
       "historical_baseline_preserved": true,
       "scope": "English wording only; 122 shared-Korean values and one STATE_1144-preserving research-tooltip adaptation"
+    },
+    {
+      "date": "2026-12-06",
+      "update_id": "ideological-titles-and-royal-prose",
+      "source_commit": "4399eb29f71babcb74b777f79db587d1e229d892",
+      "includes_uncommitted_sources": true,
+      "record": "docs/implementation/2026-12-06-hok-prose-update-port.md",
+      "lock": "tools/hok_prose_refresh_lock.json",
+      "entrypoint": "tools/upstream_prose_update.py",
+      "historical_baseline_preserved": true,
+      "scope": "78 existing values per language in four locale outputs"
+    },
+    {
+      "date": "2026-12-06",
+      "update_id": "yamato-country-metonym-english-review",
+      "record": "docs/implementation/2026-12-06-yamato-english-review.md",
+      "lock": "tools/hok_english_prose_review_lock.json",
+      "entrypoint": "tools/english_prose_review.py",
+      "historical_selected_sources_preserved": true,
+      "scope": "One English value only: KOR_revenge_yimjin_desc; Yamato country metonym preserved."
+    },
+    {
+      "date": "2026-12-06",
+      "update_id": "authorised-manchurian-english-guidance-removal",
+      "record": "docs/implementation/2026-12-06-manchurian-english-alignment.md",
+      "entrypoint": "tools/english_manchurian_alignment.py",
+      "lock": "tools/hok_english_manchurian_alignment_lock.json",
+      "scope": "Explicitly authorised removal of target-state guidance from 24 English descriptions only; Korean and actual regional conditions retained.",
+      "historical_sources_preserved": true
     }
   ]
 }

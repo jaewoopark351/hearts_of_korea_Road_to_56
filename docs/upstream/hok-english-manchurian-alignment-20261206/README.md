@@ -1,0 +1,7 @@
+# 6 December 2026 authorised Manchurian English text alignment
+
+This maintained source capsule preserves exact predecessors and the general-edition English wording for `tools/english_manchurian_alignment.py`. The user explicitly selected removal of the extra RT56 target-state guidance from 24 English descriptions. Only the final `Target states: ... All target states must be owned and fully controlled.` suffixes and their embedded state-name substitutions are removed. The remaining bodies match the general translation exactly. This authorisation applies only to these 24 values.
+
+Korean, actual ownership/control/cancellation conditions, gameplay and geographic IDs remain unchanged. The air-research `STATE_1144` reference and unsupported RagnaROK option difference remain unchanged. Earlier import/prose/review inputs and locks are preserved. Current fragments are assembled through `tools/build_runtime.py`; the separate successor checks exact raw output, historical reversal and one provenance row.
+
+Read [the implementation record](../../implementation/2026-12-06-manchurian-english-alignment.md), the local localisation skill and change-coverage procedure before modifying this layer. `--check` and `--ledger-check` are read-only. Tests and reports belong to `C:/hoi/test/hok-english-translation-anime/2026-12-06-variant-text-alignment/rt56/`, not this source capsule. No game/UI/effect/save validation is implied.
