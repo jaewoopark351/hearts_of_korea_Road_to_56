@@ -1,5 +1,9 @@
 # 고정 입력과 생성 출력의 소유권
 
+**2026-12-09 해군 서사 후속:** `upstream_submarine_lore.py`·`hok_submarine_lore_lock.json`이 `korea_event`의 KO/EN2출력만 정확한 후속으로 관리한다. 기존 본문2조각·header2조각을 공통 조립하며 `upstream_submarine_update.py` 말단의 경로별 finalize/historical·원장 후속으로 위임한다. 이전38lock·선행100척·과거 capsule·manifest baseline과 일반 파일 읽기는 보존한다. D08/D20/D22의 선택 입력·raw 확인·정확한 역변환·원장 관계는 같아 Mermaid·항상 다크 파생물·갤러리는 유지하고 렌더하지 않는다. 두 출력·소유자를 검토·수정·재생성·검증하기 전에 [현재 기록·확인 범위](../implementation/2026-12-09-korean-submarine-lore-port.md)를 읽는다.
+
+**2026-12-09 잠수함100척 후속:** `upstream_submarine_update.py`·`hok_submarine_update_lock.json`은 December 선행의 OOB2개·공용effect, 총3직접 출력만 정확한100척 후속으로 관리한다. 새 capsule의 선택 donor·이전 포트·현재 출처를 구분하며 과거December source/lock·16출력의 원래 기준을 보존한다. 현재 말단 `english_manchurian_alignment.py`의 경로별 finalize/historical·원장 후속에서 세 경로만 위임한다. 현재 raw 출력 확인과 정확한 후속 역변환·원장3행 연결은 D08/D20/D22의 기존 관계 안에 있으므로 Mermaid·항상 다크 파생물·갤러리를 유지하고 렌더하지 않는다. 해당 파일이나 소유 도구를 검토·수정·재생성·검증하기 전에 [현재 이식·지리/표시·실제 확인 범위](../implementation/2026-12-09-korean-submarine-reinforcement-port.md)를 읽는다.
+
 **2026-12-06 만주 영어 정렬:** `english_manchurian_alignment.py`·`hok_english_manchurian_alignment_lock.json`은 기존 prose/review 뒤에서 승인된24suffix 제거만 최종화하고 정확한 후속 바이트를 역사 검사로 역변환한다. 기존2조각을 공통 조립하고 원장1행의 해시·근거만 갱신한다. 과거핀·일반파일읽기·실제지리조건은 유지한다. D08/D20/D22의 기존 후속/역변환/원장 관계가 같아 다크 그림·파생물을 유지하며, 수정·재생성 전 [현재 소유권과 확인 범위](../implementation/2026-12-06-manchurian-english-alignment.md)를 읽는다.
 
 **같은 날 한 키 의미 검토:** `KOR_revenge_yimjin_desc`는 아래 r1 prose 다음의 `english_prose_review.py`가 국가 환유 `Yamato`를 최종화한다. 현재 역변환은 review→prose→alignment이며, 원래 r1 lock·영어 사본은 유지한다. 이 한 키와 도구를 수정·검증할 때 [의미 검토 기록](../implementation/2026-12-06-yamato-english-review.md)과 [최종 통합 기록](../implementation/2026-12-06-hok-prose-update-port.md#동시-의미-검토와-최종-통합)을 읽는다. 일반 후속/역변환 관계는 같아 기존 다크 도표를 유지한다.

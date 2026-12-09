@@ -8,6 +8,10 @@
 
 ## 현재 상태
 
+- 2026-12-09 **해군 사건의 독일 잠수함 장기 도입 배경**을 한영 `kor_events.5.d` 한 키에 반영했다. 해당 문구·편집 조각·생성 계층을 검토·수정·재생성·검증하기 전에 [의미·소비자·검증 기록](implementation/2026-12-09-korean-submarine-lore-port.md), [선택 입력](upstream/hok-submarine-lore-20261209/README.md), [편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md)를 읽는다. 기존 본문·사건/중점 효과·100척·모든 gameplay를 유지하며 고정 함선 수를 서사에 넣지 않는다. 작업 중 원본 외부 커밋8847671의9파일 동일성을 확인해 새 lore 출처만 committed snapshot으로 고정했다. 독립 소스45/0·공개 후속 계약137/0·별도 영어 의미 검토를 확인했다. 전체 정적20→22 PASS·같은88 ERROR로 전체 통과는 아니며 RT56 실제 UI 검증 대기다.
+
+- 2026-12-09 원본의 **시작 잠수함 증원50→100척·20척씩5전대**를 선택 이식했다. 해당 수량·함명·모항·지급 경로·생성 계층을 검토·수정·재생성·검증하기 전에 [현재 구현·확인 범위](implementation/2026-12-09-korean-submarine-reinforcement-port.md), [선택 입력](upstream/hok-submarines-100-20261209/README.md), [편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md)를 읽는다. 기존 guard·여섯 시작/DLC분기·RT56 장비·모항848을 보존한다. 독립 소스70/0·후속 계약144/0을 확인했고 전체 정적은20 PASS/기존과 동일한88 ERROR로 전체 통과가 아니다. 아래12월5일50척은 선행 이력이며 새100척의 실제 RT56 로드·UI·효과·저장은 검증 대기다.
+
 - 2026-12-06 **중점 제목36개 복원·왕정 설명42개 한영 이식**. 해당 문구나 생성 담당을 수정·재생성·검증하기 전에 [구현·소비자·검증 범위](implementation/2026-12-06-hok-prose-update-port.md), [선택 입력](upstream/hok-prose-update-20261206/README.md), [편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md)를 읽는다. 기존 키·게임플레이·지도·이전 영어123값은 유지하며 실제 UI는 미검증이다.
 
 - 2026-12-05 **일반판 영어와 표현 정렬**: 15파일·123값을 수정해 원문이 같은 공통2,917키의 영어를 모두 맞췄다. RT56 전용26키의 조건·지리는 유지하며 항공 연구망1키의 용어만 정렬한다. 해당 영어와 생성 계층을 수정·재생성·검증하기 전에 [구현·검증 기록](implementation/2026-12-05-english-alignment.md)과 [유지 입력](upstream/hok-english-alignment-20261205/README.md)을 읽는다. 실제 UI는 이번에 실행하지 않았다.

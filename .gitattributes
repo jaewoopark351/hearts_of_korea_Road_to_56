@@ -677,6 +677,16 @@ docs/upstream/hok-english-prose-review-20261206/** -text
 tools/english_prose_review.py text eol=lf
 tools/hok_english_prose_review_lock.json text eol=crlf
 
+#20261209_kpopmodder: Preserve the selected submarine successor and its immutable source/predecessor capsule.
+docs/upstream/hok-submarines-100-20261209/** -text
+tools/upstream_submarine_update.py text eol=lf
+tools/hok_submarine_update_lock.json text eol=lf
+
+#20261209_kpopmodder: Preserve the selected naval narrative, reviewed English insertion and exact predecessors.
+docs/upstream/hok-submarine-lore-20261209/** -text
+tools/upstream_submarine_lore.py text eol=lf
+tools/hok_submarine_lore_lock.json text eol=lf
+
 #20261206_kpopmodder: Preserve the explicitly authorised 24-description English-only successor and its exact source inputs.
 docs/upstream/hok-english-manchurian-alignment-20261206/** -text
 tools/english_manchurian_alignment.py text eol=lf

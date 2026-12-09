@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "revision": "2026-12-09-submarine-lore-v1",
+  "date": "2026-12-09 Asia/Seoul",
+  "snapshot": "docs/upstream/hok-submarine-lore-20261209",
+  "key": "kor_events.5.d",
+  "comment": "#20261209_kpopmodder: Add the German submarine procurement background while preserving existing event prose and gameplay.",
+  "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
+  "source_kind": "reviewed-commit-snapshot",
+  "source_root": "C:\\hoi\\hearts_of_korea",
+  "compatibility_base": "73a3c4386757a9802686a703bf52fbdd979bb2d8",
+  "rt56_manifest": "8476489809038358872",
+  "preserved_locks": {
+    "tools/hok_capture_news_update_lock.json": "a40d45f6387f155f2be514334c8fd000565d832b5129731ec4a340d4778a9fd8",
+    "tools/hok_civic_update_lock.json": "ed693575051d42f209497003fb637e0dd8382992238c9ff9cd4b1fc907e2b725",
+    "tools/hok_commander_unlock_lock.json": "f8efb1c28ae3a583bee4b4bca2418e6da0b2d18aa51c853b5109aef6119a52ff",
+    "tools/hok_december_update_lock.json": "d82e3a0989a7ec7330f87a9b6d57ed2bfbf11d99665c6529ce2b40b8cb6bdfee",
+    "tools/hok_democratic_layout_lock.json": "071539f65989daadb541b1dcb10e209fcbe59542e8564e165d8a7731880acf62",
+    "tools/hok_democratic_support_lock.json": "fbefd48163c16e46f3cf4bcfd4be123c0887a7e8be64ee626afdbadae61cef84",
+    "tools/hok_english_alignment_lock.json": "51768fb527af9982f9afcf22ebe679cddc6a7fab5579c597ef92d4b6244d90dd",
+    "tools/hok_english_comment_translation_lock.json": "be59896ae84939ba0e1d36437bcd87c04680f7b52baea42c2f432dfa12acb2b3",
+    "tools/hok_english_manchurian_alignment_lock.json": "19450c9ad1d4f9b8c66d4e97a9f64aae594020b93c46ea3b3f6e7ebd75517fb8",
+    "tools/hok_english_prose_review_lock.json": "726f42a9b4df10a1efe40704a1b0ec300bfdff5e82094a179d0171f22c07f8fd",
+    "tools/hok_english_terminology_lock.json": "c5dddf3c1191e6d898fd6a75f8f8dbf3e65708a95800ca48f4c9b54ecec1aeaf",
+    "tools/hok_english_translation_lock.json": "0a6e2fa9b49531a503a7845bbcd729d35658f74da3dc3b1fbdc3414355587bc3",
+    "tools/hok_equipment_localisation_lock.json": "770a1865d49c3dc8ddef356dca6068542788f0ce8486d8268c884c739dfce7b0",
+    "tools/hok_feature_update_lock.json": "368869d7cd1d23c873716df8c34fe34774173dbe2f1dadf70f561c1a0fdd2cc7",
+    "tools/hok_fission_update_lock.json": "a697a8ee3099d1a2d47dd535161953d3e66f0efc13db203c24d002b9508c9250",
+    "tools/hok_focus_prerequisite_update_lock.json": "d389ad58c1a164b7500b8f33e6e295f8a99c95a519401aad372e95732501c242",
+    "tools/hok_focus_tooltip_update_lock.json": "f517e2bf2d469a216928279eff35cb71f7b5d5c84c05c968d3e53736f7c6c680",
+    "tools/hok_icon_lock.json": "dbb2a37cae0db55171c393cdfda3f24e9b09b65cef224e81593310a9620c59a3",
+    "tools/hok_ideological_update_lock.json": "041d0199cd1f9fd248928d20065aa896c23885487516da4c33422bec23f09c75",
+    "tools/hok_industry_update_lock.json": "900dd0a1fc9bc5eba574ccc6b1871f8eb884fb2680bb0bcbc8b194aae255798a",
+    "tools/hok_localisation_update_lock.json": "4f6084926ce5b9888b436d8a028d4f15f8dceda5186ebf3c5858fd22947d1e0a",
+    "tools/hok_material_cycle_lock.json": "3952bbee107b7293282378739338636afa77deb54473d3df56379a42f308b13b",
+    "tools/hok_mma_photo_update_lock.json": "cbdc70e5aab32024b8a80da8ed0082731af6da2e6df476bc44d039800703fb70",
+    "tools/hok_policy_update_lock.json": "57746f8e23cd9edbf00089805f63969f6d7ef433689073a2b3ae6bae7bdcab20",
+    "tools/hok_prose_refresh_lock.json": "052117a7d1252ba726ff9f51445ef16c760272241f5b2bedc8bd6fb508318eb5",
+    "tools/hok_prose_update_lock.json": "fa480e4921f3d97cb7b2380a9a17d6d2a0e3c847d23ee0943a18c4fb001d3809",
+    "tools/hok_resource_prospecting_lock.json": "5edd14f92781be4250f332c775dedbbb235b52330741fa08f1eba391780ea7ac",
+    "tools/hok_review_followup_lock.json": "4e9a9741021e66115e7015309488755d69f6c9bca7a61ed36777297a11abf7f3",
+    "tools/hok_royal_update_lock.json": "51d24c03f63f3c0b01d88efe606d0c620a6682449370309250f6822651ed4dc5",
+    "tools/hok_scientist_update_lock.json": "37263a2e2a1c9643b36fe627f992e5b50fe184572002450f2e04cc42fbb94370",
+    "tools/hok_second_wave_lock.json": "fcbf178914f5d88894a3cdfb686e45d7e63dffa6081113b58e0d415d152de48d",
+    "tools/hok_shipbuilding_update_lock.json": "07cf8395caf840239b88a6e8ed0e18ffc139e43b4c29b28a3107423bbeb405b4",
+    "tools/hok_source_lock.json": "436b730e92d58a33fbbbb913e064c3a0d6a904d069f61d8cdbe38dccb28fc94b",
+    "tools/hok_state_split_lock.json": "521d8a8ca637aeaedf014e094317a2b8f25ef7e5b1b175053c221eef9e0fe8a9",
+    "tools/hok_submarine_update_lock.json": "734999d31125b33a0ac79cb2547cecc7b7507a941d151cc71838c4b7873648b3",
+    "tools/hok_upstream_content_lock.json": "de2481b566098c171c978ad795aea5966f3c08f3b71083acf6d47d00d82fe370",
+    "tools/hok_us_defense_update_lock.json": "937568286e9a6dba9ffaa49add219df2b0abb263c527c9131f238728a759a2e9",
+    "tools/rt56_host_update_lock.json": "421a4babc417776e6aa528d53392c4af43912d7e861249ee9cf858ac731675a1"
+  },
+  "runtime_manifest_sha256": "7303ebf69a49ebfe4294433479c17756f2af8882fb7353c094127850c4c5e727",
+  "ledger_path": "docs/audits/2026-09-06-production-file-classification.csv",
+  "sources": {
+    "localisation/english/korea_event_l_english.yml": {
+      "snapshot": "donor/localisation/english/korea_event_l_english.yml",
+      "sha256": "ee64512c85de2bfd5a3b0ea17123cf4765f572d271277a3786193c1d51d2ea7c",
+      "size": 79046
+    },
+    "localisation/korean/korea_event_l_korean.yml": {
+      "snapshot": "donor/localisation/korean/korea_event_l_korean.yml",
+      "sha256": "7303949d04b7e6e9644f8846da3af882d94b2e9b188319f1a079d6f6e66bd98d",
+      "size": 79045
+    },
+    "src/runtime/presentation/localisation/english/korea_event_l_english/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/english/korea_event_l_english/header_and_provenance/000.part",
+      "sha256": "bcb61e3726bbe440d755804503b3325f493fdeec1e293adce215b61ee029993c",
+      "size": 132
+    },
+    "src/runtime/presentation/localisation/korean/korea_event_l_korean/header_and_provenance/000.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/korean/korea_event_l_korean/header_and_provenance/000.part",
+      "sha256": "a7e5475412887ed807d810cce35fe2a4d90aef53a89a658de893e440976c17ed",
+      "size": 131
+    },
+    "src/runtime/presentation/localisation/shared/korea_event/country_events/001.part": {
+      "snapshot": "donor/src/runtime/presentation/localisation/shared/korea_event/country_events/001.part",
+      "sha256": "489ff267c5dacb39dfd6c0120267a16c8018add55d89b533f6f61ed0bf532545",
+      "size": 53332
+    },
+    "docs/incidents/2026-12-04-korean-submarine-reinforcements.md": {
+      "snapshot": "donor/docs/incidents/2026-12-04-korean-submarine-reinforcements.md",
+      "sha256": "8d8da352dcf6be08aeec6293f50fae21bf93ec0a13e3b5155d02cb04fcf6ec4c",
+      "size": 45705
+    }
+  },
+  "outputs": {
+    "localisation/english/korea_event_l_english.yml": {
+      "language": "english",
+      "version": "0",
+      "before_value": "The Republic of Korea Navy has defended our territorial waters and maritime sovereignty since the republic's founding in 1906. Throughout the Korean-Japanese-Russian War, the struggle for command of the sea between the Russian and Japanese imperial navies had a profound effect on the fighting. Our country consequently spared no effort to build a modern, powerful navy.\\n\\nAfter the old empire's Yangmu and Gwangje were lost in that war, the navy spent more than a decade with little beyond wooden coastal defence craft. Economic growth in the 1920s allowed us to buy mothballed American Clemson-class destroyers cheaply from the scrapyard, laying the foundations of a modern fleet. Their designs formed the basis of our domestically built Donghae-class destroyers. We then enlarged the Donghae design and strengthened its armament and armour to build Isabu-class light cruisers and Eulji Mundeok-class heavy cruisers. In 1928, we also bought a Tiger-class battlecruiser scheduled for retirement in Britain and recommissioned it as Chungmugong Yi Sun-sin.\\n\\nEven so, our fleet is barely a handful of ships beside the mighty Imperial Japanese Navy. Sweeping cuts after the Great Depression have suspended Vision 1950, our ocean-going fleet programme, indefinitely. Sailors' pay has been slashed, and communism has spread through the ranks, much as it did in the Russian and German navies during the Great War.\\n\\nNaval military police routinely beat sailors like dogs to suppress their insubordination. From captains pocketing ships' victualling and fuel budgets to petty officers selling spare gun barrels to scrap merchants, the navy has fallen from the nation's pride into a disorganised rabble.\\n\\nCan our navy ever again honour the legacy of Admiral Yi Sun-sin?",
+      "after_value": "The Republic of Korea Navy has defended our territorial waters and maritime sovereignty since the republic's founding in 1906. Throughout the Korean-Japanese-Russian War, the struggle for command of the sea between the Russian and Japanese imperial navies had a profound effect on the fighting. Our country consequently spared no effort to build a modern, powerful navy.\\n\\nAfter the old empire's Yangmu and Gwangje were lost in that war, the navy spent more than a decade with little beyond wooden coastal defence craft. Economic growth in the 1920s allowed us to buy mothballed American Clemson-class destroyers cheaply from the scrapyard, laying the foundations of a modern fleet. Their designs formed the basis of our domestically built Donghae-class destroyers. We then enlarged the Donghae design and strengthened its armament and armour to build Isabu-class light cruisers and Eulji Mundeok-class heavy cruisers. In 1928, we also bought a Tiger-class battlecruiser scheduled for retirement in Britain and recommissioned it as Chungmugong Yi Sun-sin.\\n\\nWhile Japan bought warships from Britain and consolidated its superiority in surface ships, our navy responded by acquiring German submarines over an extended period. For the past decade, we have bought submarines in large numbers and pursued technical cooperation to close the gap with the Japanese fleet beneath the waves. We have recently refitted the earlier boats and standardised their equipment, putting our submarine force in order, but the continuing costs of maintenance, crew training and securing parts made in Germany weigh heavily on the naval budget.\\n\\nEven so, our fleet is barely a handful of ships beside the mighty Imperial Japanese Navy. Sweeping cuts after the Great Depression have suspended Vision 1950, our ocean-going fleet programme, indefinitely. Sailors' pay has been slashed, and communism has spread through the ranks, much as it did in the Russian and German navies during the Great War.\\n\\nNaval military police routinely beat sailors like dogs to suppress their insubordination. From captains pocketing ships' victualling and fuel budgets to petty officers selling spare gun barrels to scrap merchants, the navy has fallen from the nation's pride into a disorganised rabble.\\n\\nCan our navy ever again honour the legacy of Admiral Yi Sun-sin?",
+      "paragraph": "While Japan bought warships from Britain and consolidated its superiority in surface ships, our navy responded by acquiring German submarines over an extended period. For the past decade, we have bought submarines in large numbers and pursued technical cooperation to close the gap with the Japanese fleet beneath the waves. We have recently refitted the earlier boats and standardised their equipment, putting our submarine force in order, but the continuing costs of maintenance, crew training and securing parts made in Germany weigh heavily on the naval budget.",
+      "anchor": "Even so, our fleet is barely a handful of ships beside the mighty Imperial Japanese Navy.",
+      "classification": "ADD",
+      "before": {
+        "snapshot": "compat_before/localisation/english/korea_event_l_english.yml",
+        "sha256": "f5dc935b70977d9be7e0e8a70a27d95bc4cc35177d31b25370916f2145fc0a12",
+        "size": 65962
+      },
+      "sha256": "84047f78212f29fc63fc22c1e3442aea0db77c8a50eaf76e32930e94bf1a30b4",
+      "size": 66775
+    },
+    "localisation/korean/korea_event_l_korean.yml": {
+      "language": "korean",
+      "version": "0",
+      "before_value": "대한민국 해군은 1906년 대한민국 건국 이래로 우리의 영해와 해양 주권을 수호해 왔습니다. 우리 조국은 한일러 전쟁 당시의 러시아 제국 해군과 일본제국 해군간의 재해권 싸움이 전쟁 내내 전황에 큰 영향을 끼치는 것을 지켜보면서 근대적이고 강력한 해군의 건설에 노력을 아끼지 않았습니다. \\n\\n한일러 전쟁 당시 구 제국의 양무호와 광제호를 잃은 이후 10여년간 해군은 연안 방어용 목선 정도만 보유했지만, 1920년대 경제 성장 이후 미국으로부터 스크랩 처리되어 보관되고 있던 클렘슨급 구축함을 저렴하게 구입하면서 근대적 해군의 초석을 마련하고, 이후 클렘슨급의 설계를 바탕으로 자체 건조한 동해급 구축함, 동해급을 바탕으로 크기를 늘리고 무장과 장갑을 강화한 이사부급 경순양함, 을지문덕급 중순양함을 자체 건조했으며 1928년 영국으로부터 퇴역 예정이던 타이거급 순양전함 한 척을 구매해 충무공 이순신함으로 재취역 시켰습니다. \\n\\n그러나 우리 해군은 여전히 일본제국의 강력한 해군에 비하면 한줌 수준도 되지 않으며, 대공황 이후 대규모 군비 삭감으로 인해 대양함대 건설 계획인 비전 1950은 무기한 중지되었고, 수병들의 봉급이 대폭 삭감되면서 수병들 사이에서 대전쟁 당시 제정러시아 해군과 독일제국 해군이 그랬듯이 공산주의가 널리 퍼져버렸습니다. \\n\\n이런 수병들의 항명을 진압하기 위해 해군 헌병들이 수병들을 개패듯이 패는 일은 일상화 되어버리고 말았으며, 군함의 부식비와 유류비를 착복하는 함장, 예비용 포신을 고철상에 팔아버리는 부사관까지 우리 해군은 조국의 자랑에서 오합지졸로 전락해버리고 말았습니다. \\n\\n과연 이런 우리 해군이 충무공 이순신의 뜻을 길이길이 빛낼 수 있을까요?",
+      "after_value": "대한민국 해군은 1906년 대한민국 건국 이래로 우리의 영해와 해양 주권을 수호해 왔습니다. 우리 조국은 한일러 전쟁 당시의 러시아 제국 해군과 일본제국 해군간의 재해권 싸움이 전쟁 내내 전황에 큰 영향을 끼치는 것을 지켜보면서 근대적이고 강력한 해군의 건설에 노력을 아끼지 않았습니다. \\n\\n한일러 전쟁 당시 구 제국의 양무호와 광제호를 잃은 이후 10여년간 해군은 연안 방어용 목선 정도만 보유했지만, 1920년대 경제 성장 이후 미국으로부터 스크랩 처리되어 보관되고 있던 클렘슨급 구축함을 저렴하게 구입하면서 근대적 해군의 초석을 마련하고, 이후 클렘슨급의 설계를 바탕으로 자체 건조한 동해급 구축함, 동해급을 바탕으로 크기를 늘리고 무장과 장갑을 강화한 이사부급 경순양함, 을지문덕급 중순양함을 자체 건조했으며 1928년 영국으로부터 퇴역 예정이던 타이거급 순양전함 한 척을 구매해 충무공 이순신함으로 재취역 시켰습니다. \\n\\n일본이 영국에서 군함을 사들이며 수상함대의 우위를 굳히는 동안, 우리 해군은 독일제 잠수함의 장기 도입으로 대응했습니다. 지난 10년간 이어진 대량 구매와 기술 협력은 일본 함대와의 격차를 수중에서 메우려는 선택이었습니다. 최근에는 먼저 들여온 함정들의 개장과 장비 표준화를 마쳐 잠수함 전력을 정비했지만, 도입 이후에도 계속되는 정비와 승조원 양성, 독일산 부품 확보에 드는 비용은 해군 예산을 무겁게 짓누르고 있습니다.\\n\\n그러나 우리 해군은 여전히 일본제국의 강력한 해군에 비하면 한줌 수준도 되지 않으며, 대공황 이후 대규모 군비 삭감으로 인해 대양함대 건설 계획인 비전 1950은 무기한 중지되었고, 수병들의 봉급이 대폭 삭감되면서 수병들 사이에서 대전쟁 당시 제정러시아 해군과 독일제국 해군이 그랬듯이 공산주의가 널리 퍼져버렸습니다. \\n\\n이런 수병들의 항명을 진압하기 위해 해군 헌병들이 수병들을 개패듯이 패는 일은 일상화 되어버리고 말았으며, 군함의 부식비와 유류비를 착복하는 함장, 예비용 포신을 고철상에 팔아버리는 부사관까지 우리 해군은 조국의 자랑에서 오합지졸로 전락해버리고 말았습니다. \\n\\n과연 이런 우리 해군이 충무공 이순신의 뜻을 길이길이 빛낼 수 있을까요?",
+      "paragraph": "일본이 영국에서 군함을 사들이며 수상함대의 우위를 굳히는 동안, 우리 해군은 독일제 잠수함의 장기 도입으로 대응했습니다. 지난 10년간 이어진 대량 구매와 기술 협력은 일본 함대와의 격차를 수중에서 메우려는 선택이었습니다. 최근에는 먼저 들여온 함정들의 개장과 장비 표준화를 마쳐 잠수함 전력을 정비했지만, 도입 이후에도 계속되는 정비와 승조원 양성, 독일산 부품 확보에 드는 비용은 해군 예산을 무겁게 짓누르고 있습니다.",
+      "anchor": "그러나 우리 해군은 여전히",
+      "classification": "ADD",
+      "before": {
+        "snapshot": "compat_before/localisation/korean/korea_event_l_korean.yml",
+        "sha256": "dc1992c494224a5c60ffab31928e9750c8bf274ca5c2fa70be32fb3c55c4d352",
+        "size": 76572
+      },
+      "sha256": "b753df2af8b2c4c39f6786e16f5bd429c7dcb8f16ccecff37134adaccde0229f",
+      "size": 77404
+    }
+  },
+  "parts": {
+    "src/runtime/presentation/localisation/english/korea_event_l_english/header_and_provenance/000.part": {
+      "language": "english",
+      "kind": "header",
+      "before": {
+        "snapshot": "compat_before/src/runtime/presentation/localisation/english/korea_event_l_english/header_and_provenance/000.part",
+        "sha256": "5d6769f75913bd11b17e2f43b97225899f11de99a4a01b8cf87e8e297910d29a",
+        "size": 41
+      },
+      "sha256": "249bbb0f437cbd07262137c37648cb7aee303ff062f5f6a5f4a7e236fbe8e69c",
+      "size": 163
+    },
+    "src/runtime/presentation/localisation/english/korea_event_l_english/country_events/001.part": {
+      "language": "english",
+      "kind": "body",
+      "before": {
+        "snapshot": "compat_before/src/runtime/presentation/localisation/english/korea_event_l_english/country_events/001.part",
+        "sha256": "be6641ca4d2e471023f702b8480b266b472000d1f523de9a3b9d491596f3b378",
+        "size": 43460
+      },
+      "sha256": "796869e40da714a6a3f35276b8c8568f2cba80b0655286ae7101ce0f3fdf995a",
+      "size": 44151
+    },
+    "src/runtime/presentation/localisation/korean/korea_event_l_korean/header_and_provenance/000.part": {
+      "language": "korean",
+      "kind": "header",
+      "before": {
+        "snapshot": "compat_before/src/runtime/presentation/localisation/korean/korea_event_l_korean/header_and_provenance/000.part",
+        "sha256": "5c3f0090b75248e54c27ffd56eaff4b4eb51af789d2b164fd11bdfa228c131e4",
+        "size": 40
+      },
+      "sha256": "a6fcd068474563c0b0207b76f9e5cb85fadf99894c9e224f749014e56305e215",
+      "size": 162
+    },
+    "src/runtime/presentation/localisation/korean/korea_event_l_korean/country_events/001.part": {
+      "language": "korean",
+      "kind": "body",
+      "before": {
+        "snapshot": "compat_before/src/runtime/presentation/localisation/korean/korea_event_l_korean/country_events/001.part",
+        "sha256": "fe3264a6a94bcca0193bc29699d19c42fac72710453cb575b3403b35791c8731",
+        "size": 52368
+      },
+      "sha256": "1ca9a5aa05ef54359dba1ed91b390578823506817ec623a9296d0394017e1dc9",
+      "size": 53078
+    }
+  },
+  "english_paragraph": {
+    "snapshot": "translation/english-paragraph.txt",
+    "sha256": "5967e64b04463dcd9017fec70457ca530059b81a6d36454f0880b591e1e1c67b",
+    "size": 566
+  },
+  "ledger_before": {
+    "snapshot": "compat_before/docs/audits/2026-09-06-production-file-classification.csv",
+    "sha256": "34c3bc4f071556c5d69486e00eeb35e1da44c57c573930449f47d11c2d37a4fc",
+    "size": 1040238
+  },
+  "source_manifest": {
+    "snapshot": "source-manifest.json",
+    "sha256": "f8f3ea2ccbf5c215434f131fef39a3beccb0ac817c2895fb4e012735a14d4fc3",
+    "size": 7577
+  }
+}

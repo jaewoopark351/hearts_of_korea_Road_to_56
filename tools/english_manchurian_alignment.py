@@ -118,6 +118,9 @@ def build_output() -> bytes:
 
 
 def historical_bytes(relative: str | Path, data: bytes) -> bytes:
+    #20261209_kpopmodder: Reverse only the exact submarine successor before checking the unchanged English ancestor.
+    from upstream_submarine_update import historical_bytes as submarine_historical
+    data = submarine_historical(relative, data)
     if name_of(relative) == OUTPUT and sha(data) == lock()['after_sha256']:
         if data != build_output():
             raise ValueError('Manchurian English alignment final proof failed')
@@ -126,15 +129,16 @@ def historical_bytes(relative: str | Path, data: bytes) -> bytes:
 
 
 def finalize_one(relative: str | Path, data: bytes) -> bytes:
+    from upstream_submarine_update import finalize_one as submarine_finalize
     if name_of(relative) != OUTPUT:
-        return data
+        return submarine_finalize(relative, data)
     expected = build_output()
     if data not in (frozen(lock()['before']), expected):
         raise ValueError('Unreviewed Manchurian English alignment predecessor')
-    return expected
+    return submarine_finalize(relative, expected)
 
 
-def expected_ledger() -> bytes:
+def original_expected_ledger() -> bytes:
     config = lock()
     baseline = frozen(config['ledger_before'])
     reader = csv.DictReader(io.StringIO(baseline.decode('utf-8'), newline=''))
@@ -162,14 +166,24 @@ def expected_ledger() -> bytes:
 
 
 def historical_ledger_bytes(data: bytes) -> bytes:
-    return frozen(lock()['ledger_before']) if data == expected_ledger() else data
+    from upstream_submarine_update import historical_ledger_bytes as submarine_historical_ledger
+    data = submarine_historical_ledger(data)
+    return frozen(lock()['ledger_before']) if data == original_expected_ledger() else data
+
+
+def expected_ledger() -> bytes:
+    from upstream_submarine_update import ledger_bytes as submarine_ledger
+    return submarine_ledger(original_expected_ledger())
 
 
 def ledger_bytes(data: bytes) -> bytes:
-    expected = expected_ledger()
+    #20261209_kpopmodder: Preserve the three submarine provenance rows through every earlier public ledger chain.
+    from upstream_submarine_update import historical_ledger_bytes as submarine_historical_ledger, ledger_bytes as submarine_ledger
+    data = submarine_historical_ledger(data)
+    expected = original_expected_ledger()
     if data not in (frozen(lock()['ledger_before']), expected):
         raise ValueError('Manchurian English alignment refuses unrelated provenance changes')
-    return expected
+    return submarine_ledger(expected)
 
 
 def verify_runtime() -> None:

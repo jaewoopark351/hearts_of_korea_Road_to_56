@@ -1,5 +1,9 @@
 # 런타임 소스와 편집 원본 안내
 
+**2026-12-09 해군 서사 후속:** `kor_events.5.d`와 생성·원장을 검토·수정·재생성·검증하기 전에 [한영 의미·소비자·확인 범위](implementation/2026-12-09-korean-submarine-lore-port.md), [선택 입력](upstream/hok-submarine-lore-20261209/README.md)을 읽는다. 기존 KO/EN `korea_event`의 본문2조각·header2조각을 편집하고 공통 조립으로2출력을 만든다. `upstream_submarine_lore.py`·`hok_submarine_lore_lock.json`이100척 후속 이후의 정확한 lore/raw/historical·원장2행을 소유한다. 과거38lock·manifest baseline·100척 및 모든 gameplay는 보존하며 donor의 공통 한국어 본문을 영어 출력에 복사하지 않는다.
+
+**2026-12-09 시작 잠수함100척 후속:** 증원 OOB2개·공용effect와 그 생성 계층을 검토·수정·재생성·검증하기 전에 [현재 수량·지급/저장·확인 범위](implementation/2026-12-09-korean-submarine-reinforcement-port.md)와 [선택 입력](upstream/hok-submarines-100-20261209/README.md)을 읽는다. 세 파일은 공통 manifest 밖의 직접 정의이며 `upstream_submarine_update.py`·`hok_submarine_update_lock.json`이 December 선행 뒤의 정확한100척 후속·역변환·원장3행을 소유한다. 기존16출력의 잠금·source·선조를 바꾸지 않는다. eligible/granted·일반/중견국/강대국×MTG/legacy·모항848·RT56공유 장비는 유지하며 조립 manifest·baseline·다른 후속 계층은 그대로다.
+
 **2026-12-06 만주 영어 설명 후속:** 만주 후속24설명이나 생성·역변환·원장을 수정/검증하기 전에 [명시 승인 범위와 소유권 기록](implementation/2026-12-06-manchurian-english-alignment.md) 및 [선택 입력](upstream/hok-english-manchurian-alignment-20261206/README.md)을 읽는다. `english_manchurian_alignment.py`·별도 lock은 영어 대상 주 suffix만 제거하는 정확한 말단 후속이며 기존2조각→1출력·원장1행을 소유한다. 과거 source/lock·한국어·실제 주 조건은 유지한다.
 
 **Yamato 한 키 후속:** `KOR_revenge_yimjin_desc`를 수정·재생성·검증하기 전에 [별도 영어 의미 검토](implementation/2026-12-06-yamato-english-review.md)를 함께 읽는다. 기존 r1 prose 잠금/영어 source를 교체하지 않고 `english_prose_review.py`·`hok_english_prose_review_lock.json`이 최종 한 키와 같은 편집 조각의 후속을 소유한다.

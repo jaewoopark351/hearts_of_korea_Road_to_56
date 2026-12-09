@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "purpose": "Donor-aligned editing correspondence for every pre-refactor runtime file; not a gameplay or release verification report.",
   "baseline": {
     "head": "9eac565f9bc8b9be2a79aec4dafc014c5ca90288",
@@ -79321,7 +79321,9 @@
       "editable_source": {
         "kind": "manifest_parts",
         "manifest": "src/runtime_manifest.json",
-        "output": "localisation/english/korea_event_l_english.yml"
+        "output": "localisation/english/korea_event_l_english.yml",
+        "successor_entrypoint": "tools/upstream_submarine_lore.py",
+        "successor_lock": "tools/hok_submarine_lore_lock.json"
       },
       "prior_writer": {
         "owner": "focus",
@@ -79372,9 +79374,21 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating country_events, news_events",
+      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating country_events, news_events; 2026-12-09 one-key bilingual naval procurement narrative; existing prose and historical baselines retained.",
       "donor_edit_mode": "generated",
-      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path."
+      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path.",
+      "current_content_update": {
+        "date": "2026-12-09",
+        "update_id": "submarine-procurement-narrative",
+        "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
+        "source_kind": "reviewed-commit-snapshot",
+        "record": "docs/implementation/2026-12-09-korean-submarine-lore-port.md",
+        "lock": "tools/hok_submarine_lore_lock.json",
+        "entrypoint": "tools/upstream_submarine_lore.py",
+        "historical_baseline_preserved": true,
+        "scope": "One naval event description per language, four existing fragments and two outputs; gameplay and the hundred-submarine fleet retained."
+      },
+      "output_sha256": "84047f78212f29fc63fc22c1e3442aea0db77c8a50eaf76e32930e94bf1a30b4"
     },
     {
       "original_path": "localisation/english/korea_focus_l_english.yml",
@@ -82774,7 +82788,9 @@
       "editable_source": {
         "kind": "manifest_parts",
         "manifest": "src/runtime_manifest.json",
-        "output": "localisation/korean/korea_event_l_korean.yml"
+        "output": "localisation/korean/korea_event_l_korean.yml",
+        "successor_entrypoint": "tools/upstream_submarine_lore.py",
+        "successor_lock": "tools/hok_submarine_lore_lock.json"
       },
       "prior_writer": {
         "owner": "native",
@@ -82806,9 +82822,21 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating country_events, news_events",
+      "reason": "Paired language channels; share only identical fragments and preserve existing language content, exact path and bytes while separating country_events, news_events; 2026-12-09 one-key bilingual naval procurement narrative; existing prose and historical baselines retained.",
       "donor_edit_mode": "generated",
-      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path."
+      "compatibility_difference": "Retain separate English/Korean values; shared donor body roles are materialized under each language-specific source path.",
+      "current_content_update": {
+        "date": "2026-12-09",
+        "update_id": "submarine-procurement-narrative",
+        "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
+        "source_kind": "reviewed-commit-snapshot",
+        "record": "docs/implementation/2026-12-09-korean-submarine-lore-port.md",
+        "lock": "tools/hok_submarine_lore_lock.json",
+        "entrypoint": "tools/upstream_submarine_lore.py",
+        "historical_baseline_preserved": true,
+        "scope": "One naval event description per language, four existing fragments and two outputs; gameplay and the hundred-submarine fleet retained."
+      },
+      "output_sha256": "b753df2af8b2c4c39f6786e16f5bd429c7dcb8f16ccecff37134adaccde0229f"
     },
     {
       "original_path": "localisation/korean/korea_focus_l_korean.yml",
@@ -85764,8 +85792,12 @@
         "paths": [
           "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
         ],
-        "verification_entrypoint": "tools/upstream_december_update.py",
-        "lock": "tools/hok_december_update_lock.json"
+        "verification_entrypoint": "tools/upstream_submarine_update.py",
+        "lock": "tools/hok_submarine_update_lock.json",
+        "historical_verification": {
+          "entrypoint": "tools/upstream_december_update.py",
+          "lock": "tools/hok_december_update_lock.json"
+        }
       },
       "donor_reference": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
       "donor_editable_source": {
@@ -85775,19 +85807,33 @@
         ]
       },
       "current_content_update": {
-        "date": "2026-12-05",
-        "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+        "date": "2026-12-09",
+        "update_id": "hundred-submarine-reinforcements",
+        "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
         "includes_uncommitted_sources": true,
-        "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
-        "lock": "tools/hok_december_update_lock.json",
-        "entrypoint": "tools/upstream_december_update.py",
-        "historical_baseline_preserved": true
+        "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+        "lock": "tools/hok_submarine_update_lock.json",
+        "entrypoint": "tools/upstream_submarine_update.py",
+        "historical_baseline_preserved": true,
+        "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
       },
-      "donor_sha256": "28b32a99e026acf2c0f15eca5b50932b54a79f081364cc5a829dc076ec591894",
-      "output_sha256": "62765d2dbec6b6e934131c7d444bb3d05f26f8d95625a5da1fdf471c65a83b5c",
+      "donor_sha256": "c95b8c2204623504a99928eada08bdd4c82c7a96a70dc5706950159601d113a2",
+      "output_sha256": "aadbc16030a0a1b153ef2765beffc5e366e9e9032665c4d099a531def5b5be92",
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately."
+      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately.; 2026-12-09 selected hundred-submarine successor; old source pins retained.",
+      "content_update_history": [
+        {
+          "date": "2026-12-05",
+          "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
+          "lock": "tools/hok_december_update_lock.json",
+          "entrypoint": "tools/upstream_december_update.py",
+          "historical_baseline_preserved": true
+        }
+      ],
+      "previous_donor_sha256": "28b32a99e026acf2c0f15eca5b50932b54a79f081364cc5a829dc076ec591894"
     },
     {
       "original_path": "common/on_actions/HOK_KOR_starting_navy_on_actions.txt",
@@ -85836,8 +85882,12 @@
         "paths": [
           "history/units/HOK_KOR_starting_submarines_mtg.txt"
         ],
-        "verification_entrypoint": "tools/upstream_december_update.py",
-        "lock": "tools/hok_december_update_lock.json"
+        "verification_entrypoint": "tools/upstream_submarine_update.py",
+        "lock": "tools/hok_submarine_update_lock.json",
+        "historical_verification": {
+          "entrypoint": "tools/upstream_december_update.py",
+          "lock": "tools/hok_december_update_lock.json"
+        }
       },
       "donor_reference": "history/units/HOK_KOR_starting_submarines_mtg.txt",
       "donor_editable_source": {
@@ -85847,19 +85897,33 @@
         ]
       },
       "current_content_update": {
-        "date": "2026-12-05",
-        "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+        "date": "2026-12-09",
+        "update_id": "hundred-submarine-reinforcements",
+        "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
         "includes_uncommitted_sources": true,
-        "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
-        "lock": "tools/hok_december_update_lock.json",
-        "entrypoint": "tools/upstream_december_update.py",
-        "historical_baseline_preserved": true
+        "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+        "lock": "tools/hok_submarine_update_lock.json",
+        "entrypoint": "tools/upstream_submarine_update.py",
+        "historical_baseline_preserved": true,
+        "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
       },
-      "donor_sha256": "8b0072d27813ddf62ac017e5beb6a55b717a8da08065d7aa1485ad5a6fc0c8c3",
-      "output_sha256": "6b0796099c0e2c067f567dd93bcb053f093deffe32145d8897b4705d3a310d78",
+      "donor_sha256": "5edbeba69b40f430bb5d3cf57a497d84f32d80f0f396766a6f1a68df102b3c32",
+      "output_sha256": "66c500b42859eb55ad7d50998c1a173b7829befef8ce04743bee52a17c67670c",
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately."
+      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately.; 2026-12-09 selected hundred-submarine successor; old source pins retained.",
+      "content_update_history": [
+        {
+          "date": "2026-12-05",
+          "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
+          "lock": "tools/hok_december_update_lock.json",
+          "entrypoint": "tools/upstream_december_update.py",
+          "historical_baseline_preserved": true
+        }
+      ],
+      "previous_donor_sha256": "8b0072d27813ddf62ac017e5beb6a55b717a8da08065d7aa1485ad5a6fc0c8c3"
     },
     {
       "original_path": "history/units/HOK_KOR_starting_submarines_legacy.txt",
@@ -85872,8 +85936,12 @@
         "paths": [
           "history/units/HOK_KOR_starting_submarines_legacy.txt"
         ],
-        "verification_entrypoint": "tools/upstream_december_update.py",
-        "lock": "tools/hok_december_update_lock.json"
+        "verification_entrypoint": "tools/upstream_submarine_update.py",
+        "lock": "tools/hok_submarine_update_lock.json",
+        "historical_verification": {
+          "entrypoint": "tools/upstream_december_update.py",
+          "lock": "tools/hok_december_update_lock.json"
+        }
       },
       "donor_reference": "history/units/HOK_KOR_starting_submarines_legacy.txt",
       "donor_editable_source": {
@@ -85883,19 +85951,33 @@
         ]
       },
       "current_content_update": {
-        "date": "2026-12-05",
-        "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+        "date": "2026-12-09",
+        "update_id": "hundred-submarine-reinforcements",
+        "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
         "includes_uncommitted_sources": true,
-        "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
-        "lock": "tools/hok_december_update_lock.json",
-        "entrypoint": "tools/upstream_december_update.py",
-        "historical_baseline_preserved": true
+        "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+        "lock": "tools/hok_submarine_update_lock.json",
+        "entrypoint": "tools/upstream_submarine_update.py",
+        "historical_baseline_preserved": true,
+        "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
       },
-      "donor_sha256": "428f045c804650aa2666b4e16c8af8d4b94dcd194f3814eaabcc66946488a0f4",
-      "output_sha256": "e9f57b67c4a30e86679b29f3c0b9125c050773b71c93b0f4c314b7721df79ed8",
+      "donor_sha256": "eaf90aec5c972686ada39470c2f8b13588d32396faf7bf8e5bfb3d756e51571a",
+      "output_sha256": "41d52675c5eac2da995fe25b23c0dfd46d48838870444f0a2f52fe7a7b73c710",
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately."
+      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately.; 2026-12-09 selected hundred-submarine successor; old source pins retained.",
+      "content_update_history": [
+        {
+          "date": "2026-12-05",
+          "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
+          "lock": "tools/hok_december_update_lock.json",
+          "entrypoint": "tools/upstream_december_update.py",
+          "historical_baseline_preserved": true
+        }
+      ],
+      "previous_donor_sha256": "428f045c804650aa2666b4e16c8af8d4b94dcd194f3814eaabcc66946488a0f4"
     },
     {
       "original_path": "common/ideas/HOK_KOR_political_mobilization__001_HOK_KOR_yeo_worker_peasant_mandate.txt",
@@ -165155,28 +165237,28 @@
         "kind": "scripted_effect",
         "id": "HOK_KOR_add_starting_submarines",
         "definition_type": "scripted_effect",
-        "occurrence": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt:246-1442",
+        "occurrence": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt:391-1587",
         "compat_original_paths": [
           "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
         ],
         "compat_runtime_output": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
         "compat_runtime_span": [
-          246,
-          1442
+          391,
+          1587
         ],
         "compat_editable": {
           "kind": "reviewed_direct_source",
           "paths": [
             "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
           ],
-          "verification_entrypoint": "tools/upstream_december_update.py"
+          "verification_entrypoint": "tools/upstream_submarine_update.py"
         },
         "donor_candidates": [
           {
             "runtime_output": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
             "runtime_span": [
-              124,
-              1320
+              269,
+              1465
             ],
             "definition_type": "scripted_effect",
             "editable": {
@@ -165188,7 +165270,41 @@
           }
         ],
         "status": "same_editable_location",
-        "reason": "Selected December working-tree definition; same stable ID/location, adaptation and behavior reviewed separately."
+        "reason": "Selected December working-tree definition; same stable ID/location, adaptation and behavior reviewed separately.",
+        "historical_content_location": {
+          "occurrence": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt:246-1442",
+          "compat_runtime_span": [
+            246,
+            1442
+          ],
+          "donor_candidates": [
+            {
+              "runtime_output": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
+              "runtime_span": [
+                124,
+                1320
+              ],
+              "definition_type": "scripted_effect",
+              "editable": {
+                "kind": "native_or_retained_definitions",
+                "paths": [
+                  "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
+                ]
+              }
+            }
+          ]
+        },
+        "current_content_update": {
+          "date": "2026-12-09",
+          "update_id": "hundred-submarine-reinforcements",
+          "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+          "lock": "tools/hok_submarine_update_lock.json",
+          "entrypoint": "tools/upstream_submarine_update.py",
+          "historical_baseline_preserved": true,
+          "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
+        }
       },
       {
         "kind": "scripted_effect",
@@ -167290,6 +167406,28 @@
       "lock": "tools/hok_english_manchurian_alignment_lock.json",
       "scope": "Explicitly authorised removal of target-state guidance from 24 English descriptions only; Korean and actual regional conditions retained.",
       "historical_sources_preserved": true
+    },
+    {
+      "date": "2026-12-09",
+      "update_id": "hundred-submarine-reinforcements",
+      "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
+      "includes_uncommitted_sources": true,
+      "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+      "lock": "tools/hok_submarine_update_lock.json",
+      "entrypoint": "tools/upstream_submarine_update.py",
+      "historical_baseline_preserved": true,
+      "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
+    },
+    {
+      "date": "2026-12-09",
+      "update_id": "submarine-procurement-narrative",
+      "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
+      "source_kind": "reviewed-commit-snapshot",
+      "record": "docs/implementation/2026-12-09-korean-submarine-lore-port.md",
+      "lock": "tools/hok_submarine_lore_lock.json",
+      "entrypoint": "tools/upstream_submarine_lore.py",
+      "historical_baseline_preserved": true,
+      "scope": "One naval event description per language, four existing fragments and two outputs; gameplay and the hundred-submarine fleet retained."
     }
   ]
 }

@@ -19,6 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_COMPAT_REMOTE_FILE_ID = "3796816200"
 
 GENERATOR_CHECKS = (
+    #20261209_kpopmodder: Check the one-key bilingual naval narrative before exact historical ancestor checks.
+    ("Korean submarine procurement narrative", "upstream_submarine_lore.py", "--check"),
+    ("Korean submarine narrative provenance", "upstream_submarine_lore.py", "--ledger-check"),
+    #20261209_kpopmodder: Prove the raw hundred-submarine successor and scoped provenance before historical checks.
+    ("Korean hundred-submarine reinforcements", "upstream_submarine_update.py", "--check"),
+    ("Korean submarine reinforcement provenance", "upstream_submarine_update.py", "--ledger-check"),
     #20261206_kpopmodder: Check the explicitly authorised 24-description English successor independently of earlier language contracts.
     ("Manchurian English text alignment", "english_manchurian_alignment.py", "--check"),
     ("Manchurian English text provenance", "english_manchurian_alignment.py", "--ledger-check"),

@@ -7044,5 +7044,53 @@
         "current_bytes": 11743
       }
     ]
+  },
+  "submarine_reinforcement_20261209": {
+    "role": "Terminal exact three-file hundred-submarine successor; prior source pins, delivery and shared host equipment retained.",
+    "implementation": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+    "lock": "tools/hok_submarine_update_lock.json",
+    "source_capsule": "docs/upstream/hok-submarines-100-20261209",
+    "standalone_entry": "tools/upstream_submarine_update.py",
+    "sources": [
+      {
+        "path": "tools/upstream_submarine_update.py",
+        "current_sha256": "c3d9df1da10d1aa667af23af7debc08987323ab5db0bf3526d1a5f0954a79b9f",
+        "current_bytes": 11862
+      },
+      {
+        "path": "tools/english_manchurian_alignment.py",
+        "current_sha256": "23858eac47e305ed10855e0eefc2d7eeb9b7154fc1c18ba37fe12bb1cdf524da",
+        "current_bytes": 10558
+      },
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "12af33b27b2e0281b91e75d3be1e449a8e808627cdf68afc687f86edb939ff2f",
+        "current_bytes": 13162
+      }
+    ]
+  },
+  "submarine_procurement_lore_20261209": {
+    "role": "Terminal one-key bilingual naval procurement narrative; earlier output contracts, separate language prose and gameplay retained.",
+    "implementation": "docs/implementation/2026-12-09-korean-submarine-lore-port.md",
+    "lock": "tools/hok_submarine_lore_lock.json",
+    "source_capsule": "docs/upstream/hok-submarine-lore-20261209",
+    "standalone_entry": "tools/upstream_submarine_lore.py",
+    "sources": [
+      {
+        "path": "tools/upstream_submarine_lore.py",
+        "current_sha256": "6b278a504c8970bf717633653eb44e8a99cff1f90802a30ed4da8790816ffec9",
+        "current_bytes": 14625
+      },
+      {
+        "path": "tools/upstream_submarine_update.py",
+        "current_sha256": "92487494633848bafff06dff7e40f90ce6fdcb5d0e72826ff008d66d0c5b7b16",
+        "current_bytes": 12799
+      },
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "22109f032561c3a474e2b41e45c8793ca8b8e0734d4ed5cc1158b630a82f30d5",
+        "current_bytes": 13460
+      }
+    ]
   }
 }
