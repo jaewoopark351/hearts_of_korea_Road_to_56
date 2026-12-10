@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "purpose": "Donor-aligned editing correspondence for every pre-refactor runtime file; not a gameplay or release verification report.",
   "baseline": {
     "head": "9eac565f9bc8b9be2a79aec4dafc014c5ca90288",
@@ -70953,7 +70953,9 @@
       "editable_source": {
         "kind": "manifest_parts",
         "manifest": "src/runtime_manifest.json",
-        "output": "history/countries/KOR - Korea.txt"
+        "output": "history/countries/KOR - Korea.txt",
+        "verification_entrypoint": "tools/upstream_submarine_history.py",
+        "lock": "tools/hok_submarine_history_lock.json"
       },
       "prior_writer": {
         "owner": "commanders",
@@ -71004,7 +71006,7 @@
       ],
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Exact generated predecessor/final-output contract: commanders; tools/upstream_commanders.py; 2026-12-05 selected HOK arsenal/submarine successor; historical refactor baselines retained.",
+      "reason": "Exact generated predecessor/final-output contract: commanders; tools/upstream_commanders.py; 2026-12-05 selected HOK arsenal/submarine successor; historical refactor baselines retained.; 2026-12-10 technology/design history migration; fleet, guards and historical baselines retained.",
       "source_units": [
         "capital",
         "persistent_initialization",
@@ -71017,14 +71019,33 @@
       ],
       "donor_edit_mode": "generated",
       "current_content_update": {
-        "date": "2026-12-05",
-        "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+        "date": "2026-12-10",
+        "update_id": "starting-submarine-history-migration",
+        "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
         "includes_uncommitted_sources": true,
-        "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
-        "lock": "tools/hok_december_update_lock.json",
-        "entrypoint": "tools/upstream_december_update.py",
-        "historical_baseline_preserved": true
-      }
+        "record": "docs/implementation/2026-12-10-korean-submarine-history-port.md",
+        "lock": "tools/hok_submarine_history_lock.json",
+        "entrypoint": "tools/upstream_submarine_history.py",
+        "historical_baseline_preserved": true,
+        "scope": "Move existing DLC-specific reinforcement technologies and designs to country history; two outputs and two editable fragments; fleet and delivery guards retained.",
+        "editable_parts": [
+          "src/runtime/core/history/countries/KOR - Korea/006_technology_and_doctrines.part",
+          "src/runtime/core/history/countries/KOR - Korea/008_starting_resources_and_state.part"
+        ]
+      },
+      "content_update_history": [
+        {
+          "date": "2026-12-05",
+          "source_commit": "9346b3588ff1b08e1a57b1d392ce078ad6110933",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-05-hok-december-update-port.md",
+          "lock": "tools/hok_december_update_lock.json",
+          "entrypoint": "tools/upstream_december_update.py",
+          "historical_baseline_preserved": true
+        }
+      ],
+      "output_sha256": "a99ff8178ae9f61e94df128ebecaec37f0971bbccb55a1912e663bf60f52061f",
+      "donor_sha256": "fb4a26ec84df799941187e9c194f15afece78a429f2c4ee2aaeac1ad61db1294"
     },
     {
       "original_path": "history/countries/RKY - Ryukyu.txt",
@@ -85792,11 +85813,15 @@
         "paths": [
           "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
         ],
-        "verification_entrypoint": "tools/upstream_submarine_update.py",
-        "lock": "tools/hok_submarine_update_lock.json",
+        "verification_entrypoint": "tools/upstream_submarine_history.py",
+        "lock": "tools/hok_submarine_history_lock.json",
         "historical_verification": {
-          "entrypoint": "tools/upstream_december_update.py",
-          "lock": "tools/hok_december_update_lock.json"
+          "entrypoint": "tools/upstream_submarine_update.py",
+          "lock": "tools/hok_submarine_update_lock.json",
+          "earlier": {
+            "entrypoint": "tools/upstream_december_update.py",
+            "lock": "tools/hok_december_update_lock.json"
+          }
         }
       },
       "donor_reference": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
@@ -85807,21 +85832,21 @@
         ]
       },
       "current_content_update": {
-        "date": "2026-12-09",
-        "update_id": "hundred-submarine-reinforcements",
-        "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
+        "date": "2026-12-10",
+        "update_id": "starting-submarine-history-migration",
+        "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
         "includes_uncommitted_sources": true,
-        "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
-        "lock": "tools/hok_submarine_update_lock.json",
-        "entrypoint": "tools/upstream_submarine_update.py",
+        "record": "docs/implementation/2026-12-10-korean-submarine-history-port.md",
+        "lock": "tools/hok_submarine_history_lock.json",
+        "entrypoint": "tools/upstream_submarine_history.py",
         "historical_baseline_preserved": true,
-        "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
+        "scope": "Move existing DLC-specific reinforcement technologies and designs to country history; two outputs and two editable fragments; fleet and delivery guards retained."
       },
-      "donor_sha256": "c95b8c2204623504a99928eada08bdd4c82c7a96a70dc5706950159601d113a2",
-      "output_sha256": "aadbc16030a0a1b153ef2765beffc5e366e9e9032665c4d099a531def5b5be92",
+      "donor_sha256": "843a57d18af54fe8c50a1edb7e950b4ae60c84bebadac448224d24590ffdae87",
+      "output_sha256": "997bc78a7d3093ccdf0234ba20d79a13f68fe1c83c9b0114f8ef346d29f6deea",
       "treatment": "changed",
       "implementation_status": "applied",
-      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately.; 2026-12-09 selected hundred-submarine successor; old source pins retained.",
+      "reason": "Selected HOK December working-tree input; Korean mapping/English adaptation and source/output pins recorded separately.; 2026-12-09 selected hundred-submarine successor; old source pins retained.; 2026-12-10 technology/design history migration; fleet, guards and historical baselines retained.",
       "content_update_history": [
         {
           "date": "2026-12-05",
@@ -85831,9 +85856,23 @@
           "lock": "tools/hok_december_update_lock.json",
           "entrypoint": "tools/upstream_december_update.py",
           "historical_baseline_preserved": true
+        },
+        {
+          "date": "2026-12-09",
+          "update_id": "hundred-submarine-reinforcements",
+          "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
+          "includes_uncommitted_sources": true,
+          "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+          "lock": "tools/hok_submarine_update_lock.json",
+          "entrypoint": "tools/upstream_submarine_update.py",
+          "historical_baseline_preserved": true,
+          "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained.",
+          "donor_sha256": "c95b8c2204623504a99928eada08bdd4c82c7a96a70dc5706950159601d113a2",
+          "output_sha256": "aadbc16030a0a1b153ef2765beffc5e366e9e9032665c4d099a531def5b5be92",
+          "previous_donor_sha256": "28b32a99e026acf2c0f15eca5b50932b54a79f081364cc5a829dc076ec591894"
         }
       ],
-      "previous_donor_sha256": "28b32a99e026acf2c0f15eca5b50932b54a79f081364cc5a829dc076ec591894"
+      "previous_donor_sha256": "c95b8c2204623504a99928eada08bdd4c82c7a96a70dc5706950159601d113a2"
     },
     {
       "original_path": "common/on_actions/HOK_KOR_starting_navy_on_actions.txt",
@@ -165237,28 +165276,29 @@
         "kind": "scripted_effect",
         "id": "HOK_KOR_add_starting_submarines",
         "definition_type": "scripted_effect",
-        "occurrence": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt:391-1587",
+        "occurrence": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt:391-1043",
         "compat_original_paths": [
           "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
         ],
         "compat_runtime_output": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
         "compat_runtime_span": [
           391,
-          1587
+          1043
         ],
         "compat_editable": {
           "kind": "reviewed_direct_source",
           "paths": [
             "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
           ],
-          "verification_entrypoint": "tools/upstream_submarine_update.py"
+          "verification_entrypoint": "tools/upstream_submarine_history.py",
+          "lock": "tools/hok_submarine_history_lock.json"
         },
         "donor_candidates": [
           {
             "runtime_output": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
             "runtime_span": [
               269,
-              1465
+              921
             ],
             "definition_type": "scripted_effect",
             "editable": {
@@ -165270,7 +165310,7 @@
           }
         ],
         "status": "same_editable_location",
-        "reason": "Selected December working-tree definition; same stable ID/location, adaptation and behavior reviewed separately.",
+        "reason": "Selected December working-tree definition; same stable ID/location, adaptation and behavior reviewed separately.; 2026-12-10 deployment-only helper; technologies and variants now owned by country-history parts006/008.",
         "historical_content_location": {
           "occurrence": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt:246-1442",
           "compat_runtime_span": [
@@ -165295,16 +165335,54 @@
           ]
         },
         "current_content_update": {
-          "date": "2026-12-09",
-          "update_id": "hundred-submarine-reinforcements",
-          "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
+          "date": "2026-12-10",
+          "update_id": "starting-submarine-history-migration",
+          "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
           "includes_uncommitted_sources": true,
-          "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
-          "lock": "tools/hok_submarine_update_lock.json",
-          "entrypoint": "tools/upstream_submarine_update.py",
+          "record": "docs/implementation/2026-12-10-korean-submarine-history-port.md",
+          "lock": "tools/hok_submarine_history_lock.json",
+          "entrypoint": "tools/upstream_submarine_history.py",
           "historical_baseline_preserved": true,
-          "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
-        }
+          "scope": "Move existing DLC-specific reinforcement technologies and designs to country history; two outputs and two editable fragments; fleet and delivery guards retained."
+        },
+        "content_location_history": [
+          {
+            "occurrence": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt:391-1587",
+            "compat_runtime_span": [
+              391,
+              1587
+            ],
+            "donor_candidates": [
+              {
+                "runtime_output": "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt",
+                "runtime_span": [
+                  269,
+                  1465
+                ],
+                "definition_type": "scripted_effect",
+                "editable": {
+                  "kind": "native_or_retained_definitions",
+                  "paths": [
+                    "common/scripted_effects/HOK_KOR_starting_submarines_effects.txt"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "content_update_history": [
+          {
+            "date": "2026-12-09",
+            "update_id": "hundred-submarine-reinforcements",
+            "source_commit": "c196e2478f3b87a9fba388e1de237ad531fbf468",
+            "includes_uncommitted_sources": true,
+            "record": "docs/implementation/2026-12-09-korean-submarine-reinforcement-port.md",
+            "lock": "tools/hok_submarine_update_lock.json",
+            "entrypoint": "tools/upstream_submarine_update.py",
+            "historical_baseline_preserved": true,
+            "scope": "Two hundred-boat OOBs (five twenty-boat task forces each) and effect comment only; delivery and equipment retained."
+          }
+        ]
       },
       {
         "kind": "scripted_effect",
@@ -167428,6 +167506,17 @@
       "entrypoint": "tools/upstream_submarine_lore.py",
       "historical_baseline_preserved": true,
       "scope": "One naval event description per language, four existing fragments and two outputs; gameplay and the hundred-submarine fleet retained."
+    },
+    {
+      "date": "2026-12-10",
+      "update_id": "starting-submarine-history-migration",
+      "source_commit": "8847671d58b9f40c46fd43b2cdaa6147b306d3a2",
+      "includes_uncommitted_sources": true,
+      "record": "docs/implementation/2026-12-10-korean-submarine-history-port.md",
+      "lock": "tools/hok_submarine_history_lock.json",
+      "entrypoint": "tools/upstream_submarine_history.py",
+      "historical_baseline_preserved": true,
+      "scope": "Move existing DLC-specific reinforcement technologies and designs to country history; two outputs and two editable fragments; fleet and delivery guards retained."
     }
   ]
 }

@@ -175,6 +175,9 @@ def build_outputs() -> dict[str, bytes]:
 
 
 def historical_bytes(relative: str | Path, data: bytes) -> bytes:
+    #20261210_kpopmodder: Reverse the exact history-registration successor before checking the unchanged narrative ancestry.
+    from upstream_submarine_history import historical_bytes as history_historical
+    data = history_historical(relative, data)
     name = name_of(relative)
     if name in OUTPUTS and sha(data) == lock()['outputs'][name]['sha256']:
         if data != build_outputs()[name]:
@@ -184,17 +187,18 @@ def historical_bytes(relative: str | Path, data: bytes) -> bytes:
 
 
 def finalize_one(relative: str | Path, data: bytes) -> bytes:
+    from upstream_submarine_history import finalize_one as history_finalize
     name = name_of(relative)
     if name not in OUTPUTS:
-        return data
+        return history_finalize(relative, data)
     expected = build_outputs()[name]
     if data not in (frozen(lock()['outputs'][name]['before']), expected):
         raise ValueError('Unreviewed submarine lore predecessor: ' + name)
-    return expected
+    return history_finalize(relative, expected)
 
 
 @lru_cache(maxsize=1)
-def expected_ledger() -> bytes:
+def original_expected_ledger() -> bytes:
     config = lock()
     baseline = frozen(config['ledger_before'])
     outputs = build_outputs()
@@ -228,14 +232,24 @@ def expected_ledger() -> bytes:
 
 
 def historical_ledger_bytes(data: bytes) -> bytes:
-    return frozen(lock()['ledger_before']) if data == expected_ledger() else data
+    from upstream_submarine_history import historical_ledger_bytes as history_historical_ledger
+    data = history_historical_ledger(data)
+    return frozen(lock()['ledger_before']) if data == original_expected_ledger() else data
+
+
+def expected_ledger() -> bytes:
+    from upstream_submarine_history import ledger_bytes as history_ledger
+    return history_ledger(original_expected_ledger())
 
 
 def ledger_bytes(data: bytes) -> bytes:
-    expected = expected_ledger()
+    #20261210_kpopmodder: Keep the two history-registration rows through all earlier provenance chains.
+    from upstream_submarine_history import historical_ledger_bytes as history_historical_ledger, ledger_bytes as history_ledger
+    data = history_historical_ledger(data)
+    expected = original_expected_ledger()
     if data not in (frozen(lock()['ledger_before']), expected):
         raise ValueError('Submarine lore refuses unrelated provenance changes')
-    return expected
+    return history_ledger(expected)
 
 
 def apply_sources() -> int:

@@ -145,10 +145,11 @@ def historical_bytes(relative: str | Path, data: bytes) -> bytes:
 
 
 def finalize_one(relative: str | Path, data: bytes) -> bytes:
-    from upstream_submarine_lore import finalize_one as lore_finalize
+    from upstream_submarine_lore import finalize_one as lore_finalize, historical_bytes as lore_historical
     name = name_of(relative)
     if name not in PATHS:
         return lore_finalize(relative, data)
+    data = lore_historical(relative, data)
     expected = build_outputs()[name]
     if data not in (frozen(lock()['outputs'][name]['before']), expected):
         raise ValueError('Unreviewed submarine successor predecessor: ' + name)
@@ -212,20 +213,24 @@ def ledger_bytes(data: bytes) -> bytes:
 
 
 def preflight() -> list[tuple[Path, bytes]]:
+    #20261210_kpopmodder: Earlier writers must preserve the exact later history registration.
+    from upstream_submarine_lore import finalize_one as lore_finalize, historical_bytes as lore_historical
     pending = []
     for name, expected in build_outputs().items():
         path = checked_path(ROOT, name)
         current = path.read_bytes()
-        if current not in (frozen(lock()['outputs'][name]['before']), expected):
+        if lore_historical(name, current) not in (frozen(lock()['outputs'][name]['before']), expected):
             raise ValueError('Independently changed submarine runtime: ' + name)
+        expected = lore_finalize(name, expected)
         if current != expected:
             pending.append((path, expected))
     return pending
 
 
 def verify_runtime() -> None:
+    from upstream_submarine_lore import historical_bytes as lore_historical
     for name, expected in build_outputs().items():
-        if checked_path(ROOT, name).read_bytes() != expected:
+        if lore_historical(name, checked_path(ROOT, name).read_bytes()) != expected:
             raise ValueError('Submarine successor runtime is stale: ' + name)
 
 

@@ -1,0 +1,182 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 02 036 armed forces without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_02_036_armed_forces = {
+	#CREATE MORE UNITS FOR KOREA
+	division_template = {
+		name = "Gigap-Sadan" 	
+		division_names_group = KOR_ARM_01
+
+		regiments = {
+			light_armor = { x = 0 y = 0 }		
+			light_armor = { x = 0 y = 1 }						
+			light_armor = { x = 1 y = 0 }		
+			light_armor = { x = 1 y = 1 }
+			motorized = { x = 2 y = 0 }			
+			motorized = { x = 2 y = 1 }
+			motorized = { x = 2 y = 2 }
+		}
+		support = {
+			engineer = { x = 0 y = 0 }
+		}
+	}
+	division_template = {
+		name = "Sanak-Sadan"
+		priority = 1
+		division_names_group = KOR_MNT_01
+		regiments = {
+			mountaineers = { x = 0 y = 0 }
+			mountaineers = { x = 0 y = 1 }
+			mountaineers = { x = 0 y = 2 }
+
+			mountaineers = { x = 1 y = 0 }
+			mountaineers = { x = 1 y = 1 }
+			mountaineers = { x = 1 y = 2 }
+
+			mountaineers = { x = 2 y = 0 }
+			mountaineers = { x = 2 y = 1 }
+			mountaineers = { x = 2 y = 2 }
+		}
+		support = {      		
+			artillery = { x = 0 y = 0 }
+			engineer = { x = 0 y = 1 }
+			recon = { x = 0 y = 2 }
+		}
+	}
+
+	525 = {	#Gyeonggi
+		create_unit = { division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	#20261107_kpopmodder: Retain this regional bonus once in the original-ID successor; do not duplicate the option budget.
+	527 = {	#Pyeongan
+		create_unit = { division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	#20261107_kpopmodder: Retain this regional bonus once in the original-ID successor; do not duplicate the option budget.
+	1083 = {	#Hwanghae
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	#20261107_kpopmodder: Retain this regional bonus once in the original-ID successor; do not duplicate the option budget.
+	1031 = {	#Chungcheong
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	#20261107_kpopmodder: Keep this original regional bonus once in Gyeongsangbuk; do not duplicate it for the new state.
+	1030 = {	#Gyeongsang
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	#20261107_kpopmodder: Retain this regional bonus once in the original-ID successor; do not duplicate the option budget.
+	1082 = { #Jeolla
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	1029 = { #Gangwon
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	#20261107_kpopmodder: Retain this regional bonus once in the original-ID successor; do not duplicate the option budget.
+	1028 = { #Hamgyeong
+		create_unit = { division = "division_template = \"Sanak-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Sanak-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	716 = {	#Yodong
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	745 = {	#Bisa
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	328 = {	#Buyeo
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	717 = {	#Bukgando
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+	}
+	714 = {	#Dumak-ru
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	761 = {	#Heung-an
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+	}
+	715 = {	#Yoryeong
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+	}
+	717 = {	#HoK legacy Yeonbyeon units; target successor
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	328 = {	#HoK legacy Seogando units; target successor
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+	}
+	714 = {	#HoK legacy Heuk-ha units; target successor
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+	}
+	610 = {	#Yeol-ha
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Bobyeong-Sadan\" start_experience_factor = 0.3" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+		create_unit = { division = "division_template = \"Gyeongbi-Yeodan\" start_experience_factor = 0.2 start_equipment_factor = 0.7" owner = KOR }
+	}
+
+
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		add_ideas = MTG_naval_treaty_adherent
+		load_oob = "gookppong_KOR_naval_mtg"
+
+		else = {
+			load_oob = "gookppong_KOR_naval_legacy"
+		}
+	}
+
+	#20261204_kpopmodder: Apply the shared fifty-submarine grant after the great-power OOB without a second grant.
+	HOK_KOR_add_starting_submarines = yes
+
+	if = {
+		limit = { has_dlc = "By Blood Alone" }
+		load_oob = "gookppong_KOR_air_bba"
+
+		else = {
+			load_oob = "gookppong_KOR_air_legacy"
+		}
+	}
+}

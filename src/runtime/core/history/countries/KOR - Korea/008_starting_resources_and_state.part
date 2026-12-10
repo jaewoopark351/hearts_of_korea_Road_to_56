@@ -146,6 +146,30 @@ if = {
 	}
 }
 
+#20261210_kpopmodder: Register reinforcement submarine designs in country history alongside starting ships.
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	create_equipment_variant = {
+		name = "Type VII-K Class 1936"
+		type = ship_hull_submarine_2
+		name_group = KOR_FISH
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_2
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = ship_torpedo_sub_2
+		}
+	}
+	else = {
+		create_equipment_variant = {
+			name = "Type VII-K Class 1936"
+			type = submarine_2
+			name_group = KOR_SS_HISTORICAL
+			parent_version = 0
+		}
+	}
+}
+
 if = {
 	limit = {
 		has_dlc = "By Blood Alone"

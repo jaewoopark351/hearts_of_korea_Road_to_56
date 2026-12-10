@@ -687,6 +687,11 @@ docs/upstream/hok-submarine-lore-20261209/** -text
 tools/upstream_submarine_lore.py text eol=lf
 tools/hok_submarine_lore_lock.json text eol=lf
 
+#20261210_kpopmodder: Preserve the selected history-registration inputs and exact successor bytes across checkouts.
+docs/upstream/hok-submarine-history-20261210/** -text
+tools/upstream_submarine_history.py text eol=lf
+tools/hok_submarine_history_lock.json text eol=lf
+
 #20261206_kpopmodder: Preserve the explicitly authorised 24-description English-only successor and its exact source inputs.
 docs/upstream/hok-english-manchurian-alignment-20261206/** -text
 tools/english_manchurian_alignment.py text eol=lf

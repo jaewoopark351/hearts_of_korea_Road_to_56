@@ -1,0 +1,20 @@
+#20261204_kpopmodder: Deploy fifty 1936 raiders in 20/20/10 task forces across fresh Korean starts with one-time delivery.
+#20261209_kpopmodder: The reinforcement OOB now supplies one hundred 1936 submarines in five twenty-boat task forces; retain one-time delivery.
+HOK_KOR_add_starting_submarines = {
+	if = {
+		limit = {
+			has_country_flag = HOK_KOR_starting_submarines_v1_eligible
+			NOT = { has_country_flag = HOK_KOR_starting_submarines_v1_granted }
+		}
+		#20261210_kpopmodder: Only deploy ships here; country history now supplies their technologies and designs.
+		if = {
+			limit = { has_dlc = "Man the Guns" }
+			load_oob = "HOK_KOR_starting_submarines_mtg"
+			else = {
+				#20261204_kpopmodder: Enable the same reproducible 1936 reinforcement in the non-modular navy.
+				load_oob = "HOK_KOR_starting_submarines_legacy"
+			}
+		}
+		set_country_flag = HOK_KOR_starting_submarines_v1_granted
+	}
+}
