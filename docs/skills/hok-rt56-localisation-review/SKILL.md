@@ -10,6 +10,7 @@ description: HOK×RT56의 현지화와 실제 표시 경로를 검토한다. 이
 ## 범위와 필요한 자료
 
 - 먼저 [AGENTS.md](../../../AGENTS.md)의 요청 모드와 8절을 읽고 [공통 검토 절차](../../../docs/HOK_CHANGE_COVERAGE_REVIEW.md)를 적용한다. 검토·문서 전용 요청은 코드·현지화 값 수정, 테스트·진단·게임 실행이나 설정 변경을 허용하지 않는다.
+- 실제 오류 로그나 표시 실패의 원인을 판정할 때는 [호환판 로그 검토 스킬](../hok-rt56-log-review/SKILL.md)을 함께 읽고, 공급 파일·원인·RT56 대조 실행 결과를 구분한다.
 - 언어 채널이나 번역 출처를 판단하기 전에 [ADR-0003](../../../docs/decisions/0003-localisation-contract.md)과 [영어 이식·주석 번역 기록](../../../docs/implementation/2026-10-20-english-localisation-import.md)을 읽는다. 날짜별 결과와 미결정 배포 의존성을 구분한다.
 - HOK와 RT56가 함께 정의하는 표시를 다루면 [한국 콘텐츠 소유권 ADR-0004](../../../docs/decisions/0004-hok-korean-content-priority.md)를 읽고 한국 노선과 공용/비한국 표시의 소유권을 구분한다.
 - 11월 국토개발·시민사회 표시나 연결 참조를 다루면 [ADR-0007](../../../docs/decisions/0007-november-content-integration.md)과 [후속 구현·검증 기록](../../../docs/implementation/2026-11-08-hok-upstream-content-port.md)을 읽는다. 과거 donor 화면과 후보 목록을 현재 포트 결과로 사용하지 않는다.

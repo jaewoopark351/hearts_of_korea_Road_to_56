@@ -24,6 +24,8 @@ Apply these rules at the start of every task and consult the detailed sections b
 
 | Read before this work | Required project document or skill |
 |---|---|
+| Reviewing runtime logs, attributing an error, or comparing a previous repair with a current run | [Compatibility log-review skill](docs/skills/hok-rt56-log-review/SKILL.md); consult [its adoption and scope record](docs/HOK_LOG_REVIEW_SKILL.md) when tracing the donor source or local adaptations. |
+| Editing runtime files, source fragments, or an assembly tool/manifest, or determining generated-file ownership | [Runtime source and editing guide](docs/HOK_RUNTIME_SOURCE_LAYOUT.md); identify the current editable inputs, owning source/lock and final successor before changing generated outputs. Preserve manifest order, existing engine paths and RT56 ownership. |
 | Adding or changing player-facing localisation or flag/variable display paths, or reviewing missing/incorrect tooltip text | [Compatibility localisation review skill](docs/skills/hok-rt56-localisation-review/SKILL.md) |
 | Adding or changing state/province references, aligning code after HOK or RT56 map changes, or reviewing geographic targets even without map edits | [Compatibility state-reference review skill](docs/skills/hok-rt56-state-reference-review/SKILL.md) |
 | Reviewing the affected callers/branches, deciding treatment, or reporting completion for either area above | [Change-coverage procedure and adoption provenance](docs/HOK_CHANGE_COVERAGE_REVIEW.md) |
@@ -702,6 +704,13 @@ Rules:
 - Remove or disable noisy temporary logging before release unless permanent observability is requested.
 
 Never claim a root cause merely because deleting content made an error disappear.
+
+### Test-session cleanup
+
+- After authorized HOI4 runtime testing, preserve the required logs and test saves in the registered external task directory, then close only the game instance and test-owned launcher/helper processes started for that session unless the user asked to leave them open. Identify those processes; preserve pre-existing user sessions and unrelated work. Review-only and documentation-only work does not authorize process control.
+- Verify that the test game processes have exited. If Steam tracked that session, also verify that HOI4 has left Running/Stopping and the normal Play button has returned. A closed window alone is insufficient; do not launch Steam solely for this check when it was not involved.
+- If Steam remains stuck after the test processes have exited, use its normal Stop action only for the identified test session. Restart Steam only within the authorized scope and after confirming that no other game, download or important operation will be interrupted; otherwise report the remaining state. Do not force-kill unrelated applications or infer permission to shut down or restart Windows.
+- After the test game exits, restore and verify only the temporary settings or mod selection whose modification was separately authorized under Section 14, using the recorded originals. Record process, Steam and restoration results and any unresolved cleanup. This procedure does not grant permission to change user data, launcher files, settings or playsets.
 
 ---
 

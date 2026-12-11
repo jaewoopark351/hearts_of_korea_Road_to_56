@@ -1,12 +1,14 @@
 # 문서 인덱스
 
+**2026-12-11 로그 검토·종료 지침:** 실행 로그를 검토하거나 오류를 귀속하기 전에 [호환판 로그 검토 스킬](skills/hok-rt56-log-review/SKILL.md)을 읽는다. 지침의 출처·RT56 적용 차이·문서 전용 확인 범위를 추적할 때 [도입 기록](HOK_LOG_REVIEW_SKILL.md)을 읽는다. AGENTS에 테스트 세션 종료 절차와 기존 [런타임 편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md)의 직접 필독 링크를 보강했으며, 이번 변경은 새 실행 검증 결과가 아니다.
+
 **2026-12-11 로컬 PNG 이력 제거:** 앞서 외부로 옮긴 원화345PNG를 로컬 과거 이력에서 제거하고 마지막 커밋을6426a0a2→720eaf2a로 재작성했다. 현재 로컬 commit ID·과거 ID 조회·백업 복원·동기화·후속 푸시를 검토하기 전에 [정확한 범위·매핑·보존 검사·원격 미반영 상태](implementation/2026-12-11-png-history-cleanup.md)를 읽는다. 게임 파일·미커밋 이관 작업과 외부 원화는 보존했다.
 
 **2026-12-11 원화 보관 위치 후속:** PNG345개·README1개를 새 외부 `sources/`로 이관한다. 관련 원화 가져오기·보관·재사용·용량 정리·소스 검사 전에 [실제 이전·검증 기록](implementation/2026-12-11-artwork-source-relocation.md), [현재 위치 안내](HOK_DEVELOPMENT_ARTIFACT_ARCHIVE.md), [로컬 보관 스킬](skills/hok-rt56-artwork-source-storage/SKILL.md)을 읽는다. 원래 내용 핀·완성DDS/GFX·게임플레이와 기존 세 cache는 유지한다.
 
 **2026-12-11 계속개발 AI 아이콘:** 중점207·정신116·결정51·분류11개의 전용 그림과 참조를 선택 이식한다. 해당 그림·sprite·편집 원본·생성·원장을 검토·변경·재생성·검증하기 전에 [로컬 구현·확인 범위](implementation/2026-12-11-continuation-ai-icons-port.md), [선택 입력·원화·prompt](upstream/hok-continuation-icons-20261211/README.md), [편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md)를 읽는다. 기존 공유 이미지·24개 유지·게임플레이는 보존하며 RT56 UI는 미검증이다.
 
-**2026-12-10 ?? ??? ????? ??:** ?? ?????? effect??? ????? ??? ?????????????? ?? [?? ????? ??](implementation/2026-12-10-korean-submarine-history-port.md), [?? ??](upstream/hok-submarine-history-20261210/README.md), [?? ??](HOK_RUNTIME_SOURCE_LAYOUT.md)? ???. ??8847671? ???5???? ???1936??? ?? ???? ???100??guard???????39lock? ????. ?? ?? ? ?? ?? ?? ?? ??? RT56 ?? UI??????? ?? ???.
+**2026-12-10 잠수함 시작 기술·설계 후속:** 시작 기술·초기 설계와 공용 증원 effect의 생성·소유권을 다루기 전에 [현재 구현·확인 범위](implementation/2026-12-10-korean-submarine-history-port.md), [선택 입력](upstream/hok-submarine-history-20261210/README.md), [편집 안내](HOK_RUNTIME_SOURCE_LAYOUT.md)를 읽는다. 당시 원본8847671의 미커밋5파일에서 선택한 변경을 반영했으며 기술·설계는 시작 history로 옮기고 기존100척·중복 guard·이전39lock은 유지했다. 이후 원본 이력 변경과 당시 출처를 구분하며, 이번 문서 복구는 RT56 실제 UI·새 게임 진행의 검증이 아니다.
 
 **2026-12-06 만주 영어 본문 정렬:** [24개 추가 안내 삭제의 명시 승인·후속 소유권·검증 기록](implementation/2026-12-06-manchurian-english-alignment.md)을 관련 설명·생성 계층을 수정하거나 재생성하기 전에 읽는다. 영어 suffix만 제거하며 한국어·실제 조건·남은 두 판별 차이는 유지한다.
 
