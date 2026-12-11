@@ -189892,5 +189892,21 @@
       "historical_feature_locations_preserved": true,
       "historical_feature_count_preserved": true
     }
-  ]
+  ],
+  "external_artwork_source_storage": {
+    "revision": "2026-12-11-artwork-relocation-v1",
+    "role": "active-external-artwork-source-inputs",
+    "record": "docs/implementation/2026-12-11-artwork-source-relocation.md",
+    "old_repository_prefix": "docs/upstream/hok-continuation-icons-20261211/source/src/artwork/HOK_CONTINUATION/ai_icon_rework/",
+    "external_root": "C:/hoi/test/hok-rt56-artwork-20261211-01/sources/",
+    "donor_relative_prefix": "src/artwork/HOK_CONTINUATION/ai_icon_rework/",
+    "files": 346,
+    "png_files": 345,
+    "bytes": 833907297,
+    "inventory_sha256": "9a11ff3645dbbc89a0065b6efced1fa5bbc81fdc36142933358b5363f5347425",
+    "owner": "tools/upstream_continuation_icons.py",
+    "lock": "tools/hok_continuation_icons_lock.json",
+    "historical_source_records": "All1120source snapshot identifiers and content pins retained; only346record locations mapped externally.",
+    "runtime": "Existing1947file entries/feature correspondence/summary/output hashes unchanged."
+  }
 }

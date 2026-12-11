@@ -23513,5 +23513,23 @@
   "shared_effect_providers": {
     "gfx/FX/buttonstate.shader": "1eddb371702289f4cc9d9d565aef21cf77c9261bd4324194295eeea6309f413a",
     "gfx/FX/buttonstate.fxh": "8a0e70eb222f1d71b1660fad3c19625859e95e72959995b3f26d478a8b95dd93"
+  },
+  "external_artwork": {
+    "format": 1,
+    "root": "C:/hoi/test/hok-rt56-artwork-20261211-01/sources",
+    "snapshot_prefix": "source/src/artwork/HOK_CONTINUATION/ai_icon_rework/",
+    "external_prefix": "src/artwork/HOK_CONTINUATION/ai_icon_rework/",
+    "file_count": 346,
+    "total_bytes": 833907297,
+    "inventory_sha256": "9a11ff3645dbbc89a0065b6efced1fa5bbc81fdc36142933358b5363f5347425",
+    "role": "audited-artwork-source-inputs",
+    "record": "docs/implementation/2026-12-11-artwork-source-relocation.md"
+  },
+  "documentation_successor": {
+    "path": "AGENTS.md",
+    "before_sha256": "0872eb8240d71d8286150ab883995af1c40c733bd3c857a9114860ff3f333f3a",
+    "sha256": "c4d8c21f3a23a0dbb202b55ce938ee4429e6516f00df198b75c16cf3e0a0df7c",
+    "owner": "build_integration_manifest.build_documentation_csv",
+    "record": "docs/implementation/2026-12-11-artwork-source-relocation.md"
   }
 }

@@ -25,6 +25,11 @@ REGISTRY = 'interface/HOK_KOR_ai_icon_rework.gfx'
 SOURCE_MANIFEST = 'docs/data/HOK_CONTINUATION_AI_ICON_REWORK_MANIFEST.json'
 SHARED_OVERLAY = 'gfx/interface/goals/shine_overlay.dds'
 DONOR_OVERLAY = 'gfx/interface/goals/HOK_KOR/shine_overlay.dds'
+#20261211_kpopmodder: Preserve selected artwork as exact external source inputs after the authorized storage relocation.
+ARTWORK_ROOT = 'C:/hoi/test/hok-rt56-artwork-20261211-01/sources'
+ARTWORK_PREFIX = 'src/artwork/HOK_CONTINUATION/ai_icon_rework/'
+ARTWORK_INVENTORY_SHA256 = '9a11ff3645dbbc89a0065b6efced1fa5bbc81fdc36142933358b5363f5347425'
+RELOCATION_RECORD = 'docs/implementation/2026-12-11-artwork-source-relocation.md'
 KINDS = {'focus': 207, 'national_spirit': 116, 'decision': 51, 'decision_category': 11}
 DIMENSIONS = {'focus': (100, 88), 'national_spirit': (60, 68),
               'decision': (32, 32), 'decision_category': (51, 40)}
@@ -70,11 +75,75 @@ def lock() -> dict:
             or {row['editable_source'] for row in rows if row['editable_source'].startswith('src/runtime/')}
             != set(config['parts'])):
         raise ValueError('Continuation-art binding inventory changed')
+    relocation = config.get('external_artwork')
+    expected_relocation = {
+        'format': 1, 'root': ARTWORK_ROOT, 'snapshot_prefix': 'source/' + ARTWORK_PREFIX,
+        'external_prefix': ARTWORK_PREFIX, 'file_count': 346, 'total_bytes': 833907297,
+        'inventory_sha256': ARTWORK_INVENTORY_SHA256, 'role': 'audited-artwork-source-inputs',
+        'record': RELOCATION_RECORD,
+    }
+    selected = {name: record for name, record in config['source_files'].items()
+                if name.startswith(ARTWORK_PREFIX)}
+    inventory = json.dumps(selected, sort_keys=True, separators=(',', ':')).encode('utf-8')
+    if (relocation != expected_relocation or len(selected) != 346
+            or sum(record['size'] for record in selected.values()) != 833907297
+            or sha(inventory) != ARTWORK_INVENTORY_SHA256
+            or any(record['snapshot'] != 'source/' + name for name, record in selected.items())):
+        raise ValueError('Unreviewed continuation-art external source relocation')
+    successor = config.get('documentation_successor', {})
+    if (set(successor) != {'path', 'before_sha256', 'sha256', 'owner', 'record'}
+            or successor['path'] != 'AGENTS.md'
+            or successor['before_sha256'] != '0872eb8240d71d8286150ab883995af1c40c733bd3c857a9114860ff3f333f3a'
+            or not re.fullmatch(r'[0-9a-f]{64}', successor['sha256'])
+            or successor['owner'] != 'build_integration_manifest.build_documentation_csv'
+            or successor['record'] != RELOCATION_RECORD):
+        raise ValueError('Unreviewed continuation-art documentation successor')
     return config
 
 
+def exact_case_path(base: Path, relative: str) -> Path:
+    path = checked_path(base, relative)
+    current = base
+    for component in Path(relative).parts:
+        try:
+            names = {item.name for item in current.iterdir()}
+        except OSError as error:
+            raise ValueError('Continuation-art external artwork source is unavailable: ' + str(current)) from error
+        if component not in names:
+            if component.casefold() in {name.casefold() for name in names}:
+                raise ValueError('Continuation-art external artwork source casing differs: ' + str(path))
+            raise ValueError('Continuation-art external artwork source is unavailable: ' + str(path))
+        current /= component
+    return path
+
+
+def external_artwork_path(record: dict) -> Path | None:
+    snapshot = record.get('snapshot', '')
+    prefix = 'source/' + ARTWORK_PREFIX
+    if not isinstance(snapshot, str):
+        raise ValueError('Invalid continuation-art snapshot path')
+    canonical = Path(snapshot.replace('\\', '/')).as_posix()
+    if not canonical.casefold().startswith(prefix.casefold()):
+        return None
+    name = snapshot.removeprefix('source/')
+    config = lock()
+    if snapshot != canonical or not snapshot.startswith(prefix) or config['source_files'].get(name) != record:
+        raise ValueError('Unreviewed continuation-art external source record: ' + snapshot)
+    root = Path(config['external_artwork']['root'])
+    anchor = Path(root.anchor)
+    root = exact_case_path(anchor, root.relative_to(anchor).as_posix())
+    return exact_case_path(root, name)
+
+
 def frozen(record: dict) -> bytes:
-    data = checked_path(checked_path(ROOT, CAPSULE), record['snapshot']).read_bytes()
+    external = external_artwork_path(record)
+    path = external if external is not None else checked_path(checked_path(ROOT, CAPSULE), record['snapshot'])
+    try:
+        data = path.read_bytes()
+    except OSError as error:
+        if external is not None:
+            raise ValueError('Continuation-art external artwork source is unavailable: ' + str(path)) from error
+        raise
     if sha(data) != record['sha256'] or len(data) != record['size']:
         raise ValueError('Continuation-art snapshot drift: ' + record['snapshot'])
     return data
@@ -307,7 +376,7 @@ def verify_assets(outputs: dict[str, bytes]) -> None:
 
 
 @lru_cache(maxsize=1)
-def expected_ledger() -> bytes:
+def original_expected_ledger() -> bytes:
     config, outputs = lock(), build_outputs()
     baseline = frozen(config['ledger_before'])
     reader = csv.DictReader(io.StringIO(baseline.decode('utf-8'), newline=''))
@@ -368,13 +437,46 @@ def expected_ledger() -> bytes:
     return b''.join(chunks)
 
 
+@lru_cache(maxsize=1)
+def expected_ledger() -> bytes:
+    #20261211_kpopmodder: Advance only the pinned AGENTS hash cell after the unchanged artwork provenance edition.
+    baseline = original_expected_ledger()
+    successor = lock()['documentation_successor']
+    if sha(checked_path(ROOT, successor['path']).read_bytes()) != successor['sha256']:
+        raise ValueError('Continuation-art documentation source drift: AGENTS.md')
+    reader = csv.DictReader(io.StringIO(baseline.decode('utf-8'), newline=''))
+    fields = reader.fieldnames
+    if not fields:
+        raise ValueError('Continuation-art documentation provenance schema is absent')
+    lines, cursor, seen = baseline.splitlines(keepends=True), reader.line_num, False
+    chunks = [b''.join(lines[:cursor])]
+    for row in reader:
+        raw, cursor = b''.join(lines[cursor:reader.line_num]), reader.line_num
+        if row['source_path'] != successor['path']:
+            chunks.append(raw)
+            continue
+        if (seen or row['output_path'] != successor['path']
+                or row['integration_class'] != 'OVERRIDE' or row['status'] != 'SHIPPED'
+                or row['exact_path_rt56_collision'] != 'no'
+                or row['output_sha256'].lower() != successor['before_sha256']):
+            raise ValueError('Continuation-art documentation provenance predecessor changed')
+        seen = True
+        row['output_sha256'] = successor['sha256'].upper()
+        stream = io.StringIO(newline='')
+        csv.DictWriter(stream, fieldnames=fields, lineterminator='\n').writerow(row)
+        chunks.append(stream.getvalue().encode('utf-8'))
+    if not seen:
+        raise ValueError('Continuation-art documentation provenance row is missing')
+    return b''.join(chunks)
+
+
 def historical_ledger_bytes(data: bytes) -> bytes:
-    return frozen(lock()['ledger_before']) if data == expected_ledger() else data
+    return frozen(lock()['ledger_before']) if data in (original_expected_ledger(), expected_ledger()) else data
 
 
 def ledger_bytes(data: bytes) -> bytes:
     expected = expected_ledger()
-    if data not in (frozen(lock()['ledger_before']), expected):
+    if data not in (frozen(lock()['ledger_before']), original_expected_ledger(), expected):
         raise ValueError('Continuation-art refuses unrelated provenance changes')
     return expected
 
@@ -426,7 +528,7 @@ def main() -> int:
             path = checked_path(ROOT, LEDGER)
             current, expected = path.read_bytes(), expected_ledger()
             if args.ledger_apply and current != expected:
-                if current != frozen(lock()['ledger_before']):
+                if current not in (frozen(lock()['ledger_before']), original_expected_ledger()):
                     raise ValueError('Continuation-art refuses an independently changed ledger')
                 path.write_bytes(expected)
             elif current != expected:

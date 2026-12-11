@@ -1,5 +1,7 @@
 # Hearts of Korea × The Road to 56 Compatibility
 
+**2026-12-11 원화 외부 보관:** 계속개발 PNG345개와 고정README(346파일·약834MB)의 현재 소스는 `C:/hoi/test/hok-rt56-artwork-20261211-01/sources/`에 있다. 원화의 재사용·읽기·보관·검증 전에는 [현재 경로·해시·실제 이전 상태](docs/implementation/2026-12-11-artwork-source-relocation.md)와 [보관 스킬](docs/skills/hok-rt56-artwork-source-storage/SKILL.md)을 읽는다. 게임용 DDS/GFX는 저장소에 유지하며 Git checkout은 외부 원화를 전달하지 않는다.
+
 **2026-12-11 원본 AI 아이콘 업데이트:** 계속개발 중점207·국민정신116·결정51·분류11개의 그림 연결을 전용 DDS385개·GFX1개로 이식한다. 원작/공유 그림·게임플레이·번역·지도와 원본의 유지24개는 보존한다. 관련 그림·참조·생성 계층을 검토·수정·재생성·검증하기 전에 [출처·현재 반영·검증 경계](docs/implementation/2026-12-11-continuation-ai-icons-port.md)를 읽는다. RT56 실제 UI는 미검증이며 원본 실행 결과와 구분한다.
 
 **2026-12-06 만주 영어 본문 정렬:** 사용자가 명시적으로 선택한 범위에 따라 만주 후속 영어 설명24개에서 추가 대상 주 목록·전체 소유/통제 안내만 제거해 일반판 영어 본문과 맞췄다. 한국어와 실제 지역 조건·게임플레이, 항공 연구의 `STATE_1144`와 RagnaROK 미지원 옵션 차이는 유지한다. 일반판 영어 저장소는 수정하지 않았다. 수정·재생성·검증 전 [승인 예외·현재 출처와 확인 범위](docs/implementation/2026-12-06-manchurian-english-alignment.md)를 읽는다. 실제 게임 UI는 미검증이다.

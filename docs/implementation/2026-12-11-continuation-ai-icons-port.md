@@ -1,5 +1,7 @@
 # 2026-12-11 계속개발 AI 아이콘 이식
 
+**후속 원화 위치 변경:** 이 문서의 원화·선택 입력·검사 당시 경로는 이식 당시의 이력이다. 현재 원화의 읽기·보관·재생성·검증 전에는 [외부346파일 이관 기록](2026-12-11-artwork-source-relocation.md)을 읽는다. PNG345개와 고정README는 새 외부 `sources/`에서 같은 해시로 읽으며 기존1120개 선택 record·runtime385DDS/GFX·콘텐츠는 유지한다. 이식 당시 결과를 원화 이관 후 검사 결과로 합산하지 않는다.
+
 상태: **구현 반영·범위별 정적 확인 통과 / 전체 정적 26 PASS·0 WARNING·88 ERROR / RT56 실제 게임 화면 미검증**. 전체 validator는 exit1이며 전체 통과가 아니다. 계속개발 아이콘·소비자 참조·선택 이미지·생성·역변환·원장을 검토·수정·재생성·검증하기 전에 [선택 입력과 출처](../upstream/hok-continuation-icons-20261211/README.md), [편집 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md), [표시 구조](../architecture/presentation-assets.md)를 읽는다. 이 기록은 원본의 실행 결과와 이번 포트의 확인 결과를 구분한다.
 
 ## 범위와 기준

@@ -7102,8 +7102,8 @@
     "sources": [
       {
         "path": "tools/upstream_continuation_icons.py",
-        "current_sha256": "89caf4203a8287ebf8fda4bc712225c98cf48e224bd7c4b4b3e22bc00d336ecb",
-        "current_bytes": 22485
+        "current_sha256": "54e627480a40a0a870ae164f0cd205d5995655338c42942392198f0fe0241e98",
+        "current_bytes": 28264
       },
       {
         "path": "tools/upstream_submarine_history.py",
@@ -7125,6 +7125,16 @@
         "current_sha256": "8c9c728607e9e2641b5bce11745f18a525e8fbb60eb6d59bf6f0d7d3de16a71a",
         "current_bytes": 14088
       }
-    ]
+    ],
+    "source_storage_relocation": {
+      "date": "2026-12-11 Asia/Seoul",
+      "record": "docs/implementation/2026-12-11-artwork-source-relocation.md",
+      "external_root": "C:/hoi/test/hok-rt56-artwork-20261211-01/sources",
+      "prior_source_entry": {
+        "path": "tools/upstream_continuation_icons.py",
+        "current_sha256": "89caf4203a8287ebf8fda4bc712225c98cf48e224bd7c4b4b3e22bc00d336ecb",
+        "current_bytes": 22485
+      }
+    }
   }
 }
