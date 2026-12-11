@@ -2,7 +2,8 @@
 
 	#20261011_kpopmodder: Use target-version aircraft equipment families and air research for the temporary procurement incentive.
 		HOK_KOR_fast_air_procurement = {
-			picture = HOK_KOR_icon_formation_spirit_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_fast_air_procurement
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1

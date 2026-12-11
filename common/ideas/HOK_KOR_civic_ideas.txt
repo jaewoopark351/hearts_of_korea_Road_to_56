@@ -2,7 +2,8 @@ ideas = {
 	country = {
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_chaebol_established = {
-			picture = HOK_KOR_icon_mass_production_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_established
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -14,7 +15,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_chaebol_dominant = {
-			picture = HOK_KOR_icon_mass_production_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_dominant
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -26,7 +28,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_civic_established = {
-			picture = HOK_KOR_icon_workforce_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_established
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -38,7 +41,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_civic_dominant = {
-			picture = HOK_KOR_icon_workforce_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_dominant
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -51,7 +55,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_chaebol_cooperation = {
-			picture = HOK_KOR_icon_mass_production_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_cooperation
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -63,7 +68,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_civic_reform = {
-			picture = HOK_KOR_icon_accountable_administration_idea
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_reform
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -79,7 +85,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_public_ownership = {
-			picture = HOK_KOR_icon_procurement_spirit_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_public_ownership
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -91,7 +98,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_civic_production_quality = {
-			picture = HOK_KOR_icon_quality_control
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_production_quality
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -104,7 +112,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_civic_professional_service = {
-			picture = HOK_KOR_icon_staff_spirit_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_professional_service
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -117,7 +126,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_civic_contract_succession = {
-			picture = HOK_KOR_icon_license_participant_idea
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_contract_succession
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -129,7 +139,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_procurement_corruption_moderate = {
-			picture = HOK_KOR_icon_procurement_spirit_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_procurement_corruption_moderate
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -142,7 +153,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_procurement_corruption_severe = {
-			picture = HOK_KOR_icon_procurement_spirit_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_procurement_corruption_severe
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -155,7 +167,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_air_procurement_accident = {
-			picture = HOK_KOR_icon_air_maintenance_spirit
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_air_procurement_accident
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -168,7 +181,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_prosecutor_pressure = {
-			picture = HOK_KOR_icon_public_accounts_idea
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_prosecutor_pressure
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -180,7 +194,8 @@ ideas = {
 
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_prosecutorial_takeover_idea = {
-			picture = HOK_KOR_icon_public_accounts_idea
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_prosecutorial_takeover_idea
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -193,7 +208,8 @@ ideas = {
 
 	#20261011_kpopmodder: Use target-version aircraft equipment families and air research for the temporary procurement incentive.
 		HOK_KOR_fast_air_procurement = {
-			picture = HOK_KOR_icon_formation_spirit_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_fast_air_procurement
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -206,7 +222,8 @@ ideas = {
 
 	#20261011_kpopmodder: Keep rocket consequences confined to rocket research and the verified rocket special-project modifier.
 		HOK_KOR_fast_rocket_procurement = {
-			picture = HOK_KOR_icon_procurement_spirit_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_fast_rocket_procurement
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -216,7 +233,8 @@ ideas = {
 
 	#20261011_kpopmodder: Keep rocket consequences confined to rocket research and the verified rocket special-project modifier.
 		HOK_KOR_rocket_procurement_accident = {
-			picture = HOK_KOR_icon_procurement_spirit_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_rocket_procurement_accident
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -225,7 +243,8 @@ ideas = {
 		}
 		#20261011_kpopmodder: Separate the 50-to-74 influence tier from the 25-to-49 foundation and 75-plus dominant tiers.
 		HOK_KOR_chaebol_interfering = {
-			picture = HOK_KOR_icon_mass_production_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_interfering
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
@@ -237,7 +256,8 @@ ideas = {
 
 		#20261011_kpopmodder: Separate the 50-to-74 influence tier from the 25-to-49 foundation and 75-plus dominant tiers.
 		HOK_KOR_civic_interfering = {
-			picture = HOK_KOR_icon_workforce_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_interfering
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1

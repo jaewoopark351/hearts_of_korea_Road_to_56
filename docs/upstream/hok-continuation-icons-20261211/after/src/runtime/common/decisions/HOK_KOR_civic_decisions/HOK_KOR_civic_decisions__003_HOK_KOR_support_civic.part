@@ -1,0 +1,16 @@
+
+
+	#20261011_kpopmodder: Show the real political-power cost and use the same bounded state change as the GUI.
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	HOK_KOR_support_civic = {
+		#20261012_kpopmodder: Use dedicated blue civic artwork while preserving shared red icons.
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_support_civic
+		allowed = { tag = KOR }
+		visible = { has_country_flag = HOK_KOR_civic_panel_unlocked }
+		available = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_civic_influence < 100 tooltip = HOK_KOR_civic_influence_below_tt } }
+		cost = 50
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = HOK_KOR_support_civic_tt hidden_effect = { HOK_KOR_apply_support_civic = yes } }
+		ai_will_do = { factor = 0.3 modifier = { factor = 0 NOT = { has_political_power > 99 } } }
+	}

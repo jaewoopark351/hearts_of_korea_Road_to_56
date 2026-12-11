@@ -1,5 +1,6 @@
 		id = HOK_KOR_cm_municipal_clinics
-		icon = GFX_HOK_KOR_focus_cm_municipal_clinics
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_municipal_clinics
 		relative_position_id = HOK_KOR_cm_public_patronage
 		x = -1
 		y = 1

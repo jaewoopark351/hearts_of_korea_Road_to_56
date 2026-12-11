@@ -1,0 +1,31 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_manchurian_followup_programs = {
+
+	#20260923_kpopmodder: Restore the earned local institution and apply a bounded regional project without factory occupation.
+	HOK_KOR_mc_material_recovery_project = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_mc_material_recovery_project
+		allowed = { original_tag = KOR }
+		visible = { has_completed_focus = HOK_KOR_mc_integrated_recovery }
+		#20260923_kpopmodder: Localize shared project gates while preserving their flag conditions.
+		available = { HOK_KOR_refactor_decision_HOK_KOR_mc_material_recovery_project_available = yes }
+		cost = 150
+		days_remove = 90
+		fire_only_once = no
+		highlight_states = { highlight_state_targets = { state = 328 state = 714 state = 717 } }
+		complete_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_mc_material_recovery_project_complete_effect_apply_1 = yes
+
+		}
+		cancel_trigger = { HOK_KOR_refactor_decision_HOK_KOR_mc_material_recovery_project_cancel_trigger = yes }
+		cancel_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_mc_material_recovery_project_cancel_effect_apply_1 = yes
+
+		}
+		remove_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_mc_material_recovery_project_remove_effect_apply_1 = yes
+
+		}
+		ai_will_do = { factor = 0.5 modifier = { factor = 0 HOK_KOR_refactor_decision_HOK_KOR_mc_material_recovery_project_ai_modifier_2_conditions = yes } }
+	}
+}

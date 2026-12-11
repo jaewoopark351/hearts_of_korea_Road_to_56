@@ -1,0 +1,24 @@
+ideas = {
+	country = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_reform = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_reform
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				stability_factor = 0.1
+				research_speed_factor = 0.05
+				conscription = 0.02
+				line_change_production_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.1
+			}
+		}
+
+	}
+}

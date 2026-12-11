@@ -1,5 +1,6 @@
 		id = HOK_KOR_hw_courier_relays
-		icon = GFX_HOK_KOR_focus_hw_courier_relays
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_courier_relays
 		relative_position_id = HOK_KOR_hw_dispatch_codes
 		x = -1
 		y = 1

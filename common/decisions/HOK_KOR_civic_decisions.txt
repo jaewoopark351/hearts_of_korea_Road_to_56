@@ -3,7 +3,8 @@ HOK_KOR_civic_balance = {
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_support_chaebol = {
 		#20261012_kpopmodder: Use dedicated blue civic artwork while preserving shared red icons.
-		icon = GFX_HOK_KOR_decision_civic_influence_blue
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_support_chaebol
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_civic_panel_unlocked }
 		available = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_chaebol_influence < 100 tooltip = HOK_KOR_chaebol_influence_below_tt } }
@@ -17,7 +18,8 @@ HOK_KOR_civic_balance = {
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_suppress_chaebol = {
 		#20261012_kpopmodder: Use dedicated blue civic artwork while preserving shared red icons.
-		icon = GFX_HOK_KOR_decision_civic_influence_blue
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_suppress_chaebol
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_civic_panel_unlocked }
 		available = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_chaebol_influence > 0 tooltip = HOK_KOR_chaebol_influence_above_tt } }
@@ -31,7 +33,8 @@ HOK_KOR_civic_balance = {
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_support_civic = {
 		#20261012_kpopmodder: Use dedicated blue civic artwork while preserving shared red icons.
-		icon = GFX_HOK_KOR_decision_civic_influence_blue
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_support_civic
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_civic_panel_unlocked }
 		available = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_civic_influence < 100 tooltip = HOK_KOR_civic_influence_below_tt } }
@@ -45,7 +48,8 @@ HOK_KOR_civic_balance = {
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_suppress_civic = {
 		#20261012_kpopmodder: Use dedicated blue civic artwork while preserving shared red icons.
-		icon = GFX_HOK_KOR_decision_civic_influence_blue
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_suppress_civic
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_civic_panel_unlocked }
 		available = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_civic_influence > 0 tooltip = HOK_KOR_civic_influence_above_tt } }
@@ -58,7 +62,8 @@ HOK_KOR_civic_balance = {
 	#20261011_kpopmodder: Provide a visible 45-day response inside the warned 90-day coup deadline.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_secure_prosecutorial_records = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_secure_prosecutorial_records
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_policy_civic_reform has_country_flag = HOK_KOR_prosecutor_crisis_active }
 		available = { NOT = { has_country_flag = HOK_KOR_record_protection_active } }
@@ -78,7 +83,8 @@ HOK_KOR_civic_balance = {
 	#20261011_kpopmodder: Offer a costly lasting reform path instead of an endless institutional punishment loop.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_break_capture_networks = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_break_capture_networks
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_policy_civic_reform }
 		available = {
@@ -105,7 +111,8 @@ HOK_KOR_civic_balance = {
 	#20261011_kpopmodder: Restore the new civic policy through civilian mobilisation without invoking an existing army coup or leader swap.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_restore_civilian_mandate = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_restore_civilian_mandate
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_prosecutorial_takeover }
 		available = {
@@ -134,7 +141,8 @@ HOK_KOR_civic_balance = {
 	#20261011_kpopmodder: Make crisis escalation a visible timed mission with independent counterplay and a specific civilian failure state.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_prosecutor_coup_countdown = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_prosecutor_coup_countdown
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_prosecutor_crisis_active }
 		available = { always = no }
@@ -166,7 +174,8 @@ HOK_KOR_procurement_integrity = {
 	#20261011_kpopmodder: Charge time and political power for repeatable integrity management without erasing active field hazards.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_independent_procurement_audit = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_independent_procurement_audit
 		allowed = { tag = KOR }
 		visible = { HOK_KOR_has_civic_policy = yes }
 		available = { NOT = { has_country_flag = HOK_KOR_audit_active } NOT = { has_country_flag = HOK_KOR_audit_cooldown } }
@@ -187,7 +196,8 @@ HOK_KOR_procurement_integrity = {
 	#20261011_kpopmodder: Gate a visible risky field incentive through one shared procurement slot and cooldown.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_fast_track_air_contracts = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_fast_track_air_contracts
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_air_procurement_unlocked }
 		available = {
@@ -211,7 +221,8 @@ HOK_KOR_procurement_integrity = {
 
 	#20261011_kpopmodder: Require paid field recovery while preserving the original contract cooldown.
 	HOK_KOR_recover_air_procurement = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_recover_air_procurement
 		allowed = { tag = KOR }
 		visible = { has_idea = HOK_KOR_air_procurement_accident }
 		available = { NOT = { has_country_flag = HOK_KOR_air_recovery_active } }
@@ -226,7 +237,8 @@ HOK_KOR_procurement_integrity = {
 	#20261011_kpopmodder: Gate a visible risky field incentive through one shared procurement slot and cooldown.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_fast_track_rocket_contracts = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_fast_track_rocket_contracts
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_rocket_procurement_unlocked }
 		available = {
@@ -250,7 +262,8 @@ HOK_KOR_procurement_integrity = {
 
 	#20261011_kpopmodder: Require paid field recovery while preserving the original contract cooldown.
 	HOK_KOR_recover_rocket_procurement = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_recover_rocket_procurement
 		allowed = { tag = KOR }
 		visible = { has_idea = HOK_KOR_rocket_procurement_accident }
 		available = { NOT = { has_country_flag = HOK_KOR_rocket_recovery_active } }

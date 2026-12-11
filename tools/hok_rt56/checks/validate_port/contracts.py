@@ -19,6 +19,9 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_COMPAT_REMOTE_FILE_ID = "3796816200"
 
 GENERATOR_CHECKS = (
+    #20261211_kpopmodder: Check raw AI artwork, local bindings and provenance before unchanged historical artwork/gameplay gates.
+    ("Selected continuation AI artwork", "upstream_continuation_icons.py", "--check"),
+    ("Selected continuation artwork provenance", "upstream_continuation_icons.py", "--ledger-check"),
     #20261210_kpopmodder: Check the current submarine history registration before exact historical ancestor checks.
     ("Korean submarine history registration", "upstream_submarine_history.py", "--check"),
     ("Korean submarine history provenance", "upstream_submarine_history.py", "--ledger-check"),

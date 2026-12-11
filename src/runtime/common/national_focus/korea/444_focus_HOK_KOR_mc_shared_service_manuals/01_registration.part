@@ -1,5 +1,6 @@
 		id = HOK_KOR_mc_shared_service_manuals
-		icon = GFX_HOK_KOR_focus_mc_shared_service_manuals
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_shared_service_manuals
 		relative_position_id = HOK_KOR_mc_interpreter_desks
 		x = 0
 		y = 2

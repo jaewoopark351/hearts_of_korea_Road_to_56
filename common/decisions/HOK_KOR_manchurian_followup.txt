@@ -2,7 +2,8 @@
 HOK_KOR_manchurian_followup_programs = {
 	#20260923_kpopmodder: Restore the earned local institution and apply a bounded regional project without factory occupation.
 	HOK_KOR_mc_local_services_project = {
-		icon = GFX_HOK_KOR_decision_mc_local_services_project
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_mc_local_services_project
 		allowed = { original_tag = KOR }
 		visible = { has_completed_focus = HOK_KOR_mc_service_calendar }
 		#20260923_kpopmodder: Localize shared project gates while preserving their flag conditions.
@@ -37,7 +38,8 @@ HOK_KOR_manchurian_followup_programs = {
 	}
 	#20260923_kpopmodder: Restore the earned local institution and apply a bounded regional project without factory occupation.
 	HOK_KOR_mc_community_services_project = {
-		icon = GFX_HOK_KOR_decision_mc_community_services_project
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_mc_community_services_project
 		allowed = { original_tag = KOR }
 		visible = { has_completed_focus = HOK_KOR_mc_community_mediation }
 		#20260923_kpopmodder: Localize shared project gates while preserving their flag conditions.
@@ -72,7 +74,8 @@ HOK_KOR_manchurian_followup_programs = {
 	}
 	#20260923_kpopmodder: Restore the earned local institution and apply a bounded regional project without factory occupation.
 	HOK_KOR_mc_material_recovery_project = {
-		icon = GFX_HOK_KOR_decision_mc_material_recovery_project
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_mc_material_recovery_project
 		allowed = { original_tag = KOR }
 		visible = { has_completed_focus = HOK_KOR_mc_integrated_recovery }
 		#20260923_kpopmodder: Localize shared project gates while preserving their flag conditions.
@@ -135,7 +138,8 @@ HOK_KOR_manchurian_followup_programs = {
 	}
 	#20260923_kpopmodder: Restore the earned local institution and apply a bounded regional project without factory occupation.
 	HOK_KOR_mc_municipal_routine_project = {
-		icon = GFX_HOK_KOR_decision_mc_municipal_routine_project
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_mc_municipal_routine_project
 		allowed = { original_tag = KOR }
 		visible = { has_completed_focus = HOK_KOR_mc_settled_municipality }
 		#20260923_kpopmodder: Localize shared project gates while preserving their flag conditions.

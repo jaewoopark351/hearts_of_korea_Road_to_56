@@ -5,7 +5,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_export_practice_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_export_practice_1
 			modifier = { production_speed_industrial_complex_factor = 0.1 trade_opinion_factor = 0.2 }
 		}
 		#20260923_kpopmodder: Add a field-specific institution without changing existing spirits.
@@ -13,7 +14,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_export_practice_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_export_practice_2
 			modifier = { production_speed_industrial_complex_factor = 0.15 trade_opinion_factor = 0.3 }
 		}
 		#20260923_kpopmodder: Add a field-specific institution without changing existing spirits.
@@ -21,7 +23,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_material_cycle_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_material_cycle_1
 			#20261002_kpopmodder: Set the scrap-collection tier to the requested final +30%/-30% rewards.
 			modifier = { local_resources_factor = 0.3 production_lack_of_resource_penalty_factor = -0.3 }
 		}
@@ -30,7 +33,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_material_cycle_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_material_cycle_2
 			#20261002_kpopmodder: Set the replacement material-cycle tier to the requested final +60%/-60% rewards.
 			modifier = { local_resources_factor = 0.6 production_lack_of_resource_penalty_factor = -0.6 }
 		}
@@ -39,7 +43,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_emergency_material_cycle_boost
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_emergency_material_cycle_boost
 			cancel = {
 				OR = {
 					has_civil_war = yes
@@ -54,7 +59,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_mobile_operations_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_mobile_operations_1
 			modifier = { army_speed_factor = 0.1 army_fuel_consumption_factor = -0.1 }
 		}
 		#20260923_kpopmodder: Add a field-specific institution without changing existing spirits.
@@ -62,7 +68,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_mobile_operations_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_mobile_operations_2
 			modifier = { army_speed_factor = 0.15 army_fuel_consumption_factor = -0.15 }
 		}
 		#20260923_kpopmodder: Add a field-specific institution without changing existing spirits.
@@ -70,7 +77,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_smoke_withdrawal
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_smoke_withdrawal
 			modifier = { naval_retreat_chance_after_initial_combat = 0.15 naval_retreat_speed_after_initial_combat = 0.15 }
 		}
 		#20260923_kpopmodder: Add a field-specific institution without changing existing spirits.
@@ -78,7 +86,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_maritime_rescue
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_maritime_rescue
 			modifier = { navy_max_range_factor = 0.15 repair_speed_factor = 0.15 }
 		}
 		#20260923_kpopmodder: Add a field-specific institution without changing existing spirits.
@@ -86,7 +95,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_instrument_flying
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_instrument_flying
 			modifier = { air_accidents_factor = -0.25 }
 		}
 		#20260923_kpopmodder: Add a field-specific institution without changing existing spirits.
@@ -94,7 +104,8 @@ ideas = {
 			allowed = { original_tag = KOR }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = HOK_KOR_icon_cmn_weather_flying
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_cmn_weather_flying
 			modifier = { air_weather_penalty = -0.25 }
 		}
 	}

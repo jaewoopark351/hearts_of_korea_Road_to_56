@@ -1,7 +1,8 @@
 
 	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
 	HOK_KOR_pak_current_output_project = {
-		icon = GFX_HOK_KOR_decision_pak_current_output
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pak_current_output_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_park_heon_young_as_the_leader

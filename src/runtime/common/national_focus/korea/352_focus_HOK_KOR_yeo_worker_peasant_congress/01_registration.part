@@ -1,5 +1,6 @@
 		id = HOK_KOR_yeo_worker_peasant_congress
-		icon = GFX_HOK_KOR_focus_yeo_worker_peasant_congress
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_worker_peasant_congress
 		#20260922_kpopmodder: Branch governance and technical administration side by side after the economic policy capstone.
 		relative_position_id = HOK_KOR_yeo_cooperative_federation
 		x = -2

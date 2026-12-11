@@ -1,5 +1,6 @@
 		id = HOK_KOR_civic_goldstar_mass_production
-		icon = GFX_HOK_KOR_focus_civic_goldstar_mass_production
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_goldstar_mass_production
 		#20261012_kpopmodder: Use a separate company row below the two research-investment focuses.
 		relative_position_id = HOK_KOR_civic_chaebol_cooperation
 		x = 0

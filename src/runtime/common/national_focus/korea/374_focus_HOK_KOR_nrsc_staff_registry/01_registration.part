@@ -1,5 +1,6 @@
 		id = HOK_KOR_nrsc_staff_registry
-		icon = GFX_HOK_KOR_focus_nrsc_staff_registry
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_staff_registry
 		relative_position_id = KOR_prussia_in_the_far_east
 		x = 3
 		y = 1

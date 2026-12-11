@@ -1,0 +1,25 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_overseas_support_category = {
+
+	#20260921_kpopmodder: Bound the optional field-experience exchange to one paid activity with real wartime or volunteer participation.
+	HOK_KOR_field_experience_conference = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_field_experience_conference
+		visible = { has_completed_focus = HOK_KOR_expeditionary_lessons }
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_field_experience_conference_available = yes
+		}
+		cost = 35
+		days_remove = 30
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		cancel_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_field_experience_conference_cancel_trigger = yes
+		}
+		cancel_effect = { }
+		remove_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_field_experience_conference_remove_effect_apply_1 = yes
+
+		}
+	}
+}

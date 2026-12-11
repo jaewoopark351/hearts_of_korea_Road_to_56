@@ -1,5 +1,6 @@
 		id = HOK_KOR_nrsc_manpower_register
-		icon = GFX_HOK_KOR_focus_nrsc_manpower_register
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_manpower_register
 		#20260922_kpopmodder: Separate the new mobilization branch from staff merge lines; retain the completed-coup gate.
 		relative_position_id = KOR_gathering_the_farright_in_the_military
 		x = 7

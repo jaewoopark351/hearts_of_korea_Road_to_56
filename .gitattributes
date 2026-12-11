@@ -677,6 +677,12 @@ docs/upstream/hok-english-prose-review-20261206/** -text
 tools/english_prose_review.py text eol=lf
 tools/hok_english_prose_review_lock.json text eol=crlf
 
+#20261211_kpopmodder: Preserve immutable AI artwork inputs and exact selected successors across checkouts.
+docs/upstream/hok-continuation-icons-20261211/** -text
+tools/upstream_continuation_icons.py text eol=lf
+tools/hok_continuation_icons_lock.json text eol=lf
+interface/HOK_KOR_ai_icon_rework.gfx -text
+
 #20261209_kpopmodder: Preserve the selected submarine successor and its immutable source/predecessor capsule.
 docs/upstream/hok-submarines-100-20261209/** -text
 tools/upstream_submarine_update.py text eol=lf

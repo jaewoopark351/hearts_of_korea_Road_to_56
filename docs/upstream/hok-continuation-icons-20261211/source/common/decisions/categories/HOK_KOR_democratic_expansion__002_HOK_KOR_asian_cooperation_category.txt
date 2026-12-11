@@ -1,0 +1,9 @@
+
+#20260921_kpopmodder: Provide consent-based economic follow-ups for the existing Asian Union without creating another faction.
+#20261203_kpopmodder: Keep one decision-category registration per file.
+HOK_KOR_asian_cooperation_category = {
+	#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+	icon = GFX_HOK_KOR_decision_ai_category_asian_cooperation_category
+	allowed = { tag = KOR }
+	visible = { has_completed_focus = HOK_KOR_asian_trade_secretariat }
+}

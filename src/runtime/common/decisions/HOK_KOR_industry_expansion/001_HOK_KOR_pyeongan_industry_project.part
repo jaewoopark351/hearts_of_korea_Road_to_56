@@ -4,7 +4,8 @@
 	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
 	#20261110_kpopmodder: Run the South Pyongan investment independently while preserving its decision ID and completion record.
 	HOK_KOR_pyeongan_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pyeongan_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_pyeongan_machine_workshops

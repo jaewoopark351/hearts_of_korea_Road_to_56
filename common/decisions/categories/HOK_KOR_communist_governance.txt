@@ -1,6 +1,7 @@
 #20260922_kpopmodder: Expose follow-up governance programs after the matching route's operating focus while retaining their cancellation information after a government change.
 HOK_KOR_communist_governance_programs = {
-	icon = GFX_HOK_KOR_decision_category_communist_governance
+	#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+	icon = GFX_HOK_KOR_decision_ai_category_communist_governance_programs
 	allowed = { original_tag = KOR }
 	visible = {
 		#20260922_kpopmodder: Either parallel module may expose the shared category; individual programs keep their own unlocks.

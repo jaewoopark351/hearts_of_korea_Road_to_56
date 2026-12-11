@@ -1,5 +1,6 @@
 		id = HOK_KOR_nrsc_claims_accounts
-		icon = GFX_HOK_KOR_focus_nrsc_claims_accounts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_claims_accounts
 		relative_position_id = HOK_KOR_nrsc_military_administration
 		x = 1
 		y = 1

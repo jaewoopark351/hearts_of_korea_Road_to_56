@@ -1,5 +1,6 @@
 	HOK_KOR_send_medical_equipment = {
-		icon = generic_prepare_civil_war
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_send_medical_equipment
 		target_array = global.countries
 		target_root_trigger = {
 			has_completed_focus = HOK_KOR_overseas_medical_detachments

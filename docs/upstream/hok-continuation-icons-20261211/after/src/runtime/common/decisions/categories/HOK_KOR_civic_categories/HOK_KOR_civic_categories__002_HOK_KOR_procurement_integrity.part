@@ -1,0 +1,9 @@
+
+
+#20261011_kpopmodder: Keep field contracts and their recovery decisions in the policy-unlocked procurement category.
+HOK_KOR_procurement_integrity = {
+	#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+	icon = GFX_HOK_KOR_decision_ai_category_procurement_integrity
+	allowed = { tag = KOR }
+	visible = { has_country_flag = HOK_KOR_civic_panel_unlocked HOK_KOR_has_civic_policy = yes }
+}

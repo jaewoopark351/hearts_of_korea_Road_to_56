@@ -1,0 +1,271 @@
+ideas = {
+	country = {
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_chaebol_established = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_established
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.03
+				industrial_capacity_factory = 0.03
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_chaebol_dominant = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_dominant
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.1
+				industrial_capacity_factory = 0.08
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_established = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_established
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.02
+				production_factory_efficiency_gain_factor = 0.03
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_dominant = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_dominant
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.05
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_chaebol_cooperation = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_cooperation
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.2
+				industrial_capacity_factory = 0.15
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_reform = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_reform
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				stability_factor = 0.1
+				research_speed_factor = 0.05
+				conscription = 0.02
+				line_change_production_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.1
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_public_ownership = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_public_ownership
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_speed_industrial_complex_factor = 0.15
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_production_quality = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_production_quality
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_start_efficiency_factor = 0.15
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_professional_service = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_professional_service
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_leader_start_attack_level = 1
+				army_leader_start_logistics_level = 1
+				army_morale_factor = 0.05
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_contract_succession = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_contract_succession
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				line_change_production_efficiency_factor = 0.1
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_procurement_corruption_moderate = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_procurement_corruption_moderate
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.08
+				research_speed_factor = -0.03
+				political_power_factor = -0.05
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_procurement_corruption_severe = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_procurement_corruption_severe
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.2
+				research_speed_factor = -0.1
+				consumer_goods_factor = 0.1
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_air_procurement_accident = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_air_procurement_accident
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_accidents_factor = 0.25
+				air_mission_efficiency = -0.15
+				experience_gain_air_factor = -0.1
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_prosecutor_pressure = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_prosecutor_pressure
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.05
+			}
+		}
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_prosecutorial_takeover_idea = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_prosecutorial_takeover_idea
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -1
+				stability_factor = -0.15
+				research_speed_factor = -0.1
+			}
+		}
+
+	#20261011_kpopmodder: Use target-version aircraft equipment families and air research for the temporary procurement incentive.
+		HOK_KOR_fast_air_procurement = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_fast_air_procurement
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			research_bonus = { air_equipment = 0.15 }
+			equipment_bonus = {
+				small_plane_airframe = { build_cost_ic = -0.20 instant = yes }
+				cv_small_plane_airframe = { build_cost_ic = -0.20 instant = yes }
+			}
+		}
+
+	#20261011_kpopmodder: Keep rocket consequences confined to rocket research and the verified rocket special-project modifier.
+		HOK_KOR_fast_rocket_procurement = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_fast_rocket_procurement
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = { sp_tag_rocket_speed_factor = 0.25 }
+			research_bonus = { rocketry = 0.2 }
+		}
+
+	#20261011_kpopmodder: Keep rocket consequences confined to rocket research and the verified rocket special-project modifier.
+		HOK_KOR_rocket_procurement_accident = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_rocket_procurement_accident
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = { sp_tag_rocket_speed_factor = -0.25 }
+			research_bonus = { rocketry = -0.3 }
+		}
+		#20261011_kpopmodder: Separate the 50-to-74 influence tier from the 25-to-49 foundation and 75-plus dominant tiers.
+		HOK_KOR_chaebol_interfering = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_interfering
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.05
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+		#20261011_kpopmodder: Separate the 50-to-74 influence tier from the 25-to-49 foundation and 75-plus dominant tiers.
+		HOK_KOR_civic_interfering = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_interfering
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+
+	}
+}

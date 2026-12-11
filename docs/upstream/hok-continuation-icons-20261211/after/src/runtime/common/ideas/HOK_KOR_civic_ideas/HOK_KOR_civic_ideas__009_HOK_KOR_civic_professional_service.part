@@ -1,0 +1,15 @@
+
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_professional_service = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_civic_professional_service
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_leader_start_attack_level = 1
+				army_leader_start_logistics_level = 1
+				army_morale_factor = 0.05
+			}
+		}

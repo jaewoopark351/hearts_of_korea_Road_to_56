@@ -2,7 +2,8 @@
 
 	#20260922_kpopmodder: Apply the selected governance program for 90 days and recover all temporary effects on cancellation or expiry.
 	HOK_KOR_pak_production_retooling_project = {
-		icon = GFX_HOK_KOR_decision_pak_production_retooling
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pak_production_retooling_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_park_heon_young_as_the_leader

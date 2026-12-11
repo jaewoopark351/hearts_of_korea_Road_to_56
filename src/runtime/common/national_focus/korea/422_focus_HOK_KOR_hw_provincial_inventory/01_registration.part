@@ -1,5 +1,6 @@
 		id = HOK_KOR_hw_provincial_inventory
-		icon = GFX_HOK_KOR_focus_hw_provincial_inventory
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_provincial_inventory
 		#20261010_kpopmodder: Connect the supply branch to Hwan restoration and move its diamond beside the conquest sector.
 		#20260923_kpopmodder: Move the Hwan supply module clear of the royal exclusion line and adjacent focus plates.
 		relative_position_id = KOR_empire_of_hwan

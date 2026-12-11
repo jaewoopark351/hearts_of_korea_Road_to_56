@@ -1,7 +1,8 @@
 
 	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
 	HOK_KOR_yeo_rural_credit_project = {
-		icon = GFX_HOK_KOR_decision_yeo_rural_credit
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_yeo_rural_credit_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_yeo_woon_hyung_as_the_leader

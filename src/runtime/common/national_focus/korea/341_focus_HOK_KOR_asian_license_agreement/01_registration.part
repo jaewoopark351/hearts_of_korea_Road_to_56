@@ -1,6 +1,7 @@
 		id = HOK_KOR_asian_license_agreement
 		#20260922_kpopmodder: Distinguish license with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_asian_license_agreement
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_asian_license_agreement
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_asian_armaments_commission
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.

@@ -3,7 +3,8 @@
 	#20261011_kpopmodder: Offer a costly lasting reform path instead of an endless institutional punishment loop.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_break_capture_networks = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_break_capture_networks
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_policy_civic_reform }
 		available = {

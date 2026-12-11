@@ -1,5 +1,6 @@
 		id = HOK_KOR_mc_county_dossiers
-		icon = GFX_HOK_KOR_focus_mc_county_dossiers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_county_dossiers
 		relative_position_id = KOR_the_manchurian_project
 		x = 6
 		y = 1

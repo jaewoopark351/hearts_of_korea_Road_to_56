@@ -1,5 +1,6 @@
 		id = HOK_KOR_mc_integrated_recovery
-		icon = GFX_HOK_KOR_focus_mc_integrated_recovery
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_integrated_recovery
 		relative_position_id = HOK_KOR_mc_workshop_inventory
 		x = 0
 		y = 3

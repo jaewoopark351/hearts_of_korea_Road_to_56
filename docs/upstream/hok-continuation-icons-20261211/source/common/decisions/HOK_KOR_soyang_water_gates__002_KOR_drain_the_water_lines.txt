@@ -1,0 +1,38 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_soyanggangdam_category = {
+
+
+	KOR_drain_the_water_lines = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_KOR_drain_the_water_lines
+		allowed = { tag = KOR }
+		visible = { has_global_flag = HOK_KOR_soyang_flooding_active }
+		available = {
+			HOK_KOR_refactor_decision_KOR_drain_the_water_lines_available = yes
+		}
+		cost = 25
+		fire_only_once = no
+		days_remove = 14
+		highlight_states = {
+			highlight_state_targets = { state = 525 state = 1029 }
+			highlight_provinces = { 7125 13418 }
+			highlight_only_provinces = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = HOK_KOR_soyang_draining_started_tt
+			hidden_effect = { set_global_flag = HOK_KOR_soyang_draining }
+		}
+		remove_effect = {
+			custom_effect_tooltip = HOK_KOR_soyang_normalized_tt
+			hidden_effect = { HOK_KOR_soyang_cleanup_effect = yes }
+		}
+		cancel_trigger = {
+			HOK_KOR_refactor_decision_KOR_drain_the_water_lines_cancel_trigger = yes
+		}
+		cancel_effect = {
+			custom_effect_tooltip = HOK_KOR_soyang_cancelled_tt
+			hidden_effect = { HOK_KOR_soyang_cleanup_effect = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

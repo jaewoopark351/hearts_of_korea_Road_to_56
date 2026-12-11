@@ -1,5 +1,6 @@
 		id = HOK_KOR_pak_capital_goods_board
-		icon = GFX_HOK_KOR_focus_pak_capital_goods_board
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_capital_goods_board
 		relative_position_id = HOK_KOR_pak_machine_tool_allocation
 		x = -2
 		y = 1

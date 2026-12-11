@@ -1,7 +1,8 @@
 
 	#20260921_kpopmodder: Offer reciprocal licensing only when the vanilla licensing DLC is available; acceptance and cleanup are owned by a treaty idea.
 	HOK_KOR_offer_license_agreement = {
-		icon = generic_political_discourse
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_offer_license_agreement
 		target_array = ROOT.allies
 		target_trigger = {
 			FROM = {

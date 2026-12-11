@@ -2,7 +2,8 @@
 
 	#20260922_kpopmodder: Offer a technical development program within the existing governance active slot and cooldown.
 	HOK_KOR_pak_new_production_lines_project = {
-		icon = GFX_HOK_KOR_decision_pak_new_production_lines
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pak_new_production_lines_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_park_heon_young_as_the_leader

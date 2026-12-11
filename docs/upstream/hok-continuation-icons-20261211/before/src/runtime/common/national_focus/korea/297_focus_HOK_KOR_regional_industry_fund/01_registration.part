@@ -1,0 +1,12 @@
+		id = HOK_KOR_regional_industry_fund
+		#20260922_kpopmodder: Distinguish industrial investment with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_regional_industry_fund
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = KOR_first_new_city_plan
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 2
+		y = 1
+		cost = 5
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		continue_if_invalid = no

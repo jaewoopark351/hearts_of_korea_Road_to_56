@@ -1,0 +1,17 @@
+
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_civic_reform = {
+			picture = HOK_KOR_icon_accountable_administration_idea
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.05
+				stability_factor = 0.1
+				research_speed_factor = 0.05
+				conscription = 0.02
+				line_change_production_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.1
+			}
+		}

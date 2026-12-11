@@ -1,5 +1,6 @@
 	HOK_KOR_offer_customs_convention = {
-		icon = generic_political_discourse
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_offer_customs_convention
 		target_array = ROOT.allies
 		target_trigger = {
 			FROM = {

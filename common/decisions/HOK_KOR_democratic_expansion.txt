@@ -1,7 +1,8 @@
 #20260921_kpopmodder: Adapt French stockpile-funded aid for wartime allies or Korean volunteer hosts, with daily target prechecks and no generated equipment.
 HOK_KOR_overseas_support_category = {
 	HOK_KOR_send_medical_equipment = {
-		icon = generic_prepare_civil_war
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_send_medical_equipment
 		target_array = global.countries
 		target_root_trigger = {
 			has_completed_focus = HOK_KOR_overseas_medical_detachments
@@ -50,7 +51,8 @@ HOK_KOR_overseas_support_category = {
 		}
 	}
 	HOK_KOR_send_relief_equipment = {
-		icon = generic_prepare_civil_war
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_send_relief_equipment
 		target_array = global.countries
 		target_root_trigger = {
 			has_completed_focus = HOK_KOR_overseas_relief_network
@@ -100,7 +102,8 @@ HOK_KOR_overseas_support_category = {
 	}
 	#20260921_kpopmodder: Bound the optional field-experience exchange to one paid activity with real wartime or volunteer participation.
 	HOK_KOR_field_experience_conference = {
-		icon = generic_army_support
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_field_experience_conference
 		visible = { has_completed_focus = HOK_KOR_expeditionary_lessons }
 		available = {
 			has_government = democratic
@@ -145,7 +148,8 @@ HOK_KOR_overseas_support_category = {
 #20260921_kpopmodder: Adapt Japanese customs invitations for later or previously declining faction members; agreements remain voluntary and finite.
 HOK_KOR_asian_cooperation_category = {
 	HOK_KOR_offer_customs_convention = {
-		icon = generic_political_discourse
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_offer_customs_convention
 		target_array = ROOT.allies
 		target_trigger = {
 			FROM = {
@@ -177,7 +181,8 @@ HOK_KOR_asian_cooperation_category = {
 	}
 	#20260921_kpopmodder: Offer reciprocal licensing only when the vanilla licensing DLC is available; acceptance and cleanup are owned by a treaty idea.
 	HOK_KOR_offer_license_agreement = {
-		icon = generic_political_discourse
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_offer_license_agreement
 		target_array = ROOT.allies
 		target_trigger = {
 			FROM = {
@@ -214,7 +219,8 @@ HOK_KOR_asian_cooperation_category = {
 	#20260921_kpopmodder: Rebalance to repeatable 180-day contracts; engine decision lifetime controls active projects, while the existing counter and flags remain historical records rather than locks.
 	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
 	HOK_KOR_finance_allied_industry = {
-		icon = generic_industry
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_finance_allied_industry
 		target_array = ROOT.allies
 		target_trigger = { FROM = { exists = yes NOT = { tag = KOR } } }
 		visible = { has_completed_focus = HOK_KOR_asian_development_fund }

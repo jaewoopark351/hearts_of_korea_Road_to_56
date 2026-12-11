@@ -1,0 +1,25 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_civic_balance = {
+
+
+	#20261011_kpopmodder: Restore the new civic policy through civilian mobilisation without invoking an existing army coup or leader swap.
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	HOK_KOR_restore_civilian_mandate = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_restore_civilian_mandate
+		allowed = { tag = KOR }
+		visible = { has_country_flag = HOK_KOR_prosecutorial_takeover }
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_restore_civilian_mandate_available = yes
+		}
+		cost = 200
+		days_remove = 90
+		fire_only_once = no
+		complete_effect = { set_country_flag = HOK_KOR_civilian_restoration_active }
+		remove_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_restore_civilian_mandate_remove_effect_apply_1 = yes
+
+		}
+		ai_will_do = { factor = 15 }
+	}
+}

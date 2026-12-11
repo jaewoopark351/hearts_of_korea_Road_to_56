@@ -1,5 +1,6 @@
 		id = HOK_KOR_cmn_smoke_screen_procedures
-		icon = GFX_HOK_KOR_focus_cmn_smoke_screen_procedures
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_smoke_screen_procedures
 		relative_position_id = HOK_KOR_cmn_emergency_turn_drills
 		x = -1
 		y = 2

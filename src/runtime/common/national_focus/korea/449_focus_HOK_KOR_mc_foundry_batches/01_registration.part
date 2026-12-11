@@ -1,5 +1,6 @@
 		id = HOK_KOR_mc_foundry_batches
-		icon = GFX_HOK_KOR_focus_mc_foundry_batches
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_foundry_batches
 		relative_position_id = HOK_KOR_mc_workshop_inventory
 		x = 0
 		y = 2

@@ -43,7 +43,9 @@ def build_prospecting_csv():
 
 
 def build_refactor_csv():
-    return _refactor_ledger_bytes(REPO_ROOT, OUTPUT.read_bytes())
+    #20261211_kpopmodder: Preserve the exact icon successor when the scoped native provenance check reconstructs its old baseline.
+    from upstream_continuation_icons import historical_ledger_bytes as icon_historical_ledger, ledger_bytes as icon_ledger
+    return icon_ledger(_refactor_ledger_bytes(REPO_ROOT, icon_historical_ledger(OUTPUT.read_bytes())))
 
 
 def main() -> int:

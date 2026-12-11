@@ -1,5 +1,6 @@
 		id = HOK_KOR_pak_heavy_industry_dispatch
-		icon = GFX_HOK_KOR_focus_pak_heavy_industry_dispatch
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_heavy_industry_dispatch
 		relative_position_id = HOK_KOR_pak_industrial_reporting
 		x = 0
 		y = 1

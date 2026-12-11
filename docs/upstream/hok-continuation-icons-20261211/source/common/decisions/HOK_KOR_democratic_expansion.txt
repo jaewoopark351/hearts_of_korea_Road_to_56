@@ -1,0 +1,30 @@
+#20260921_kpopmodder: Adapt French stockpile-funded aid for wartime allies or Korean volunteer hosts, with daily target prechecks and no generated equipment.
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_overseas_support_category = {
+
+	HOK_KOR_send_medical_equipment = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_send_medical_equipment
+		target_array = global.countries
+		target_root_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_send_medical_equipment_target_root_trigger = yes
+		}
+		target_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_send_medical_equipment_target_trigger = yes
+		}
+		visible = { has_completed_focus = HOK_KOR_overseas_medical_detachments }
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_send_medical_equipment_available = yes
+		}
+		cost = 10
+		days_re_enable = 60
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 0 HOK_KOR_refactor_decision_HOK_KOR_send_medical_equipment_ai_modifier_2_conditions = yes }
+		}
+		complete_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_send_medical_equipment_complete_effect_apply_1 = yes
+
+		}
+	}
+}

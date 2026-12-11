@@ -1,0 +1,12 @@
+		#20260921_kpopmodder: Adapt Chinese civil-administration reforms as a small Korean institution without importing Chinese corruption variables.
+		HOK_KOR_accountable_administration_idea = {
+			# [2026-09-22]_kpopmodder: Import the reviewed HOK policy icon.
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_accountable_administration_idea
+			allowed = { original_tag = KOR }
+			removal_cost = -1
+			cancel = { NOT = { has_government = democratic } }
+			#20260921_kpopmodder: Apply the approved flat daily political-power reward and retain democratic cancellation.
+			#20260923_kpopmodder: Raise the requested flat daily political-power reward to 1.0.
+			modifier = { political_power_gain = 1.0 }
+		}

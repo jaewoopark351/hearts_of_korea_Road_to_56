@@ -146,6 +146,9 @@ def build_outputs() -> dict[str, bytes]:
 
 
 def historical_bytes(relative: str | Path, data: bytes) -> bytes:
+    #20261211_kpopmodder: Reverse only the proven artwork successor before checking unchanged history and gameplay ancestors.
+    from upstream_continuation_icons import historical_bytes as icon_historical
+    data = icon_historical(relative, data)
     name = name_of(relative)
     if name in OUTPUTS and sha(data) == lock()['outputs'][name]['sha256']:
         if data != build_outputs()[name]:
@@ -155,17 +158,19 @@ def historical_bytes(relative: str | Path, data: bytes) -> bytes:
 
 
 def finalize_one(relative: str | Path, data: bytes) -> bytes:
+    #20261211_kpopmodder: Retain the reviewed artwork references through every earlier finalizer.
+    from upstream_continuation_icons import finalize_one as icon_finalize
     name = name_of(relative)
     if name not in OUTPUTS:
-        return data
+        return icon_finalize(relative, data)
     expected = build_outputs()[name]
     if data not in (frozen(lock()['outputs'][name]['before']), expected):
         raise ValueError('Unreviewed submarine history predecessor: ' + name)
-    return expected
+    return icon_finalize(relative, expected)
 
 
 @lru_cache(maxsize=1)
-def expected_ledger() -> bytes:
+def original_expected_ledger() -> bytes:
     config = lock()
     baseline = frozen(config['ledger_before'])
     outputs = build_outputs()
@@ -199,14 +204,25 @@ def expected_ledger() -> bytes:
 
 
 def historical_ledger_bytes(data: bytes) -> bytes:
-    return frozen(lock()['ledger_before']) if data == expected_ledger() else data
+    #20261211_kpopmodder: Preserve the exact artwork provenance successor through the immutable history ledger contract.
+    from upstream_continuation_icons import historical_ledger_bytes as icon_historical_ledger
+    data = icon_historical_ledger(data)
+    return frozen(lock()['ledger_before']) if data == original_expected_ledger() else data
+
+
+def expected_ledger() -> bytes:
+    from upstream_continuation_icons import ledger_bytes as icon_ledger
+    return icon_ledger(original_expected_ledger())
 
 
 def ledger_bytes(data: bytes) -> bytes:
-    expected = expected_ledger()
+    #20261211_kpopmodder: Keep only the approved art rows after the unchanged history-registration provenance.
+    from upstream_continuation_icons import historical_ledger_bytes as icon_historical_ledger, ledger_bytes as icon_ledger
+    data = icon_historical_ledger(data)
+    expected = original_expected_ledger()
     if data not in (frozen(lock()['ledger_before']), expected):
         raise ValueError('Submarine history refuses unrelated provenance changes')
-    return expected
+    return icon_ledger(expected)
 
 
 def apply_sources() -> int:

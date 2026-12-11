@@ -1,0 +1,23 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_procurement_integrity = {
+
+
+	#20261011_kpopmodder: Gate a visible risky field incentive through one shared procurement slot and cooldown.
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	HOK_KOR_fast_track_rocket_contracts = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_fast_track_rocket_contracts
+		allowed = { tag = KOR }
+		visible = { has_country_flag = HOK_KOR_rocket_procurement_unlocked }
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_fast_track_rocket_contracts_available = yes
+		}
+		cost = 75
+		fire_only_once = no
+		complete_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_fast_track_rocket_contracts_complete_effect_apply_1 = yes
+
+		}
+		ai_will_do = { factor = 0.3 modifier = { factor = 3 has_war = yes } modifier = { factor = 0 HOK_KOR_refactor_decision_HOK_KOR_fast_track_rocket_contracts_ai_modifier_3_conditions = yes } }
+	}
+}

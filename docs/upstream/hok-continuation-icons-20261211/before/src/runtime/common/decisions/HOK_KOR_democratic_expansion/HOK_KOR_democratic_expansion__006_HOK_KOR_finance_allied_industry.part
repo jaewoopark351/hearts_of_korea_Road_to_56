@@ -1,0 +1,92 @@
+
+	#20260921_kpopmodder: Adapt French allied investment into at most two paid projects, consuming each quota at commitment and rechecking ownership before construction.
+	#20260921_kpopmodder: Rebalance to repeatable 180-day contracts; engine decision lifetime controls active projects, while the existing counter and flags remain historical records rather than locks.
+	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
+	HOK_KOR_finance_allied_industry = {
+		icon = generic_industry
+		target_array = ROOT.allies
+		target_trigger = { FROM = { exists = yes NOT = { tag = KOR } } }
+		visible = { has_completed_focus = HOK_KOR_asian_development_fund }
+		available = {
+			has_government = democratic
+			has_capitulated = no
+			is_subject = no
+			is_faction_leader = yes
+			FROM = {
+				exists = yes
+				has_capitulated = no
+				is_in_faction_with = ROOT
+				NOT = { has_war_with = ROOT }
+				has_idea = HOK_KOR_customs_participant_idea
+				any_owned_state = {
+					is_core_of = PREV
+					is_fully_controlled_by = PREV
+					free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+				}
+			}
+		}
+		cost = 150
+		days_remove = 180
+		fire_only_once = no
+		ai_will_do = { factor = 0.25 }
+		complete_effect = {
+			add_to_variable = { HOK_KOR_asian_projects_started = 1 }
+			FROM = { set_country_flag = HOK_KOR_industrial_project_committed }
+			custom_effect_tooltip = HOK_KOR_industrial_project_commitment_tt
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				is_subject = yes
+				is_faction_leader = no
+				NOT = { has_government = democratic }
+				FROM = {
+					OR = {
+						exists = no
+						has_capitulated = yes
+						NOT = { is_in_faction_with = ROOT }
+						has_war_with = ROOT
+						NOT = { has_idea = HOK_KOR_customs_participant_idea }
+						#20260921_kpopmodder: Cancel a repeatable investment when the recipient no longer has a controlled core with construction space.
+						NOT = {
+							any_owned_state = {
+								is_core_of = PREV
+								is_fully_controlled_by = PREV
+								free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+							}
+						}
+					}
+				}
+			}
+		}
+		cancel_effect = { }
+		remove_effect = {
+			if = {
+				limit = {
+					has_government = democratic
+					has_capitulated = no
+					is_subject = no
+					is_faction_leader = yes
+					FROM = {
+						exists = yes
+						has_capitulated = no
+						is_in_faction_with = ROOT
+						NOT = { has_war_with = ROOT }
+						has_idea = HOK_KOR_customs_participant_idea
+					}
+				}
+				FROM = {
+					random_owned_state = {
+						limit = {
+							is_core_of = PREV
+							is_fully_controlled_by = PREV
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+						PREV = { set_country_flag = HOK_KOR_industrial_project_completed }
+					}
+				}
+			}
+		}
+	}

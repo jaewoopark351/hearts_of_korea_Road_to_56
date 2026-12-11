@@ -1,5 +1,6 @@
 		id = HOK_KOR_cm_public_patronage
-		icon = GFX_HOK_KOR_focus_cm_public_patronage
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_public_patronage
 		relative_position_id = KOR_nomination_prime_minister
 		x = 4
 		y = 1

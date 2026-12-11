@@ -1,0 +1,19 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_procurement_integrity = {
+
+
+	#20261011_kpopmodder: Require paid field recovery while preserving the original contract cooldown.
+	HOK_KOR_recover_air_procurement = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_recover_air_procurement
+		allowed = { tag = KOR }
+		visible = { has_idea = HOK_KOR_air_procurement_accident }
+		available = { HOK_KOR_refactor_decision_HOK_KOR_recover_air_procurement_available = yes }
+		cost = 150
+		days_remove = 60
+		fire_only_once = no
+		complete_effect = { set_country_flag = HOK_KOR_air_recovery_active }
+		remove_effect = { HOK_KOR_refactor_decision_HOK_KOR_recover_air_procurement_remove_effect_apply_1 = yes }
+		ai_will_do = { factor = 10 }
+	}
+}

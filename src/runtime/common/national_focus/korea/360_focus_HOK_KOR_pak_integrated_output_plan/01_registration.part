@@ -1,5 +1,6 @@
 		id = HOK_KOR_pak_integrated_output_plan
-		icon = GFX_HOK_KOR_focus_pak_integrated_output_plan
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_integrated_output_plan
 		relative_position_id = HOK_KOR_pak_capacity_reviews
 		x = 0
 		y = 1

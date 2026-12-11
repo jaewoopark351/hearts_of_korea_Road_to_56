@@ -1,5 +1,6 @@
 		id = HOK_KOR_cmn_foundry_exchange
-		icon = GFX_HOK_KOR_focus_cmn_foundry_exchange
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_foundry_exchange
 		relative_position_id = HOK_KOR_cmn_ore_classification
 		x = 1
 		y = 2

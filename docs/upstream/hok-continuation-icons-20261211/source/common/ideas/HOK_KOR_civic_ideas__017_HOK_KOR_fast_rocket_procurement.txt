@@ -1,0 +1,18 @@
+ideas = {
+	country = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+	#20261011_kpopmodder: Keep rocket consequences confined to rocket research and the verified rocket special-project modifier.
+		HOK_KOR_fast_rocket_procurement = {
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_fast_rocket_procurement
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = { sp_tag_rocket_speed_factor = 0.25 }
+			research_bonus = { rocketry = 0.2 }
+		}
+
+	}
+}

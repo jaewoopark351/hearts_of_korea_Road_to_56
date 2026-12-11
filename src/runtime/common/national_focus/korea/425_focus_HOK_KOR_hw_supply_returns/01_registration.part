@@ -1,5 +1,6 @@
 		id = HOK_KOR_hw_supply_returns
-		icon = GFX_HOK_KOR_focus_hw_supply_returns
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_supply_returns
 		relative_position_id = HOK_KOR_hw_provincial_inventory
 		x = 0
 		y = 2

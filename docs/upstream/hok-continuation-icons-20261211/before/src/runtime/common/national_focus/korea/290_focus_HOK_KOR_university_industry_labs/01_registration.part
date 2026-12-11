@@ -1,0 +1,12 @@
+		id = HOK_KOR_university_industry_labs
+		#20260922_kpopmodder: Distinguish research labs with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_university_industry_labs
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = HOK_KOR_workers_night_schools
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 1
+		cost = 5
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		continue_if_invalid = no

@@ -1,0 +1,35 @@
+
+
+	#20261011_kpopmodder: Make crisis escalation a visible timed mission with independent counterplay and a specific civilian failure state.
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	HOK_KOR_prosecutor_coup_countdown = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_prosecutor_coup_countdown
+		allowed = { tag = KOR }
+		visible = { has_country_flag = HOK_KOR_prosecutor_crisis_active }
+		available = { always = no }
+		activation = { always = no }
+		days_mission_timeout = 90
+		is_good = no
+		fire_only_once = no
+		cancel_trigger = { OR = { check_variable = { HOK_KOR_institutional_capture < 60 tooltip = HOK_KOR_institutional_capture_below_tt } has_country_flag = HOK_KOR_prosecutor_defence_prepared NOT = { has_country_flag = HOK_KOR_policy_civic_reform } } }
+		cancel_effect = {
+			clr_country_flag = HOK_KOR_prosecutor_crisis_active
+			remove_ideas = HOK_KOR_prosecutor_pressure
+			set_country_flag = { flag = HOK_KOR_prosecutor_crisis_cooldown value = 1 days = 365 }
+			country_event = { id = HOK_KOR_CIVIC.21 days = 1 }
+		}
+		timeout_effect = {
+			clr_country_flag = HOK_KOR_prosecutor_crisis_active
+			remove_ideas = HOK_KOR_prosecutor_pressure
+			set_country_flag = HOK_KOR_prosecutorial_takeover
+			add_ideas = HOK_KOR_prosecutorial_takeover_idea
+			add_stability = -0.10
+			HOK_KOR_sync_civic_state = yes
+			country_event = { id = HOK_KOR_CIVIC.22 days = 1 }
+		}
+	}
+
+}
+
+HOK_KOR_procurement_integrity = {

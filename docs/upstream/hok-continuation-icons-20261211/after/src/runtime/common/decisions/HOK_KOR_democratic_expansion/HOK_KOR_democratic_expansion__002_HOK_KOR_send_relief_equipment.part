@@ -1,0 +1,51 @@
+
+	HOK_KOR_send_relief_equipment = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_send_relief_equipment
+		target_array = global.countries
+		target_root_trigger = {
+			has_completed_focus = HOK_KOR_overseas_relief_network
+			has_government = democratic
+		}
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { tag = KOR }
+				has_war = yes
+				OR = {
+					is_in_faction_with = ROOT
+					has_volunteers_amount_from = { tag = ROOT count > 0 }
+				}
+				NOT = { has_war_with = ROOT }
+			}
+		}
+		visible = { has_completed_focus = HOK_KOR_overseas_relief_network }
+		available = {
+			has_government = democratic
+			has_capitulated = no
+			has_equipment = { infantry_equipment > 99 }
+		}
+		cost = 15
+		days_re_enable = 90
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 0 NOT = { has_equipment = { infantry_equipment > 999 } } }
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_equipment = { infantry_equipment > 99 }
+					FROM = {
+						exists = yes
+						has_war = yes
+						NOT = { has_war_with = ROOT }
+						OR = {
+							is_in_faction_with = ROOT
+							has_volunteers_amount_from = { tag = ROOT count > 0 }
+						}
+					}
+				}
+				send_equipment = { type = infantry_equipment amount = 100 target = FROM }
+			}
+		}
+	}

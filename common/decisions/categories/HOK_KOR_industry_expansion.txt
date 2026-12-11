@@ -1,6 +1,7 @@
 #20260921_kpopmodder: Separate bounded factory contracts from inherited Korean province/resource development.
 HOK_KOR_regional_industry_projects = {
-	icon = generic_political_actions
+	#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+	icon = GFX_HOK_KOR_decision_ai_category_regional_industry_projects
 	allowed = { original_tag = KOR }
 	visible = { has_completed_focus = HOK_KOR_regional_industry_fund }
 }

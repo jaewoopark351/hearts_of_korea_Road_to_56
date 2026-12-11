@@ -2,7 +2,8 @@
 
 	#20260922_kpopmodder: Apply a 90-day program and enforce the shared active slot and post-project cooldown.
 	HOK_KOR_nrsc_material_contracts_project = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_nrsc_material_contracts_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_establishment_of_the_national_salvation_army

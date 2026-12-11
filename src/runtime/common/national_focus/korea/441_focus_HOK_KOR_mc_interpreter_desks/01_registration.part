@@ -1,5 +1,6 @@
 		id = HOK_KOR_mc_interpreter_desks
-		icon = GFX_HOK_KOR_focus_mc_interpreter_desks
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_interpreter_desks
 		relative_position_id = KOR_multiethnic_embrace
 		x = -4
 		y = 1

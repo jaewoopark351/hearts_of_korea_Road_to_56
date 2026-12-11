@@ -1,0 +1,9 @@
+		id = HOK_KOR_winter_training
+		#20260922_kpopmodder: Distinguish winter with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_winter_training
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = HOK_KOR_staff_exercises
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = -1
+		y = 1
+		cost = 5

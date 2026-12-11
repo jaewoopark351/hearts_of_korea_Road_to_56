@@ -2,7 +2,8 @@ prospect_for_resources = {
 	#20261107_kpopmodder: Target the compatibility map's Gangwon and Gyeongsang states.
 	#20261106_kpopmodder: Add unlimited fixed ninety-day coal expansion while preserving existing Korean development rewards.
 	HOK_KOR_expand_gangwon_coal_mines = {
-		icon = GFX_HOK_KOR_decision_expand_gangwon_coal_mines
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_expand_gangwon_coal_mines
 		allowed = { original_tag = KOR }
 		visible = { owns_state = 1144 }
 		available = {
@@ -68,7 +69,8 @@ prospect_for_resources = {
 
 	#20261106_kpopmodder: Add unlimited fixed ninety-day steelworks expansion independently of the existing Pohang focus reward.
 	HOK_KOR_expand_pohang_steelworks = {
-		icon = GFX_HOK_KOR_decision_expand_pohang_steelworks
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_expand_pohang_steelworks
 		allowed = { original_tag = KOR }
 		#20261107_kpopmodder: Preserve the old Korean region across its split successors.
 		visible = {

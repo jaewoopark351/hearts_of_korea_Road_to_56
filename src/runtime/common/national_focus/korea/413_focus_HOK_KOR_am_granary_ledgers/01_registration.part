@@ -1,5 +1,6 @@
 		id = HOK_KOR_am_granary_ledgers
-		icon = GFX_HOK_KOR_focus_am_granary_ledgers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_granary_ledgers
 		relative_position_id = HOK_KOR_am_petition_calendar
 		x = 0
 		y = 1

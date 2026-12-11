@@ -1,0 +1,32 @@
+	HOK_KOR_offer_customs_convention = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_offer_customs_convention
+		target_array = ROOT.allies
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { tag = KOR }
+				is_in_faction_with = ROOT
+				NOT = { has_war_with = ROOT }
+				NOT = { has_idea = HOK_KOR_customs_participant_idea }
+				NOT = { has_country_flag = HOK_KOR_customs_offer_cooldown }
+			}
+		}
+		visible = { has_completed_focus = HOK_KOR_asian_customs_convention }
+		available = {
+			has_government = democratic
+			has_capitulated = no
+			is_subject = no
+			is_faction_leader = yes
+		}
+		cost = 25
+		days_re_enable = 180
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = HOK_KOR_customs_offers_tt
+			FROM = {
+				set_country_flag = { flag = HOK_KOR_customs_offer_cooldown value = 1 days = 180 }
+				country_event = { id = HOK_KOR_democratic_expansion.1 hours = 6 }
+			}
+		}
+	}

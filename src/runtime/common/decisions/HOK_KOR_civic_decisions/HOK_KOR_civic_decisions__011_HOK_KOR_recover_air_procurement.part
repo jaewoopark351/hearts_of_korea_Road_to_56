@@ -2,7 +2,8 @@
 
 	#20261011_kpopmodder: Require paid field recovery while preserving the original contract cooldown.
 	HOK_KOR_recover_air_procurement = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_recover_air_procurement
 		allowed = { tag = KOR }
 		visible = { has_idea = HOK_KOR_air_procurement_accident }
 		available = { NOT = { has_country_flag = HOK_KOR_air_recovery_active } }

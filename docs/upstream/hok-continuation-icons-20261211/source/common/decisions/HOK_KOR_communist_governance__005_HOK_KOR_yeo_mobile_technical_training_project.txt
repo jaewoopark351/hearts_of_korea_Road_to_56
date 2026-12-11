@@ -1,0 +1,44 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_communist_governance_programs = {
+
+	#20260922_kpopmodder: Offer a technical development program within the existing governance active slot and cooldown.
+	HOK_KOR_yeo_mobile_technical_training_project = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_yeo_mobile_technical_training_project
+		allowed = { original_tag = KOR }
+		visible = {
+			HOK_KOR_refactor_decision_HOK_KOR_yeo_mobile_technical_training_project_visible = yes
+		}
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_yeo_mobile_technical_training_project_available = yes
+		}
+		cost = 150
+		days_remove = 90
+		fire_only_once = no
+		modifier = { research_speed_factor = 0.10 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = HOK_KOR_communist_governance_active }
+			custom_effect_tooltip = HOK_KOR_communist_governance_program_start_tt
+		}
+		cancel_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_yeo_mobile_technical_training_project_cancel_trigger = yes
+		}
+		cancel_effect = {
+			hidden_effect = {
+				HOK_KOR_refactor_decision_HOK_KOR_yeo_mobile_technical_training_project_cancel_effect_hidden_1 = yes
+			}
+			custom_effect_tooltip = HOK_KOR_communist_governance_program_end_tt
+		}
+		remove_effect = {
+			hidden_effect = {
+				HOK_KOR_refactor_decision_HOK_KOR_yeo_mobile_technical_training_project_remove_effect_hidden_1 = yes
+			}
+			custom_effect_tooltip = HOK_KOR_communist_governance_program_end_tt
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = { factor = 0 HOK_KOR_refactor_decision_HOK_KOR_yeo_mobile_technical_training_project_ai_modifier_2_conditions = yes }
+			modifier = { factor = 2 has_war = no }
+		}
+	}
+}

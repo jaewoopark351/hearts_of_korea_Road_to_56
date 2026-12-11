@@ -2,7 +2,8 @@
 HOK_KOR_communist_policy_projects = {
 	#20260922_kpopmodder: Use only 150 political power for this project; remove civilian-factory occupancy and human/AI factory gates.
 	HOK_KOR_yeo_joint_purchasing_project = {
-		icon = GFX_HOK_KOR_decision_yeo_joint_purchasing
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_yeo_joint_purchasing_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_yeo_woon_hyung_as_the_leader
@@ -65,7 +66,8 @@ HOK_KOR_communist_policy_projects = {
 	}
 	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
 	HOK_KOR_yeo_rural_credit_project = {
-		icon = GFX_HOK_KOR_decision_yeo_rural_credit
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_yeo_rural_credit_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_yeo_woon_hyung_as_the_leader
@@ -128,7 +130,8 @@ HOK_KOR_communist_policy_projects = {
 	}
 	#20260922_kpopmodder: Use only 150 political power for this project; remove civilian-factory occupancy and human/AI factory gates.
 	HOK_KOR_pak_plant_expansion_project = {
-		icon = GFX_HOK_KOR_decision_pak_plant_expansion
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pak_plant_expansion_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_park_heon_young_as_the_leader
@@ -191,7 +194,8 @@ HOK_KOR_communist_policy_projects = {
 	}
 	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
 	HOK_KOR_pak_current_output_project = {
-		icon = GFX_HOK_KOR_decision_pak_current_output
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pak_current_output_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = KOR_park_heon_young_as_the_leader

@@ -49,7 +49,9 @@ def load_transitions(root):
                 raise ValueError('Duplicate native output: ' + output['path'])
             outputs.add(name)
             declared.add(name)
-            payload = path.read_bytes()
+            #20261211_kpopmodder: Verify native split baselines underneath only the exact continuation-art successor.
+            from upstream_continuation_icons import historical_bytes as icon_historical
+            payload = icon_historical(output['path'], path.read_bytes())
             if (_digest(payload) != str(output.get('sha256', '')).upper()
                     or type(output.get('size')) is not int or len(payload) != output['size']):
                 raise ValueError('Native output drift: ' + output['path'])
@@ -59,7 +61,7 @@ def load_transitions(root):
         for item in transition['reconstruction_slices']:
             if item.get('path', '').casefold() not in declared:
                 raise ValueError('Native reconstruction refers to an undeclared output: ' + original)
-            payload = checked_path(root, item['path'], source=False).read_bytes()
+            payload = icon_historical(item['path'], checked_path(root, item['path'], source=False).read_bytes())
             start, end = item.get('start'), item.get('end')
             if type(start) is not int or type(end) is not int or not 0 <= start <= end <= len(payload):
                 raise ValueError('Invalid native reconstruction slice: ' + original)

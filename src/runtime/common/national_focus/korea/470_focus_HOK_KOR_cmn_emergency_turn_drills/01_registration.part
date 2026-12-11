@@ -1,5 +1,6 @@
 		id = HOK_KOR_cmn_emergency_turn_drills
-		icon = GFX_HOK_KOR_focus_cmn_emergency_turn_drills
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_emergency_turn_drills
 		relative_position_id = KOR_large_surface_fleet
 		x = -4
 		y = 1

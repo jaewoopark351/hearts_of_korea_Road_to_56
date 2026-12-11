@@ -2,7 +2,8 @@
 		#20260921_kpopmodder: Use a finite treaty idea to add and remove reciprocal French-style licensing relations through vanilla idea callbacks.
 		HOK_KOR_license_participant_idea = {
 			# [2026-09-22]_kpopmodder: Import the reviewed HOK policy icon.
-			picture = HOK_KOR_icon_license_participant_idea
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_license_participant_idea
 			allowed = { always = no }
 			removal_cost = -1
 			cancel = {

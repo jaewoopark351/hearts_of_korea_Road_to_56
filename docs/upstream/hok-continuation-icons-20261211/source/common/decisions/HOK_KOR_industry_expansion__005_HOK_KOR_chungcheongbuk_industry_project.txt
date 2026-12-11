@@ -1,0 +1,30 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_regional_industry_projects = {
+
+
+	#20261110_kpopmodder: Add an independent repeatable investment for North Chungcheong.
+	HOK_KOR_chungcheongbuk_industry_project = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_chungcheongbuk_industry_project
+		allowed = { original_tag = KOR }
+		visible = {
+			has_completed_focus = HOK_KOR_chungcheong_supplier_network
+		}
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_chungcheongbuk_industry_project_available = yes
+		}
+		highlight_states = { highlight_state_targets = { state = 1087 } }
+		fire_only_once = no
+		cost = 150
+		days_remove = 90
+		cancel_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_chungcheongbuk_industry_project_cancel_trigger = yes
+		}
+		cancel_effect = { }
+		remove_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_chungcheongbuk_industry_project_remove_effect_apply_1 = yes
+
+		}
+		ai_will_do = { base = 1 }
+	}
+}

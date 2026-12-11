@@ -1,5 +1,6 @@
 		id = HOK_KOR_cmn_market_sampling
-		icon = GFX_HOK_KOR_focus_cmn_market_sampling
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_market_sampling
 		relative_position_id = HOK_KOR_cmn_export_invoices
 		x = 0
 		y = 3

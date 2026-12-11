@@ -1,7 +1,8 @@
 #20261011_kpopmodder: Expose influence after entry and procurement only after an industrial policy is selected.
 HOK_KOR_civic_balance = {
 	#20261012_kpopmodder: Give the civic category its own compact industrial badge.
-	icon = GFX_HOK_KOR_decision_category_civic_balance
+	#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+	icon = GFX_HOK_KOR_decision_ai_category_civic_balance
 	allowed = { tag = KOR }
 	visible = { has_country_flag = HOK_KOR_civic_panel_unlocked }
 }

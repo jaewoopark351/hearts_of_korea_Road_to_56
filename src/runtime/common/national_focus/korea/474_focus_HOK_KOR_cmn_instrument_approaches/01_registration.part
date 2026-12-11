@@ -1,5 +1,6 @@
 		id = HOK_KOR_cmn_instrument_approaches
-		icon = GFX_HOK_KOR_focus_cmn_instrument_approaches
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_instrument_approaches
 		relative_position_id = HOK_KOR_cmn_flight_weather_logs
 		x = -1
 		y = 1

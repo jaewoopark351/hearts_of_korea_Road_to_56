@@ -1,0 +1,42 @@
+
+
+	KOR_drain_the_water_lines = {
+		icon = GFX_HOK_KOR_decision_soyang_drain
+		allowed = { tag = KOR }
+		visible = { has_global_flag = HOK_KOR_soyang_flooding_active }
+		available = {
+			HOK_KOR_soyang_operation_conditions_trigger = yes
+			has_global_flag = HOK_KOR_soyang_managed_water
+			has_global_flag = HOK_KOR_soyang_flooding_active
+			NOT = { has_global_flag = HOK_KOR_soyang_draining }
+			NOT = { has_global_flag = HOK_KOR_soyang_opening }
+		}
+		cost = 25
+		fire_only_once = no
+		days_remove = 14
+		highlight_states = {
+			highlight_state_targets = { state = 525 state = 1144 }
+			highlight_provinces = { 7125 13539 }
+			highlight_only_provinces = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = HOK_KOR_soyang_draining_started_tt
+			hidden_effect = { set_global_flag = HOK_KOR_soyang_draining }
+		}
+		remove_effect = {
+			custom_effect_tooltip = HOK_KOR_soyang_normalized_tt
+			hidden_effect = { HOK_KOR_soyang_cleanup_effect = yes }
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { HOK_KOR_soyang_operation_conditions_trigger = yes }
+				NOT = { has_global_flag = HOK_KOR_soyang_flooding_active }
+				NOT = { has_global_flag = HOK_KOR_soyang_draining }
+			}
+		}
+		cancel_effect = {
+			custom_effect_tooltip = HOK_KOR_soyang_cancelled_tt
+			hidden_effect = { HOK_KOR_soyang_cleanup_effect = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}

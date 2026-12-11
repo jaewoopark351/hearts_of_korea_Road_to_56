@@ -1,5 +1,6 @@
 		id = HOK_KOR_cmn_ore_classification
-		icon = GFX_HOK_KOR_focus_cmn_ore_classification
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_ore_classification
 		relative_position_id = KOR_develop_unsan_gold_mine
 		x = 0
 		y = 2

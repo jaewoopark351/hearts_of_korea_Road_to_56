@@ -2,7 +2,8 @@
 
 	#20261011_kpopmodder: Keep rocket consequences confined to rocket research and the verified rocket special-project modifier.
 		HOK_KOR_rocket_procurement_accident = {
-			picture = HOK_KOR_icon_procurement_spirit_2
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_rocket_procurement_accident
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1

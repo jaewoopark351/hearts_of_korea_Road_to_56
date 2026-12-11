@@ -1,0 +1,9 @@
+		id = HOK_KOR_public_accounts_committee
+		#20260922_kpopmodder: Distinguish administration with a dedicated policy icon.
+		icon = GFX_HOK_KOR_focus_public_accounts_committee
+		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
+		relative_position_id = HOK_KOR_parliamentary_committee
+		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
+		x = 0
+		y = 5
+		cost = 5

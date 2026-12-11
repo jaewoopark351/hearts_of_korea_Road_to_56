@@ -1,6 +1,7 @@
 	#20261118_kpopmodder: Fund the seven inherited Chinese recipients together for 25 political power without refreshing partial legacy support.
 	HOK_KOR_support_democracy_in_china = {
-		icon = GFX_HOK_KOR_decision_support_democracy_in_china
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_support_democracy_in_china
 		allowed = { original_tag = KOR }
 		visible = { has_completed_focus = KOR_support_for_democracy_in_china }
 		available = {

@@ -3,7 +3,8 @@
 	#20261011_kpopmodder: Restore the new civic policy through civilian mobilisation without invoking an existing army coup or leader swap.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_restore_civilian_mandate = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_restore_civilian_mandate
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_prosecutorial_takeover }
 		available = {

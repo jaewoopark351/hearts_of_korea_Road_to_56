@@ -1,0 +1,28 @@
+ideas = {
+	country = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		#20260921_kpopmodder: Adapt Japan's accepted trade spirit to Korean partners with finite duration and faction/war cancellation, without offsite factories.
+		HOK_KOR_customs_participant_idea = {
+			#20260922_kpopmodder: Distinguish customs with a dedicated policy icon.
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_customs_participant_idea
+			allowed = { always = no }
+			removal_cost = -1
+			cancel = {
+				OR = {
+					NOT = { country_exists = KOR }
+					NOT = { is_in_faction_with = KOR }
+					has_war_with = KOR
+					KOR = { is_faction_leader = no }
+					KOR = { NOT = { has_government = democratic } }
+				}
+			}
+			targeted_modifier = {
+				tag = KOR
+				#20260921_kpopmodder: Strengthen accepted partners' Korean import discount while preserving treaty cancellation.
+				trade_cost_for_target_factor = -0.30
+			}
+		}
+	}
+}

@@ -1,5 +1,6 @@
 		id = HOK_KOR_cmn_march_discipline
-		icon = GFX_HOK_KOR_focus_cmn_march_discipline
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_march_discipline
 		relative_position_id = HOK_KOR_cmn_motor_driver_courses
 		x = 1
 		y = 1

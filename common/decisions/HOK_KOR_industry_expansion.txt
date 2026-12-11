@@ -7,7 +7,8 @@ HOK_KOR_regional_industry_projects = {
 	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
 	#20261110_kpopmodder: Run the South Pyongan investment independently while preserving its decision ID and completion record.
 	HOK_KOR_pyeongan_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pyeongan_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_pyeongan_machine_workshops
@@ -63,7 +64,8 @@ HOK_KOR_regional_industry_projects = {
 
 	#20261110_kpopmodder: Add an independent repeatable investment for North Pyongan.
 	HOK_KOR_pyeonganbuk_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pyeonganbuk_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_pyeongan_machine_workshops
@@ -121,7 +123,8 @@ HOK_KOR_regional_industry_projects = {
 	#20260921_kpopmodder: Rebalance to repeatable 90-day contracts; retain the completion flag only as a historical record and give no cancellation reward.
 	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
 	HOK_KOR_gangwon_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_gangwon_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_gangwon_electrical_workshops
@@ -181,7 +184,8 @@ HOK_KOR_regional_industry_projects = {
 	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
 	#20261110_kpopmodder: Run the South Chungcheong investment independently while preserving its decision ID and completion record.
 	HOK_KOR_chungcheong_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_chungcheong_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_chungcheong_supplier_network
@@ -237,7 +241,8 @@ HOK_KOR_regional_industry_projects = {
 
 	#20261110_kpopmodder: Add an independent repeatable investment for North Chungcheong.
 	HOK_KOR_chungcheongbuk_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_chungcheongbuk_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_chungcheong_supplier_network
@@ -297,7 +302,8 @@ HOK_KOR_regional_industry_projects = {
 	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
 	#20261110_kpopmodder: Run the South Gyeongsang investment independently while preserving its decision ID and completion record.
 	HOK_KOR_gyeongsang_shipbuilding_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_gyeongsang_shipbuilding_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_gyeongsang_export_workshops
@@ -356,7 +362,8 @@ HOK_KOR_regional_industry_projects = {
 
 	#20261110_kpopmodder: Add an independent repeatable investment for North Gyeongsang.
 	HOK_KOR_gyeongsangbuk_shipbuilding_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_gyeongsangbuk_shipbuilding_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_gyeongsang_export_workshops

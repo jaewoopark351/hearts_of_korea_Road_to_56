@@ -3,7 +3,8 @@
 	#20261011_kpopmodder: Gate a visible risky field incentive through one shared procurement slot and cooldown.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_fast_track_rocket_contracts = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_fast_track_rocket_contracts
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_rocket_procurement_unlocked }
 		available = {

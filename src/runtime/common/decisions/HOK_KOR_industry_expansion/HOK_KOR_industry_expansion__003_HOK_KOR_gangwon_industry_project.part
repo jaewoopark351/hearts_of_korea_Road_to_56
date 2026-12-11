@@ -4,7 +4,8 @@
 	#20260921_kpopmodder: Rebalance to repeatable 90-day contracts; retain the completion flag only as a historical record and give no cancellation reward.
 	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
 	HOK_KOR_gangwon_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_gangwon_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_gangwon_electrical_workshops

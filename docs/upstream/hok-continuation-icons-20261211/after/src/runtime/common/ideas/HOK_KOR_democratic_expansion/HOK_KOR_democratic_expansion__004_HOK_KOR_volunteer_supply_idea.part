@@ -1,0 +1,11 @@
+
+		#20260921_kpopmodder: Reward volunteer logistics with a small temporary army-wide benefit without changing volunteer permissions or limits.
+		HOK_KOR_volunteer_supply_idea = {
+			# [2026-09-22]_kpopmodder: Import the reviewed HOK policy icon.
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_volunteer_supply_idea
+			allowed = { original_tag = KOR }
+			removal_cost = -1
+			#20260921_kpopmodder: Strengthen army-wide volunteer supply; permanent granting remains in the focus reward.
+			modifier = { supply_consumption_factor = -0.10 }
+		}

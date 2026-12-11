@@ -1,0 +1,27 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_asian_cooperation_category = {
+
+	#20260921_kpopmodder: Offer reciprocal licensing only when the vanilla licensing DLC is available; acceptance and cleanup are owned by a treaty idea.
+	HOK_KOR_offer_license_agreement = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_offer_license_agreement
+		target_array = ROOT.allies
+		target_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_offer_license_agreement_target_trigger = yes
+		}
+		visible = {
+			HOK_KOR_refactor_decision_HOK_KOR_offer_license_agreement_visible = yes
+		}
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_offer_license_agreement_available = yes
+		}
+		cost = 25
+		days_re_enable = 180
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = HOK_KOR_license_offers_tt
+			HOK_KOR_refactor_decision_HOK_KOR_offer_license_agreement_complete_effect_apply_2 = yes
+
+		}
+	}
+}

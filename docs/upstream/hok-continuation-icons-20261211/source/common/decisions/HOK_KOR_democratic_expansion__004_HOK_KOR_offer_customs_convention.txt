@@ -1,0 +1,27 @@
+
+
+#20260921_kpopmodder: Adapt Japanese customs invitations for later or previously declining faction members; agreements remain voluntary and finite.
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_asian_cooperation_category = {
+
+	HOK_KOR_offer_customs_convention = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_offer_customs_convention
+		target_array = ROOT.allies
+		target_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_offer_customs_convention_target_trigger = yes
+		}
+		visible = { has_completed_focus = HOK_KOR_asian_customs_convention }
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_offer_customs_convention_available = yes
+		}
+		cost = 25
+		days_re_enable = 180
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			custom_effect_tooltip = HOK_KOR_customs_offers_tt
+			HOK_KOR_refactor_decision_HOK_KOR_offer_customs_convention_complete_effect_apply_2 = yes
+
+		}
+	}
+}

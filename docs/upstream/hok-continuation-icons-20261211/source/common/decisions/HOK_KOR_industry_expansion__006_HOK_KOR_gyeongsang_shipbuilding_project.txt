@@ -1,0 +1,34 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_regional_industry_projects = {
+
+
+	#20260921_kpopmodder: One completed dockyard contract in HoK state 1030; cancel on ownership/control or site loss.
+	#20260921_kpopmodder: Rebalance to repeatable 90-day contracts; retain the completion flag only as a historical record and give no cancellation reward.
+	#20260923_kpopmodder: Charge only 150 political power; remove civilian-factory use and quantity gates.
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	#20261110_kpopmodder: Run the South Gyeongsang investment independently while preserving its decision ID and completion record.
+	HOK_KOR_gyeongsang_shipbuilding_project = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_gyeongsang_shipbuilding_project
+		allowed = { original_tag = KOR }
+		visible = {
+			has_completed_focus = HOK_KOR_gyeongsang_export_workshops
+		}
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_gyeongsang_shipbuilding_project_available = yes
+		}
+		highlight_states = { highlight_state_targets = { state = 1086 } }
+		fire_only_once = no
+		cost = 150
+		days_remove = 90
+		cancel_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_gyeongsang_shipbuilding_project_cancel_trigger = yes
+		}
+		cancel_effect = { }
+		remove_effect = {
+			HOK_KOR_refactor_decision_HOK_KOR_gyeongsang_shipbuilding_project_remove_effect_apply_1 = yes
+
+		}
+		ai_will_do = { base = 1 }
+	}
+}

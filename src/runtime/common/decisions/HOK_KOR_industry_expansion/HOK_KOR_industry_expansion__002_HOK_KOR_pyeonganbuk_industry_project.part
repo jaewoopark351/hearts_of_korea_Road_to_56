@@ -2,7 +2,8 @@
 
 	#20261110_kpopmodder: Add an independent repeatable investment for North Pyongan.
 	HOK_KOR_pyeonganbuk_industry_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pyeonganbuk_industry_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_pyeongan_machine_workshops

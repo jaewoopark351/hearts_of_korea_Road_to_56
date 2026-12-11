@@ -1,0 +1,8 @@
+
+
+#20261011_kpopmodder: Keep field contracts and their recovery decisions in the policy-unlocked procurement category.
+HOK_KOR_procurement_integrity = {
+	icon = GFX_HOK_KOR_decision_category_fascist_procurement
+	allowed = { tag = KOR }
+	visible = { has_country_flag = HOK_KOR_civic_panel_unlocked HOK_KOR_has_civic_policy = yes }
+}

@@ -1,0 +1,45 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_KOR_communist_policy_projects = {
+
+	#20260922_kpopmodder: Use only 150 political power for this project; remove civilian-factory occupancy and human/AI factory gates.
+	HOK_KOR_pak_plant_expansion_project = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_pak_plant_expansion_project
+		allowed = { original_tag = KOR }
+		visible = {
+			HOK_KOR_refactor_decision_HOK_KOR_pak_plant_expansion_project_visible = yes
+		}
+		available = {
+			HOK_KOR_refactor_decision_HOK_KOR_pak_plant_expansion_project_available = yes
+		}
+		cost = 150
+		days_remove = 90
+		fire_only_once = no
+		modifier = {
+			production_speed_arms_factory_factor = 0.15
+		}
+		complete_effect = {
+			hidden_effect = { set_country_flag = HOK_KOR_communist_policy_project_active }
+			custom_effect_tooltip = HOK_KOR_communist_policy_project_start_pp_only_tt
+		}
+		cancel_trigger = {
+			HOK_KOR_refactor_decision_HOK_KOR_pak_plant_expansion_project_cancel_trigger = yes
+		}
+		cancel_effect = {
+			hidden_effect = {
+				HOK_KOR_refactor_decision_HOK_KOR_pak_plant_expansion_project_cancel_effect_hidden_1 = yes
+			}
+			custom_effect_tooltip = HOK_KOR_communist_policy_project_end_pp_only_tt
+		}
+		remove_effect = {
+			hidden_effect = {
+				HOK_KOR_refactor_decision_HOK_KOR_pak_plant_expansion_project_remove_effect_hidden_1 = yes
+			}
+			custom_effect_tooltip = HOK_KOR_communist_policy_project_end_pp_only_tt
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = { factor = 0 HOK_KOR_refactor_decision_HOK_KOR_pak_plant_expansion_project_ai_modifier_2_conditions = yes }
+		}
+	}
+}

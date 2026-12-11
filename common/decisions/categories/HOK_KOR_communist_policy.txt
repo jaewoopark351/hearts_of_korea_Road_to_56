@@ -1,6 +1,7 @@
 #20260922_kpopmodder: Expose the chosen communist policy projects after the matching route capstone.
 HOK_KOR_communist_policy_projects = {
-	icon = GFX_HOK_KOR_decision_category_communist_policy
+	#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+	icon = GFX_HOK_KOR_decision_ai_category_communist_policy_projects
 	allowed = { original_tag = KOR }
 	visible = {
 		OR = {

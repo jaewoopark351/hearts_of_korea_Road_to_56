@@ -1,5 +1,6 @@
 		id = HOK_KOR_yeo_local_councils
-		icon = GFX_HOK_KOR_focus_yeo_local_councils
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_local_councils
 		relative_position_id = HOK_KOR_yeo_workplace_arbitration
 		x = 0
 		y = 1

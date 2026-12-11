@@ -1,5 +1,6 @@
 	KOR_inundate_the_water_lines = {
-		icon = GFX_HOK_KOR_decision_soyang_inundate
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_KOR_inundate_the_water_lines
 		allowed = { tag = KOR }
 		visible = {
 			has_completed_focus = KOR_build_soyanggang_dam

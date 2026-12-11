@@ -1,0 +1,8 @@
+		id = HOK_KOR_civic_industrial_compact
+		icon = GFX_HOK_KOR_focus_civic_industrial_compact
+		#20261012_kpopmodder: Place the compact at the former democratic cooperation entry and inherit its single route offset.
+		relative_position_id = KOR_democracy_advance_forward
+		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
+		x = 5
+		y = 4
+		cost = 5

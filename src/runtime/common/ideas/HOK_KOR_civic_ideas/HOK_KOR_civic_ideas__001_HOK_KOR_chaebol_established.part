@@ -1,6 +1,7 @@
 	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
 		HOK_KOR_chaebol_established = {
-			picture = HOK_KOR_icon_mass_production_1
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_chaebol_established
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1

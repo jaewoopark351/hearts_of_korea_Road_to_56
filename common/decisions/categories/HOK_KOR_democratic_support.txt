@@ -1,6 +1,7 @@
 #20261118_kpopmodder: Show repeatable democratic support after either inherited support focus, including completed-focus saves.
 HOK_KOR_democratic_support_category = {
-	icon = GFX_HOK_KOR_decision_category_democratic_support
+	#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+	icon = GFX_HOK_KOR_decision_ai_category_democratic_support_category
 	allowed = { original_tag = KOR }
 	visible = {
 		OR = {

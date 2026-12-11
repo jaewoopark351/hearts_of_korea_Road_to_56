@@ -1,0 +1,21 @@
+ideas = {
+	country = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+		#20260921_kpopmodder: Add the Korean naval logistics spirit military program.
+		HOK_KOR_naval_logistics_spirit = {
+			#20260922_kpopmodder: Distinguish naval logistics with a dedicated policy icon.
+			#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+			picture = HOK_KOR_ai_naval_logistics_spirit
+			allowed = { original_tag = KOR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				#20260921_kpopmodder: Strengthen naval logistics without extending the modifiers to other services.
+				navy_fuel_consumption_factor = -0.15
+				navy_max_range_factor = 0.15
+			}
+		}
+	}
+}

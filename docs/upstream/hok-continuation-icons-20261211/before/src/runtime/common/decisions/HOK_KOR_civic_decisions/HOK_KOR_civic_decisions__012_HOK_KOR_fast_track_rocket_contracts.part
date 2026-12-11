@@ -1,0 +1,26 @@
+
+
+	#20261011_kpopmodder: Gate a visible risky field incentive through one shared procurement slot and cooldown.
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	HOK_KOR_fast_track_rocket_contracts = {
+		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		allowed = { tag = KOR }
+		visible = { has_country_flag = HOK_KOR_rocket_procurement_unlocked }
+		available = {
+			HOK_KOR_civic_procurement_slot_available = yes
+			NOT = { has_idea = HOK_KOR_air_procurement_accident }
+			NOT = { has_idea = HOK_KOR_rocket_procurement_accident }
+		}
+		cost = 75
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = HOK_KOR_rocket_contract_active
+			set_country_flag = { flag = HOK_KOR_procurement_contract_cooldown value = 1 days = 365 }
+			add_timed_idea = { idea = HOK_KOR_fast_rocket_procurement days = 180 }
+			add_to_variable = { HOK_KOR_procurement_corruption = 10 tooltip = HOK_KOR_procurement_corruption_change_tt }
+			add_to_variable = { HOK_KOR_institutional_capture = 5 tooltip = HOK_KOR_institutional_capture_change_tt }
+			HOK_KOR_sync_civic_state = yes
+			country_event = { id = HOK_KOR_CIVIC.11 days = 30 random_days = 15 }
+		}
+		ai_will_do = { factor = 0.3 modifier = { factor = 3 has_war = yes } modifier = { factor = 0 check_variable = { var = HOK_KOR_procurement_corruption value = 70 compare = greater_than_or_equals } } }
+	}

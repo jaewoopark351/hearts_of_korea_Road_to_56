@@ -1,5 +1,6 @@
 		id = HOK_KOR_civic_break_monopolies
-		icon = GFX_HOK_KOR_focus_civic_break_monopolies
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_break_monopolies
 		relative_position_id = HOK_KOR_civic_industrial_compact
 		x = 4
 		y = 1

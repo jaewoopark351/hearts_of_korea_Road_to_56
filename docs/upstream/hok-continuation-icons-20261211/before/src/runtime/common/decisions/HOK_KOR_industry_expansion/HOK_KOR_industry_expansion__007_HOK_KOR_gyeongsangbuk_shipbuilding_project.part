@@ -1,0 +1,60 @@
+
+
+	#20261110_kpopmodder: Add an independent repeatable investment for North Gyeongsang.
+	HOK_KOR_gyeongsangbuk_shipbuilding_project = {
+		icon = decision_generic_construction
+		allowed = { original_tag = KOR }
+		visible = {
+			has_completed_focus = HOK_KOR_gyeongsang_export_workshops
+		}
+		available = {
+			has_capitulated = no
+			920 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				is_coastal = yes
+				free_building_slots = { building = dockyard size > 0 include_locked = yes }
+			}
+		}
+		highlight_states = { highlight_state_targets = { state = 920 } }
+		fire_only_once = no
+		cost = 150
+		days_remove = 90
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				920 = {
+					OR = {
+						NOT = { is_owned_by = ROOT }
+						NOT = { is_fully_controlled_by = ROOT }
+						NOT = { is_coastal = yes }
+						NOT = { free_building_slots = { building = dockyard size > 0 include_locked = yes } }
+					}
+				}
+			}
+		}
+		cancel_effect = { }
+		remove_effect = {
+			if = {
+				limit = {
+					has_capitulated = no
+					920 = {
+						is_owned_by = ROOT
+						is_fully_controlled_by = ROOT
+						is_coastal = yes
+						free_building_slots = { building = dockyard size > 0 include_locked = yes }
+					}
+				}
+				920 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = dockyard
+						level = 1
+						instant_build = yes
+					}
+				}
+				set_country_flag = HOK_KOR_gyeongsangbuk_shipbuilding_project_completed
+			}
+		}
+		ai_will_do = { base = 1 }
+	}

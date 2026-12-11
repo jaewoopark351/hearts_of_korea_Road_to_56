@@ -1,5 +1,6 @@
 		id = HOK_KOR_nrsc_joint_logistics_board
-		icon = GFX_HOK_KOR_focus_nrsc_joint_logistics_board
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_joint_logistics_board
 		relative_position_id = HOK_KOR_nrsc_interservice_liaison
 		x = -1
 		y = 2

@@ -1,7 +1,8 @@
 	#20261011_kpopmodder: Charge time and political power for repeatable integrity management without erasing active field hazards.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_independent_procurement_audit = {
-		icon = GFX_HOK_KOR_decision_nrsc_material_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_independent_procurement_audit
 		allowed = { tag = KOR }
 		visible = { HOK_KOR_has_civic_policy = yes }
 		available = { NOT = { has_country_flag = HOK_KOR_audit_active } NOT = { has_country_flag = HOK_KOR_audit_cooldown } }

@@ -1,0 +1,14 @@
+
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_prosecutorial_takeover_idea = {
+			picture = HOK_KOR_icon_public_accounts_idea
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -1
+				stability_factor = -0.15
+				research_speed_factor = -0.1
+			}
+		}

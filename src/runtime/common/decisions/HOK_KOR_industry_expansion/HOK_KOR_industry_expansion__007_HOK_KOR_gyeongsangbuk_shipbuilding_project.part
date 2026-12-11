@@ -2,7 +2,8 @@
 
 	#20261110_kpopmodder: Add an independent repeatable investment for North Gyeongsang.
 	HOK_KOR_gyeongsangbuk_shipbuilding_project = {
-		icon = decision_generic_construction
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_gyeongsangbuk_shipbuilding_project
 		allowed = { original_tag = KOR }
 		visible = {
 			has_completed_focus = HOK_KOR_gyeongsang_export_workshops

@@ -3,7 +3,8 @@
 	#20261011_kpopmodder: Provide a visible 45-day response inside the warned 90-day coup deadline.
 	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
 	HOK_KOR_secure_prosecutorial_records = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_secure_prosecutorial_records
 		allowed = { tag = KOR }
 		visible = { has_country_flag = HOK_KOR_policy_civic_reform has_country_flag = HOK_KOR_prosecutor_crisis_active }
 		available = { NOT = { has_country_flag = HOK_KOR_record_protection_active } }

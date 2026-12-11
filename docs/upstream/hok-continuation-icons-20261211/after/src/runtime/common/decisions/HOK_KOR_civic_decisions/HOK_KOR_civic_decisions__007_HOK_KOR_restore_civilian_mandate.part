@@ -1,0 +1,31 @@
+
+
+	#20261011_kpopmodder: Restore the new civic policy through civilian mobilisation without invoking an existing army coup or leader swap.
+	#20261108_kpopmodder: Expose existing civic numeric conditions and effects without changing their execution.
+	HOK_KOR_restore_civilian_mandate = {
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_restore_civilian_mandate
+		allowed = { tag = KOR }
+		visible = { has_country_flag = HOK_KOR_prosecutorial_takeover }
+		available = {
+			check_variable = { var = HOK_KOR_civic_influence value = 50 compare = greater_than_or_equals tooltip = HOK_KOR_civic_influence_at_least_tt }
+			NOT = { has_country_flag = HOK_KOR_civilian_restoration_active }
+		}
+		cost = 200
+		days_remove = 90
+		fire_only_once = no
+		complete_effect = { set_country_flag = HOK_KOR_civilian_restoration_active }
+		remove_effect = {
+			clr_country_flag = HOK_KOR_civilian_restoration_active
+			clr_country_flag = HOK_KOR_prosecutorial_takeover
+			clr_country_flag = HOK_KOR_civic_reform_pressure
+			remove_ideas = HOK_KOR_prosecutorial_takeover_idea
+			add_to_variable = { HOK_KOR_institutional_capture = -30 tooltip = HOK_KOR_institutional_capture_change_tt }
+			add_to_variable = { HOK_KOR_procurement_corruption = -10 tooltip = HOK_KOR_procurement_corruption_change_tt }
+			add_stability = 0.05
+			set_country_flag = { flag = HOK_KOR_prosecutor_crisis_cooldown value = 1 days = 365 }
+			HOK_KOR_sync_civic_state = yes
+			country_event = { id = HOK_KOR_CIVIC.23 days = 1 }
+		}
+		ai_will_do = { factor = 15 }
+	}

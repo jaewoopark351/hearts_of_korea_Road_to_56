@@ -7092,5 +7092,39 @@
         "current_bytes": 13460
       }
     ]
+  },
+  "continuation_ai_icons_20261211": {
+    "role": "Exact 385-consumer artwork successor; current raw checks and bounded historical projections retain gameplay, old source pins and native-split provenance.",
+    "implementation": "docs/implementation/2026-12-11-continuation-ai-icons-port.md",
+    "lock": "tools/hok_continuation_icons_lock.json",
+    "source_capsule": "docs/upstream/hok-continuation-icons-20261211",
+    "standalone_entry": "tools/upstream_continuation_icons.py",
+    "sources": [
+      {
+        "path": "tools/upstream_continuation_icons.py",
+        "current_sha256": "89caf4203a8287ebf8fda4bc712225c98cf48e224bd7c4b4b3e22bc00d336ecb",
+        "current_bytes": 22485
+      },
+      {
+        "path": "tools/upstream_submarine_history.py",
+        "current_sha256": "bde73dcfc9a29c4228108bfa5388dea8dcb0642a9fbfa6d3270f502d380f24f7",
+        "current_bytes": 13355
+      },
+      {
+        "path": "tools/hok_rt56/refactor_ledger.py",
+        "current_sha256": "3a4627b8709afa9ef6ce2e3f9587524f24cb4264cdd11140d712e6b93e51ed86",
+        "current_bytes": 7226
+      },
+      {
+        "path": "tools/hok_rt56/ledger/build_integration_manifest/refactor_transition.py",
+        "current_sha256": "eebb56ed87606e13173dfb8d9e76d868ad184a12ff603dc79f9bfcda485c608a",
+        "current_bytes": 5072
+      },
+      {
+        "path": "tools/hok_rt56/checks/validate_port/contracts.py",
+        "current_sha256": "8c9c728607e9e2641b5bce11745f18a525e8fbb60eb6d59bf6f0d7d3de16a71a",
+        "current_bytes": 14088
+      }
+    ]
   }
 }
